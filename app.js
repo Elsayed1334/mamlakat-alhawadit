@@ -3,6 +3,9 @@
   var CATS = ["الكل", "حيوانات", "قيم وأخلاق", "مغامرات", "قصص قبل النوم", "تعليمي"];
   var LS_FAV = "mk_favs_v1", LS_PROG = "mk_progress_v1";
   var state = { cat: "الكل", story: null, page: 0, playing: false, auto: true };
+  var SITE = "https://elsayed1334.github.io/mamlakat-alhawadit/";
+  var BASE = (location.protocol === "file:") ? SITE : "";
+  function asset(p) { return p ? (BASE + p) : p; }
   var audio = new Audio();
   audio.preload = "auto";
 
@@ -30,7 +33,7 @@
   function card(s) {
     var fav = isFav(s.id);
     return '<div class="card" data-id="' + s.id + '">' +
-      '<img class="cover" loading="lazy" src="' + s.cover + '" alt="' + s.title + '">' +
+      '<img class="cover" loading="lazy" src="' + asset(s.cover) + '" alt="' + s.title + '">' +
       '<button class="fav" data-fav="' + s.id + '" aria-label="مفضلة"><svg class="ic"><use href="#i-heart-' + (fav ? "f" : "o") + '"/></svg></button>' +
       '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + pageWord(s.pages.length) + '</small></div>" +
       '</div>';
@@ -56,7 +59,7 @@
     if (!p) { $("continueCard").classList.add("hidden"); return; }
     var s = storyById(p.id);
     if (!s || p.page <= 0 || p.page >= s.pages.length) { $("continueCard").classList.add("hidden"); return; }
-    $("contImg").src = s.cover;
+    $("contImg").src = asset(s.cover);
     $("contTitle").textContent = s.title;
     $("contPage").textContent = "وصلت لصفحة " + arNum(p.page) + " من " + arNum(s.pages.length);
     $("continueCard").classList.remove("hidden");
@@ -96,11 +99,11 @@
     $("startTitle").textContent = s.title;
     $("startCat").textContent = s.cat + " · " + pageWord(n);
 
-    if (onStart) { $("pageImg").src = s.cover; }
-    else if (onEnd) { $("pageImg").src = s.pages[n - 1].img; $("moralTxt").textContent = s.moral; }
+    if (onStart) { $("pageImg").src = asset(s.cover); }
+    else if (onEnd) { $("pageImg").src = asset(s.pages[n - 1].img); $("moralTxt").textContent = s.moral; }
     else {
-      $("pageImg").src = pg.img;
-      var pre = s.pages[state.page]; if (pre) { var im = new Image(); im.src = pre.img; }
+      $("pageImg").src = asset(pg.img);
+      var pre = s.pages[state.page]; if (pre) { var im = new Image(); im.src = asset(pre.img); }
     }
 
     var dots = "";
@@ -129,7 +132,7 @@
     if (state.page > s.pages.length) return;
     var pg = s.pages[state.page - 1];
     if (!pg || !pg.audio) return;
-    audio.src = pg.audio;
+    audio.src = asset(pg.audio);
     var pr = audio.play();
     if (pr && pr.catch) pr.catch(function () { state.playing = false; paintPlay(); });
     state.playing = true; paintPlay();

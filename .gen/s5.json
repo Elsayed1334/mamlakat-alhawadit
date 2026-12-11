@@ -1,0 +1,82 @@
+[
+  {
+    "id": "shy-sparrow",
+    "title": "العصفور اللي خاف يطير",
+    "cat": "حيوانات",
+    "emoji": "🐦",
+    "color": "#b06a2f",
+    "moral": "أول محاولة صعبة، بس هي اللي بتفتح السما",
+    "chars": "a tiny brown sparrow chick with a fluffy chest and a yellow beak",
+    "pages": [
+      { "t": "في عش صغير فوق شجرة في حوش بيت طيني، فقس عصفور اسمه زقزوق، وكان بيحب يبص على الدنيا من فوق.", "p": "a tiny sparrow chick peeking over the edge of a straw nest on a tree above a warm Egyptian mud-brick farmhouse courtyard, pigeons and laundry lines, morning light" },
+      { "t": "أمه قالتله: «تعالى نطير مع بعض»، فزقزوق بصّ تحت وشاف الأرض بعيدة وقال: «لأ… أنا خايف أقع».", "b": "أنا خايف أقع", "p": "the mother sparrow spreading her wings beside the nest while the chick shrinks back nervously, looking down at the courtyard far below" },
+      { "t": "جات حمامة كبيرة وقالتله: «أنا كمان كنت خايفة، بس أول مرة نطيت، لقيت الهوا بيشيلني».", "p": "a plump grey pigeon perched on the branch talking kindly to the little chick, the mother sparrow nodding, tree leaves around" },
+      { "t": "زقزوق قفل عينه وفتح جناحيه ونط… وطار شوية صغيرين، وبعدين شوية أكبر، وبعدين لفّ حوالين الشجرة كلها!", "b": "أنا طِرت!", "p": "the chick flying with spread wings in a happy loop around the tree, feathers fluffed, the mother sparrow and pigeon cheering" },
+      { "t": "من يومها زقزوق بيطير كل صباح فوق البيت، وعرف إن الخوف بيمشي أول ما تحاول.", "p": "the little sparrow soaring over the rooftops of a warm Egyptian village at sunrise, palm trees and a minaret in the distance" }
+    ]
+  },
+  {
+    "id": "crying-cloud",
+    "title": "الغيمة اللي بكت",
+    "cat": "تعليمي",
+    "emoji": "🌦️",
+    "color": "#4a8fb0",
+    "moral": "اللي بيفيد غيره بيكبر",
+    "chars": "a small fluffy white cloud with a gentle face and rosy cheeks",
+    "pages": [
+      { "t": "كانت فيه غيمة صغيرة اسمها رشا، بتلف في السما وحدها، وحاسة إنها مالهاش لازمة.", "p": "a small lonely fluffy cloud drifting above a vast dry desert of golden sand dunes, other big clouds far away, pale sky" },
+      { "t": "شافت تحت أرض جافة وبذور نايمة في الرمل، وسمعت البذور بتقول: «احنا عطشانين».", "p": "close view of tiny seeds sleeping in cracked dry desert soil, the small cloud looking down with a worried face, hot sun" },
+      { "t": "رشا تعبت شوية وحست إنها هتعيط، فنزلت قطرات مطر صغيرة على الأرض.", "p": "the small cloud squeezing out little raindrops falling onto the dry sand, tiny splashes, warm light breaking through" },
+      { "t": "القطرات كترت، والأرض شربت، والبذور صحيت وطلعت منها أوراق خضرا صغيرة.", "b": "شكرًا يا غيمة!", "p": "green sprouts popping out of the wet sand, small puddles reflecting the sky, the cloud smiling above, birds arriving" },
+      { "t": "بقى في الوادي شجر وعشب وفراشات، ورشا فهمت إن دموعها كانت بداية حياة.", "p": "a blooming desert oasis with green grass, palm trees, flowers and butterflies, the proud little cloud floating above, rainbow arc" }
+    ]
+  },
+  {
+    "id": "grandpa-donkey",
+    "title": "حمار جدي",
+    "cat": "قيم وأخلاق",
+    "emoji": "🫏",
+    "color": "#8a7a4a",
+    "moral": "الرفق بالحيوان من أكبر الأخلاق",
+    "chars": "an Egyptian boy named Hassan in a simple white cotton shirt, and an old grey donkey with kind eyes",
+    "pages": [
+      { "t": "جدو حسن عنده حمار عجوز اسمه فهيم، كل يوم بيشيل الخضار من الغيط للبيت.", "p": "an old grey donkey carrying baskets of vegetables on a dusty village road beside a farm field, an Egyptian boy in a white shirt walking next to him, palm trees" },
+      { "t": "في يوم الحمار تعب ووقف في نص الطريق، فحسن الصغير قال: «يلا نمشي بسرعة!» وزعّق عليه.", "p": "the tired donkey standing still on the road with drooping head, the boy pulling the rope and frowning, hot midday sun" },
+      { "t": "جده قاله: «فهيم شال عنّي سنين، النهاردة دورنا نشيل عنه». وشالوا الحمولة مع بعض.", "p": "the grandfather lifting a basket with the boy, the donkey resting under a tree with water in a clay bowl, warm afternoon light" },
+      { "t": "حسن جاب للحمار مية وبرسيم، ومسح على رقبته، والحمار ردّ عليه بحركة راسه كأنه بيشكره.", "b": "أنا آسف يا فهيم", "p": "the boy gently stroking the donkey's neck and offering water, the donkey nuzzling his shoulder, soft golden light" },
+      { "t": "من يومها حسن بيساعد فهيم، وعرف إن الحيوان بيتعب زينا وبيحس زينا.", "p": "the boy and the donkey walking side by side at sunset on a green field path, the grandfather smiling behind them" }
+    ]
+  },
+  {
+    "id": "fatma-basket",
+    "title": "سلة فاطمة",
+    "cat": "قيم وأخلاق",
+    "emoji": "🧺",
+    "color": "#c0563a",
+    "moral": "اللي بيقسم أكله بيفرح مرتين",
+    "chars": "an Egyptian girl named Fatma with a small braid and a red dress, and a classmate boy named Adel",
+    "pages": [
+      { "t": "فاطمة بتحب الفسحة، وفي يوم فتحت سلة الأكل ولقت فيها سندوتشين وموزة وعصير.", "p": "an Egyptian girl opening a woven food basket at a school desk, sandwiches, a banana and juice inside, sunny classroom" },
+      { "t": "بصّت جنبها فشافت عادل قاعد لوحده من غير أكل، وبيحاول يستخبى ورا كراسته.", "p": "a boy sitting alone at the next desk with empty hands and a shy face, the girl looking at him with concern, other kids eating in the background" },
+      { "t": "فاطمة افتكرت كلام ماما: «لو معاك حاجة زيادة، اديها للي محتاجها»، فقربت له السلة.", "p": "the girl pushing her basket toward the boy with a kind smile, the boy looking up surprised, warm classroom light" },
+      { "t": "عادل فرح أوي وقسم معاها الموزة، وقعدوا يضحكوا ويحكوا عن قطتهم وحاجاتهم.", "b": "خد، أنا هقسم معاك", "p": "the two children sharing the banana and laughing together at the desk, food basket between them, classmates smiling" },
+      { "t": "بعد كده بقى عادل بيجيب سندوتش زيادة كل يوم، والاتنين بقوا أصحاب.", "p": "the two children walking out of school together with their bags, sharing a snack, afternoon sun and school gate" }
+    ]
+  },
+  {
+    "id": "train-trip",
+    "title": "رحلة القطار",
+    "cat": "مغامرات",
+    "emoji": "🚂",
+    "color": "#3a6a8a",
+    "moral": "الصبر بيخلي الطريق أحلى",
+    "chars": "two Egyptian children: a boy named Yassin with a small backpack and his sister Layla with a red ribbon",
+    "pages": [
+      { "t": "ياسين وليلى ركبوا القطار مع باباهم للسفر للقرية، وكانوا مستعجلين يوصلوا.", "p": "two children with a father boarding a green Egyptian train at a busy station platform, luggage, porters and tea seller, warm morning" },
+      { "t": "كل شوية يسألوا: «فاضل كام؟» وباباهم يضحك ويقول: «لسه شوية، بصّوا من الشباك».", "p": "the children looking out of the train window, green fields and canals passing by, a farmer with a buffalo, the father smiling" },
+      { "t": "شافوا فلاح بيحصد القمح، وعربية كارو، وأولاد بيجروا ورا القطار وبيرفعوا إيديهم.", "p": "view from the train window of wheat fields, a farmer harvesting, a horse cart on a dirt road, children running and waving" },
+      { "t": "ليلى عدّت محطات بصوابعها، وياسين رسم كل حاجة شافها في كراسته.", "b": "دي المحطة الرابعة!", "p": "the girl counting on her fingers by the window, the boy drawing in a notebook, snacks on the table, warm carriage light" },
+      { "t": "لما وصلوا، كانوا فرحانين مش بس بالوصول، لكن بالطريق كله اللي شافوه.", "p": "the family stepping off the train into a green village station at golden hour, grandparents waiting with open arms" }
+    ]
+  }
+]

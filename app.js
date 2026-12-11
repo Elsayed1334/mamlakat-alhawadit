@@ -35,7 +35,7 @@
     return '<div class="card" data-id="' + s.id + '">' +
       '<img class="cover" loading="lazy" src="' + asset(s.cover) + '" alt="' + s.title + '">' +
       '<button class="fav" data-fav="' + s.id + '" aria-label="مفضلة"><svg class="ic"><use href="#i-heart-' + (fav ? "f" : "o") + '"/></svg></button>' +
-      '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + pageWord(s.pages.length) + '</small></div>" +
+      '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + pageWord(s.pages.length) + "</small></div>" +
       '</div>';
   }
 

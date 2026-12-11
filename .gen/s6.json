@@ -1,0 +1,82 @@
+[
+  {
+    "id": "brave-frog",
+    "title": "الضفدع اللي خاف يقفز",
+    "cat": "حيوانات",
+    "emoji": "🐸",
+    "color": "#4a8a4a",
+    "moral": "الجرأة بتكبر مع كل محاولة",
+    "chars": "a small green frog with big round eyes and a spotted belly",
+    "pages": [
+      { "t": "في بركة صغيرة جنب حقول القمح، عاش ضفدع اسمه نطّوط، وكان أشطر واحد في السباحة.", "p": "a small green frog sitting on a lily pad in a village pond surrounded by wheat fields and palm trees, dragonflies, warm light" },
+      { "t": "بس نطّوط كان خايف يقفز من ورقة لورقة، ويفضل يسبح حوالين نفسه بدل ما ينط.", "p": "the frog hesitating at the edge of a lily pad, looking at the next pad with nervous wide eyes, water ripples" },
+      { "t": "جات ضفدعة عجوز وقالتله: «مافيش ضفدع اتعلّم يقفز من غير ما يقع مرة أو مرتين».", "p": "an old wise frog with spectacles sitting on a rock talking to the little frog, cattails and reeds behind" },
+      { "t": "نطّوط خد نفس، وثنى رجليه، ونط… ووقع في المية! ضحك، وطلع تاني، ونط أطول.", "b": "أنا نطيت!", "p": "the little frog mid-jump above the pond with a splash of water droplets, laughing, other frogs watching" },
+      { "t": "بقى نطّوط بيقفز من ورقة لورقة لحد آخر البركة، وعرف إن الوقعة جزء من التعلّم.", "p": "the frog jumping confidently across a chain of lily pads to the far side of the pond, sunset colors, friends cheering" }
+    ]
+  },
+  {
+    "id": "grandpa-key",
+    "title": "مفتاح الجد",
+    "cat": "مغامرات",
+    "emoji": "🗝️",
+    "color": "#8a6a2f",
+    "moral": "الذكريات أغلى من أي كنز",
+    "chars": "an Egyptian boy named Omar with short black hair, and his grandfather in a white galabeya and a small white cap",
+    "pages": [
+      { "t": "عمر لقى في درج قديم مفتاح نحاسي كبير، سأل جده: «المفتاح ده بيفتح إيه؟»", "p": "a boy holding a large brass key in front of an old wooden drawer, his grandfather sitting nearby in a warm traditional Egyptian room, mashrabiya window" },
+      { "t": "الجد ضحك وقال: «تعالى معايا»، ومشوا لحد أوضة صغيرة في آخر البيت مليانة صناديق.", "p": "the grandfather leading the boy through a narrow corridor to a small storeroom full of old wooden boxes and trunks, dusty light beam" },
+      { "t": "المفتاح فتح صندوق خشب، وجواه صور قديمة ودفتر وقلم وساعة مكسورة.", "p": "the open chest revealing old photographs, a notebook, a fountain pen and a broken watch, the boy's amazed face" },
+      { "t": "الجد حكى له حكاية كل حاجة: أول يوم شغل، وصورة جدته، وأول ساعة اشتراها.", "b": "دي كانت أول ساعة ليا", "p": "the grandfather showing a photo to the boy, both sitting on the floor around the chest, warm lamp light, nostalgic mood" },
+      { "t": "عمر فهم إن الصندوق مش كنز دهب، ده كنز حكايات، وطلب من جده يحكي تاني وتالت.", "p": "the boy hugging his grandfather beside the chest, photos spread on the floor, soft golden evening light" }
+    ]
+  },
+  {
+    "id": "piggy-bank",
+    "title": "حصالة ياسين",
+    "cat": "تعليمي",
+    "emoji": "🐖",
+    "color": "#c07a8a",
+    "moral": "الصبر والتوفير بيحققوا الحلم",
+    "chars": "an Egyptian boy named Yassin with a small piggy bank shaped like a red clay pot",
+    "pages": [
+      { "t": "ياسين كان عايز عجلة، بس باباه قاله: «العجلة بفلوس، ولو حوشت كل أسبوع هتجيبها بنفسك».", "p": "a boy looking at a red bicycle in a shop window, his father beside him pointing at a small clay money pot in his hand" },
+      { "t": "ياسين جاب حصالة فخار وحطها على الرف، وكل جمعة يحط فيها الجنيهات اللي بيوفرها.", "p": "the boy dropping coins into a red clay piggy bank on a shelf, small coins scattered, warm room" },
+      { "t": "بعد شهر كانت الحصالة تقيلة، بس لسه مش كفاية، فحس إنه زهق وعايز يشتري حاجة تانية.", "p": "the boy shaking the heavy clay pot with a torn expression, toys in a shop behind him" },
+      { "t": "ماما قالتله: «لو صبرت شوية كمان، هتجيب اللي انت عايزه بالظبط»، فرجع يوفّر تاني.", "b": "لسه شوية كمان", "p": "the mother sitting with the boy beside the pot, counting coins on the table together" },
+      { "t": "في آخر الشهر كسّر الحصالة، وعدّ الفلوس، وراح جاب العجلة بنفسه وهو فخور.", "p": "the boy proudly paying coins at a bicycle shop counter, the shopkeeper smiling, red bicycle beside him" }
+    ]
+  },
+  {
+    "id": "little-carpenter",
+    "title": "النجار الصغير",
+    "cat": "تعليمي",
+    "emoji": "🪚",
+    "color": "#a0703a",
+    "moral": "الإتقان بياخد وقت، وبيستاهل",
+    "chars": "an Egyptian boy named Ali with a small apron, and his father the carpenter with a moustache",
+    "pages": [
+      { "t": "علي بيحب يقعد في ورشة باباه ويشم ريحة الخشب، وفي يوم قال: «أنا عايز أعمل كرسي لوحدي».", "p": "a boy in a small apron standing in a woodworking workshop with sawdust, planks and tools on the wall, his father watching with a smile" },
+      { "t": "قصّ الخشب بالمقص، بس الأرجل طلعت واحدة طويلة وواحدة قصيرة، فالكرسي مايل.", "p": "the boy holding a wobbly wooden stool with uneven legs, frowning, sawdust on the floor, tools around" },
+      { "t": "باباه قاله: «الإتقان محتاج قياس، مش سرعة»، وعلّمه يقيس بالمسطرة ويعلم بالقلم الأول.", "p": "the father showing the boy how to measure a plank with a ruler and pencil, both leaning over a workbench" },
+      { "t": "علي أعاد الشغل: قاس، وعلّم، وقصّ، وصنفر، لحد ما الأرجل بقت زي بعضها بالظبط.", "b": "بقى مظبوط!", "p": "the boy sanding the stool legs carefully, wood shavings, focused expression, warm workshop light" },
+      { "t": "لما قعدت عليه ماما وما اتزحلقش، علي فهم إن الشغل الحلو بيطلع من الصبر والدقة.", "p": "the mother sitting on the little stool in the family living room while the boy and his father clap, evening light" }
+    ]
+  },
+  {
+    "id": "market-lost",
+    "title": "تاه في السوق",
+    "cat": "قيم وأخلاق",
+    "emoji": "🛒",
+    "color": "#3a7a6a",
+    "moral": "الهدوء بيلاقي أهلك",
+    "chars": "an Egyptian boy named Karim with a green shirt, and a kind vegetable seller woman with a headscarf",
+    "pages": [
+      { "t": "كريم راح السوق مع ماما، وبصّ على عربية فواكه ملونة، وبعدين لفّ ملقيش ماما.", "p": "a crowded Egyptian street market with fruit carts and awnings, the boy standing alone looking around with wide eyes" },
+      { "t": "خاف أوي وحس إن الدنيا بتلف، وكان عايز يعيط ويجري في أي حتة.", "p": "the boy standing still in the middle of the busy market with a worried face, people walking past, dust and sun" },
+      { "t": "افتكر كلام ماما: «لو تهت، اقف مكانك وماتتحركش»، فوقف مكانه ونده عليها بصوت عالي.", "b": "ماما! أنا هنا", "p": "the boy standing still beside a fruit stall and calling out, a vegetable seller woman leaning down kindly to help" },
+      { "t": "الست بتاعة الخضار ساعدته، وخلّت حد ينده في السوق، وماما جات تجري وحضنته.", "p": "the mother running through the crowd and hugging the boy tightly, the seller woman smiling, relieved mood" },
+      { "t": "من يومها كريم بيمسك إيد ماما في السوق، وعرف إن الوقوف في مكانه أحسن من الجري.", "p": "the boy holding his mother's hand walking through the market, both smiling, colorful produce around" }
+    ]
+  }
+]

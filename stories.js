@@ -819,5 +819,210 @@ var STORIES=[
     "audio": "audio/shiny-teeth-5.mp3"
    }
   ]
+ },
+ {
+  "id": "shy-sparrow",
+  "title": "العصفور اللي خاف يطير",
+  "cat": "حيوانات",
+  "emoji": "🐦",
+  "color": "#b06a2f",
+  "moral": "أول محاولة صعبة، بس هي اللي بتفتح السما",
+  "cover": "img/shy-sparrow/cover.jpg",
+  "pages": [
+   {
+    "t": "في عش صغير فوق شجرة في حوش بيت طيني، فقس عصفور اسمه زقزوق، وكان بيحب يبص على الدنيا من فوق.",
+    "b": null,
+    "img": "img/shy-sparrow/1.jpg",
+    "audio": "audio/shy-sparrow-1.mp3"
+   },
+   {
+    "t": "أمه قالتله: «تعالى نطير مع بعض»، فزقزوق بصّ تحت وشاف الأرض بعيدة وقال: «لأ… أنا خايف أقع».",
+    "b": "أنا خايف أقع",
+    "img": "img/shy-sparrow/2.jpg",
+    "audio": "audio/shy-sparrow-2.mp3"
+   },
+   {
+    "t": "جات حمامة كبيرة وقالتله: «أنا كمان كنت خايفة، بس أول مرة نطيت، لقيت الهوا بيشيلني».",
+    "b": null,
+    "img": "img/shy-sparrow/3.jpg",
+    "audio": "audio/shy-sparrow-3.mp3"
+   },
+   {
+    "t": "زقزوق قفل عينه وفتح جناحيه ونط… وطار شوية صغيرين، وبعدين شوية أكبر، وبعدين لفّ حوالين الشجرة كلها!",
+    "b": "أنا طِرت!",
+    "img": "img/shy-sparrow/4.jpg",
+    "audio": "audio/shy-sparrow-4.mp3"
+   },
+   {
+    "t": "من يومها زقزوق بيطير كل صباح فوق البيت، وعرف إن الخوف بيمشي أول ما تحاول.",
+    "b": null,
+    "img": "img/shy-sparrow/5.jpg",
+    "audio": "audio/shy-sparrow-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "crying-cloud",
+  "title": "الغيمة اللي بكت",
+  "cat": "تعليمي",
+  "emoji": "🌦️",
+  "color": "#4a8fb0",
+  "moral": "اللي بيفيد غيره بيكبر",
+  "cover": "img/crying-cloud/cover.jpg",
+  "pages": [
+   {
+    "t": "كانت فيه غيمة صغيرة اسمها رشا، بتلف في السما وحدها، وحاسة إنها مالهاش لازمة.",
+    "b": null,
+    "img": "img/crying-cloud/1.jpg",
+    "audio": "audio/crying-cloud-1.mp3"
+   },
+   {
+    "t": "شافت تحت أرض جافة وبذور نايمة في الرمل، وسمعت البذور بتقول: «احنا عطشانين».",
+    "b": null,
+    "img": "img/crying-cloud/2.jpg",
+    "audio": "audio/crying-cloud-2.mp3"
+   },
+   {
+    "t": "رشا تعبت شوية وحست إنها هتعيط، فنزلت قطرات مطر صغيرة على الأرض.",
+    "b": null,
+    "img": "img/crying-cloud/3.jpg",
+    "audio": "audio/crying-cloud-3.mp3"
+   },
+   {
+    "t": "القطرات كترت، والأرض شربت، والبذور صحيت وطلعت منها أوراق خضرا صغيرة.",
+    "b": "شكرًا يا غيمة!",
+    "img": "img/crying-cloud/4.jpg",
+    "audio": "audio/crying-cloud-4.mp3"
+   },
+   {
+    "t": "بقى في الوادي شجر وعشب وفراشات، ورشا فهمت إن دموعها كانت بداية حياة.",
+    "b": null,
+    "img": "img/crying-cloud/5.jpg",
+    "audio": "audio/crying-cloud-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "grandpa-donkey",
+  "title": "حمار جدي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🫏",
+  "color": "#8a7a4a",
+  "moral": "الرفق بالحيوان من أكبر الأخلاق",
+  "cover": "img/grandpa-donkey/cover.jpg",
+  "pages": [
+   {
+    "t": "جدو حسن عنده حمار عجوز اسمه فهيم، كل يوم بيشيل الخضار من الغيط للبيت.",
+    "b": null,
+    "img": "img/grandpa-donkey/1.jpg",
+    "audio": "audio/grandpa-donkey-1.mp3"
+   },
+   {
+    "t": "في يوم الحمار تعب ووقف في نص الطريق، فحسن الصغير قال: «يلا نمشي بسرعة!» وزعّق عليه.",
+    "b": null,
+    "img": "img/grandpa-donkey/2.jpg",
+    "audio": "audio/grandpa-donkey-2.mp3"
+   },
+   {
+    "t": "جده قاله: «فهيم شال عنّي سنين، النهاردة دورنا نشيل عنه». وشالوا الحمولة مع بعض.",
+    "b": null,
+    "img": "img/grandpa-donkey/3.jpg",
+    "audio": "audio/grandpa-donkey-3.mp3"
+   },
+   {
+    "t": "حسن جاب للحمار مية وبرسيم، ومسح على رقبته، والحمار ردّ عليه بحركة راسه كأنه بيشكره.",
+    "b": "أنا آسف يا فهيم",
+    "img": "img/grandpa-donkey/4.jpg",
+    "audio": "audio/grandpa-donkey-4.mp3"
+   },
+   {
+    "t": "من يومها حسن بيساعد فهيم، وعرف إن الحيوان بيتعب زينا وبيحس زينا.",
+    "b": null,
+    "img": "img/grandpa-donkey/5.jpg",
+    "audio": "audio/grandpa-donkey-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "fatma-basket",
+  "title": "سلة فاطمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧺",
+  "color": "#c0563a",
+  "moral": "اللي بيقسم أكله بيفرح مرتين",
+  "cover": "img/fatma-basket/cover.jpg",
+  "pages": [
+   {
+    "t": "فاطمة بتحب الفسحة، وفي يوم فتحت سلة الأكل ولقت فيها سندوتشين وموزة وعصير.",
+    "b": null,
+    "img": "img/fatma-basket/1.jpg",
+    "audio": "audio/fatma-basket-1.mp3"
+   },
+   {
+    "t": "بصّت جنبها فشافت عادل قاعد لوحده من غير أكل، وبيحاول يستخبى ورا كراسته.",
+    "b": null,
+    "img": "img/fatma-basket/2.jpg",
+    "audio": "audio/fatma-basket-2.mp3"
+   },
+   {
+    "t": "فاطمة افتكرت كلام ماما: «لو معاك حاجة زيادة، اديها للي محتاجها»، فقربت له السلة.",
+    "b": null,
+    "img": "img/fatma-basket/3.jpg",
+    "audio": "audio/fatma-basket-3.mp3"
+   },
+   {
+    "t": "عادل فرح أوي وقسم معاها الموزة، وقعدوا يضحكوا ويحكوا عن قطتهم وحاجاتهم.",
+    "b": "خد، أنا هقسم معاك",
+    "img": "img/fatma-basket/4.jpg",
+    "audio": "audio/fatma-basket-4.mp3"
+   },
+   {
+    "t": "بعد كده بقى عادل بيجيب سندوتش زيادة كل يوم، والاتنين بقوا أصحاب.",
+    "b": null,
+    "img": "img/fatma-basket/5.jpg",
+    "audio": "audio/fatma-basket-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "train-trip",
+  "title": "رحلة القطار",
+  "cat": "مغامرات",
+  "emoji": "🚂",
+  "color": "#3a6a8a",
+  "moral": "الصبر بيخلي الطريق أحلى",
+  "cover": "img/train-trip/cover.jpg",
+  "pages": [
+   {
+    "t": "ياسين وليلى ركبوا القطار مع باباهم للسفر للقرية، وكانوا مستعجلين يوصلوا.",
+    "b": null,
+    "img": "img/train-trip/1.jpg",
+    "audio": "audio/train-trip-1.mp3"
+   },
+   {
+    "t": "كل شوية يسألوا: «فاضل كام؟» وباباهم يضحك ويقول: «لسه شوية، بصّوا من الشباك».",
+    "b": null,
+    "img": "img/train-trip/2.jpg",
+    "audio": "audio/train-trip-2.mp3"
+   },
+   {
+    "t": "شافوا فلاح بيحصد القمح، وعربية كارو، وأولاد بيجروا ورا القطار وبيرفعوا إيديهم.",
+    "b": null,
+    "img": "img/train-trip/3.jpg",
+    "audio": "audio/train-trip-3.mp3"
+   },
+   {
+    "t": "ليلى عدّت محطات بصوابعها، وياسين رسم كل حاجة شافها في كراسته.",
+    "b": "دي المحطة الرابعة!",
+    "img": "img/train-trip/4.jpg",
+    "audio": "audio/train-trip-4.mp3"
+   },
+   {
+    "t": "لما وصلوا، كانوا فرحانين مش بس بالوصول، لكن بالطريق كله اللي شافوه.",
+    "b": null,
+    "img": "img/train-trip/5.jpg",
+    "audio": "audio/train-trip-5.mp3"
+   }
+  ]
  }
 ];

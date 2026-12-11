@@ -8,6 +8,7 @@ BASE = "/downloads/mamlakat"
 GEN = BASE + "/.gen"
 IMG = BASE + "/img"
 missing = []
+incomplete = []
 
 
 def variant_of(path, out):
@@ -61,7 +62,8 @@ for s in stories:
             "img": f"img/{s['id']}/{i}.jpg",
             "audio": f"audio/{s['id']}-{i}.mp3",
         })
-    if not pages:
+    if len(pages) < len(s["pages"]):
+        incomplete.append(f"{s['id']}({len(pages)}/{len(s['pages'])})")
         continue
     first = src_for(s["id"], 1)
     cover = os.path.join(d, "cover.jpg")
@@ -78,3 +80,4 @@ open(BASE + "/stories.js", "w").write(js)
 
 print("stories:", len(out), "pages:", sum(len(s["pages"]) for s in out))
 print("missing images:", len(missing), missing[:20])
+print("incomplete stories skipped:", len(incomplete), incomplete[:12])

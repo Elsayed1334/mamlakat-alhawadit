@@ -118,24 +118,14 @@ def build_page(img_path, text, bubble, color, out_path):
 
 
 def build_cover(img_path, title, cat, color, out_path, app="مملكة الحواديت"):
+    """Cover = clean artwork, no baked text (the app draws the title itself)."""
     im = base_image(img_path)
-    acc = hexrgb(color)
     grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(grad)
-    for i in range(300):
-        a = int(120 * (1 - i / 300) ** 1.25)
+    for i in range(220):
+        a = int(80 * (1 - i / 220) ** 1.3)
         gd.rectangle([0, i, W, i + 1], fill=(14, 12, 10, a))
     im = Image.alpha_composite(im, grad)
-
-    # slim title strip at the very top (covers only sky)
-    f, lines, lh, size = fit_text(title, FONT_BLACK, W - 2 * 92, 210, list(range(72, 47, -3)))
-    pad_y, pad_x = 18, 34
-    strip_h = pad_y * 2 + len(lines) * lh
-    top = 34
-    strip = rrect((W, H), (pad_x, top, W - pad_x, top + strip_h), 26, acc + (232,), outline=(255, 255, 255, 210), width=5)
-    im = Image.alpha_composite(im, strip)
-    d = ImageDraw.Draw(im)
-    draw_centered(d, lines, f, lh, W // 2, top + pad_y - int(size * 0.14), (255, 255, 255), shadow=(60, 30, 10, 110))
     im.convert("RGB").save(out_path, "JPEG", quality=86, optimize=True, progressive=True)
     return out_path
 

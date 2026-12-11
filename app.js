@@ -26,7 +26,7 @@
     var fav = isFav(s.id);
     return '<div class="card" data-id="' + s.id + '">' +
       '<img class="cover" loading="lazy" src="' + s.cover + '" alt="' + s.title + '">' +
-      '<button class="fav" data-fav="' + s.id + '" aria-label="مفضلة">' + (fav ? "❤️" : "🤍") + '</button>' +
+      '<button class="fav" data-fav="' + s.id + '" aria-label="مفضلة"><svg class="ic"><use href="#i-heart-' + (fav ? "f" : "o") + '"/></svg></button>' +
       '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + s.pages.length + " صفحات</small></div>" +
       '</div>';
   }
@@ -78,7 +78,7 @@
     renderContinue();
   }
 
-  function paintFavBtn() { $("rFav").textContent = isFav(state.story.id) ? "❤️" : "🤍"; }
+  function paintFavBtn() { $("rFav").innerHTML = '<svg class="ic"><use href="#i-heart-' + (isFav(state.story.id) ? "f" : "o") + '"/></svg>'; }
 
   function paintPage() {
     var s = state.story, n = s.pages.length;
@@ -102,8 +102,7 @@
     for (var i = 0; i <= n; i++) dots += '<i class="dot' + (i === state.page ? " on" : "") + '"></i>';
     $("dots").innerHTML = dots;
 
-    $("playBtn").textContent = state.playing ? "⏸" : "🔊";
-    $("playBtn").classList.toggle("playing", state.playing);
+    paintPlay();
 
     if (!onStart && !onEnd) saveProgress(s.id, state.page);
     else if (onEnd) saveProgress(s.id, n);
@@ -131,7 +130,7 @@
     state.playing = true; paintPlay();
   }
   function paintPlay() {
-    $("playBtn").textContent = state.playing ? "⏸" : "🔊";
+    $("playBtn").innerHTML = '<svg class="ic"><use href="#i-' + (state.playing ? "pause" : "audio") + '"/></svg>';
     $("playBtn").classList.toggle("playing", state.playing);
   }
   function stopAudio() { try { audio.pause(); audio.currentTime = 0; } catch (e) { } state.playing = false; paintPlay(); }
@@ -232,7 +231,8 @@
 
   window.__mkShare = share;
   var shareBtn = document.createElement("button");
-  shareBtn.className = "iconbtn"; shareBtn.textContent = "📤"; shareBtn.title = "مشاركة";
+  shareBtn.className = "iconbtn"; shareBtn.title = "مشاركة";
+  shareBtn.innerHTML = '<svg class="ic"><use href="#i-share"/></svg>';
   shareBtn.onclick = share;
   document.querySelector(".rbar").insertBefore(shareBtn, $("rFav"));
 })();

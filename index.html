@@ -12,6 +12,18 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-heart-o" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.6A3.9 3.9 0 0 1 12 7a3.9 3.9 0 0 1 7 3.4c0 5-7 9.6-7 9.6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-heart-f" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.6A3.9 3.9 0 0 1 12 7a3.9 3.9 0 0 1 7 3.4c0 5-7 9.6-7 9.6z" fill="#e8455a"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v11M12 3 8 7M12 3l4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-audio" viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 
 <header class="top">
   <div class="brand">
@@ -21,7 +33,7 @@
       <p>حكايات مصورة للصغار من ٤ لـ٩ سنين</p>
     </div>
   </div>
-  <button class="iconbtn" id="favTop" title="المفضلة">❤️ <span id="favCount">0</span></button>
+  <button class="iconbtn" id="favTop" title="المفضلة"><svg class="ic" style="color:#e8455a"><use href="#i-heart-f"/></svg> <span id="favCount">0</span></button>
 </header>
 
 <main>
@@ -48,7 +60,7 @@
   </section>
 
   <section id="favs" class="hidden">
-    <div class="secthead"><button class="back" id="backHome">رجوع ⬅</button><h2>حكاياتي المفضلة</h2></div>
+    <div class="secthead"><button class="back" id="backHome">رجوع</button><h2>حكاياتي المفضلة</h2></div>
     <div class="grid" id="gridFav"></div>
     <p class="empty hidden" id="emptyFav">لسه مفيش حكايات في المفضلة. دوس على القلب في أي حكاية 💛</p>
   </section>
@@ -56,9 +68,9 @@
 
 <div id="reader" class="reader hidden">
   <div class="rbar">
-    <button class="iconbtn" id="rBack" aria-label="رجوع">✕</button>
+    <button class="iconbtn" id="rBack" aria-label="رجوع"><svg class="ic"><use href="#i-close"/></svg></button>
     <div class="rtitle" id="rTitle"></div>
-    <button class="iconbtn" id="rFav" aria-label="مفضلة">🤍</button>
+    <button class="iconbtn" id="rFav" aria-label="مفضلة"><svg class="ic"><use href="#i-heart-o"/></svg></button>
   </div>
 
   <div class="stage" id="stage">
@@ -66,21 +78,21 @@
     <div class="startcard" id="startCard">
       <h2 id="startTitle"></h2>
       <p id="startCat"></p>
-      <button class="bigbtn" id="startBtn">ابدأ الحكاية ▶</button>
-      <button class="ghostbtn" id="listenBtn">🎧 اسمعها</button>
+      <button class="bigbtn" id="startBtn">ابدأ الحكاية</button>
+      <button class="ghostbtn" id="listenBtn">اسمعها بصوت</button>
     </div>
     <div class="moralcard hidden" id="moralCard">
       <span>الدرس من الحكاية</span>
       <h3 id="moralTxt"></h3>
-      <button class="bigbtn" id="againBtn">اقرأها تاني 🔁</button>
-      <button class="ghostbtn" id="nextStoryBtn">حكاية تانية ⬅</button>
+      <button class="bigbtn" id="againBtn">اقرأها تاني</button>
+      <button class="ghostbtn" id="nextStoryBtn">حكاية تانية</button>
     </div>
   </div>
 
   <div class="rfoot">
-    <button class="navbtn" id="nextBtn" aria-label="الصفحة اللي بعدها">‹</button>
-    <button class="playbtn" id="playBtn" aria-label="سماع الصفحة">🔊</button>
-    <button class="navbtn" id="prevBtn" aria-label="الصفحة اللي قبلها">›</button>
+    <button class="navbtn" id="nextBtn" aria-label="الصفحة اللي بعدها"><svg class="ic"><use href="#i-chev-l"/></svg></button>
+    <button class="playbtn" id="playBtn" aria-label="سماع الصفحة"><svg class="ic"><use href="#i-audio"/></svg></button>
+    <button class="navbtn" id="prevBtn" aria-label="الصفحة اللي قبلها"><svg class="ic"><use href="#i-chev-r"/></svg></button>
   </div>
   <div class="dots" id="dots"></div>
 </div>

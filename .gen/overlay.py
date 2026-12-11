@@ -122,31 +122,20 @@ def build_cover(img_path, title, cat, color, out_path, app="مملكة الحو�
     acc = hexrgb(color)
     grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(grad)
-    for i in range(420):
-        a = int(150 * (1 - i / 420) ** 1.3)
+    for i in range(300):
+        a = int(120 * (1 - i / 300) ** 1.25)
         gd.rectangle([0, i, W, i + 1], fill=(14, 12, 10, a))
     im = Image.alpha_composite(im, grad)
 
-    f, lines, lh, size = fit_text(title, FONT_BLACK, W - 2 * 100, 300, list(range(96, 51, -4)))
-    pad = 36
-    plate_h = pad * 2 + len(lines) * lh
-    top = 54
-    plate = rrect((W, H), (46, top, W - 46, top + plate_h), 40, acc + (238,), outline=(255, 255, 255, 235), width=7)
-    im = Image.alpha_composite(im, plate)
+    # slim title strip at the very top (covers only sky)
+    f, lines, lh, size = fit_text(title, FONT_BLACK, W - 2 * 92, 210, list(range(72, 47, -3)))
+    pad_y, pad_x = 18, 34
+    strip_h = pad_y * 2 + len(lines) * lh
+    top = 34
+    strip = rrect((W, H), (pad_x, top, W - pad_x, top + strip_h), 26, acc + (232,), outline=(255, 255, 255, 210), width=5)
+    im = Image.alpha_composite(im, strip)
     d = ImageDraw.Draw(im)
-    draw_centered(d, lines, f, lh, W // 2, top + pad - int(size * 0.14), (255, 255, 255), shadow=(60, 30, 10, 120))
-
-    # app tag + category pill under the plate
-    tf = font(FONT_BOLD, 34)
-    tag = f"{app} · {cat}"
-    tw = tf.getlength(tag, direction="rtl") + 56
-    ty = top + plate_h + 16
-    pill = rrect((W, H), (W // 2 - tw / 2, ty, W // 2 + tw / 2, ty + 62), 31, (18, 14, 12, 200),
-                 outline=(255, 255, 255, 200), width=4)
-    im = Image.alpha_composite(im, pill)
-    d = ImageDraw.Draw(im)
-    d.text((W // 2, ty + 10), tag, font=tf, fill=(255, 248, 236), anchor="ma", direction="rtl", language="ar")
-
+    draw_centered(d, lines, f, lh, W // 2, top + pad_y - int(size * 0.14), (255, 255, 255), shadow=(60, 30, 10, 110))
     im.convert("RGB").save(out_path, "JPEG", quality=86, optimize=True, progressive=True)
     return out_path
 

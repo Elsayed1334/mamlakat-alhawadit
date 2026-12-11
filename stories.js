@@ -1091,5 +1091,89 @@ var STORIES=[
     "audio": "audio/brave-frog-5.mp3"
    }
   ]
+ },
+ {
+  "id": "grandpa-key",
+  "title": "مفتاح الجد",
+  "cat": "مغامرات",
+  "emoji": "🗝️",
+  "color": "#8a6a2f",
+  "moral": "الذكريات أغلى من أي كنز",
+  "cover": "img/grandpa-key/cover.webp",
+  "thumb": "img/grandpa-key/thumb.webp",
+  "pages": [
+   {
+    "t": "عمر لقى في درج قديم مفتاح نحاسي كبير، سأل جده: «المفتاح ده بيفتح إيه؟»",
+    "b": null,
+    "img": "img/grandpa-key/1.webp",
+    "audio": "audio/grandpa-key-1.mp3"
+   },
+   {
+    "t": "الجد ضحك وقال: «تعالى معايا»، ومشوا لحد أوضة صغيرة في آخر البيت مليانة صناديق.",
+    "b": null,
+    "img": "img/grandpa-key/2.webp",
+    "audio": "audio/grandpa-key-2.mp3"
+   },
+   {
+    "t": "المفتاح فتح صندوق خشب، وجواه صور قديمة ودفتر وقلم وساعة مكسورة.",
+    "b": null,
+    "img": "img/grandpa-key/3.webp",
+    "audio": "audio/grandpa-key-3.mp3"
+   },
+   {
+    "t": "الجد حكى له حكاية كل حاجة: أول يوم شغل، وصورة جدته، وأول ساعة اشتراها.",
+    "b": "دي كانت أول ساعة ليا",
+    "img": "img/grandpa-key/4.webp",
+    "audio": "audio/grandpa-key-4.mp3"
+   },
+   {
+    "t": "عمر فهم إن الصندوق مش كنز دهب، ده كنز حكايات، وطلب من جده يحكي تاني وتالت.",
+    "b": null,
+    "img": "img/grandpa-key/5.webp",
+    "audio": "audio/grandpa-key-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "piggy-bank",
+  "title": "حصالة ياسين",
+  "cat": "تعليمي",
+  "emoji": "🐖",
+  "color": "#c07a8a",
+  "moral": "الصبر والتوفير بيحققوا الحلم",
+  "cover": "img/piggy-bank/cover.webp",
+  "thumb": "img/piggy-bank/thumb.webp",
+  "pages": [
+   {
+    "t": "ياسين كان عايز عجلة، بس باباه قاله: «العجلة بفلوس، ولو حوشت كل أسبوع هتجيبها بنفسك».",
+    "b": null,
+    "img": "img/piggy-bank/1.webp",
+    "audio": "audio/piggy-bank-1.mp3"
+   },
+   {
+    "t": "ياسين جاب حصالة فخار وحطها على الرف، وكل جمعة يحط فيها الجنيهات اللي بيوفرها.",
+    "b": null,
+    "img": "img/piggy-bank/2.webp",
+    "audio": "audio/piggy-bank-2.mp3"
+   },
+   {
+    "t": "بعد شهر كانت الحصالة تقيلة، بس لسه مش كفاية، فحس إنه زهق وعايز يشتري حاجة تانية.",
+    "b": null,
+    "img": "img/piggy-bank/3.webp",
+    "audio": "audio/piggy-bank-3.mp3"
+   },
+   {
+    "t": "ماما قالتله: «لو صبرت شوية كمان، هتجيب اللي انت عايزه بالظبط»، فرجع يوفّر تاني.",
+    "b": "لسه شوية كمان",
+    "img": "img/piggy-bank/4.webp",
+    "audio": "audio/piggy-bank-4.mp3"
+   },
+   {
+    "t": "في آخر الشهر كسّر الحصالة، وعدّ الفلوس، وراح جاب العجلة بنفسه وهو فخور.",
+    "b": null,
+    "img": "img/piggy-bank/5.webp",
+    "audio": "audio/piggy-bank-5.mp3"
+   }
+  ]
  }
 ];

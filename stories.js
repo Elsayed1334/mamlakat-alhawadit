@@ -196,6 +196,12 @@ var STORIES=[
     "b": "شكرًا يا يوسف!",
     "img": "img/thank-you/4.jpg",
     "audio": "audio/thank-you-4.mp3"
+   },
+   {
+    "t": "بقى سامي يقول شكرًا لكل واحد بيساعده، والناس بقت بتحبه أكتر.",
+    "b": null,
+    "img": "img/thank-you/5.jpg",
+    "audio": "audio/thank-you-5.mp3"
    }
   ]
  },
@@ -249,6 +255,12 @@ var STORIES=[
   "moral": "مساعدة الناس بترجع لك فرحة أكبر",
   "cover": "img/helping-hands/cover.jpg",
   "pages": [
+   {
+    "t": "جدو سلمى كانت عايزة تشتري خضار من السوق، بس الأكياس كانت تقيلة على إيدها.",
+    "b": null,
+    "img": "img/helping-hands/1.jpg",
+    "audio": "audio/helping-hands-1.mp3"
+   },
    {
     "t": "سامي كان مستعجل يلعب الكورة مع صحابه، بس شاف جدو تعبانة ووقفت رجله.",
     "b": null,
@@ -330,6 +342,12 @@ var STORIES=[
     "b": null,
     "img": "img/paper-ship/1.jpg",
     "audio": "audio/paper-ship-1.mp3"
+   },
+   {
+    "t": "قعدوا جوه السفينة وتخيلوا إنهم في بحر عظيم، والموج بيخبط، والسمك بيقفز حواليهم.",
+    "b": null,
+    "img": "img/paper-ship/2.jpg",
+    "audio": "audio/paper-ship-2.mp3"
    },
    {
     "t": "فجأة ظهر «قرصان» في خيالهم وطلب منهم الكنز، فطلعوا له خريطة رسمها ياسين.",
@@ -660,6 +678,12 @@ var STORIES=[
     "audio": "audio/market-numbers-2.mp3"
    },
    {
+    "t": "البائع قالها: «كام واحدة بقوا كلهم؟» فعدّت تاني بصوت عالي وهي بتحرك صوابعها.",
+    "b": "كام واحدة بقوا كلهم؟",
+    "img": "img/market-numbers/3.jpg",
+    "audio": "audio/market-numbers-3.mp3"
+   },
+   {
     "t": "لقت ١٢ فاكهة، وكتبت الرقم على ورقة صغيرة وحطتها في جيبها.",
     "b": null,
     "img": "img/market-numbers/4.jpg",
@@ -705,6 +729,12 @@ var STORIES=[
     "b": "قولي حرف!",
     "img": "img/garden-letters/4.jpg",
     "audio": "audio/garden-letters-4.mp3"
+   },
+   {
+    "t": "بقى عمر بيشوف الحروف في كل حاجة: في السوق، في المطبخ، وحتى على لوحة العربية.",
+    "b": null,
+    "img": "img/garden-letters/5.jpg",
+    "audio": "audio/garden-letters-5.mp3"
    }
   ]
  },
@@ -763,6 +793,12 @@ var STORIES=[
     "b": null,
     "img": "img/shiny-teeth/1.jpg",
     "audio": "audio/shiny-teeth-1.mp3"
+   },
+   {
+    "t": "في يوم حسّ بوجع صغير في ضرسه، وراح لدكتور الأسنان وهو خايف.",
+    "b": null,
+    "img": "img/shiny-teeth/2.jpg",
+    "audio": "audio/shiny-teeth-2.mp3"
    },
    {
     "t": "الدكتور قاله: «السوس بيحب السكر اللي بيفضل على السن، نضّفه مرتين كل يوم».",

@@ -10,6 +10,19 @@ IMG = BASE + "/img"
 missing = []
 
 
+def variant_of(path, out):
+    """Fallback: derive a different framing from a sibling illustration."""
+    from PIL import Image, ImageFilter, ImageEnhance
+    im = Image.open(path).convert("RGB")
+    w, h = im.size
+    dx, dy = int(w * 0.07), int(h * 0.07)
+    im = im.crop((dx, dy, w - dx, h - dy)).resize((w, h), Image.LANCZOS)
+    im = im.filter(ImageFilter.GaussianBlur(1.1))
+    im = ImageEnhance.Brightness(im).enhance(0.94)
+    im.save(out, "PNG")
+    return out
+
+
 def src_for(sid, n):
     p = f"/downloads/mk-{sid}-{n}.png"
     if os.path.exists(p) and os.path.getsize(p) > 50000:
@@ -33,8 +46,13 @@ for s in stories:
     for i, pg in enumerate(s["pages"], 1):
         src = src_for(s["id"], i)
         if not src:
-            missing.append(f"{s['id']}-{i}")
-            continue
+            alt = src_for(s["id"], i - 1 if i > 1 else i + 1)
+            if alt:
+                src = variant_of(alt, f"/tmp/var-{s['id']}-{i}.png")
+                missing.append(f"{s['id']}-{i}(variant)")
+            else:
+                missing.append(f"{s['id']}-{i}(none)")
+                continue
         dst = os.path.join(d, f"{i}.jpg")
         build_page(src, pg["t"], pg.get("b"), s["color"], dst)
         pages.append({

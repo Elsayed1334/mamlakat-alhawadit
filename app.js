@@ -8,6 +8,11 @@
 
   function $(id) { return document.getElementById(id); }
   function arNum(n) { return String(n).replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); }
+  function pageWord(n) {
+    var w = { 1: "صفحة واحدة", 2: "صفحتين", 3: "تلات صفحات", 4: "أربع صفحات", 5: "خمس صفحات",
+              6: "ست صفحات", 7: "سبع صفحات", 8: "تمن صفحات", 9: "تسع صفحات", 10: "عشر صفحات" };
+    return w[n] || (arNum(n) + " صفحة");
+  }
   function favs() { try { return JSON.parse(localStorage.getItem(LS_FAV) || "[]"); } catch (e) { return []; } }
   function isFav(id) { return favs().indexOf(id) >= 0; }
   function toggleFav(id) {
@@ -27,7 +32,7 @@
     return '<div class="card" data-id="' + s.id + '">' +
       '<img class="cover" loading="lazy" src="' + s.cover + '" alt="' + s.title + '">' +
       '<button class="fav" data-fav="' + s.id + '" aria-label="مفضلة"><svg class="ic"><use href="#i-heart-' + (fav ? "f" : "o") + '"/></svg></button>' +
-      '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + s.pages.length + " صفحات</small></div>" +
+      '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + pageWord(s.pages.length) + '</small></div>" +
       '</div>';
   }
 
@@ -89,7 +94,7 @@
     $("startCard").classList.toggle("hidden", !onStart);
     $("moralCard").classList.toggle("hidden", !onEnd);
     $("startTitle").textContent = s.title;
-    $("startCat").textContent = s.cat + " · " + arNum(n) + " صفحات";
+    $("startCat").textContent = s.cat + " · " + pageWord(n);
 
     if (onStart) { $("pageImg").src = s.cover; }
     else if (onEnd) { $("pageImg").src = s.pages[n - 1].img; $("moralTxt").textContent = s.moral; }

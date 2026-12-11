@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>مملكة الحواديت — حكايات مصورة للأطفال</title>
+<meta name="description" content="مملكة الحواديت: حكايات أطفال مصورة بالعربي، كل صفحة رسمة والكلام مطبوع عليها، مع قراءة صوتية. مجاني بدون إعلانات.">
+<meta name="theme-color" content="#ffb703">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="logo"><img src="icon-192.png" alt=""></div>
+    <div>
+      <h1>مملكة الحواديت</h1>
+      <p>حكايات مصورة للصغار من ٤ لـ٩ سنين</p>
+    </div>
+  </div>
+  <button class="iconbtn" id="favTop" title="المفضلة">❤️ <span id="favCount">0</span></button>
+</header>
+
+<main>
+  <section id="home">
+    <button class="continue hidden" id="continueCard">
+      <img id="contImg" alt="">
+      <div class="contTxt">
+        <span>كمّل حكايتك</span>
+        <b id="contTitle"></b>
+        <i id="contPage"></i>
+      </div>
+      <div class="contGo">اقرأ</div>
+    </button>
+
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty hidden" id="empty">مفيش حكايات في القسم ده لسه.</p>
+
+    <section class="support">
+      <h2>دعم التطبيق 💛</h2>
+      <p>«مملكة الحواديت» مجاني بالكامل، بدون إعلانات وبدون اشتراك. لو حبيت تدعم استمرار الحكايات الجديدة، أي مبلغ صغير بيساعد.</p>
+      <p class="tiny">الحكايات كلها من تأليفنا، والرسومات معمولة مخصوص للتطبيق.</p>
+    </section>
+  </section>
+
+  <section id="favs" class="hidden">
+    <div class="secthead"><button class="back" id="backHome">رجوع ⬅</button><h2>حكاياتي المفضلة</h2></div>
+    <div class="grid" id="gridFav"></div>
+    <p class="empty hidden" id="emptyFav">لسه مفيش حكايات في المفضلة. دوس على القلب في أي حكاية 💛</p>
+  </section>
+</main>
+
+<div id="reader" class="reader hidden">
+  <div class="rbar">
+    <button class="iconbtn" id="rBack" aria-label="رجوع">✕</button>
+    <div class="rtitle" id="rTitle"></div>
+    <button class="iconbtn" id="rFav" aria-label="مفضلة">🤍</button>
+  </div>
+
+  <div class="stage" id="stage">
+    <img id="pageImg" alt="">
+    <div class="startcard" id="startCard">
+      <h2 id="startTitle"></h2>
+      <p id="startCat"></p>
+      <button class="bigbtn" id="startBtn">ابدأ الحكاية ▶</button>
+      <button class="ghostbtn" id="listenBtn">🎧 اسمعها</button>
+    </div>
+    <div class="moralcard hidden" id="moralCard">
+      <span>الدرس من الحكاية</span>
+      <h3 id="moralTxt"></h3>
+      <button class="bigbtn" id="againBtn">اقرأها تاني 🔁</button>
+      <button class="ghostbtn" id="nextStoryBtn">حكاية تانية ⬅</button>
+    </div>
+  </div>
+
+  <div class="rfoot">
+    <button class="navbtn" id="nextBtn" aria-label="الصفحة اللي بعدها">‹</button>
+    <button class="playbtn" id="playBtn" aria-label="سماع الصفحة">🔊</button>
+    <button class="navbtn" id="prevBtn" aria-label="الصفحة اللي قبلها">›</button>
+  </div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<footer class="foot">
+  <span>مملكة الحواديت · مجاني للعائلة</span>
+</footer>
+
+<script src="stories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

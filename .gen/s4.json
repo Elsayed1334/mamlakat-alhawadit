@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mother-whisper",
+    "title": "همسة ماما",
+    "cat": "قصص قبل النوم",
+    "emoji": "🤗",
+    "color": "#4a7a6a",
+    "moral": "أنا جنبك، ده أقوى كلام",
+    "chars": "a mother in a soft teal robe and her small son in blue pyjamas",
+    "pages": [
+      { "t": "في ليلة مطيرة، الرعد كان بيعمل صوت كبير، وزياد خبّى راسه تحت الغطا.", "p": "a boy hiding under a blanket in bed while rain hits the window, lightning lighting the room, toys and a night lamp" },
+      { "t": "دخلت ماما وقعدت جنبه، وحضنته وقالت: «الرعد صوته عالي، بس هو مش بيأذي حد».", "p": "the mother sitting on the edge of the bed hugging the boy, calm reassuring expression, rain on the window behind" },
+      { "t": "فتحوا الشباك شوية وسمعوا صوت المطر، وعدّوا مع بعض: واحد… اتنين… تلاتة.", "p": "mother and son at the window counting together, rain drops on the glass, warm room light, curtains moving" },
+      { "t": "كل ما الرعد يجي، كانوا يضحكوا ويعدّوا تاني، وخوف زياد بقى صغير خالص.", "b": "واحد… اتنين… تلاتة!", "p": "the boy laughing with his mother, both holding up three fingers, cozy bed with blanket over their shoulders" },
+      { "t": "نام زياد وهو سامع همسة ماما في ودنه: «أنا جنبك، نام وانت مطمن».", "p": "the boy asleep with a smile, his mother kissing his forehead, soft lamp light, rain easing outside" }
+    ]
+  },
+  {
+    "id": "market-numbers",
+    "title": "أرقام في السوق",
+    "cat": "تعليمي",
+    "emoji": "🔢",
+    "color": "#c2703a",
+    "moral": "العدّ بيخلي كل حاجة واضحة",
+    "chars": "a girl named Hana with a small straw basket, and a friendly fruit seller with a big moustache",
+    "pages": [
+      { "t": "راحت هنا السوق مع بابا، وقالت: «أنا النهاردة هعدّ كل الفواكه لوحدي».", "p": "a girl with a straw basket standing in a colorful fruit market with her father, crates of fruit, awnings" },
+      { "t": "عدّت ٣ تفاحات، و٤ موزات، و٥ برتقانات، وكل مرة بتحطهم في السلة وهي بتضحك.", "p": "the girl counting apples, bananas and oranges and putting them into her basket, the seller watching with a smile" },
+      { "t": "البائع قالها: «كام واحدة بقوا كلهم؟» فعدّت تاني بصوت عالي وهي بتحرك صوابعها.", "b": "كام واحدة بقوا كلهم؟", "p": "the seller leaning over the counter asking the girl, she is counting on her fingers with a serious face" },
+      { "t": "لقت ١٢ فاكهة، وكتبت الرقم على ورقة صغيرة وحطتها في جيبها.", "p": "the girl writing the number twelve on a small paper with a pencil, basket full of fruit, bright market" },
+      { "t": "رجعت البيت وهي فخورة، وعدّت كل حاجة في المطبخ: الملاعق، الأكواب، وحتى البيض.", "p": "the girl in the kitchen counting spoons and cups on the table, her father clapping, warm kitchen light" }
+    ]
+  },
+  {
+    "id": "garden-letters",
+    "title": "حروف في الجنينة",
+    "cat": "تعليمي",
+    "emoji": "🔤",
+    "color": "#5a8f3a",
+    "moral": "الحروف مستخبية في كل حاجة حوالينا",
+    "chars": "a boy named Omar with a magnifying glass and a small notebook",
+    "pages": [
+      { "t": "بابا قال لعمر: «الحروف مستخبية في الجنينة، خد عدستك ودفترك ودوّر عليها».", "p": "a father handing a magnifying glass and notebook to a boy in a lush garden, trees and flowers around" },
+      { "t": "لقي عصا شكلها «أ»، وقوس المية شكله «ب»، وشجرة ملفوفة زي «ج».", "p": "the boy looking through a magnifying glass at a curved branch, a garden hose shaped like a letter, a twisted tree" },
+      { "t": "رسم كل حرف في الدفتر، وحط جنبه اسم الحاجة اللي لقاه فيها.", "p": "the boy sitting on the grass drawing letters in his notebook, flowers and tools around, sunny garden" },
+      { "t": "جمع ١٠ حروف، ولعب مع أخته لعبة: «قولي حرف، وأنا أوريكي حاجة بتبدأ بيه».", "b": "قولي حرف!", "p": "the boy and his little sister playing a letter game in the garden, pointing at objects, both laughing" },
+      { "t": "بقى عمر بيشوف الحروف في كل حاجة: في السوق، في المطبخ، وحتى على لوحة العربية.", "p": "the boy pointing at letters on a shop sign and a car plate, walking with his father in the street, curious face" }
+    ]
+  },
+  {
+    "id": "why-rain",
+    "title": "ليه بتمطر؟",
+    "cat": "تعليمي",
+    "emoji": "🌧️",
+    "color": "#3a7a9a",
+    "moral": "السؤال الصغير بيفتح باب كبير",
+    "chars": "a curious girl named Salma with a yellow raincoat, and her father with glasses",
+    "pages": [
+      { "t": "سلمى بصّت من الشباك وقالت: «مين بيطلّع المطر ده كله؟ هو في حد بيصبّ من فوق؟»", "p": "a girl in a yellow raincoat looking out of a window at heavy rain, city roofs and gray clouds, her father behind" },
+      { "t": "بابا جابلها كوباية مية وسخّنها على البوتاجاز، والبخار طلع لفوق واختفى.", "p": "the father and daughter in a kitchen watching steam rising from a small pot on the stove, safety gloves, curious faces" },
+      { "t": "قال: «الشمس بتسخّن مية البحر، والبخار بيطلع فوق، وبيتجمع في السحاب».", "p": "an illustration of the sun heating the sea with steam rising into fluffy clouds, the father pointing at a drawing" },
+      { "t": "«ولما السحاب يتملى مية، المطر بينزل تاني على الأرض والزرع والناس».", "b": "فهمتها!", "p": "the girl's eyes lighting up as she understands, rain falling from a full cloud onto green fields and houses" },
+      { "t": "عملت سلمى تجربتها الصغيرة ورسمت دورة المية، وبقت تحب المطر بدل ما تخاف منه.", "p": "the girl drawing the water cycle on paper with arrows and clouds, her father proud, rainy window behind" }
+    ]
+  },
+  {
+    "id": "shiny-teeth",
+    "title": "أسنان تلمع",
+    "cat": "تعليمي",
+    "emoji": "🦷",
+    "color": "#3a8f9a",
+    "moral": "عادة صغيرة بنتيجة كبيرة",
+    "chars": "a boy named Ali with a blue toothbrush, and a friendly cartoon tooth character",
+    "pages": [
+      { "t": "علي كان بيحب الحلويات أوي، بس ماكانش بيغسل سنانه قبل النوم.", "p": "a boy in the kitchen surrounded by candy wrappers and sweets, smiling with a lollipop, toothbrush unused in a cup" },
+      { "t": "في يوم حسّ بوجع صغير في ضرسه، وراح لدكتور الأسنان وهو خايف.", "p": "the boy sitting in a dentist chair holding his cheek, a friendly dentist with a mirror, bright clinic" },
+      { "t": "الدكتور قاله: «السوس بيحب السكر اللي بيفضل على السن، نضّفه مرتين كل يوم».", "p": "the dentist showing a big model of a tooth with a small cartoon germ on it, the boy listening carefully" },
+      { "t": "علي بقى يغسل سنانه الصبح وقبل النوم، وبيعدّ دقيقتين بالساعة وهو بيغني.", "b": "دقيقة… دقيقتين… خلصت!", "p": "the boy brushing his teeth in front of the mirror with a timer, foam and a happy tooth character dancing" },
+      { "t": "ضحكته بقت تلمع، والسوس مشي، وعرف إن العادات الصغيرة بتعمل فرق كبير.", "p": "the boy smiling with sparkling clean teeth in the mirror, the happy tooth character giving a thumbs up" }
+    ]
+  }
+]

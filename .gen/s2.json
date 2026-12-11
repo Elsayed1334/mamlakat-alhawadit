@@ -1,0 +1,82 @@
+[
+  {
+    "id": "broken-pot",
+    "title": "الإناء المكسور",
+    "cat": "قيم وأخلاق",
+    "emoji": "🏺",
+    "color": "#8a5a86",
+    "moral": "قول الحقيقة بيريّح القلب",
+    "chars": "a seven-year-old girl named Nour with two long braids and a green dress",
+    "pages": [
+      { "t": "نور كانت بتلعب في الصالة، فوقع من إيدها إناء مامتها المفضل واتكسر على الأرض.", "p": "the girl with two braids standing frozen in a living room, a broken clay pot in pieces on the tiled floor, a football beside her feet, curtains and shelves" },
+      { "t": "خافت نور أوي، وقالت في سرها: «أكيد حد تاني كسره!» وخبّت الشقف تحت السرير.", "p": "the girl kneeling and hiding broken pottery pieces under a bed, looking worried over her shoulder, dim bedroom, toys around" },
+      { "t": "مامتها لقت الشقف وسألت بهدوء: «مين كسر الإناء؟» ونور حسّت إن قلبها بيدق بسرعة.", "p": "the mother holding broken shards and looking calmly at the girl, the girl looking down at her feet, warm living room light" },
+      { "t": "قالت نور وهي بتعيط: «أنا يا ماما، أنا آسفة». فحضنتها مامتها وقالت: «الصدق أهم من أي إناء».", "b": "أنا آسفة يا ماما", "p": "the mother hugging the crying girl tightly, broken pieces on a table behind them, soft tender lighting" },
+      { "t": "عرفت نور إن قول الحقيقة بيريّح القلب، حتى لو كان صعب في الأول.", "p": "the girl smiling with her mother while they sweep up the pieces together, sunlight through the window, cozy home" }
+    ]
+  },
+  {
+    "id": "helping-hands",
+    "title": "إيدين تساعدان",
+    "cat": "قيم وأخلاق",
+    "emoji": "🤝",
+    "color": "#2f7d8f",
+    "moral": "مساعدة الناس بترجع لك فرحة أكبر",
+    "chars": "a boy in a red cap and blue shorts, and his grandmother in a white headscarf and grey abaya",
+    "pages": [
+      { "t": "جدو سلمى كانت عايزة تشتري خضار من السوق، بس الأكياس كانت تقيلة على إيدها.", "p": "an elderly woman in a white headscarf standing in a busy vegetable market holding two heavy bags, colorful produce stalls, warm light" },
+      { "t": "سامي كان مستعجل يلعب الكورة مع صحابه، بس شاف جدو تعبانة ووقفت رجله.", "p": "the boy in a red cap holding a football, stopping mid-run and turning to look at his tired grandmother, street with kids playing far behind" },
+      { "t": "قال: «استني يا جدو، أنا هشيل الأكياس» وحملهم وهو بيضحك وبيغني.", "b": "أنا هشيل الأكياس", "p": "the boy proudly carrying the heavy shopping bags with both arms, walking beside his smiling grandmother, market street" },
+      { "t": "في الطريق ساعدوا ست كبيرة تشيل عربيتها، والناس بقت تبتسم لهم وتدعيلهم.", "p": "the boy pushing a small cart for an old woman while his grandmother helps, passers-by smiling, sunny street with awnings" },
+      { "t": "سامي حسّ إنه كبير وفخور، وعرف إن المساعدة بترجع له فرحة أكبر من اللعب.", "p": "the boy and his grandmother arriving home, the boy flexing his arm playfully and laughing, door with plants, golden evening light" }
+    ]
+  },
+  {
+    "id": "new-friend",
+    "title": "صاحبي الجديد",
+    "cat": "قيم وأخلاق",
+    "emoji": "🧑‍🤝‍🧑",
+    "color": "#c05a4a",
+    "moral": "اللي بيتكلم غيرك ممكن يبقى أحلى صاحب",
+    "chars": "a boy with round glasses named Karim, and a new classmate boy named Mousa with dark curly hair and a striped shirt",
+    "pages": [
+      { "t": "في الفصل جه تلميذ جديد اسمه موسى، بيتكلم بلكنة مختلفة شوية عن كل الولاد.", "p": "a new boy standing shyly at the front of a classroom holding his bag, children at desks watching, chalkboard and colorful posters" },
+      { "t": "بعض الولاد ضحكوا على طريقته في الكلام، وموسى قعد لوحده في الفسحة ومحدش لعب معاه.", "p": "the new boy sitting alone on a bench in the schoolyard eating his sandwich, a group of children laughing far away, grayish mood" },
+      { "t": "كريم قرب منه وقال: «تعالى نلعب سوا»، ولقى إن موسى بيرسم أحلى ديناصور.", "p": "the boy with glasses sitting next to the new boy and handing him a pencil, both drawing dinosaurs on paper, warm light" },
+      { "t": "بقوا موسى وكريم أصحاب، وموسى علّم الفصل كلمات جديدة من بلده، والكل بقى يرددها ويضحك.", "b": "علمنا كلمة جديدة!", "p": "the two boys laughing together surrounded by classmates repeating a word, colorful drawings on the wall, cheerful schoolyard" },
+      { "t": "كريم فهم إن اللي بيتكلم بطريقة تانية مش غريب، ده ممكن يبقى أحلى صاحب.", "p": "the two boys walking home together with their backpacks, arms over each other's shoulders, sunset street with trees" }
+    ]
+  },
+  {
+    "id": "paper-ship",
+    "title": "سفينة من كرتون",
+    "cat": "مغامرات",
+    "emoji": "⛵",
+    "color": "#2d6ca8",
+    "moral": "الخيال يخلي أي يوم مغامرة",
+    "chars": "a brother in a sailor hat and his little sister with a red ribbon",
+    "pages": [
+      { "t": "ياسين وأخته ليلى لزقوا كرتونة كبيرة وعملوا منها سفينة، وحطوا فيها علم أحمر وعجلة خشب.", "p": "two children building a cardboard ship in a backyard, cardboard box, red flag, painted wheel, tape and brushes scattered around" },
+      { "t": "قعدوا جوه السفينة وتخيلوا إنهم في بحر عظيم، والموج بيخبط، والسمك بيقفز حواليهم.", "p": "the children sitting inside the cardboard boat in the backyard, imagining a giant blue sea with leaping fish and big waves around them, half-real half-fantasy" },
+      { "t": "فجأة ظهر «قرصان» في خيالهم وطلب منهم الكنز، فطلعوا له خريطة رسمها ياسين.", "p": "a funny cartoon pirate character appearing in the imagined sea asking for treasure, the children holding up a hand-drawn map" },
+      { "t": "الكنز كان صندوق في حوش البيت فيه شوكولاتة، فالقرصان ضحك وبقى صاحبهم.", "p": "the children opening a wooden box full of chocolate bars in the backyard, the pirate character laughing beside them, sunny afternoon" },
+      { "t": "عرفوا إن الخيال يقدر يخلي أي يوم عادي مغامرة كبيرة، من غير ما يخرجوا من البيت.", "p": "the children waving from their cardboard ship at sunset, the backyard transformed with imagined sails and stars, warm glowing colors" }
+    ]
+  },
+  {
+    "id": "grandpa-map",
+    "title": "خريطة جدي",
+    "cat": "مغامرات",
+    "emoji": "🗺️",
+    "color": "#6a7d3a",
+    "moral": "الكنز الحقيقي هو اللي بتعمله بإيدك",
+    "chars": "a boy named Adam with a blue cap and a brown backpack, and his grandfather with a white beard and a walking stick",
+    "pages": [
+      { "t": "جدي أدهم جاب خريطة قديمة وقال لآدم: «في كنز مستخبي في الجنينة، دوّر عليه بنفسك».", "p": "an old man with a white beard handing a rolled treasure map to a boy in a blue cap, garden gate and palm trees behind" },
+      { "t": "مشي آدم ورا الخريطة: تحت الشجرة، جنب البير، ورا الصبار، وهو تعبان وعطشان ومغبّر.", "p": "the boy following the map through a big garden, looking under a tree and near a stone well, dust on his clothes, cacti and paths" },
+      { "t": "في آخر الخريطة لقى صندوق خشب قديم، فقعد يتخيل إنه مليان ذهب وجواهر.", "p": "the boy kneeling in front of an old wooden chest under a tree, eyes wide with excitement, map in his hand" },
+      { "t": "فتح الصندوق ولقى بذور وشوية أدوات زراعة، وورقة مكتوب عليها: «ازرع وهتلاقي كنزك».", "b": "ازرع وهتلاقي كنزك", "p": "the open chest showing seed packets and small gardening tools, the boy holding a note, grandfather watching from afar smiling" },
+      { "t": "بعد أسابيع طلعت شجرة ليمون مليانة، وآدم فهم إن الكنز الحقيقي هو اللي بتعمله بإيدك.", "p": "the boy and his grandfather picking lemons from a young tree full of fruit, garden green and bright, baskets on the ground" }
+    ]
+  }
+]

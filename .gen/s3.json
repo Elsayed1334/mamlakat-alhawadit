@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cave-light",
+    "title": "نور في الكهف",
+    "cat": "مغامرات",
+    "emoji": "🔦",
+    "color": "#4a5a7a",
+    "moral": "الهدوء بيلاقي الحل قبل الخوف",
+    "chars": "a boy named Ziad with a green backpack and a small flashlight, wearing a school cap",
+    "pages": [
+      { "t": "في رحلة المدرسة، دخل زياد الكهف مع أصحابه، وفجأة المية طفت وكل حاجة بقت ضلمة.", "p": "a group of schoolchildren with a teacher entering a big rocky cave, the boy with the green backpack in front, stalactites and lanterns" },
+      { "t": "الولاد خافوا وصرخوا، بس زياد افتكر كلام أبوه: «خد نفس عميق، وشوف حواليك».", "p": "children panicking in the dark cave with hands raised, the boy standing calm in the middle taking a deep breath, faint light" },
+      { "t": "ولّع الكشاف الصغير، ولقى على الحيطة علامات مرسومة بتوري الطريق برة.", "p": "the boy shining his flashlight on a cave wall revealing painted arrow marks, friends gathering behind him, warm beam of light" },
+      { "t": "مشي قدامهم بهدوء خطوة خطوة، وطلعوا كلهم برة، والمعلم قاله: «أنت بطل يا زياد».", "b": "أنت بطل يا زياد", "p": "the children walking in a line out of the cave into bright daylight, the teacher patting the boy's shoulder, green trees outside" },
+      { "t": "عرف زياد إن الهدوء بيلاقي الحل قبل الخوف، وإن الكشاف الصغير أقوى من الضلمة.", "p": "the boy sitting on a rock at the cave entrance holding his flashlight proudly, friends around him, warm sunlight" }
+    ]
+  },
+  {
+    "id": "cardboard-plane",
+    "title": "طيّارة من كرتون",
+    "cat": "مغامرات",
+    "emoji": "✈️",
+    "color": "#b8492f",
+    "moral": "المحاولة التانية هي اللي بتخلي الفكرة تشتغل",
+    "chars": "a girl named Malak with a ponytail and paint-stained overalls",
+    "pages": [
+      { "t": "ملك لقت كرتونة كبيرة في البيت، وقالت: «دي مش كرتونة، دي طيارة!»", "p": "the girl standing in front of a big cardboard box in a garage, hands on hips, imagination sparks and sketches around, tools on a shelf" },
+      { "t": "قصّت وحطّت شريط لاصق ولوّنتها بالأحمر، وعملت جناحين من الكرتون.", "p": "the girl cutting and painting the cardboard with red paint, wings attached, brushes and tape, focused expression" },
+      { "t": "أول ما جرّبت تطير، الطيارة وقعت على الأرض واتكسر جناحها، فزعلت وحست إنها فشلت.", "p": "the cardboard plane crashed on the grass with a bent wing, the girl sitting beside it looking disappointed, garden background" },
+      { "t": "جربت تاني: جناح أوسع وقاعدة أقوى، والطيارة بقت تنزلق في الهوا مسافة طويلة.", "p": "the girl launching the improved cardboard plane from a small hill, it glides through the air, her arms raised in triumph" },
+      { "t": "عرفت ملك إن الفكرة محتاجة تجربة وتانية وتالتة، وإن الفشل خطوة مش نهاية.", "p": "the girl holding her cardboard plane up proudly at sunset, wind blowing her ponytail, garden and sky" }
+    ]
+  },
+  {
+    "id": "sleepy-moon",
+    "title": "القمر اللي بيصحى",
+    "cat": "قصص قبل النوم",
+    "emoji": "🌙",
+    "color": "#3a4a8a",
+    "moral": "في حد صاحي بيحرسك وانت نايم",
+    "chars": "a friendly crescent moon with a sleepy smiling face and a long nightcap",
+    "pages": [
+      { "t": "لما الشمس تغيب، بيصحى القمر ويقعد فوق البيوت، ويشوف كل الأطفال وهما بيناموا.", "p": "a smiling crescent moon rising above a quiet village of little houses, purple sky with stars, warm windows glowing" },
+      { "t": "في يوم سمع طفلة صغيرة اسمها جنى بتقول: «أنا خايفة من الضلمة لوحدي».", "p": "a little girl sitting up in bed hugging a teddy bear, looking at the dark window, the moon visible outside" },
+      { "t": "القمر بعت لها شعاع نور رفيع دخل من الشباك، ووقف يلمع على طرف سريرها.", "p": "a soft beam of moonlight coming through the window onto the girl's bed, sparkles, cozy bedroom with toys" },
+      { "t": "قال لها بهدوء: «أنا صاحي فوق البيت، وماما في الأوضة اللي جنبك، نامي وانا هحرسك».", "b": "أنا صاحي وهحرسك", "p": "the moon's kind face close to the window smiling at the girl, she smiles back from her pillow, starry sky" },
+      { "t": "نامت جنى وهي مبتسمة، والقمر قعد يحرسها بهدوء لحد ما الشمس طلعت.", "p": "the girl sleeping peacefully, the moon above the house with a protective smile, dawn colors starting at the horizon" }
+    ]
+  },
+  {
+    "id": "tiny-star",
+    "title": "نجمة صغيرة",
+    "cat": "قصص قبل النوم",
+    "emoji": "⭐",
+    "color": "#c9962b",
+    "moral": "حتى أصغر نور بيهدي حد تايه",
+    "chars": "a tiny star with big shiny eyes, rosy cheeks and little arms",
+    "pages": [
+      { "t": "في السما نجمة صغيرة اسمها لولو، كانت زعلانة لأنها أصغر نجمة في السما كلها.", "p": "a tiny star standing among huge bright stars in the night sky, looking down at her small size, clouds below" },
+      { "t": "قالت: «أنا صغيرة ومش بنفع في حاجة»، وفضلت تستخبى ورا السحاب.", "p": "the tiny star hiding behind a fluffy cloud, peeking out sadly, other stars shining far away" },
+      { "t": "في ليلة مظلمة، سفينة تايهة في البحر كانت بتدور على طريق للساحل.", "p": "a wooden sailing ship on a dark stormy sea, a captain with a telescope looking worried, waves and fog" },
+      { "t": "لولو لمّعت نفسها بأقصى قوتها، فشافها القبطان ووصل بالسفينة للساحل بسلام.", "b": "أنا هنا، تعالى ناحية النور", "p": "the tiny star shining a bright clear beam toward the ship, the captain pointing and smiling, dark sea with a light path" },
+      { "t": "عرفت لولو إن حجمها مش مهم، المهم إنها تلمّع نورها لللي محتاجه.", "p": "the tiny star glowing happily among the stars above a calm sea at dawn, ship safe near the shore" }
+    ]
+  },
+  {
+    "id": "talking-pillow",
+    "title": "الوسادة اللي بتحكي",
+    "cat": "قصص قبل النوم",
+    "emoji": "🛏️",
+    "color": "#7a5a9a",
+    "moral": "الحكاية الحلوة بتكمل في الأحلام",
+    "chars": "a small boy named Youssef in blue pyjamas, and a big fluffy pillow with a cute sleepy face",
+    "pages": [
+      { "t": "كل ليلة قبل النوم، بيحكي يوسف لوسادته حكاية. وفي يوم من الأيام، الوسادة ردت عليه!", "p": "the boy in blue pyjamas lying in bed whispering to his pillow, the pillow with a funny sleepy face waking up, cozy bedroom at night" },
+      { "t": "قالت الوسادة: «أنا كمان عندي حكاية، عن أرنب سافر على السحاب».", "b": "عندي حكاية أحلى", "p": "the pillow with an open smiling mouth talking, the boy sitting up excited, stars visible through the window" },
+      { "t": "حكت له عن أرنب بنى بيت من قطن أبيض، ونام جوه سحابة كبيرة.", "p": "a dreamy scene of a rabbit building a house from white cotton clouds, the boy listening with wide eyes, soft pastel colors" },
+      { "t": "يوسف سمع وضحك، وعيونه بدأت تقفل شوية شوية وهو بيحضن الوسادة.", "p": "the boy smiling with heavy sleepy eyes hugging the pillow, warm lamp light, blanket up to his chin" },
+      { "t": "نام يوسف وهو مبتسم، والحكاية كمّلت لوحدها جوه أحلامه.", "p": "the boy asleep with a happy face, dream bubbles above him showing rabbits and clouds, moonlight through the window" }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "مملكة الحواديت",
+  "short_name": "الحواديت",
+  "description": "حكايات أطفال مصورة بالعربي، الكلام مطبوع على الرسمة، مع قراءة صوتية. مجاني.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6e6",
+  "theme_color": "#ffb703",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rabbit-patience",
+    "title": "الأرنب اللي اتعلّم يستنى",
+    "cat": "حيوانات",
+    "emoji": "🐰",
+    "color": "#e08b3a",
+    "moral": "الصبر بيخلي الحلو يكبر",
+    "chars": "a small fluffy white rabbit with long ears and a red wool scarf",
+    "pages": [
+      { "t": "بندق أرنب صغير زرع بذرة جزر في حديقته، وبقى كل يوم يروح يشوفها ويقول: «هي فين؟»", "p": "the white rabbit kneeling in a small vegetable garden patch, planting a single seed with a tiny watering can beside him, warm morning light, wooden fence, sunflowers, cozy cottage behind" },
+      { "t": "تاني يوم لسه مفيش جزر، فقعد على الأرض وقعد يقول: «أنا زهقت، الزرع بيتأخر أوي!»", "b": "أنا زهقت!", "p": "the white rabbit sitting cross-legged on bare brown soil, arms crossed and pouting, staring at empty dirt, a small snail passing by, wheelbarrow and tools around" },
+      { "t": "جات السلحفاة الحكيمة وقالتله: «الزرع بياخد وقته، اسقي كل يوم واستنى، وهتشوف أحلى جزر».", "p": "a wise old turtle with round glasses and a wooden cane kneeling beside the rabbit, pointing gently at the soil, garden with cabbages and carrots, soft afternoon light" },
+      { "t": "بقى بندق يسقي كل صباح ويلعب ويستنى، وفي يوم لقى ورقة خضرا صغيرة طالعة من الأرض!", "b": "طلعت!", "p": "the white rabbit jumping high with joy, arms up, a tiny green sprout in the soil, butterflies and bees around, sunrise colors" },
+      { "t": "بعد شهور بقى عنده جزرة كبيرة برتقالية، وعرف إن الصبر بيطلع أحلى نتيجة.", "p": "the white rabbit proudly hugging a huge orange carrot bigger than himself, garden full of ripe carrots, happy sun overhead, warm golden light" }
+    ]
+  },
+  {
+    "id": "bee-honey",
+    "title": "النحلة اللي عايزة تعمل عسل",
+    "cat": "حيوانات",
+    "emoji": "🐝",
+    "color": "#d9a520",
+    "moral": "الشغل الجماعي أسهل وأحلى",
+    "chars": "a tiny round bee with huge eyes, yellow and black stripes and a small blue backpack",
+    "pages": [
+      { "t": "نونة نحلة صغيرة قررت تعمل عسل لوحدها من غير مساعدة. طارت بعيد ولقت زهرة كبيرة مليانة رحيق.", "b": "أنا هعملها لوحدي!", "p": "a tiny round bee flying determinedly toward one enormous sunflower, honeycomb hive far behind in a flowery meadow, blue sky" },
+      { "t": "حاولت تشيل الرحيق لوحدها، بس الزهرة كانت كبيرة، فتعبت ووقعت على ورقة.", "p": "the tiny bee struggling to carry a heavy dripping pollen basket, wobbling in the air, tipping sideways, petals bending under the weight" },
+      { "t": "جات النحلات الشغالة وقالتلها: «كل واحدة بتشيل شوية، وكلنا مع بعض بنعمل العسل».", "p": "three friendly worker bees with little hats gathered around the tired tiny bee on a leaf, explaining kindly, hive and flowers behind" },
+      { "t": "اشتغلوا كلهم سوا: نونة بتجمع، وصحابها بينقلوا، والكل بيضحك وبيغني في الطريق.", "p": "a cheerful line of bees flying in formation carrying pollen baskets, the tiny bee leading them, singing notes in the air, bright meadow with poppies" },
+      { "t": "امتلت الخلية عسل ذهبي، ونونة فهمت إن الشغل الجماعي أحلى وأسهل.", "p": "the bees gathered around a glowing golden honeycomb dripping with honey, the tiny bee in the middle smiling proudly, warm hive interior" }
+    ]
+  },
+  {
+    "id": "elephant-water",
+    "title": "الفيل اللي خاف من المية",
+    "cat": "حيوانات",
+    "emoji": "🐘",
+    "color": "#6f8fa8",
+    "moral": "الخوف بيصغر لما تاخد أول خطوة",
+    "chars": "a chubby baby elephant with big floppy ears, tiny tusks and a small tuft of hair",
+    "pages": [
+      { "t": "زغلول فيل صغير بيحب يلعب في الغابة، بس كان بيخاف من المية ويفضل واقف بعيد.", "p": "the baby elephant standing nervously at the edge of a forest clearing, looking at a pond far away, tall trees and vines, birds" },
+      { "t": "صحابه القرود بينططوا في البركة وينادوله: «تعالى يا زغلول!»، وهو واقف يرتجف.", "b": "تعالى يا زغلول!", "p": "three playful monkeys splashing happily in a jungle pond, calling to the scared baby elephant who stands behind a bush holding his trunk" },
+      { "t": "أمه قالتله: «ماتخافش، حط رجلك في المية الأول». وخد خطوة صغيرة خالص.", "p": "the mother elephant gently guiding her baby's front foot toward the water, reassuring smile, jungle pond with lily pads, soft light" },
+      { "t": "أول ما دخل، لقى المية دافية وحلوة، وبدأ يرش المية بخرطومه على القرود وهم بيضحكوا.", "p": "the baby elephant joyfully spraying water from his trunk at laughing monkeys, big splashes, rainbow mist, sunny jungle" },
+      { "t": "بقى زغلول أشجع فيل في الغابة، وعرف إن الخوف بيصغر لما تاخد أول خطوة.", "p": "the baby elephant splashing in the pond surrounded by happy animal friends, sun rays through the trees, celebration mood" }
+    ]
+  },
+  {
+    "id": "kitten-lost",
+    "title": "القطة اللي نسيت الطريق",
+    "cat": "حيوانات",
+    "emoji": "🐱",
+    "color": "#a06a4f",
+    "moral": "قول لمامتك قبل ما تخرج",
+    "chars": "a small grey kitten with a pink collar, a golden bell and big green eyes",
+    "pages": [
+      { "t": "ميو قطة صغيرة خرجت من البيت من غير ما تقول لمامتها، وجريت ورا فراشة ملونة.", "p": "the grey kitten chasing a bright butterfly out of an open house door into a narrow old street, laundry lines and potted plants" },
+      { "t": "الفراشة طارت بعيد، وميو لقت نفسها في شارع ماعرفاهوش، وخافت وقعدت تبكي.", "p": "the grey kitten sitting alone at the corner of an unfamiliar busy market street, ears down, teary eyes, crates and barrels around" },
+      { "t": "شافها عصفور صغير وقالها: «ماتخافيش، بيتك في آخر الشارع، أنا شفته من فوق الشجرة».", "p": "a small brown bird perched on a low branch talking to the kitten, pointing a wing toward the street, warm afternoon light" },
+      { "t": "مشيت ميو ورا العصفور لحد ما شافت باب بيتها، وجريت على مامتها وحضنتها.", "b": "أنا آسفة يا ماما", "p": "the grey kitten running toward her mother cat at their doorstep, hugging her tightly, the bird watching from a fence" },
+      { "t": "من يومها ميو مابتخرجش من غير ما تقول لمامتها هي رايحة فين.", "p": "the mother cat and kitten sitting together in a sunny window, the kitten looking up with a sweet smile, cozy home interior" }
+    ]
+  },
+  {
+    "id": "thank-you",
+    "title": "كلمة شكرًا",
+    "cat": "قيم وأخلاق",
+    "emoji": "🙏",
+    "color": "#3f8f7a",
+    "moral": "كلمة شكرًا صغيرة بس بتفرّح القلب",
+    "chars": "a six-year-old boy named Sami with curly black hair wearing a yellow t-shirt",
+    "pages": [
+      { "t": "سامي كان بياخد كل حاجة من غير ما يقول شكرًا: الأكل، اللعب، وحتى لما حد يساعده.", "p": "the curly-haired boy grabbing a plate of food from a table and walking away, his mother holding the tray looking surprised, warm kitchen" },
+      { "t": "في يوم صحبه يوسف جابله كيس حلوى، سامي خده ومشي، فزعل يوسف وقال: «هو مش عاجبه حاجة؟»", "b": "هو مش عاجبه حاجة؟", "p": "a boy holding out a paper bag of colorful candies looking sad, the curly-haired boy already walking away with his back turned, school yard" },
+      { "t": "مامته قالتله: «كلمة شكرًا صغيرة خالص، بس بتفرّح اللي بيساعدك ويخليه يساعدك تاني».", "p": "the mother kneeling beside the boy in the living room, talking gently, warm lamp light, family photos on the wall" },
+      { "t": "تاني يوم سامي قال «شكرًا يا يوسف!» وابتسم، ويوسف فرح أوي وقسم الحلوى معاه.", "b": "شكرًا يا يوسف!", "p": "the curly-haired boy hugging his friend with a big smile, both holding the candy bag, other children smiling around, bright school yard" },
+      { "t": "بقى سامي يقول شكرًا لكل واحد بيساعده، والناس بقت بتحبه أكتر.", "p": "the boy happily thanking a shopkeeper and a bus driver in a friendly street scene, waving hands, warm sunset colors" }
+    ]
+  }
+]

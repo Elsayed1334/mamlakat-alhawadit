@@ -70,7 +70,7 @@ for s in stories:
     if first:
         build_cover(first, s["title"], s["cat"], s["color"], cover)
     from PIL import Image
-    im = Image.open(os.path.join(d, "1.webp"))
+    im = Image.open(cover if os.path.exists(cover) else os.path.join(d, "1.webp"))
     im.resize((330, int(im.height * 330 / im.width)), Image.LANCZOS).save(
         os.path.join(d, "thumb.webp"), "WEBP", quality=72, method=6)
     out.append({

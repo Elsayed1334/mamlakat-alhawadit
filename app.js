@@ -7,7 +7,7 @@
   var BASE = (location.protocol === "file:") ? SITE : "";
   function asset(p) { return p ? (BASE + p) : p; }
   var audio = new Audio();
-  audio.preload = "auto";
+  audio.preload = "metadata";
 
   function $(id) { return document.getElementById(id); }
   function arNum(n) { return String(n).replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); }
@@ -33,7 +33,7 @@
   function card(s) {
     var fav = isFav(s.id);
     return '<div class="card" data-id="' + s.id + '">' +
-      '<img class="cover" loading="lazy" src="' + asset(s.cover) + '" alt="' + s.title + '">' +
+      '<img class="cover" loading="lazy" src="' + asset(s.thumb || s.cover) + '" alt="' + s.title + '">' +
       '<button class="fav" data-fav="' + s.id + '" aria-label="مفضلة"><svg class="ic"><use href="#i-heart-' + (fav ? "f" : "o") + '"/></svg></button>' +
       '<div class="bar"><span>' + s.title + '</span><small>' + s.cat + " · " + pageWord(s.pages.length) + "</small></div>" +
       '</div>';
@@ -103,7 +103,11 @@
     else if (onEnd) { $("pageImg").src = asset(s.pages[n - 1].img); $("moralTxt").textContent = s.moral; }
     else {
       $("pageImg").src = asset(pg.img);
-      var pre = s.pages[state.page]; if (pre) { var im = new Image(); im.src = asset(pre.img); }
+      var pre = s.pages[state.page];
+      if (pre) {
+        var im = new Image(); im.src = asset(pre.img);
+        if (pre.audio && !pre.__pre) { pre.__pre = new Audio(); pre.__pre.preload = "metadata"; pre.__pre.src = asset(pre.audio); }
+      }
     }
 
     var dots = "";

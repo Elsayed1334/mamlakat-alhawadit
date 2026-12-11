@@ -7,36 +7,37 @@ var STORIES=[
   "emoji": "🐰",
   "color": "#e08b3a",
   "moral": "الصبر بيخلي الحلو يكبر",
-  "cover": "img/rabbit-patience/cover.jpg",
+  "cover": "img/rabbit-patience/cover.webp",
+  "thumb": "img/rabbit-patience/thumb.webp",
   "pages": [
    {
     "t": "بندق أرنب صغير زرع بذرة جزر في حديقته، وبقى كل يوم يروح يشوفها ويقول: «هي فين؟»",
     "b": null,
-    "img": "img/rabbit-patience/1.jpg",
+    "img": "img/rabbit-patience/1.webp",
     "audio": "audio/rabbit-patience-1.mp3"
    },
    {
     "t": "تاني يوم لسه مفيش جزر، فقعد على الأرض وقعد يقول: «أنا زهقت، الزرع بيتأخر أوي!»",
     "b": "أنا زهقت!",
-    "img": "img/rabbit-patience/2.jpg",
+    "img": "img/rabbit-patience/2.webp",
     "audio": "audio/rabbit-patience-2.mp3"
    },
    {
     "t": "جات السلحفاة الحكيمة وقالتله: «الزرع بياخد وقته، اسقي كل يوم واستنى، وهتشوف أحلى جزر».",
     "b": null,
-    "img": "img/rabbit-patience/3.jpg",
+    "img": "img/rabbit-patience/3.webp",
     "audio": "audio/rabbit-patience-3.mp3"
    },
    {
     "t": "بقى بندق يسقي كل صباح ويلعب ويستنى، وفي يوم لقى ورقة خضرا صغيرة طالعة من الأرض!",
     "b": "طلعت!",
-    "img": "img/rabbit-patience/4.jpg",
+    "img": "img/rabbit-patience/4.webp",
     "audio": "audio/rabbit-patience-4.mp3"
    },
    {
     "t": "بعد شهور بقى عنده جزرة كبيرة برتقالية، وعرف إن الصبر بيطلع أحلى نتيجة.",
     "b": null,
-    "img": "img/rabbit-patience/5.jpg",
+    "img": "img/rabbit-patience/5.webp",
     "audio": "audio/rabbit-patience-5.mp3"
    }
   ]
@@ -48,36 +49,37 @@ var STORIES=[
   "emoji": "🐝",
   "color": "#d9a520",
   "moral": "الشغل الجماعي أسهل وأحلى",
-  "cover": "img/bee-honey/cover.jpg",
+  "cover": "img/bee-honey/cover.webp",
+  "thumb": "img/bee-honey/thumb.webp",
   "pages": [
    {
     "t": "نونة نحلة صغيرة قررت تعمل عسل لوحدها من غير مساعدة. طارت بعيد ولقت زهرة كبيرة مليانة رحيق.",
     "b": "أنا هعملها لوحدي!",
-    "img": "img/bee-honey/1.jpg",
+    "img": "img/bee-honey/1.webp",
     "audio": "audio/bee-honey-1.mp3"
    },
    {
     "t": "حاولت تشيل الرحيق لوحدها، بس الزهرة كانت كبيرة، فتعبت ووقعت على ورقة.",
     "b": null,
-    "img": "img/bee-honey/2.jpg",
+    "img": "img/bee-honey/2.webp",
     "audio": "audio/bee-honey-2.mp3"
    },
    {
     "t": "جات النحلات الشغالة وقالتلها: «كل واحدة بتشيل شوية، وكلنا مع بعض بنعمل العسل».",
     "b": null,
-    "img": "img/bee-honey/3.jpg",
+    "img": "img/bee-honey/3.webp",
     "audio": "audio/bee-honey-3.mp3"
    },
    {
     "t": "اشتغلوا كلهم سوا: نونة بتجمع، وصحابها بينقلوا، والكل بيضحك وبيغني في الطريق.",
     "b": null,
-    "img": "img/bee-honey/4.jpg",
+    "img": "img/bee-honey/4.webp",
     "audio": "audio/bee-honey-4.mp3"
    },
    {
     "t": "امتلت الخلية عسل ذهبي، ونونة فهمت إن الشغل الجماعي أحلى وأسهل.",
     "b": null,
-    "img": "img/bee-honey/5.jpg",
+    "img": "img/bee-honey/5.webp",
     "audio": "audio/bee-honey-5.mp3"
    }
   ]
@@ -89,36 +91,37 @@ var STORIES=[
   "emoji": "🐘",
   "color": "#6f8fa8",
   "moral": "الخوف بيصغر لما تاخد أول خطوة",
-  "cover": "img/elephant-water/cover.jpg",
+  "cover": "img/elephant-water/cover.webp",
+  "thumb": "img/elephant-water/thumb.webp",
   "pages": [
    {
     "t": "زغلول فيل صغير بيحب يلعب في الغابة، بس كان بيخاف من المية ويفضل واقف بعيد.",
     "b": null,
-    "img": "img/elephant-water/1.jpg",
+    "img": "img/elephant-water/1.webp",
     "audio": "audio/elephant-water-1.mp3"
    },
    {
     "t": "صحابه القرود بينططوا في البركة وينادوله: «تعالى يا زغلول!»، وهو واقف يرتجف.",
     "b": "تعالى يا زغلول!",
-    "img": "img/elephant-water/2.jpg",
+    "img": "img/elephant-water/2.webp",
     "audio": "audio/elephant-water-2.mp3"
    },
    {
     "t": "أمه قالتله: «ماتخافش، حط رجلك في المية الأول». وخد خطوة صغيرة خالص.",
     "b": null,
-    "img": "img/elephant-water/3.jpg",
+    "img": "img/elephant-water/3.webp",
     "audio": "audio/elephant-water-3.mp3"
    },
    {
     "t": "أول ما دخل، لقى المية دافية وحلوة، وبدأ يرش المية بخرطومه على القرود وهم بيضحكوا.",
     "b": null,
-    "img": "img/elephant-water/4.jpg",
+    "img": "img/elephant-water/4.webp",
     "audio": "audio/elephant-water-4.mp3"
    },
    {
     "t": "بقى زغلول أشجع فيل في الغابة، وعرف إن الخوف بيصغر لما تاخد أول خطوة.",
     "b": null,
-    "img": "img/elephant-water/5.jpg",
+    "img": "img/elephant-water/5.webp",
     "audio": "audio/elephant-water-5.mp3"
    }
   ]
@@ -130,36 +133,37 @@ var STORIES=[
   "emoji": "🐱",
   "color": "#a06a4f",
   "moral": "قول لمامتك قبل ما تخرج",
-  "cover": "img/kitten-lost/cover.jpg",
+  "cover": "img/kitten-lost/cover.webp",
+  "thumb": "img/kitten-lost/thumb.webp",
   "pages": [
    {
     "t": "ميو قطة صغيرة خرجت من البيت من غير ما تقول لمامتها، وجريت ورا فراشة ملونة.",
     "b": null,
-    "img": "img/kitten-lost/1.jpg",
+    "img": "img/kitten-lost/1.webp",
     "audio": "audio/kitten-lost-1.mp3"
    },
    {
     "t": "الفراشة طارت بعيد، وميو لقت نفسها في شارع ماعرفاهوش، وخافت وقعدت تبكي.",
     "b": null,
-    "img": "img/kitten-lost/2.jpg",
+    "img": "img/kitten-lost/2.webp",
     "audio": "audio/kitten-lost-2.mp3"
    },
    {
     "t": "شافها عصفور صغير وقالها: «ماتخافيش، بيتك في آخر الشارع، أنا شفته من فوق الشجرة».",
     "b": null,
-    "img": "img/kitten-lost/3.jpg",
+    "img": "img/kitten-lost/3.webp",
     "audio": "audio/kitten-lost-3.mp3"
    },
    {
     "t": "مشيت ميو ورا العصفور لحد ما شافت باب بيتها، وجريت على مامتها وحضنتها.",
     "b": "أنا آسفة يا ماما",
-    "img": "img/kitten-lost/4.jpg",
+    "img": "img/kitten-lost/4.webp",
     "audio": "audio/kitten-lost-4.mp3"
    },
    {
     "t": "من يومها ميو مابتخرجش من غير ما تقول لمامتها هي رايحة فين.",
     "b": null,
-    "img": "img/kitten-lost/5.jpg",
+    "img": "img/kitten-lost/5.webp",
     "audio": "audio/kitten-lost-5.mp3"
    }
   ]
@@ -171,36 +175,37 @@ var STORIES=[
   "emoji": "🙏",
   "color": "#3f8f7a",
   "moral": "كلمة شكرًا صغيرة بس بتفرّح القلب",
-  "cover": "img/thank-you/cover.jpg",
+  "cover": "img/thank-you/cover.webp",
+  "thumb": "img/thank-you/thumb.webp",
   "pages": [
    {
     "t": "سامي كان بياخد كل حاجة من غير ما يقول شكرًا: الأكل، اللعب، وحتى لما حد يساعده.",
     "b": null,
-    "img": "img/thank-you/1.jpg",
+    "img": "img/thank-you/1.webp",
     "audio": "audio/thank-you-1.mp3"
    },
    {
     "t": "في يوم صحبه يوسف جابله كيس حلوى، سامي خده ومشي، فزعل يوسف وقال: «هو مش عاجبه حاجة؟»",
     "b": "هو مش عاجبه حاجة؟",
-    "img": "img/thank-you/2.jpg",
+    "img": "img/thank-you/2.webp",
     "audio": "audio/thank-you-2.mp3"
    },
    {
     "t": "مامته قالتله: «كلمة شكرًا صغيرة خالص، بس بتفرّح اللي بيساعدك ويخليه يساعدك تاني».",
     "b": null,
-    "img": "img/thank-you/3.jpg",
+    "img": "img/thank-you/3.webp",
     "audio": "audio/thank-you-3.mp3"
    },
    {
     "t": "تاني يوم سامي قال «شكرًا يا يوسف!» وابتسم، ويوسف فرح أوي وقسم الحلوى معاه.",
     "b": "شكرًا يا يوسف!",
-    "img": "img/thank-you/4.jpg",
+    "img": "img/thank-you/4.webp",
     "audio": "audio/thank-you-4.mp3"
    },
    {
     "t": "بقى سامي يقول شكرًا لكل واحد بيساعده، والناس بقت بتحبه أكتر.",
     "b": null,
-    "img": "img/thank-you/5.jpg",
+    "img": "img/thank-you/5.webp",
     "audio": "audio/thank-you-5.mp3"
    }
   ]
@@ -212,36 +217,37 @@ var STORIES=[
   "emoji": "🏺",
   "color": "#8a5a86",
   "moral": "قول الحقيقة بيريّح القلب",
-  "cover": "img/broken-pot/cover.jpg",
+  "cover": "img/broken-pot/cover.webp",
+  "thumb": "img/broken-pot/thumb.webp",
   "pages": [
    {
     "t": "نور كانت بتلعب في الصالة، فوقع من إيدها إناء مامتها المفضل واتكسر على الأرض.",
     "b": null,
-    "img": "img/broken-pot/1.jpg",
+    "img": "img/broken-pot/1.webp",
     "audio": "audio/broken-pot-1.mp3"
    },
    {
     "t": "خافت نور أوي، وقالت في سرها: «أكيد حد تاني كسره!» وخبّت الشقف تحت السرير.",
     "b": null,
-    "img": "img/broken-pot/2.jpg",
+    "img": "img/broken-pot/2.webp",
     "audio": "audio/broken-pot-2.mp3"
    },
    {
     "t": "مامتها لقت الشقف وسألت بهدوء: «مين كسر الإناء؟» ونور حسّت إن قلبها بيدق بسرعة.",
     "b": null,
-    "img": "img/broken-pot/3.jpg",
+    "img": "img/broken-pot/3.webp",
     "audio": "audio/broken-pot-3.mp3"
    },
    {
     "t": "قالت نور وهي بتعيط: «أنا يا ماما، أنا آسفة». فحضنتها مامتها وقالت: «الصدق أهم من أي إناء».",
     "b": "أنا آسفة يا ماما",
-    "img": "img/broken-pot/4.jpg",
+    "img": "img/broken-pot/4.webp",
     "audio": "audio/broken-pot-4.mp3"
    },
    {
     "t": "عرفت نور إن قول الحقيقة بيريّح القلب، حتى لو كان صعب في الأول.",
     "b": null,
-    "img": "img/broken-pot/5.jpg",
+    "img": "img/broken-pot/5.webp",
     "audio": "audio/broken-pot-5.mp3"
    }
   ]
@@ -253,36 +259,37 @@ var STORIES=[
   "emoji": "🤝",
   "color": "#2f7d8f",
   "moral": "مساعدة الناس بترجع لك فرحة أكبر",
-  "cover": "img/helping-hands/cover.jpg",
+  "cover": "img/helping-hands/cover.webp",
+  "thumb": "img/helping-hands/thumb.webp",
   "pages": [
    {
     "t": "جدو سلمى كانت عايزة تشتري خضار من السوق، بس الأكياس كانت تقيلة على إيدها.",
     "b": null,
-    "img": "img/helping-hands/1.jpg",
+    "img": "img/helping-hands/1.webp",
     "audio": "audio/helping-hands-1.mp3"
    },
    {
     "t": "سامي كان مستعجل يلعب الكورة مع صحابه، بس شاف جدو تعبانة ووقفت رجله.",
     "b": null,
-    "img": "img/helping-hands/2.jpg",
+    "img": "img/helping-hands/2.webp",
     "audio": "audio/helping-hands-2.mp3"
    },
    {
     "t": "قال: «استني يا جدو، أنا هشيل الأكياس» وحملهم وهو بيضحك وبيغني.",
     "b": "أنا هشيل الأكياس",
-    "img": "img/helping-hands/3.jpg",
+    "img": "img/helping-hands/3.webp",
     "audio": "audio/helping-hands-3.mp3"
    },
    {
     "t": "في الطريق ساعدوا ست كبيرة تشيل عربيتها، والناس بقت تبتسم لهم وتدعيلهم.",
     "b": null,
-    "img": "img/helping-hands/4.jpg",
+    "img": "img/helping-hands/4.webp",
     "audio": "audio/helping-hands-4.mp3"
    },
    {
     "t": "سامي حسّ إنه كبير وفخور، وعرف إن المساعدة بترجع له فرحة أكبر من اللعب.",
     "b": null,
-    "img": "img/helping-hands/5.jpg",
+    "img": "img/helping-hands/5.webp",
     "audio": "audio/helping-hands-5.mp3"
    }
   ]
@@ -294,36 +301,37 @@ var STORIES=[
   "emoji": "🧑‍🤝‍🧑",
   "color": "#c05a4a",
   "moral": "اللي بيتكلم غيرك ممكن يبقى أحلى صاحب",
-  "cover": "img/new-friend/cover.jpg",
+  "cover": "img/new-friend/cover.webp",
+  "thumb": "img/new-friend/thumb.webp",
   "pages": [
    {
     "t": "في الفصل جه تلميذ جديد اسمه موسى، بيتكلم بلكنة مختلفة شوية عن كل الولاد.",
     "b": null,
-    "img": "img/new-friend/1.jpg",
+    "img": "img/new-friend/1.webp",
     "audio": "audio/new-friend-1.mp3"
    },
    {
     "t": "بعض الولاد ضحكوا على طريقته في الكلام، وموسى قعد لوحده في الفسحة ومحدش لعب معاه.",
     "b": null,
-    "img": "img/new-friend/2.jpg",
+    "img": "img/new-friend/2.webp",
     "audio": "audio/new-friend-2.mp3"
    },
    {
     "t": "كريم قرب منه وقال: «تعالى نلعب سوا»، ولقى إن موسى بيرسم أحلى ديناصور.",
     "b": null,
-    "img": "img/new-friend/3.jpg",
+    "img": "img/new-friend/3.webp",
     "audio": "audio/new-friend-3.mp3"
    },
    {
     "t": "بقوا موسى وكريم أصحاب، وموسى علّم الفصل كلمات جديدة من بلده، والكل بقى يرددها ويضحك.",
     "b": "علمنا كلمة جديدة!",
-    "img": "img/new-friend/4.jpg",
+    "img": "img/new-friend/4.webp",
     "audio": "audio/new-friend-4.mp3"
    },
    {
     "t": "كريم فهم إن اللي بيتكلم بطريقة تانية مش غريب، ده ممكن يبقى أحلى صاحب.",
     "b": null,
-    "img": "img/new-friend/5.jpg",
+    "img": "img/new-friend/5.webp",
     "audio": "audio/new-friend-5.mp3"
    }
   ]
@@ -335,36 +343,37 @@ var STORIES=[
   "emoji": "⛵",
   "color": "#2d6ca8",
   "moral": "الخيال يخلي أي يوم مغامرة",
-  "cover": "img/paper-ship/cover.jpg",
+  "cover": "img/paper-ship/cover.webp",
+  "thumb": "img/paper-ship/thumb.webp",
   "pages": [
    {
     "t": "ياسين وأخته ليلى لزقوا كرتونة كبيرة وعملوا منها سفينة، وحطوا فيها علم أحمر وعجلة خشب.",
     "b": null,
-    "img": "img/paper-ship/1.jpg",
+    "img": "img/paper-ship/1.webp",
     "audio": "audio/paper-ship-1.mp3"
    },
    {
     "t": "قعدوا جوه السفينة وتخيلوا إنهم في بحر عظيم، والموج بيخبط، والسمك بيقفز حواليهم.",
     "b": null,
-    "img": "img/paper-ship/2.jpg",
+    "img": "img/paper-ship/2.webp",
     "audio": "audio/paper-ship-2.mp3"
    },
    {
     "t": "فجأة ظهر «قرصان» في خيالهم وطلب منهم الكنز، فطلعوا له خريطة رسمها ياسين.",
     "b": null,
-    "img": "img/paper-ship/3.jpg",
+    "img": "img/paper-ship/3.webp",
     "audio": "audio/paper-ship-3.mp3"
    },
    {
     "t": "الكنز كان صندوق في حوش البيت فيه شوكولاتة، فالقرصان ضحك وبقى صاحبهم.",
     "b": null,
-    "img": "img/paper-ship/4.jpg",
+    "img": "img/paper-ship/4.webp",
     "audio": "audio/paper-ship-4.mp3"
    },
    {
     "t": "عرفوا إن الخيال يقدر يخلي أي يوم عادي مغامرة كبيرة، من غير ما يخرجوا من البيت.",
     "b": null,
-    "img": "img/paper-ship/5.jpg",
+    "img": "img/paper-ship/5.webp",
     "audio": "audio/paper-ship-5.mp3"
    }
   ]
@@ -376,36 +385,37 @@ var STORIES=[
   "emoji": "🗺️",
   "color": "#6a7d3a",
   "moral": "الكنز الحقيقي هو اللي بتعمله بإيدك",
-  "cover": "img/grandpa-map/cover.jpg",
+  "cover": "img/grandpa-map/cover.webp",
+  "thumb": "img/grandpa-map/thumb.webp",
   "pages": [
    {
     "t": "جدي أدهم جاب خريطة قديمة وقال لآدم: «في كنز مستخبي في الجنينة، دوّر عليه بنفسك».",
     "b": null,
-    "img": "img/grandpa-map/1.jpg",
+    "img": "img/grandpa-map/1.webp",
     "audio": "audio/grandpa-map-1.mp3"
    },
    {
     "t": "مشي آدم ورا الخريطة: تحت الشجرة، جنب البير، ورا الصبار، وهو تعبان وعطشان ومغبّر.",
     "b": null,
-    "img": "img/grandpa-map/2.jpg",
+    "img": "img/grandpa-map/2.webp",
     "audio": "audio/grandpa-map-2.mp3"
    },
    {
     "t": "في آخر الخريطة لقى صندوق خشب قديم، فقعد يتخيل إنه مليان ذهب وجواهر.",
     "b": null,
-    "img": "img/grandpa-map/3.jpg",
+    "img": "img/grandpa-map/3.webp",
     "audio": "audio/grandpa-map-3.mp3"
    },
    {
     "t": "فتح الصندوق ولقى بذور وشوية أدوات زراعة، وورقة مكتوب عليها: «ازرع وهتلاقي كنزك».",
     "b": "ازرع وهتلاقي كنزك",
-    "img": "img/grandpa-map/4.jpg",
+    "img": "img/grandpa-map/4.webp",
     "audio": "audio/grandpa-map-4.mp3"
    },
    {
     "t": "بعد أسابيع طلعت شجرة ليمون مليانة، وآدم فهم إن الكنز الحقيقي هو اللي بتعمله بإيدك.",
     "b": null,
-    "img": "img/grandpa-map/5.jpg",
+    "img": "img/grandpa-map/5.webp",
     "audio": "audio/grandpa-map-5.mp3"
    }
   ]
@@ -417,36 +427,37 @@ var STORIES=[
   "emoji": "🔦",
   "color": "#4a5a7a",
   "moral": "الهدوء بيلاقي الحل قبل الخوف",
-  "cover": "img/cave-light/cover.jpg",
+  "cover": "img/cave-light/cover.webp",
+  "thumb": "img/cave-light/thumb.webp",
   "pages": [
    {
     "t": "في رحلة المدرسة، دخل زياد الكهف مع أصحابه، وفجأة المية طفت وكل حاجة بقت ضلمة.",
     "b": null,
-    "img": "img/cave-light/1.jpg",
+    "img": "img/cave-light/1.webp",
     "audio": "audio/cave-light-1.mp3"
    },
    {
     "t": "الولاد خافوا وصرخوا، بس زياد افتكر كلام أبوه: «خد نفس عميق، وشوف حواليك».",
     "b": null,
-    "img": "img/cave-light/2.jpg",
+    "img": "img/cave-light/2.webp",
     "audio": "audio/cave-light-2.mp3"
    },
    {
     "t": "ولّع الكشاف الصغير، ولقى على الحيطة علامات مرسومة بتوري الطريق برة.",
     "b": null,
-    "img": "img/cave-light/3.jpg",
+    "img": "img/cave-light/3.webp",
     "audio": "audio/cave-light-3.mp3"
    },
    {
     "t": "مشي قدامهم بهدوء خطوة خطوة، وطلعوا كلهم برة، والمعلم قاله: «أنت بطل يا زياد».",
     "b": "أنت بطل يا زياد",
-    "img": "img/cave-light/4.jpg",
+    "img": "img/cave-light/4.webp",
     "audio": "audio/cave-light-4.mp3"
    },
    {
     "t": "عرف زياد إن الهدوء بيلاقي الحل قبل الخوف، وإن الكشاف الصغير أقوى من الضلمة.",
     "b": null,
-    "img": "img/cave-light/5.jpg",
+    "img": "img/cave-light/5.webp",
     "audio": "audio/cave-light-5.mp3"
    }
   ]
@@ -458,36 +469,37 @@ var STORIES=[
   "emoji": "✈️",
   "color": "#b8492f",
   "moral": "المحاولة التانية هي اللي بتخلي الفكرة تشتغل",
-  "cover": "img/cardboard-plane/cover.jpg",
+  "cover": "img/cardboard-plane/cover.webp",
+  "thumb": "img/cardboard-plane/thumb.webp",
   "pages": [
    {
     "t": "ملك لقت كرتونة كبيرة في البيت، وقالت: «دي مش كرتونة، دي طيارة!»",
     "b": null,
-    "img": "img/cardboard-plane/1.jpg",
+    "img": "img/cardboard-plane/1.webp",
     "audio": "audio/cardboard-plane-1.mp3"
    },
    {
     "t": "قصّت وحطّت شريط لاصق ولوّنتها بالأحمر، وعملت جناحين من الكرتون.",
     "b": null,
-    "img": "img/cardboard-plane/2.jpg",
+    "img": "img/cardboard-plane/2.webp",
     "audio": "audio/cardboard-plane-2.mp3"
    },
    {
     "t": "أول ما جرّبت تطير، الطيارة وقعت على الأرض واتكسر جناحها، فزعلت وحست إنها فشلت.",
     "b": null,
-    "img": "img/cardboard-plane/3.jpg",
+    "img": "img/cardboard-plane/3.webp",
     "audio": "audio/cardboard-plane-3.mp3"
    },
    {
     "t": "جربت تاني: جناح أوسع وقاعدة أقوى، والطيارة بقت تنزلق في الهوا مسافة طويلة.",
     "b": null,
-    "img": "img/cardboard-plane/4.jpg",
+    "img": "img/cardboard-plane/4.webp",
     "audio": "audio/cardboard-plane-4.mp3"
    },
    {
     "t": "عرفت ملك إن الفكرة محتاجة تجربة وتانية وتالتة، وإن الفشل خطوة مش نهاية.",
     "b": null,
-    "img": "img/cardboard-plane/5.jpg",
+    "img": "img/cardboard-plane/5.webp",
     "audio": "audio/cardboard-plane-5.mp3"
    }
   ]
@@ -499,36 +511,37 @@ var STORIES=[
   "emoji": "🌙",
   "color": "#3a4a8a",
   "moral": "في حد صاحي بيحرسك وانت نايم",
-  "cover": "img/sleepy-moon/cover.jpg",
+  "cover": "img/sleepy-moon/cover.webp",
+  "thumb": "img/sleepy-moon/thumb.webp",
   "pages": [
    {
     "t": "لما الشمس تغيب، بيصحى القمر ويقعد فوق البيوت، ويشوف كل الأطفال وهما بيناموا.",
     "b": null,
-    "img": "img/sleepy-moon/1.jpg",
+    "img": "img/sleepy-moon/1.webp",
     "audio": "audio/sleepy-moon-1.mp3"
    },
    {
     "t": "في يوم سمع طفلة صغيرة اسمها جنى بتقول: «أنا خايفة من الضلمة لوحدي».",
     "b": null,
-    "img": "img/sleepy-moon/2.jpg",
+    "img": "img/sleepy-moon/2.webp",
     "audio": "audio/sleepy-moon-2.mp3"
    },
    {
     "t": "القمر بعت لها شعاع نور رفيع دخل من الشباك، ووقف يلمع على طرف سريرها.",
     "b": null,
-    "img": "img/sleepy-moon/3.jpg",
+    "img": "img/sleepy-moon/3.webp",
     "audio": "audio/sleepy-moon-3.mp3"
    },
    {
     "t": "قال لها بهدوء: «أنا صاحي فوق البيت، وماما في الأوضة اللي جنبك، نامي وانا هحرسك».",
     "b": "أنا صاحي وهحرسك",
-    "img": "img/sleepy-moon/4.jpg",
+    "img": "img/sleepy-moon/4.webp",
     "audio": "audio/sleepy-moon-4.mp3"
    },
    {
     "t": "نامت جنى وهي مبتسمة، والقمر قعد يحرسها بهدوء لحد ما الشمس طلعت.",
     "b": null,
-    "img": "img/sleepy-moon/5.jpg",
+    "img": "img/sleepy-moon/5.webp",
     "audio": "audio/sleepy-moon-5.mp3"
    }
   ]
@@ -540,36 +553,37 @@ var STORIES=[
   "emoji": "⭐",
   "color": "#c9962b",
   "moral": "حتى أصغر نور بيهدي حد تايه",
-  "cover": "img/tiny-star/cover.jpg",
+  "cover": "img/tiny-star/cover.webp",
+  "thumb": "img/tiny-star/thumb.webp",
   "pages": [
    {
     "t": "في السما نجمة صغيرة اسمها لولو، كانت زعلانة لأنها أصغر نجمة في السما كلها.",
     "b": null,
-    "img": "img/tiny-star/1.jpg",
+    "img": "img/tiny-star/1.webp",
     "audio": "audio/tiny-star-1.mp3"
    },
    {
     "t": "قالت: «أنا صغيرة ومش بنفع في حاجة»، وفضلت تستخبى ورا السحاب.",
     "b": null,
-    "img": "img/tiny-star/2.jpg",
+    "img": "img/tiny-star/2.webp",
     "audio": "audio/tiny-star-2.mp3"
    },
    {
     "t": "في ليلة مظلمة، سفينة تايهة في البحر كانت بتدور على طريق للساحل.",
     "b": null,
-    "img": "img/tiny-star/3.jpg",
+    "img": "img/tiny-star/3.webp",
     "audio": "audio/tiny-star-3.mp3"
    },
    {
     "t": "لولو لمّعت نفسها بأقصى قوتها، فشافها القبطان ووصل بالسفينة للساحل بسلام.",
     "b": "أنا هنا، تعالى ناحية النور",
-    "img": "img/tiny-star/4.jpg",
+    "img": "img/tiny-star/4.webp",
     "audio": "audio/tiny-star-4.mp3"
    },
    {
     "t": "عرفت لولو إن حجمها مش مهم، المهم إنها تلمّع نورها لللي محتاجه.",
     "b": null,
-    "img": "img/tiny-star/5.jpg",
+    "img": "img/tiny-star/5.webp",
     "audio": "audio/tiny-star-5.mp3"
    }
   ]
@@ -581,36 +595,37 @@ var STORIES=[
   "emoji": "🛏️",
   "color": "#7a5a9a",
   "moral": "الحكاية الحلوة بتكمل في الأحلام",
-  "cover": "img/talking-pillow/cover.jpg",
+  "cover": "img/talking-pillow/cover.webp",
+  "thumb": "img/talking-pillow/thumb.webp",
   "pages": [
    {
     "t": "كل ليلة قبل النوم، بيحكي يوسف لوسادته حكاية. وفي يوم من الأيام، الوسادة ردت عليه!",
     "b": null,
-    "img": "img/talking-pillow/1.jpg",
+    "img": "img/talking-pillow/1.webp",
     "audio": "audio/talking-pillow-1.mp3"
    },
    {
     "t": "قالت الوسادة: «أنا كمان عندي حكاية، عن أرنب سافر على السحاب».",
     "b": "عندي حكاية أحلى",
-    "img": "img/talking-pillow/2.jpg",
+    "img": "img/talking-pillow/2.webp",
     "audio": "audio/talking-pillow-2.mp3"
    },
    {
     "t": "حكت له عن أرنب بنى بيت من قطن أبيض، ونام جوه سحابة كبيرة.",
     "b": null,
-    "img": "img/talking-pillow/3.jpg",
+    "img": "img/talking-pillow/3.webp",
     "audio": "audio/talking-pillow-3.mp3"
    },
    {
     "t": "يوسف سمع وضحك، وعيونه بدأت تقفل شوية شوية وهو بيحضن الوسادة.",
     "b": null,
-    "img": "img/talking-pillow/4.jpg",
+    "img": "img/talking-pillow/4.webp",
     "audio": "audio/talking-pillow-4.mp3"
    },
    {
     "t": "نام يوسف وهو مبتسم، والحكاية كمّلت لوحدها جوه أحلامه.",
     "b": null,
-    "img": "img/talking-pillow/5.jpg",
+    "img": "img/talking-pillow/5.webp",
     "audio": "audio/talking-pillow-5.mp3"
    }
   ]
@@ -622,36 +637,37 @@ var STORIES=[
   "emoji": "🤗",
   "color": "#4a7a6a",
   "moral": "أنا جنبك، ده أقوى كلام",
-  "cover": "img/mother-whisper/cover.jpg",
+  "cover": "img/mother-whisper/cover.webp",
+  "thumb": "img/mother-whisper/thumb.webp",
   "pages": [
    {
     "t": "في ليلة مطيرة، الرعد كان بيعمل صوت كبير، وزياد خبّى راسه تحت الغطا.",
     "b": null,
-    "img": "img/mother-whisper/1.jpg",
+    "img": "img/mother-whisper/1.webp",
     "audio": "audio/mother-whisper-1.mp3"
    },
    {
     "t": "دخلت ماما وقعدت جنبه، وحضنته وقالت: «الرعد صوته عالي، بس هو مش بيأذي حد».",
     "b": null,
-    "img": "img/mother-whisper/2.jpg",
+    "img": "img/mother-whisper/2.webp",
     "audio": "audio/mother-whisper-2.mp3"
    },
    {
     "t": "فتحوا الشباك شوية وسمعوا صوت المطر، وعدّوا مع بعض: واحد… اتنين… تلاتة.",
     "b": null,
-    "img": "img/mother-whisper/3.jpg",
+    "img": "img/mother-whisper/3.webp",
     "audio": "audio/mother-whisper-3.mp3"
    },
    {
     "t": "كل ما الرعد يجي، كانوا يضحكوا ويعدّوا تاني، وخوف زياد بقى صغير خالص.",
     "b": "واحد… اتنين… تلاتة!",
-    "img": "img/mother-whisper/4.jpg",
+    "img": "img/mother-whisper/4.webp",
     "audio": "audio/mother-whisper-4.mp3"
    },
    {
     "t": "نام زياد وهو سامع همسة ماما في ودنه: «أنا جنبك، نام وانت مطمن».",
     "b": null,
-    "img": "img/mother-whisper/5.jpg",
+    "img": "img/mother-whisper/5.webp",
     "audio": "audio/mother-whisper-5.mp3"
    }
   ]
@@ -663,36 +679,37 @@ var STORIES=[
   "emoji": "🔢",
   "color": "#c2703a",
   "moral": "العدّ بيخلي كل حاجة واضحة",
-  "cover": "img/market-numbers/cover.jpg",
+  "cover": "img/market-numbers/cover.webp",
+  "thumb": "img/market-numbers/thumb.webp",
   "pages": [
    {
     "t": "راحت هنا السوق مع بابا، وقالت: «أنا النهاردة هعدّ كل الفواكه لوحدي».",
     "b": null,
-    "img": "img/market-numbers/1.jpg",
+    "img": "img/market-numbers/1.webp",
     "audio": "audio/market-numbers-1.mp3"
    },
    {
     "t": "عدّت ٣ تفاحات، و٤ موزات، و٥ برتقانات، وكل مرة بتحطهم في السلة وهي بتضحك.",
     "b": null,
-    "img": "img/market-numbers/2.jpg",
+    "img": "img/market-numbers/2.webp",
     "audio": "audio/market-numbers-2.mp3"
    },
    {
     "t": "البائع قالها: «كام واحدة بقوا كلهم؟» فعدّت تاني بصوت عالي وهي بتحرك صوابعها.",
     "b": "كام واحدة بقوا كلهم؟",
-    "img": "img/market-numbers/3.jpg",
+    "img": "img/market-numbers/3.webp",
     "audio": "audio/market-numbers-3.mp3"
    },
    {
     "t": "لقت ١٢ فاكهة، وكتبت الرقم على ورقة صغيرة وحطتها في جيبها.",
     "b": null,
-    "img": "img/market-numbers/4.jpg",
+    "img": "img/market-numbers/4.webp",
     "audio": "audio/market-numbers-4.mp3"
    },
    {
     "t": "رجعت البيت وهي فخورة، وعدّت كل حاجة في المطبخ: الملاعق، الأكواب، وحتى البيض.",
     "b": null,
-    "img": "img/market-numbers/5.jpg",
+    "img": "img/market-numbers/5.webp",
     "audio": "audio/market-numbers-5.mp3"
    }
   ]
@@ -704,36 +721,37 @@ var STORIES=[
   "emoji": "🔤",
   "color": "#5a8f3a",
   "moral": "الحروف مستخبية في كل حاجة حوالينا",
-  "cover": "img/garden-letters/cover.jpg",
+  "cover": "img/garden-letters/cover.webp",
+  "thumb": "img/garden-letters/thumb.webp",
   "pages": [
    {
     "t": "بابا قال لعمر: «الحروف مستخبية في الجنينة، خد عدستك ودفترك ودوّر عليها».",
     "b": null,
-    "img": "img/garden-letters/1.jpg",
+    "img": "img/garden-letters/1.webp",
     "audio": "audio/garden-letters-1.mp3"
    },
    {
     "t": "لقي عصا شكلها «أ»، وقوس المية شكله «ب»، وشجرة ملفوفة زي «ج».",
     "b": null,
-    "img": "img/garden-letters/2.jpg",
+    "img": "img/garden-letters/2.webp",
     "audio": "audio/garden-letters-2.mp3"
    },
    {
     "t": "رسم كل حرف في الدفتر، وحط جنبه اسم الحاجة اللي لقاه فيها.",
     "b": null,
-    "img": "img/garden-letters/3.jpg",
+    "img": "img/garden-letters/3.webp",
     "audio": "audio/garden-letters-3.mp3"
    },
    {
     "t": "جمع ١٠ حروف، ولعب مع أخته لعبة: «قولي حرف، وأنا أوريكي حاجة بتبدأ بيه».",
     "b": "قولي حرف!",
-    "img": "img/garden-letters/4.jpg",
+    "img": "img/garden-letters/4.webp",
     "audio": "audio/garden-letters-4.mp3"
    },
    {
     "t": "بقى عمر بيشوف الحروف في كل حاجة: في السوق، في المطبخ، وحتى على لوحة العربية.",
     "b": null,
-    "img": "img/garden-letters/5.jpg",
+    "img": "img/garden-letters/5.webp",
     "audio": "audio/garden-letters-5.mp3"
    }
   ]
@@ -745,36 +763,37 @@ var STORIES=[
   "emoji": "🌧️",
   "color": "#3a7a9a",
   "moral": "السؤال الصغير بيفتح باب كبير",
-  "cover": "img/why-rain/cover.jpg",
+  "cover": "img/why-rain/cover.webp",
+  "thumb": "img/why-rain/thumb.webp",
   "pages": [
    {
     "t": "سلمى بصّت من الشباك وقالت: «مين بيطلّع المطر ده كله؟ هو في حد بيصبّ من فوق؟»",
     "b": null,
-    "img": "img/why-rain/1.jpg",
+    "img": "img/why-rain/1.webp",
     "audio": "audio/why-rain-1.mp3"
    },
    {
     "t": "بابا جابلها كوباية مية وسخّنها على البوتاجاز، والبخار طلع لفوق واختفى.",
     "b": null,
-    "img": "img/why-rain/2.jpg",
+    "img": "img/why-rain/2.webp",
     "audio": "audio/why-rain-2.mp3"
    },
    {
     "t": "قال: «الشمس بتسخّن مية البحر، والبخار بيطلع فوق، وبيتجمع في السحاب».",
     "b": null,
-    "img": "img/why-rain/3.jpg",
+    "img": "img/why-rain/3.webp",
     "audio": "audio/why-rain-3.mp3"
    },
    {
     "t": "«ولما السحاب يتملى مية، المطر بينزل تاني على الأرض والزرع والناس».",
     "b": "فهمتها!",
-    "img": "img/why-rain/4.jpg",
+    "img": "img/why-rain/4.webp",
     "audio": "audio/why-rain-4.mp3"
    },
    {
     "t": "عملت سلمى تجربتها الصغيرة ورسمت دورة المية، وبقت تحب المطر بدل ما تخاف منه.",
     "b": null,
-    "img": "img/why-rain/5.jpg",
+    "img": "img/why-rain/5.webp",
     "audio": "audio/why-rain-5.mp3"
    }
   ]
@@ -786,36 +805,37 @@ var STORIES=[
   "emoji": "🦷",
   "color": "#3a8f9a",
   "moral": "عادة صغيرة بنتيجة كبيرة",
-  "cover": "img/shiny-teeth/cover.jpg",
+  "cover": "img/shiny-teeth/cover.webp",
+  "thumb": "img/shiny-teeth/thumb.webp",
   "pages": [
    {
     "t": "علي كان بيحب الحلويات أوي، بس ماكانش بيغسل سنانه قبل النوم.",
     "b": null,
-    "img": "img/shiny-teeth/1.jpg",
+    "img": "img/shiny-teeth/1.webp",
     "audio": "audio/shiny-teeth-1.mp3"
    },
    {
     "t": "في يوم حسّ بوجع صغير في ضرسه، وراح لدكتور الأسنان وهو خايف.",
     "b": null,
-    "img": "img/shiny-teeth/2.jpg",
+    "img": "img/shiny-teeth/2.webp",
     "audio": "audio/shiny-teeth-2.mp3"
    },
    {
     "t": "الدكتور قاله: «السوس بيحب السكر اللي بيفضل على السن، نضّفه مرتين كل يوم».",
     "b": null,
-    "img": "img/shiny-teeth/3.jpg",
+    "img": "img/shiny-teeth/3.webp",
     "audio": "audio/shiny-teeth-3.mp3"
    },
    {
     "t": "علي بقى يغسل سنانه الصبح وقبل النوم، وبيعدّ دقيقتين بالساعة وهو بيغني.",
     "b": "دقيقة… دقيقتين… خلصت!",
-    "img": "img/shiny-teeth/4.jpg",
+    "img": "img/shiny-teeth/4.webp",
     "audio": "audio/shiny-teeth-4.mp3"
    },
    {
     "t": "ضحكته بقت تلمع، والسوس مشي، وعرف إن العادات الصغيرة بتعمل فرق كبير.",
     "b": null,
-    "img": "img/shiny-teeth/5.jpg",
+    "img": "img/shiny-teeth/5.webp",
     "audio": "audio/shiny-teeth-5.mp3"
    }
   ]
@@ -827,36 +847,37 @@ var STORIES=[
   "emoji": "🐦",
   "color": "#b06a2f",
   "moral": "أول محاولة صعبة، بس هي اللي بتفتح السما",
-  "cover": "img/shy-sparrow/cover.jpg",
+  "cover": "img/shy-sparrow/cover.webp",
+  "thumb": "img/shy-sparrow/thumb.webp",
   "pages": [
    {
     "t": "في عش صغير فوق شجرة في حوش بيت طيني، فقس عصفور اسمه زقزوق، وكان بيحب يبص على الدنيا من فوق.",
     "b": null,
-    "img": "img/shy-sparrow/1.jpg",
+    "img": "img/shy-sparrow/1.webp",
     "audio": "audio/shy-sparrow-1.mp3"
    },
    {
     "t": "أمه قالتله: «تعالى نطير مع بعض»، فزقزوق بصّ تحت وشاف الأرض بعيدة وقال: «لأ… أنا خايف أقع».",
     "b": "أنا خايف أقع",
-    "img": "img/shy-sparrow/2.jpg",
+    "img": "img/shy-sparrow/2.webp",
     "audio": "audio/shy-sparrow-2.mp3"
    },
    {
     "t": "جات حمامة كبيرة وقالتله: «أنا كمان كنت خايفة، بس أول مرة نطيت، لقيت الهوا بيشيلني».",
     "b": null,
-    "img": "img/shy-sparrow/3.jpg",
+    "img": "img/shy-sparrow/3.webp",
     "audio": "audio/shy-sparrow-3.mp3"
    },
    {
     "t": "زقزوق قفل عينه وفتح جناحيه ونط… وطار شوية صغيرين، وبعدين شوية أكبر، وبعدين لفّ حوالين الشجرة كلها!",
     "b": "أنا طِرت!",
-    "img": "img/shy-sparrow/4.jpg",
+    "img": "img/shy-sparrow/4.webp",
     "audio": "audio/shy-sparrow-4.mp3"
    },
    {
     "t": "من يومها زقزوق بيطير كل صباح فوق البيت، وعرف إن الخوف بيمشي أول ما تحاول.",
     "b": null,
-    "img": "img/shy-sparrow/5.jpg",
+    "img": "img/shy-sparrow/5.webp",
     "audio": "audio/shy-sparrow-5.mp3"
    }
   ]
@@ -868,36 +889,37 @@ var STORIES=[
   "emoji": "🌦️",
   "color": "#4a8fb0",
   "moral": "اللي بيفيد غيره بيكبر",
-  "cover": "img/crying-cloud/cover.jpg",
+  "cover": "img/crying-cloud/cover.webp",
+  "thumb": "img/crying-cloud/thumb.webp",
   "pages": [
    {
     "t": "كانت فيه غيمة صغيرة اسمها رشا، بتلف في السما وحدها، وحاسة إنها مالهاش لازمة.",
     "b": null,
-    "img": "img/crying-cloud/1.jpg",
+    "img": "img/crying-cloud/1.webp",
     "audio": "audio/crying-cloud-1.mp3"
    },
    {
     "t": "شافت تحت أرض جافة وبذور نايمة في الرمل، وسمعت البذور بتقول: «احنا عطشانين».",
     "b": null,
-    "img": "img/crying-cloud/2.jpg",
+    "img": "img/crying-cloud/2.webp",
     "audio": "audio/crying-cloud-2.mp3"
    },
    {
     "t": "رشا تعبت شوية وحست إنها هتعيط، فنزلت قطرات مطر صغيرة على الأرض.",
     "b": null,
-    "img": "img/crying-cloud/3.jpg",
+    "img": "img/crying-cloud/3.webp",
     "audio": "audio/crying-cloud-3.mp3"
    },
    {
     "t": "القطرات كترت، والأرض شربت، والبذور صحيت وطلعت منها أوراق خضرا صغيرة.",
     "b": "شكرًا يا غيمة!",
-    "img": "img/crying-cloud/4.jpg",
+    "img": "img/crying-cloud/4.webp",
     "audio": "audio/crying-cloud-4.mp3"
    },
    {
     "t": "بقى في الوادي شجر وعشب وفراشات، ورشا فهمت إن دموعها كانت بداية حياة.",
     "b": null,
-    "img": "img/crying-cloud/5.jpg",
+    "img": "img/crying-cloud/5.webp",
     "audio": "audio/crying-cloud-5.mp3"
    }
   ]
@@ -909,36 +931,37 @@ var STORIES=[
   "emoji": "🫏",
   "color": "#8a7a4a",
   "moral": "الرفق بالحيوان من أكبر الأخلاق",
-  "cover": "img/grandpa-donkey/cover.jpg",
+  "cover": "img/grandpa-donkey/cover.webp",
+  "thumb": "img/grandpa-donkey/thumb.webp",
   "pages": [
    {
     "t": "جدو حسن عنده حمار عجوز اسمه فهيم، كل يوم بيشيل الخضار من الغيط للبيت.",
     "b": null,
-    "img": "img/grandpa-donkey/1.jpg",
+    "img": "img/grandpa-donkey/1.webp",
     "audio": "audio/grandpa-donkey-1.mp3"
    },
    {
     "t": "في يوم الحمار تعب ووقف في نص الطريق، فحسن الصغير قال: «يلا نمشي بسرعة!» وزعّق عليه.",
     "b": null,
-    "img": "img/grandpa-donkey/2.jpg",
+    "img": "img/grandpa-donkey/2.webp",
     "audio": "audio/grandpa-donkey-2.mp3"
    },
    {
     "t": "جده قاله: «فهيم شال عنّي سنين، النهاردة دورنا نشيل عنه». وشالوا الحمولة مع بعض.",
     "b": null,
-    "img": "img/grandpa-donkey/3.jpg",
+    "img": "img/grandpa-donkey/3.webp",
     "audio": "audio/grandpa-donkey-3.mp3"
    },
    {
     "t": "حسن جاب للحمار مية وبرسيم، ومسح على رقبته، والحمار ردّ عليه بحركة راسه كأنه بيشكره.",
     "b": "أنا آسف يا فهيم",
-    "img": "img/grandpa-donkey/4.jpg",
+    "img": "img/grandpa-donkey/4.webp",
     "audio": "audio/grandpa-donkey-4.mp3"
    },
    {
     "t": "من يومها حسن بيساعد فهيم، وعرف إن الحيوان بيتعب زينا وبيحس زينا.",
     "b": null,
-    "img": "img/grandpa-donkey/5.jpg",
+    "img": "img/grandpa-donkey/5.webp",
     "audio": "audio/grandpa-donkey-5.mp3"
    }
   ]
@@ -950,36 +973,37 @@ var STORIES=[
   "emoji": "🧺",
   "color": "#c0563a",
   "moral": "اللي بيقسم أكله بيفرح مرتين",
-  "cover": "img/fatma-basket/cover.jpg",
+  "cover": "img/fatma-basket/cover.webp",
+  "thumb": "img/fatma-basket/thumb.webp",
   "pages": [
    {
     "t": "فاطمة بتحب الفسحة، وفي يوم فتحت سلة الأكل ولقت فيها سندوتشين وموزة وعصير.",
     "b": null,
-    "img": "img/fatma-basket/1.jpg",
+    "img": "img/fatma-basket/1.webp",
     "audio": "audio/fatma-basket-1.mp3"
    },
    {
     "t": "بصّت جنبها فشافت عادل قاعد لوحده من غير أكل، وبيحاول يستخبى ورا كراسته.",
     "b": null,
-    "img": "img/fatma-basket/2.jpg",
+    "img": "img/fatma-basket/2.webp",
     "audio": "audio/fatma-basket-2.mp3"
    },
    {
     "t": "فاطمة افتكرت كلام ماما: «لو معاك حاجة زيادة، اديها للي محتاجها»، فقربت له السلة.",
     "b": null,
-    "img": "img/fatma-basket/3.jpg",
+    "img": "img/fatma-basket/3.webp",
     "audio": "audio/fatma-basket-3.mp3"
    },
    {
     "t": "عادل فرح أوي وقسم معاها الموزة، وقعدوا يضحكوا ويحكوا عن قطتهم وحاجاتهم.",
     "b": "خد، أنا هقسم معاك",
-    "img": "img/fatma-basket/4.jpg",
+    "img": "img/fatma-basket/4.webp",
     "audio": "audio/fatma-basket-4.mp3"
    },
    {
     "t": "بعد كده بقى عادل بيجيب سندوتش زيادة كل يوم، والاتنين بقوا أصحاب.",
     "b": null,
-    "img": "img/fatma-basket/5.jpg",
+    "img": "img/fatma-basket/5.webp",
     "audio": "audio/fatma-basket-5.mp3"
    }
   ]
@@ -991,37 +1015,80 @@ var STORIES=[
   "emoji": "🚂",
   "color": "#3a6a8a",
   "moral": "الصبر بيخلي الطريق أحلى",
-  "cover": "img/train-trip/cover.jpg",
+  "cover": "img/train-trip/cover.webp",
+  "thumb": "img/train-trip/thumb.webp",
   "pages": [
    {
     "t": "ياسين وليلى ركبوا القطار مع باباهم للسفر للقرية، وكانوا مستعجلين يوصلوا.",
     "b": null,
-    "img": "img/train-trip/1.jpg",
+    "img": "img/train-trip/1.webp",
     "audio": "audio/train-trip-1.mp3"
    },
    {
     "t": "كل شوية يسألوا: «فاضل كام؟» وباباهم يضحك ويقول: «لسه شوية، بصّوا من الشباك».",
     "b": null,
-    "img": "img/train-trip/2.jpg",
+    "img": "img/train-trip/2.webp",
     "audio": "audio/train-trip-2.mp3"
    },
    {
     "t": "شافوا فلاح بيحصد القمح، وعربية كارو، وأولاد بيجروا ورا القطار وبيرفعوا إيديهم.",
     "b": null,
-    "img": "img/train-trip/3.jpg",
+    "img": "img/train-trip/3.webp",
     "audio": "audio/train-trip-3.mp3"
    },
    {
     "t": "ليلى عدّت محطات بصوابعها، وياسين رسم كل حاجة شافها في كراسته.",
     "b": "دي المحطة الرابعة!",
-    "img": "img/train-trip/4.jpg",
+    "img": "img/train-trip/4.webp",
     "audio": "audio/train-trip-4.mp3"
    },
    {
     "t": "لما وصلوا، كانوا فرحانين مش بس بالوصول، لكن بالطريق كله اللي شافوه.",
     "b": null,
-    "img": "img/train-trip/5.jpg",
+    "img": "img/train-trip/5.webp",
     "audio": "audio/train-trip-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "brave-frog",
+  "title": "الضفدع اللي خاف يقفز",
+  "cat": "حيوانات",
+  "emoji": "🐸",
+  "color": "#4a8a4a",
+  "moral": "الجرأة بتكبر مع كل محاولة",
+  "cover": "img/brave-frog/cover.webp",
+  "thumb": "img/brave-frog/thumb.webp",
+  "pages": [
+   {
+    "t": "في بركة صغيرة جنب حقول القمح، عاش ضفدع اسمه نطّوط، وكان أشطر واحد في السباحة.",
+    "b": null,
+    "img": "img/brave-frog/1.webp",
+    "audio": "audio/brave-frog-1.mp3"
+   },
+   {
+    "t": "بس نطّوط كان خايف يقفز من ورقة لورقة، ويفضل يسبح حوالين نفسه بدل ما ينط.",
+    "b": null,
+    "img": "img/brave-frog/2.webp",
+    "audio": "audio/brave-frog-2.mp3"
+   },
+   {
+    "t": "جات ضفدعة عجوز وقالتله: «مافيش ضفدع اتعلّم يقفز من غير ما يقع مرة أو مرتين».",
+    "b": null,
+    "img": "img/brave-frog/3.webp",
+    "audio": "audio/brave-frog-3.mp3"
+   },
+   {
+    "t": "نطّوط خد نفس، وثنى رجليه، ونط… ووقع في المية! ضحك، وطلع تاني، ونط أطول.",
+    "b": "أنا نطيت!",
+    "img": "img/brave-frog/4.webp",
+    "audio": "audio/brave-frog-4.mp3"
+   },
+   {
+    "t": "بقى نطّوط بيقفز من ورقة لورقة لحد آخر البركة، وعرف إن الوقعة جزء من التعلّم.",
+    "b": null,
+    "img": "img/brave-frog/5.webp",
+    "audio": "audio/brave-frog-5.mp3"
    }
   ]
  }

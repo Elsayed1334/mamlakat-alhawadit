@@ -54,24 +54,29 @@ for s in stories:
             else:
                 missing.append(f"{s['id']}-{i}(none)")
                 continue
-        dst = os.path.join(d, f"{i}.jpg")
+        dst = os.path.join(d, f"{i}.webp")
         build_page(src, pg["t"], pg.get("b"), s["color"], dst)
         pages.append({
             "t": pg["t"],
             "b": pg.get("b"),
-            "img": f"img/{s['id']}/{i}.jpg",
+            "img": f"img/{s['id']}/{i}.webp",
             "audio": f"audio/{s['id']}-{i}.mp3",
         })
     if len(pages) < len(s["pages"]):
         incomplete.append(f"{s['id']}({len(pages)}/{len(s['pages'])})")
         continue
     first = src_for(s["id"], 1)
-    cover = os.path.join(d, "cover.jpg")
+    cover = os.path.join(d, "cover.webp")
     if first:
         build_cover(first, s["title"], s["cat"], s["color"], cover)
+    from PIL import Image
+    im = Image.open(os.path.join(d, "1.webp"))
+    im.resize((330, int(im.height * 330 / im.width)), Image.LANCZOS).save(
+        os.path.join(d, "thumb.webp"), "WEBP", quality=72, method=6)
     out.append({
         "id": s["id"], "title": s["title"], "cat": s["cat"], "emoji": s["emoji"],
-        "color": s["color"], "moral": s["moral"], "cover": f"img/{s['id']}/cover.jpg",
+        "color": s["color"], "moral": s["moral"], "cover": f"img/{s['id']}/cover.webp",
+        "thumb": f"img/{s['id']}/thumb.webp",
         "pages": pages,
     })
 

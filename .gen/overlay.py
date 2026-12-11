@@ -113,7 +113,7 @@ def build_page(img_path, text, bubble, color, out_path):
         d = ImageDraw.Draw(im)
         draw_centered(d, blines, bf, blh, (x1 + x2) // 2, y1 + 22 - int(bsize * 0.12), (32, 26, 24))
 
-    im.convert("RGB").save(out_path, "JPEG", quality=86, optimize=True, progressive=True)
+    im.convert("RGB").save(out_path, "WEBP", quality=80, method=6)
     return out_path
 
 
@@ -126,7 +126,7 @@ def build_cover(img_path, title, cat, color, out_path, app="مملكة الحو�
         a = int(80 * (1 - i / 220) ** 1.3)
         gd.rectangle([0, i, W, i + 1], fill=(14, 12, 10, a))
     im = Image.alpha_composite(im, grad)
-    im.convert("RGB").save(out_path, "JPEG", quality=86, optimize=True, progressive=True)
+    im.convert("RGB").save(out_path, "WEBP", quality=80, method=6)
     return out_path
 
 

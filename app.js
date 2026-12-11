@@ -89,7 +89,7 @@
     $("startCard").classList.toggle("hidden", !onStart);
     $("moralCard").classList.toggle("hidden", !onEnd);
     $("startTitle").textContent = s.title;
-    $("startCat").textContent = s.emoji + " " + s.cat + " · " + arNum(n) + " صفحات";
+    $("startCat").textContent = s.cat + " · " + arNum(n) + " صفحات";
 
     if (onStart) { $("pageImg").src = s.cover; }
     else if (onEnd) { $("pageImg").src = s.pages[n - 1].img; $("moralTxt").textContent = s.moral; }

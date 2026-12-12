@@ -1175,5 +1175,47 @@ var STORIES=[
     "audio": "audio/piggy-bank-5.mp3"
    }
   ]
+ },
+ {
+  "id": "little-carpenter",
+  "title": "النجار الصغير",
+  "cat": "تعليمي",
+  "emoji": "🪚",
+  "color": "#a0703a",
+  "moral": "الإتقان بياخد وقت، وبيستاهل",
+  "cover": "img/little-carpenter/cover.webp",
+  "thumb": "img/little-carpenter/thumb.webp",
+  "pages": [
+   {
+    "t": "علي بيحب يقعد في ورشة باباه ويشم ريحة الخشب، وفي يوم قال: «أنا عايز أعمل كرسي لوحدي».",
+    "b": null,
+    "img": "img/little-carpenter/1.webp",
+    "audio": "audio/little-carpenter-1.mp3"
+   },
+   {
+    "t": "قصّ الخشب بالمقص، بس الأرجل طلعت واحدة طويلة وواحدة قصيرة، فالكرسي مايل.",
+    "b": null,
+    "img": "img/little-carpenter/2.webp",
+    "audio": "audio/little-carpenter-2.mp3"
+   },
+   {
+    "t": "باباه قاله: «الإتقان محتاج قياس، مش سرعة»، وعلّمه يقيس بالمسطرة ويعلم بالقلم الأول.",
+    "b": null,
+    "img": "img/little-carpenter/3.webp",
+    "audio": "audio/little-carpenter-3.mp3"
+   },
+   {
+    "t": "علي أعاد الشغل: قاس، وعلّم، وقصّ، وصنفر، لحد ما الأرجل بقت زي بعضها بالظبط.",
+    "b": "بقى مظبوط!",
+    "img": "img/little-carpenter/4.webp",
+    "audio": "audio/little-carpenter-4.mp3"
+   },
+   {
+    "t": "لما قعدت عليه ماما وما اتزحلقش، علي فهم إن الشغل الحلو بيطلع من الصبر والدقة.",
+    "b": null,
+    "img": "img/little-carpenter/5.webp",
+    "audio": "audio/little-carpenter-5.mp3"
+   }
+  ]
  }
 ];

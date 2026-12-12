@@ -1217,5 +1217,47 @@ var STORIES=[
     "audio": "audio/little-carpenter-5.mp3"
    }
   ]
+ },
+ {
+  "id": "market-lost",
+  "title": "تاه في السوق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#3a7a6a",
+  "moral": "الهدوء بيلاقي أهلك",
+  "cover": "img/market-lost/cover.webp",
+  "thumb": "img/market-lost/thumb.webp",
+  "pages": [
+   {
+    "t": "كريم راح السوق مع ماما، وبصّ على عربية فواكه ملونة، وبعدين لفّ ملقيش ماما.",
+    "b": null,
+    "img": "img/market-lost/1.webp",
+    "audio": "audio/market-lost-1.mp3"
+   },
+   {
+    "t": "خاف أوي وحس إن الدنيا بتلف، وكان عايز يعيط ويجري في أي حتة.",
+    "b": null,
+    "img": "img/market-lost/2.webp",
+    "audio": "audio/market-lost-2.mp3"
+   },
+   {
+    "t": "افتكر كلام ماما: «لو تهت، اقف مكانك وماتتحركش»، فوقف مكانه ونده عليها بصوت عالي.",
+    "b": "ماما! أنا هنا",
+    "img": "img/market-lost/3.webp",
+    "audio": "audio/market-lost-3.mp3"
+   },
+   {
+    "t": "الست بتاعة الخضار ساعدته، وخلّت حد ينده في السوق، وماما جات تجري وحضنته.",
+    "b": null,
+    "img": "img/market-lost/4.webp",
+    "audio": "audio/market-lost-4.mp3"
+   },
+   {
+    "t": "من يومها كريم بيمسك إيد ماما في السوق، وعرف إن الوقوف في مكانه أحسن من الجري.",
+    "b": null,
+    "img": "img/market-lost/5.webp",
+    "audio": "audio/market-lost-5.mp3"
+   }
+  ]
  }
 ];

@@ -2645,5 +2645,47 @@ var STORIES=[
     "audio": "audio/hero-dream-5.mp3"
    }
   ]
+ },
+ {
+  "id": "zoo-day",
+  "title": "يوم في حديقة الحيوانات",
+  "cat": "مغامرات",
+  "emoji": "🦁",
+  "color": "#b8763a",
+  "moral": "الحيوانات ليها بيوت، سيبها في حالها",
+  "cover": "img/zoo-day/cover.webp",
+  "thumb": "img/zoo-day/thumb.webp",
+  "pages": [
+   {
+    "t": "يهيا وأخته راحوا حديقة الحيوانات مع ماما، وكانوا مبسوطين جدًا.",
+    "b": null,
+    "img": "img/zoo-day/1.webp",
+    "audio": "audio/zoo-day-1.mp3"
+   },
+   {
+    "t": "عند القفص، لقوا ولد بيخبّط على الزجاج عشان النمر يتحرك.",
+    "b": null,
+    "img": "img/zoo-day/2.webp",
+    "audio": "audio/zoo-day-2.mp3"
+   },
+   {
+    "t": "يهيا قاله: «بلاش، هو في بيته، واحنا الضيوف.»",
+    "b": "احنا الضيوف!",
+    "img": "img/zoo-day/3.webp",
+    "audio": "audio/zoo-day-3.mp3"
+   },
+   {
+    "t": "الولد بطّل، والنمر رجع قعد في مكانه وفتح عينه بهدوء.",
+    "b": null,
+    "img": "img/zoo-day/4.webp",
+    "audio": "audio/zoo-day-4.mp3"
+   },
+   {
+    "t": "رجعوا البيت ويهيا بيقول: «الحيوانات ليها بيوت، سيبها في حالها.»",
+    "b": null,
+    "img": "img/zoo-day/5.webp",
+    "audio": "audio/zoo-day-5.mp3"
+   }
+  ]
  }
 ];

@@ -1,0 +1,65 @@
+[
+ {"id":"borrow-return","title":"الحاجة المسلّفة","cat":"قيم وأخلاق","emoji":"🔧","color":"#6a7f9e","moral":"اللي بيستلف حاجة يرجعها زي ما هي",
+  "chars":"an eight-year-old Egyptian boy named Anas with glasses in a green shirt, and his neighbour Uncle Saber with a white beard",
+  "pages":[
+   {"t":"أنس استلف من جاره عم صابر مفتاح ومفك، عشان يصلّح عجلته.","p":"a boy holding a wrench and a screwdriver from an old neighbour with a white beard at a doorway, bicycle leaning nearby, sunny street"},
+   {"t":"صلّح العجلة، وبعدين ساب الأدوات برا في الشارع، وجات مطر.","p":"the fixed bicycle beside a wall, the wrench and screwdriver left on the wet ground, rain falling, grey street, evening"},
+   {"t":"تاني يوم عم صابر طلب أدواته، فأنس لقى المفتاح صدّى والمفك ضايع.","p":"the boy kneeling in the street searching the wet ground, a rusty wrench in his hand, worried face, morning after rain"},
+   {"t":"نضّف المفتاح، وجاب مفك جديد، وراح يعتذر وياخدله الأدوات.","b":"أنا آسف يا عم","p":"the boy standing at the old man's door handing a clean wrench and a new screwdriver, apologetic face, warm light"},
+   {"t":"عم صابر ضحك وقاله: «الأمانة مش بس ترجّع، الأمانة ترجّع زي ما خدت.»","p":"the old man smiling with a hand on the boy's shoulder, tools in his other hand, doorway, warm afternoon"}
+  ]},
+ {"id":"ask-permission","title":"استأذن الأول","cat":"قيم وأخلاق","emoji":"✋","color":"#8a5a7a","moral":"استأذن قبل ما تاخد",
+  "chars":"a five-year-old Egyptian girl named Nourhan with short hair in a purple dress, her mother in a headscarf, and her big brother",
+  "pages":[
+   {"t":"نورهان كانت بتلعب في أوضة أخوها الكبير من غير ما تستأذن، وخدت أقلامه.","p":"a small girl in a purple dress drawing on the floor of an older boy's room, coloured pencils and a notebook taken from his desk, sunny room"},
+   {"t":"أخوها رجع ولقى أقلامه مرمية ومكسورة، وزعل جدًا.","p":"an older boy standing at the door of his room looking at broken pencils on the floor, disappointed face, the girl beside them, afternoon light"},
+   {"t":"ماما قالتلها: «دي حاجته. لازم تستأذني قبل ما تاخدي أي حاجة مش بتاعتك.»","p":"a mother in a headscarf kneeling beside the girl talking gently and pointing at the pencils, warm room, the boy in the background"},
+   {"t":"نورهان راحت لأخوها وقالت: «ممكن ألعب بأقلامك؟ وأنا هحافظ عليهم.»","b":"ممكن ألعب بيهم؟","p":"the girl standing in front of her brother asking with her hands behind her back, the brother looking at her, warm light"},
+   {"t":"أخوها وافق، وقعدوا يرسموا سوا، ونورهان بقت تستأذن على كل حاجة.","p":"the two children sitting together drawing on the floor and laughing, pencils shared, sunny room"}
+  ]},
+ {"id":"medicine-care","title":"الدوا مش حلوى","cat":"تعليمي","emoji":"💊","color":"#4a8a9e","moral":"الدوا مش حلوى، خده زي ما الدكتور قال",
+  "chars":"a six-year-old Egyptian boy named Fady with curly hair in a blue t-shirt, and his mother in a headscarf",
+  "pages":[
+   {"t":"فادي كان تعبان، والدكتور كتبله دوا يشربه كل يوم مرتين.","p":"a boy sitting on a sofa wrapped in a blanket, a bottle of syrup medicine on the table, a prescription paper beside it, cozy living room, daylight"},
+   {"t":"بعد يومين بقى أحسن، ففكر يشرب دوا زيادة عشان يخف أسرع.","p":"the boy standing on a chair reaching for the medicine bottle on a kitchen shelf, curious face, morning light"},
+   {"t":"ماما شافته وقالتله: «الدوا مش حلوى. لو خدت أكتر من اللي الدكتور قال، ممكن تتعب أكتر.»","p":"a mother in a headscarf gently taking the bottle from the boy's hands, serious caring face, kitchen, warm light"},
+   {"t":"فادي سمع الكلام، وخد الدوا في وقته بالظبط لحد ما خف.","b":"الدوا في وقته","p":"the boy sitting at the table taking his medicine with a spoon while the mother checks a small clock, warm kitchen"},
+   {"t":"ولما خف، بقى يقول لأصحابه: «الدوا مش حلوى، خده زي ما الدكتور قال.»","p":"the boy playing outside with friends, healthy and happy, sunny street, ball in hand"}
+  ]},
+ {"id":"water-cycle","title":"المية بتلف وترجع","cat":"تعليمي","emoji":"💧","color":"#3a7ab5","moral":"المية بتلف وترجع",
+  "chars":"a seven-year-old Egyptian girl named Hager with long hair in a yellow shirt, and her father in a blue shirt",
+  "pages":[
+   {"t":"هاجر كانت بتراقب المية اللي بتغلي في الحلة، وشافتها بتطلع دخان.","p":"a girl standing on a stool watching a pot of boiling water on a stove with steam rising, her father beside her, bright kitchen"},
+   {"t":"سألت بابا: «المية راحت فين؟» قالها: «طلعت في الهوا بخار.»","p":"the father pointing at the steam above the pot while the girl looks up, warm kitchen light, window with sky"},
+   {"t":"بابا حطّ غطا على الحلة، وبعد شوية لقوا قطرات مية على الغطا.","p":"the girl and her father looking at a lid covered with water droplets over a pot, curious faces, kitchen, daylight"},
+   {"t":"قالها: «البخار بيرجع مية تاني لما يبرد، وبعدين ينزل مطر.»","b":"يعني بترجع تاني!","p":"the girl holding the lid with droplets and looking amazed, the father smiling, window with clouds behind"},
+   {"t":"من يومها هاجر بتحكي لأصحابها إن المية بتلف في السما وترجع مطر.","p":"the girl drawing a simple water cycle on paper for her friends at a table, clouds and rain drawn, sunny classroom"}
+  ]},
+ {"id":"turtle-house","title":"بيتها معاها","cat":"حيوانات","emoji":"🐢","color":"#5a8a4a","moral":"بيتك معاك فين ما تروح",
+  "chars":"a small green turtle with a patterned shell, and birds with grey and blue feathers",
+  "pages":[
+   {"t":"السلحفاة كانت ماشية في الجبل، والطيور بتطير فوقها وتضحك عليها.","p":"a small green turtle walking slowly on a rocky path, birds flying above, mountains and blue sky, warm light"},
+   {"t":"قالتلها الطيور: «انتي بطيئة ومش عندك مكان تنامي فيه!»","p":"birds perched on a branch laughing down at the turtle, the turtle looking up calmly, green valley behind"},
+   {"t":"جات ريح ومطر، فالطيور اتخبّت تحت ورق، والسلحفاة دخّلت راسها ورجليها في بيتها.","p":"rain falling on a field, birds huddling under a leaf, the turtle pulled into its shell dry and calm, grey sky"},
+   {"t":"لما المطر خلص، السلحفاة طلعت وقالت: «أنا بيتي معايا فين ما أروح.»","b":"بيتي معايا","p":"the turtle coming out of its shell on wet grass, a rainbow behind, birds shaking water off, warm light"},
+   {"t":"من يومها الطيور بقت تحترمها، والسلحفاة بقيت تلف الجبل وبيتها معاها.","p":"the turtle walking along a hill path with the birds flying beside her, sunset, flowers, peaceful"}
+  ]},
+ {"id":"monkey-laugh","title":"القرد اللي بيضحك","cat":"حيوانات","emoji":"🐒","color":"#a5742b","moral":"الضحك بيخلي اليوم أحلى",
+  "chars":"a small brown monkey with a long tail, a grey elephant calf, and a green parrot",
+  "pages":[
+   {"t":"قرد صغير كان بيضحك على أي حاجة، وكان دايماً مبسوط.","p":"a small brown monkey swinging from a branch and laughing, jungle trees, sunlight, birds around"},
+   {"t":"الفيل الصغير كان زعلان عشان وقع في الطين، فالقرد قعد يقلده ويضحكه.","p":"a grey elephant calf sitting in mud looking sad, the monkey dancing in front of it making funny faces, jungle clearing, warm light"},
+   {"t":"الفيل ضحك، وبعدين كل الحيوانات قعدوا يضحكوا مع بعض.","p":"the elephant laughing with mud on its back, the monkey and a parrot laughing, other animals smiling, jungle scene"},
+   {"t":"الببغاء قال: «الضحك بيخلي اليوم أحلى من أي حاجة.»","b":"هههههه","p":"the parrot talking on a branch with the monkey and elephant laughing below, colourful jungle, bright day"},
+   {"t":"ومن يومها بقوا يتجمعوا كل عصر يضحكوا ويحكوا، والغابة بقت أهدى وأحلى.","p":"the animals gathered at sunset telling jokes and laughing, warm golden light through the trees"}
+  ]},
+ {"id":"sandstorm","title":"العاصفة","cat":"مغامرات","emoji":"🌪️","color":"#b58a4a","moral":"لما تخاف، دوّر على مكان آمن واسمع الكبير",
+  "chars":"an eight-year-old Egyptian boy named Magdy in a beige shirt, and his father in a brown jacket",
+  "pages":[
+   {"t":"مجدى كان مع بابا في الصحرا، وفجأة شافوا حيطة بنية كبيرة جاية في السما.","p":"a boy and his father standing in the desert looking at a huge wall of dust approaching on the horizon, dunes, a jeep behind, orange sky"},
+   {"t":"بابا قاله: «دي عاصفة رملية. تعال بسرعة، نقفل العربية وندخل جوه.»","p":"the father pulling the boy toward the jeep, wind blowing sand, the boy's shirt flapping, urgent mood"},
+   {"t":"قعدوا جوه والعاصفة خبّطت في العربية، ومجدى كان خايف فمسك إيد بابا.","p":"inside the jeep with sand blowing against the windows, the boy holding his father's hand, dim light, tense faces"},
+   {"t":"بعد شوية، الدنيا صفيت، وبابا فتح الباب وطلعوا برا.","b":"خلصت!","p":"the jeep door opening onto a cleared desert with sand piled against the car, the boy peeking out, soft light"},
+   {"t":"مجدى عرف إن الخوف طبيعي، بس الصح إنه يسمع الكبير ويدور على مكان آمن.","p":"the boy and his father standing beside the jeep in the clean desert at sunset, the boy smiling, dunes and warm light"}
+  ]}
+]

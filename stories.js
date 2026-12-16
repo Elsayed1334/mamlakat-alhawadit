@@ -2015,5 +2015,47 @@ var STORIES=[
     "audio": "audio/no-gossip-5.mp3"
    }
   ]
+ },
+ {
+  "id": "candle-night",
+  "title": "ليلة من غير كهربا",
+  "cat": "قصص قبل النوم",
+  "emoji": "🕯️",
+  "color": "#a86a2b",
+  "moral": "اللمة أحلى من أي حاجة",
+  "cover": "img/candle-night/cover.webp",
+  "thumb": "img/candle-night/thumb.webp",
+  "pages": [
+   {
+    "t": "بالليل، الكهربا قطعت فجأة، والبيت بقى ضلمة خالص.",
+    "b": null,
+    "img": "img/candle-night/1.webp",
+    "audio": "audio/candle-night-1.mp3"
+   },
+   {
+    "t": "بابا جاب شمعة وولّعها، وقعدوا كلهم حوالين الطربيزة.",
+    "b": null,
+    "img": "img/candle-night/2.webp",
+    "audio": "audio/candle-night-2.mp3"
+   },
+   {
+    "t": "بابا حكى لهم حكاية عن زمان لما مكنش فيه كهربا، والأطفال كانوا بيلعبوا في الشارع بالقمر.",
+    "b": null,
+    "img": "img/candle-night/3.webp",
+    "audio": "audio/candle-night-3.mp3"
+   },
+   {
+    "t": "ضحكوا كتير، وبسمة قال: «دي أحلى ليلة!»",
+    "b": "دي أحلى ليلة!",
+    "img": "img/candle-night/4.webp",
+    "audio": "audio/candle-night-4.mp3"
+   },
+   {
+    "t": "لما الكهربا رجعت، قعدوا سوا بردو، وعرفوا إن اللمة هي أحلى حاجة.",
+    "b": null,
+    "img": "img/candle-night/5.webp",
+    "audio": "audio/candle-night-5.mp3"
+   }
+  ]
  }
 ];

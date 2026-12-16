@@ -1,0 +1,322 @@
+[
+ {
+  "id": "no-cheating",
+  "title": "الامتحان",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#8a4b8a",
+  "moral": "اللي يغش يغش نفسه",
+  "chars": "a nine-year-old Egyptian boy named Sherif with short hair and a light blue shirt, his classmate Rami, and a teacher in a headscarf",
+  "pages": [
+   {
+    "t": "شريف كان قاعد في الامتحان، ونسي كل حاجة، وشاف الورقة اللي جنبه فيها الإجابات.",
+    "p": "a boy at a school desk during an exam holding his pencil, looking sideways at the paper of the boy next to him, classroom with windows, quiet tension"
+   },
+   {
+    "t": "فكر يغش، بس افتكر بابا وهو بيقول: «الدرجة اللي جاية من الغش مش بتاعتك.»",
+    "p": "close view of the boy resting his chin on his hand thinking, the exam paper in front of him mostly blank, other pupils writing, soft daylight"
+   },
+   {
+    "t": "ساب الورقة اللي جنبه، وقعد يفتكر بهدوء، وكتب اللي عرفه.",
+    "p": "the boy writing with concentration, head down, pencil moving, the classmate's paper far from his eyes, sunlight on the desk"
+   },
+   {
+    "t": "النتيجة جت متوسطة، بس شريف كان فرحان إنها من شغله.",
+    "b": "دي درجتي أنا",
+    "p": "the boy holding his marked paper with a proud small smile, the teacher standing beside him nodding, classroom, warm light"
+   },
+   {
+    "t": "وبعدها بقى يذاكر كل يوم شوية، والدرجات بقت أحلى وأحلى.",
+    "p": "the boy studying at home at a small desk with books and a lamp, his father bringing tea, cozy evening room"
+   }
+  ]
+ },
+ {
+  "id": "respect-elders",
+  "title": "احترام الكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧓",
+  "color": "#6b7f3a",
+  "moral": "الكبير له مكانة، وقوله بيفيدك",
+  "chars": "a seven-year-old Egyptian boy named Fouad with glasses and a striped shirt, his neighbour Uncle Hamdy with a white beard and a walking stick",
+  "pages": [
+   {
+    "t": "فؤاد كان بيلعب كورة في الشارع، وجات الكورة خبطت في عم حمّي وهو ماشي.",
+    "p": "a boy playing football in a narrow street, the ball hitting an old man with a white beard and a walking stick, other kids behind, sunny afternoon"
+   },
+   {
+    "t": "فؤاد ضحك وقال: «معلش يا عم، أنا مش شايفك.» ومشي يجري.",
+    "p": "the boy laughing and running away with the ball, the old man standing still holding his stick, neighbours looking, dusty street"
+   },
+   {
+    "t": "بابا شاف، ناداه وقاله: «روح اعتذر، الكبير مش هزار، ولو وقع كان اتأذى.»",
+    "p": "a father kneeling beside the boy at the doorway pointing toward the old man, serious face, the boy looking down, warm evening light"
+   },
+   {
+    "t": "راح فؤاد اعتذر، وعم حمّي ضحك وقاله: «تعال أعلّمك تصوّب أحسن.»",
+    "b": "تعال أعلّمك تصوّب",
+    "p": "the boy shaking hands with the old man who is smiling, the ball under the old man's stick, friendly street, golden light"
+   },
+   {
+    "t": "من يومها فؤاد بقى يسلّم على الكبار ويسمع كلامهم، ولقى إنهم بيعرفوا حاجات حلوة.",
+    "p": "the boy sitting on a bench beside the old man listening with wide eyes, the ball beside them, sunset, palm tree"
+   }
+  ]
+ },
+ {
+  "id": "magnet-fun",
+  "title": "حاجة بتشد حاجة",
+  "cat": "تعليمي",
+  "emoji": "🧲",
+  "color": "#3f6fb5",
+  "moral": "لما تجرب بنفسك هتفهم أسرع",
+  "chars": "an eight-year-old Egyptian girl named Laila with two braids and an orange shirt, and her older brother in a green shirt",
+  "pages": [
+   {
+    "t": "ليلى كانت بتلعب في أوضتها، ولقت حاجة صغيرة سودا بتشد الدبابيس بتاعة الخياطة.",
+    "p": "a girl with two braids sitting on the floor of her room holding a small dark object, sewing pins and paper clips jumping toward it, toys around"
+   },
+   {
+    "t": "ندهت أخوها: «بص! دي بتشد الحديد لوحدها!»",
+    "p": "the girl showing the object to her older brother, paper clips stuck to it, both leaning over, curious faces, warm light"
+   },
+   {
+    "t": "قالها: «دي مغناطيس. جربي الورقة والخشب والزجاج وشوفي إيه اللي بتشدّه.»",
+    "p": "the brother pointing at a table with a paper sheet, a wooden spoon, a glass cup and metal nails, the girl reaching to test, bright room"
+   },
+   {
+    "t": "جربت ليلى واحدة واحدة، ولقت إن الحديد بس هو اللي بيتشد.",
+    "b": "الحديد بس!",
+    "p": "the girl testing items on the table, nails and a spoon stuck to the magnet, paper and wood aside, focused happy face"
+   },
+   {
+    "t": "كتبت النتيجة في كراسة، وبقت كل يوم تعمل تجربة جديدة وتسأل: «ليه؟»",
+    "p": "the girl writing in a small notebook with a pencil, the magnet and nails beside her, afternoon light through the window"
+   }
+  ]
+ },
+ {
+  "id": "bird-migration",
+  "title": "الطيور اللي بتسافر",
+  "cat": "تعليمي",
+  "emoji": "🕊️",
+  "color": "#4a90a4",
+  "moral": "كل مخلوق بيعرف طريقه",
+  "chars": "a seven-year-old Egyptian boy named Amr with curly hair and a yellow shirt, and his grandfather with a white beard sitting on a rooftop",
+  "pages": [
+   {
+    "t": "عمرو كان قاعد على السطح مع جدو، وشاف طيور كتير طايرة في سطر طويل.",
+    "p": "a boy and his grandfather sitting on a rooftop at sunset watching a long line of birds flying across the orange sky, water tanks and laundry lines"
+   },
+   {
+    "t": "سأل: «هما رايحين فين؟» قال جدو: «مسافرين بلد دافية عشان الشتا.»",
+    "p": "the grandfather pointing at the sky explaining, the boy looking up with wide eyes, birds in V shape, warm sunset colors"
+   },
+   {
+    "t": "«وهما بيرجعوا إزاي؟» ضحك جدو: «ربنا حطّ فيهم حاجة تخلّيهم يعرفوا الطريق.»",
+    "p": "close view of the grandfather's face smiling while the boy listens with his chin on his hands, birds above, evening light"
+   },
+   {
+    "t": "في الربيع، عمرو سمع صوتهم تاني فوق البيت.",
+    "b": "رجعوا!",
+    "p": "the boy standing on the rooftop looking up at returning birds in the blue spring sky, green trees below, bright morning"
+   },
+   {
+    "t": "من يومها بقى يعدّ الطيور كل سنة، ويتعلم إن كل مخلوق ليه طريق.",
+    "p": "the boy sitting on the roof with a small notebook counting birds, his grandfather beside him with tea, spring sky, soft light"
+   }
+  ]
+ },
+ {
+  "id": "loyal-dog",
+  "title": "الكلب اللي بيستنى",
+  "cat": "حيوانات",
+  "emoji": "🐕",
+  "color": "#a5702b",
+  "moral": "الوفاء مش كلام",
+  "chars": "a medium brown dog with floppy ears and a red collar, and a nine-year-old Egyptian boy named Hany in a blue shirt",
+  "pages": [
+   {
+    "t": "هاني كان عنده كلب اسمه سوكا، كل يوم يستناه قدام البوابة لما يرجع من المدرسة.",
+    "p": "a brown dog with floppy ears sitting by a metal gate on a sunny street, school children passing in the distance, warm afternoon light"
+   },
+   {
+    "t": "يوم من الأيام هاني اتأخر جدًا، والشمس غربت والدنيا ضلمت.",
+    "p": "the dog still waiting by the gate in the dark street, a street lamp glowing, empty road, quiet evening"
+   },
+   {
+    "t": "أهل هاني نادوا سوكا يدخل، بس هو قعد مكانه وبص على الطريق.",
+    "p": "a woman at the doorway calling the dog, the dog looking back at the road with patient eyes, warm light from the house"
+   },
+   {
+    "t": "أخيرًا هاني وصل، وكانت عربيته وقعت في الطريق، فسوكا جري عليه وفضل يلف حواليه.",
+    "b": "كنت مستنيك!",
+    "p": "the boy walking tired with a torn school bag, the dog jumping around him with joy, street lamp light, dark street"
+   },
+   {
+    "t": "هاني حضنه وقال: «انت أوفى من ناس كتير.» ومن يومها بقوا ما يفترقوش.",
+    "p": "the boy kneeling and hugging the dog in the street at night, warm lamp glow, both happy, simple street background"
+   }
+  ]
+ },
+ {
+  "id": "copy-crow",
+  "title": "الغراب اللي بيقلّد",
+  "cat": "حيوانات",
+  "emoji": "🐦‍⬛",
+  "color": "#5a5f7a",
+  "moral": "قلّد الحلو، بس كون انت",
+  "chars": "a black crow with shiny feathers, a colourful parrot with a red beak, and a wise old pigeon on a wall",
+  "pages": [
+   {
+    "t": "الغراب شاف الببغاء بيتكلم وبيقرقش، فقرر يبقى زيه بالظبط.",
+    "p": "a black crow watching a colorful parrot on a garden wall, the parrot with its beak open, green trees, bright morning"
+   },
+   {
+    "t": "حاول يقلّد صوته، فطلع صوت غريب ضحّك كل الطيور.",
+    "p": "the crow with its beak open making an odd sound, other birds laughing on the wall and branches, comical scene, sunny garden"
+   },
+   {
+    "t": "زعل الغراب وقعد لوحده، فجات الحمامة الكبيرة وقالتله: «صوتك انت حلو، بس انت مش ببغاء.»",
+    "p": "an old grey pigeon standing beside the sad crow on the wall, talking gently, soft afternoon light, trees behind"
+   },
+   {
+    "t": "جرّب الغراب يغني بصوته هو، وطلع صوت قوي بيوصل لآخر الشارع.",
+    "b": "ده صوتي أنا!",
+    "p": "the crow singing proudly on the wall with its chest out, birds turning to listen, warm golden light, garden"
+   },
+   {
+    "t": "من يومها بقى يقلّد الحركات الحلوة بس، وصوته فضل صوته.",
+    "p": "the crow flying over the garden with the parrot and pigeon flying beside it, blue sky, trees and rooftops below"
+   }
+  ]
+ },
+ {
+  "id": "pyramids-trip",
+  "title": "رحلة الأهرامات",
+  "cat": "مغامرات",
+  "emoji": "🏜️",
+  "color": "#c08a3e",
+  "moral": "تاريخ بلدك كنز",
+  "chars": "an eight-year-old Egyptian boy named Mostafa in a red cap and blue t-shirt, and his mother in a beige headscarf",
+  "pages": [
+   {
+    "t": "مصطفى راح الأهرامات مع ماما أول مرة، ولما شافهم وقف مكانه ومش قادر يتكلم.",
+    "p": "a boy in a red cap standing in the desert looking up at the Great Pyramids with his mouth open in awe, his mother beside him, blue sky, warm sand"
+   },
+   {
+    "t": "سأل ماما: «مين عمل الحاجات الكبيرة دي؟» قالتله: «أجدادنا، من آلاف السنين.»",
+    "p": "the boy and his mother walking toward the pyramids, the boy pointing, camels and tourists in the distance, bright sunlight"
+   },
+   {
+    "t": "شاف رسومات على حجر قديم، ومرشد قالهم إنها حكايات زمان عن الشغل والصبر.",
+    "p": "a guide in a hat showing carved stone reliefs to the boy and his mother, ancient wall close up, the boy touching it gently, warm shade"
+   },
+   {
+    "t": "قعد مصطفى في الرملة يتخيل الناس وهي بتبني، وحسّ بفخر كبير.",
+    "b": "أجدادي عملوا ده!",
+    "p": "the boy sitting on the sand looking at the pyramid with a proud smile, his mother beside him, sunset light on the stones"
+   },
+   {
+    "t": "رجع البيت وهو بيحكي لكل أصحابه، وعرف إن تاريخ بلده كنز كبير.",
+    "p": "the boy at school showing his friends a small drawing of a pyramid in his notebook, children gathered around, sunny classroom"
+   }
+  ]
+ },
+ {
+  "id": "desert-camp",
+  "title": "ليلة في الصحرا",
+  "cat": "مغامرات",
+  "emoji": "🏕️",
+  "color": "#7a6a3f",
+  "moral": "الطبيعة فيها هدوء",
+  "chars": "a nine-year-old Egyptian boy named Khaled in a green jacket, and his father in a brown jacket",
+  "pages": [
+   {
+    "t": "خالد راح مع بابا يخيّموا في الصحرا، وأول ما نزّلوا الخيمة الدنيا ضلمت.",
+    "p": "a father and his son setting up a small tent in the desert at dusk, sand dunes, an old jeep behind, orange sky"
+   },
+   {
+    "t": "قعدوا حوالين نار صغيرة، وبابا عمل شاي على النار.",
+    "p": "the father and son sitting by a small campfire on the sand, a teapot on the flames, warm glow on their faces, dark desert around"
+   },
+   {
+    "t": "بابا طفّى النور، وخالد شاف سما مليانة نجوم أكتر من أي حاجة شافها.",
+    "p": "the boy lying back on a blanket looking up at a sky full of stars, the Milky Way visible, the tent silhouette, deep blue night"
+   },
+   {
+    "t": "قعدوا ساكتين يسمعوا الهوا، وخالد حسّ إن قلبه هدي.",
+    "b": "مفيش صوت خالص!",
+    "p": "the father and son sitting quietly on a dune under the stars, the boy's calm face, campfire embers, night desert"
+   },
+   {
+    "t": "الصبح صحوا على شمس طالعة، وخالد قال: «هنا أهدى مكان في الدنيا.»",
+    "p": "sunrise over the dunes, the father and son standing outside the tent stretching, warm pink and gold light, footprints in the sand"
+   }
+  ]
+ },
+ {
+  "id": "sleep-not-angry",
+  "title": "قبل ما أنام",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌙",
+  "color": "#4f6b9e",
+  "moral": "متنامش وانت زعلان",
+  "chars": "a six-year-old Egyptian girl named Jana with short curly hair in a yellow nightgown, and her little brother in blue pyjamas",
+  "pages": [
+   {
+    "t": "جنى اتخانقت مع أخوها على اللعبة، وزعلت منه وقفلت باب الأوضة.",
+    "p": "a girl in a yellow nightgown standing with her back to her little brother and arms crossed, a toy on the floor between them, bedroom at night"
+   },
+   {
+    "t": "قعدت على السرير ووشها في المخدة، ومش قادرة تنام.",
+    "p": "the girl lying on her bed with her face in the pillow, lamp on, moonlight through the window, sad quiet mood"
+   },
+   {
+    "t": "افتكرت إن أخوها كان زعلان بردو، وإنه صغير ومش فاهم.",
+    "p": "the girl sitting up on the bed thinking, a small framed photo of the two children on the nightstand, soft lamp light"
+   },
+   {
+    "t": "قامت راحتله وقالت: «أنا آسفة، خد اللعبة تلعب بيها الأول.»",
+    "b": "خدها انت",
+    "p": "the girl standing at her brother's bed handing him the toy with a gentle smile, the brother sitting up surprised, warm night lamp"
+   },
+   {
+    "t": "ضحكوا الاتنين وناموا، وجنى عرفت إن الواحد ماينامش وهو زعلان.",
+    "p": "the two children asleep in their beds with peaceful faces, the toy between them, moonlight and soft lamp, calm night"
+   }
+  ]
+ },
+ {
+  "id": "count-clouds",
+  "title": "القطة اللي بتعدّ الغيوم",
+  "cat": "قصص قبل النوم",
+  "emoji": "☁️",
+  "color": "#6a86b8",
+  "moral": "العدّ بيهدّي",
+  "chars": "a small grey kitten with white paws, and a little girl in pink pyjamas",
+  "pages": [
+   {
+    "t": "القطة الصغيرة مش قادرة تنام، وكانت بتلف في الأوضة طول الليل.",
+    "p": "a small grey kitten with white paws walking across a bedroom floor at night, moonlight, toys and a bed with a sleeping girl"
+   },
+   {
+    "t": "البنت صحيت وقالتلها: «تعالي نعدّ الغيوم اللي برا الشباك.»",
+    "p": "a little girl in pink pyjamas sitting up in bed with the kitten in her lap pointing at the window, night sky with soft clouds"
+   },
+   {
+    "t": "عدّوا واحدة، اتنين، تلاتة... والغيوم كانت بتعدّي واحدة ورا التانية.",
+    "p": "view through the window of soft clouds drifting across the moon, the girl and the kitten in silhouette watching, calm blue night"
+   },
+   {
+    "t": "لما وصلوا لعشرة، القطة كانت عينيها بتقفل.",
+    "b": "عشرة... وبعدين؟",
+    "p": "the kitten yawning with heavy eyes curled on the girl's lap, the girl smiling, moonlight on the bed"
+   },
+   {
+    "t": "ناموا الاتنين، والغيوم فضلت بتعدّي بهدوء لحد الصبح.",
+    "p": "the girl and the kitten asleep together on the bed, dawn light at the window, soft clouds, peaceful room"
+   }
+  ]
+ }
+]

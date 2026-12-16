@@ -34,3 +34,9 @@ pip install -q edge-tts
 - الصوت: edge-tts بصوت ar-EG-SalmaNeural + loudnorm. ٢٥ صفحة في ~١٥ ثانية.
 - الصور المصدر بتتولد في `/downloads/mk-<sid>-<n>.png` وبتتحول لـ webp في `img/<sid>/`.
 - القياس الحالي: ~١.٦٤ ميجا للحكاية → ١٠٠٠ حكاية ≈ ١.٦ جيجا. حد GitHub Pages المنشور ١ جيجا، فالخطة نقل `img/` و`audio/` لريبو `hawadit-media` + jsDelivr عند ~٥٠٠ حكاية.
+
+## نقل البرومبتات بين الصندوقين
+صندوق الأدوات هو اللي بيشغّل `tools image create`، والملفات بتتنقل من صندوق الأدوات لصندوق العمل بس (مش العكس). فالطريقة الأسرع:
+1. اكتب ملف الدفعة في صندوق الأدوات (`/tmp/bN.json`) وولّد منه البرومبتات هناك بنفس STYLE اللي في `mkbatch.py`.
+2. `tools workspace put --path /tmp/bN.json` ثم انسخه في `.gen/bN.json` عند البناء.
+3. أو: `python3 .gen/mkbatch.py prompts .gen/bN.json` في صندوق العمل، وابعت كل ملف برومبت لصندوق الأدوات.

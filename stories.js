@@ -2057,5 +2057,425 @@ var STORIES=[
     "audio": "audio/candle-night-5.mp3"
    }
   ]
+ },
+ {
+  "id": "no-cheating",
+  "title": "الامتحان",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#8a4b8a",
+  "moral": "اللي يغش يغش نفسه",
+  "cover": "img/no-cheating/cover.webp",
+  "thumb": "img/no-cheating/thumb.webp",
+  "pages": [
+   {
+    "t": "شريف كان قاعد في الامتحان، ونسي كل حاجة، وشاف الورقة اللي جنبه فيها الإجابات.",
+    "b": null,
+    "img": "img/no-cheating/1.webp",
+    "audio": "audio/no-cheating-1.mp3"
+   },
+   {
+    "t": "فكر يغش، بس افتكر بابا وهو بيقول: «الدرجة اللي جاية من الغش مش بتاعتك.»",
+    "b": null,
+    "img": "img/no-cheating/2.webp",
+    "audio": "audio/no-cheating-2.mp3"
+   },
+   {
+    "t": "ساب الورقة اللي جنبه، وقعد يفتكر بهدوء، وكتب اللي عرفه.",
+    "b": null,
+    "img": "img/no-cheating/3.webp",
+    "audio": "audio/no-cheating-3.mp3"
+   },
+   {
+    "t": "النتيجة جت متوسطة، بس شريف كان فرحان إنها من شغله.",
+    "b": "دي درجتي أنا",
+    "img": "img/no-cheating/4.webp",
+    "audio": "audio/no-cheating-4.mp3"
+   },
+   {
+    "t": "وبعدها بقى يذاكر كل يوم شوية، والدرجات بقت أحلى وأحلى.",
+    "b": null,
+    "img": "img/no-cheating/5.webp",
+    "audio": "audio/no-cheating-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "respect-elders",
+  "title": "احترام الكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧓",
+  "color": "#6b7f3a",
+  "moral": "الكبير له مكانة، وقوله بيفيدك",
+  "cover": "img/respect-elders/cover.webp",
+  "thumb": "img/respect-elders/thumb.webp",
+  "pages": [
+   {
+    "t": "فؤاد كان بيلعب كورة في الشارع، وجات الكورة خبطت في عم حمّي وهو ماشي.",
+    "b": null,
+    "img": "img/respect-elders/1.webp",
+    "audio": "audio/respect-elders-1.mp3"
+   },
+   {
+    "t": "فؤاد ضحك وقال: «معلش يا عم، أنا مش شايفك.» ومشي يجري.",
+    "b": null,
+    "img": "img/respect-elders/2.webp",
+    "audio": "audio/respect-elders-2.mp3"
+   },
+   {
+    "t": "بابا شاف، ناداه وقاله: «روح اعتذر، الكبير مش هزار، ولو وقع كان اتأذى.»",
+    "b": null,
+    "img": "img/respect-elders/3.webp",
+    "audio": "audio/respect-elders-3.mp3"
+   },
+   {
+    "t": "راح فؤاد اعتذر، وعم حمّي ضحك وقاله: «تعال أعلّمك تصوّب أحسن.»",
+    "b": "تعال أعلّمك تصوّب",
+    "img": "img/respect-elders/4.webp",
+    "audio": "audio/respect-elders-4.mp3"
+   },
+   {
+    "t": "من يومها فؤاد بقى يسلّم على الكبار ويسمع كلامهم، ولقى إنهم بيعرفوا حاجات حلوة.",
+    "b": null,
+    "img": "img/respect-elders/5.webp",
+    "audio": "audio/respect-elders-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "magnet-fun",
+  "title": "حاجة بتشد حاجة",
+  "cat": "تعليمي",
+  "emoji": "🧲",
+  "color": "#3f6fb5",
+  "moral": "لما تجرب بنفسك هتفهم أسرع",
+  "cover": "img/magnet-fun/cover.webp",
+  "thumb": "img/magnet-fun/thumb.webp",
+  "pages": [
+   {
+    "t": "ليلى كانت بتلعب في أوضتها، ولقت حاجة صغيرة سودا بتشد الدبابيس بتاعة الخياطة.",
+    "b": null,
+    "img": "img/magnet-fun/1.webp",
+    "audio": "audio/magnet-fun-1.mp3"
+   },
+   {
+    "t": "ندهت أخوها: «بص! دي بتشد الحديد لوحدها!»",
+    "b": null,
+    "img": "img/magnet-fun/2.webp",
+    "audio": "audio/magnet-fun-2.mp3"
+   },
+   {
+    "t": "قالها: «دي مغناطيس. جربي الورقة والخشب والزجاج وشوفي إيه اللي بتشدّه.»",
+    "b": null,
+    "img": "img/magnet-fun/3.webp",
+    "audio": "audio/magnet-fun-3.mp3"
+   },
+   {
+    "t": "جربت ليلى واحدة واحدة، ولقت إن الحديد بس هو اللي بيتشد.",
+    "b": "الحديد بس!",
+    "img": "img/magnet-fun/4.webp",
+    "audio": "audio/magnet-fun-4.mp3"
+   },
+   {
+    "t": "كتبت النتيجة في كراسة، وبقت كل يوم تعمل تجربة جديدة وتسأل: «ليه؟»",
+    "b": null,
+    "img": "img/magnet-fun/5.webp",
+    "audio": "audio/magnet-fun-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "bird-migration",
+  "title": "الطيور اللي بتسافر",
+  "cat": "تعليمي",
+  "emoji": "🕊️",
+  "color": "#4a90a4",
+  "moral": "كل مخلوق بيعرف طريقه",
+  "cover": "img/bird-migration/cover.webp",
+  "thumb": "img/bird-migration/thumb.webp",
+  "pages": [
+   {
+    "t": "عمرو كان قاعد على السطح مع جدو، وشاف طيور كتير طايرة في سطر طويل.",
+    "b": null,
+    "img": "img/bird-migration/1.webp",
+    "audio": "audio/bird-migration-1.mp3"
+   },
+   {
+    "t": "سأل: «هما رايحين فين؟» قال جدو: «مسافرين بلد دافية عشان الشتا.»",
+    "b": null,
+    "img": "img/bird-migration/2.webp",
+    "audio": "audio/bird-migration-2.mp3"
+   },
+   {
+    "t": "«وهما بيرجعوا إزاي؟» ضحك جدو: «ربنا حطّ فيهم حاجة تخلّيهم يعرفوا الطريق.»",
+    "b": null,
+    "img": "img/bird-migration/3.webp",
+    "audio": "audio/bird-migration-3.mp3"
+   },
+   {
+    "t": "في الربيع، عمرو سمع صوتهم تاني فوق البيت.",
+    "b": "رجعوا!",
+    "img": "img/bird-migration/4.webp",
+    "audio": "audio/bird-migration-4.mp3"
+   },
+   {
+    "t": "من يومها بقى يعدّ الطيور كل سنة، ويتعلم إن كل مخلوق ليه طريق.",
+    "b": null,
+    "img": "img/bird-migration/5.webp",
+    "audio": "audio/bird-migration-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "loyal-dog",
+  "title": "الكلب اللي بيستنى",
+  "cat": "حيوانات",
+  "emoji": "🐕",
+  "color": "#a5702b",
+  "moral": "الوفاء مش كلام",
+  "cover": "img/loyal-dog/cover.webp",
+  "thumb": "img/loyal-dog/thumb.webp",
+  "pages": [
+   {
+    "t": "هاني كان عنده كلب اسمه سوكا، كل يوم يستناه قدام البوابة لما يرجع من المدرسة.",
+    "b": null,
+    "img": "img/loyal-dog/1.webp",
+    "audio": "audio/loyal-dog-1.mp3"
+   },
+   {
+    "t": "يوم من الأيام هاني اتأخر جدًا، والشمس غربت والدنيا ضلمت.",
+    "b": null,
+    "img": "img/loyal-dog/2.webp",
+    "audio": "audio/loyal-dog-2.mp3"
+   },
+   {
+    "t": "أهل هاني نادوا سوكا يدخل، بس هو قعد مكانه وبص على الطريق.",
+    "b": null,
+    "img": "img/loyal-dog/3.webp",
+    "audio": "audio/loyal-dog-3.mp3"
+   },
+   {
+    "t": "أخيرًا هاني وصل، وكانت عربيته وقعت في الطريق، فسوكا جري عليه وفضل يلف حواليه.",
+    "b": "كنت مستنيك!",
+    "img": "img/loyal-dog/4.webp",
+    "audio": "audio/loyal-dog-4.mp3"
+   },
+   {
+    "t": "هاني حضنه وقال: «انت أوفى من ناس كتير.» ومن يومها بقوا ما يفترقوش.",
+    "b": null,
+    "img": "img/loyal-dog/5.webp",
+    "audio": "audio/loyal-dog-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "copy-crow",
+  "title": "الغراب اللي بيقلّد",
+  "cat": "حيوانات",
+  "emoji": "🐦‍⬛",
+  "color": "#5a5f7a",
+  "moral": "قلّد الحلو، بس كون انت",
+  "cover": "img/copy-crow/cover.webp",
+  "thumb": "img/copy-crow/thumb.webp",
+  "pages": [
+   {
+    "t": "الغراب شاف الببغاء بيتكلم وبيقرقش، فقرر يبقى زيه بالظبط.",
+    "b": null,
+    "img": "img/copy-crow/1.webp",
+    "audio": "audio/copy-crow-1.mp3"
+   },
+   {
+    "t": "حاول يقلّد صوته، فطلع صوت غريب ضحّك كل الطيور.",
+    "b": null,
+    "img": "img/copy-crow/2.webp",
+    "audio": "audio/copy-crow-2.mp3"
+   },
+   {
+    "t": "زعل الغراب وقعد لوحده، فجات الحمامة الكبيرة وقالتله: «صوتك انت حلو، بس انت مش ببغاء.»",
+    "b": null,
+    "img": "img/copy-crow/3.webp",
+    "audio": "audio/copy-crow-3.mp3"
+   },
+   {
+    "t": "جرّب الغراب يغني بصوته هو، وطلع صوت قوي بيوصل لآخر الشارع.",
+    "b": "ده صوتي أنا!",
+    "img": "img/copy-crow/4.webp",
+    "audio": "audio/copy-crow-4.mp3"
+   },
+   {
+    "t": "من يومها بقى يقلّد الحركات الحلوة بس، وصوته فضل صوته.",
+    "b": null,
+    "img": "img/copy-crow/5.webp",
+    "audio": "audio/copy-crow-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pyramids-trip",
+  "title": "رحلة الأهرامات",
+  "cat": "مغامرات",
+  "emoji": "🏜️",
+  "color": "#c08a3e",
+  "moral": "تاريخ بلدك كنز",
+  "cover": "img/pyramids-trip/cover.webp",
+  "thumb": "img/pyramids-trip/thumb.webp",
+  "pages": [
+   {
+    "t": "مصطفى راح الأهرامات مع ماما أول مرة، ولما شافهم وقف مكانه ومش قادر يتكلم.",
+    "b": null,
+    "img": "img/pyramids-trip/1.webp",
+    "audio": "audio/pyramids-trip-1.mp3"
+   },
+   {
+    "t": "سأل ماما: «مين عمل الحاجات الكبيرة دي؟» قالتله: «أجدادنا، من آلاف السنين.»",
+    "b": null,
+    "img": "img/pyramids-trip/2.webp",
+    "audio": "audio/pyramids-trip-2.mp3"
+   },
+   {
+    "t": "شاف رسومات على حجر قديم، ومرشد قالهم إنها حكايات زمان عن الشغل والصبر.",
+    "b": null,
+    "img": "img/pyramids-trip/3.webp",
+    "audio": "audio/pyramids-trip-3.mp3"
+   },
+   {
+    "t": "قعد مصطفى في الرملة يتخيل الناس وهي بتبني، وحسّ بفخر كبير.",
+    "b": "أجدادي عملوا ده!",
+    "img": "img/pyramids-trip/4.webp",
+    "audio": "audio/pyramids-trip-4.mp3"
+   },
+   {
+    "t": "رجع البيت وهو بيحكي لكل أصحابه، وعرف إن تاريخ بلده كنز كبير.",
+    "b": null,
+    "img": "img/pyramids-trip/5.webp",
+    "audio": "audio/pyramids-trip-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "desert-camp",
+  "title": "ليلة في الصحرا",
+  "cat": "مغامرات",
+  "emoji": "🏕️",
+  "color": "#7a6a3f",
+  "moral": "الطبيعة فيها هدوء",
+  "cover": "img/desert-camp/cover.webp",
+  "thumb": "img/desert-camp/thumb.webp",
+  "pages": [
+   {
+    "t": "خالد راح مع بابا يخيّموا في الصحرا، وأول ما نزّلوا الخيمة الدنيا ضلمت.",
+    "b": null,
+    "img": "img/desert-camp/1.webp",
+    "audio": "audio/desert-camp-1.mp3"
+   },
+   {
+    "t": "قعدوا حوالين نار صغيرة، وبابا عمل شاي على النار.",
+    "b": null,
+    "img": "img/desert-camp/2.webp",
+    "audio": "audio/desert-camp-2.mp3"
+   },
+   {
+    "t": "بابا طفّى النور، وخالد شاف سما مليانة نجوم أكتر من أي حاجة شافها.",
+    "b": null,
+    "img": "img/desert-camp/3.webp",
+    "audio": "audio/desert-camp-3.mp3"
+   },
+   {
+    "t": "قعدوا ساكتين يسمعوا الهوا، وخالد حسّ إن قلبه هدي.",
+    "b": "مفيش صوت خالص!",
+    "img": "img/desert-camp/4.webp",
+    "audio": "audio/desert-camp-4.mp3"
+   },
+   {
+    "t": "الصبح صحوا على شمس طالعة، وخالد قال: «هنا أهدى مكان في الدنيا.»",
+    "b": null,
+    "img": "img/desert-camp/5.webp",
+    "audio": "audio/desert-camp-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "sleep-not-angry",
+  "title": "قبل ما أنام",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌙",
+  "color": "#4f6b9e",
+  "moral": "متنامش وانت زعلان",
+  "cover": "img/sleep-not-angry/cover.webp",
+  "thumb": "img/sleep-not-angry/thumb.webp",
+  "pages": [
+   {
+    "t": "جنى اتخانقت مع أخوها على اللعبة، وزعلت منه وقفلت باب الأوضة.",
+    "b": null,
+    "img": "img/sleep-not-angry/1.webp",
+    "audio": "audio/sleep-not-angry-1.mp3"
+   },
+   {
+    "t": "قعدت على السرير ووشها في المخدة، ومش قادرة تنام.",
+    "b": null,
+    "img": "img/sleep-not-angry/2.webp",
+    "audio": "audio/sleep-not-angry-2.mp3"
+   },
+   {
+    "t": "افتكرت إن أخوها كان زعلان بردو، وإنه صغير ومش فاهم.",
+    "b": null,
+    "img": "img/sleep-not-angry/3.webp",
+    "audio": "audio/sleep-not-angry-3.mp3"
+   },
+   {
+    "t": "قامت راحتله وقالت: «أنا آسفة، خد اللعبة تلعب بيها الأول.»",
+    "b": "خدها انت",
+    "img": "img/sleep-not-angry/4.webp",
+    "audio": "audio/sleep-not-angry-4.mp3"
+   },
+   {
+    "t": "ضحكوا الاتنين وناموا، وجنى عرفت إن الواحد ماينامش وهو زعلان.",
+    "b": null,
+    "img": "img/sleep-not-angry/5.webp",
+    "audio": "audio/sleep-not-angry-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "count-clouds",
+  "title": "القطة اللي بتعدّ الغيوم",
+  "cat": "قصص قبل النوم",
+  "emoji": "☁️",
+  "color": "#6a86b8",
+  "moral": "العدّ بيهدّي",
+  "cover": "img/count-clouds/cover.webp",
+  "thumb": "img/count-clouds/thumb.webp",
+  "pages": [
+   {
+    "t": "القطة الصغيرة مش قادرة تنام، وكانت بتلف في الأوضة طول الليل.",
+    "b": null,
+    "img": "img/count-clouds/1.webp",
+    "audio": "audio/count-clouds-1.mp3"
+   },
+   {
+    "t": "البنت صحيت وقالتلها: «تعالي نعدّ الغيوم اللي برا الشباك.»",
+    "b": null,
+    "img": "img/count-clouds/2.webp",
+    "audio": "audio/count-clouds-2.mp3"
+   },
+   {
+    "t": "عدّوا واحدة، اتنين، تلاتة... والغيوم كانت بتعدّي واحدة ورا التانية.",
+    "b": null,
+    "img": "img/count-clouds/3.webp",
+    "audio": "audio/count-clouds-3.mp3"
+   },
+   {
+    "t": "لما وصلوا لعشرة، القطة كانت عينيها بتقفل.",
+    "b": "عشرة... وبعدين؟",
+    "img": "img/count-clouds/4.webp",
+    "audio": "audio/count-clouds-4.mp3"
+   },
+   {
+    "t": "ناموا الاتنين، والغيوم فضلت بتعدّي بهدوء لحد الصبح.",
+    "b": null,
+    "img": "img/count-clouds/5.webp",
+    "audio": "audio/count-clouds-5.mp3"
+   }
+  ]
  }
 ];

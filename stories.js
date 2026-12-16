@@ -1637,5 +1637,47 @@ var STORIES=[
     "audio": "audio/library-adventure-5.mp3"
    }
   ]
+ },
+ {
+  "id": "listen-first",
+  "title": "اللي بيقاطع الكلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#b5562f",
+  "moral": "اسمع لحد ما يخلّص، وبعدين اتكلم",
+  "cover": "img/listen-first/cover.webp",
+  "thumb": "img/listen-first/thumb.webp",
+  "pages": [
+   {
+    "t": "زياد بيحب يحكي كتير، بس كل ما حد يحكي حاجة، يقاطعه ويحكي هو.",
+    "b": null,
+    "img": "img/listen-first/1.webp",
+    "audio": "audio/listen-first-1.mp3"
+   },
+   {
+    "t": "يوم من الأيام جدو كان بيحكي حكاية عن زمان، وزياد قاطعه في النص.",
+    "b": null,
+    "img": "img/listen-first/2.webp",
+    "audio": "audio/listen-first-2.mp3"
+   },
+   {
+    "t": "جدو سكت وبصله وقاله: «لو كل واحد قاطع التاني، مفيش حد هيسمع حد.»",
+    "b": null,
+    "img": "img/listen-first/3.webp",
+    "audio": "audio/listen-first-3.mp3"
+   },
+   {
+    "t": "زياد قعد يستنى لحد ما جدو خلّص، وبعدين حكى هو، وسمعوه كله.",
+    "b": "وبعدين أحكي أنا",
+    "img": "img/listen-first/4.webp",
+    "audio": "audio/listen-first-4.mp3"
+   },
+   {
+    "t": "من يومها زياد بقى يسمع لحد ما الكلام يخلص، ولقى إن الناس بتحكي حاجات أحلى.",
+    "b": null,
+    "img": "img/listen-first/5.webp",
+    "audio": "audio/listen-first-5.mp3"
+   }
+  ]
  }
 ];

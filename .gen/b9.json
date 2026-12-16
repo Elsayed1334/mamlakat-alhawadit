@@ -1,65 +1,226 @@
 [
- {"id":"say-no","title":"كلمة لأ","cat":"قيم وأخلاق","emoji":"✋","color":"#4a6a8c","moral":"قول لا للغلط شجاعة",
-  "chars":"a nine-year-old Egyptian boy named Hazem with short hair in a white shirt, and two older boys in the street",
-  "pages":[
-   {"t":"حازم كان راجع من المدرسة، ولقى ولاد أكبر منه بيقولوله: «تعال نكسر شباك الجيران.»","p":"a boy with a school bag standing on a street corner talking to two older boys who are pointing at a window, dusty street, afternoon light"},
-   {"t":"حازم حسّ إنه عايز يبقى معاهم، بس عارف إن ده غلط.","p":"close view of the boy looking at the two older boys with an uncertain face, hand gripping his bag strap, street background"},
-   {"t":"قالهم بهدوء: «لأ، أنا مش هعمل كده.» ولفّ وراح.","b":"لأ، مش هعمل كده","p":"the boy standing straight and saying no to the older boys then walking away, street, warm light"},
-   {"t":"الولاد ضحكوا عليه، بس واحد منهم مشي وراه وقاله: «أنا كنت خايف أقول لأ.»","p":"one of the older boys walking beside the younger one on the street, both talking, softer expression, late afternoon"},
-   {"t":"حازم عرف إن «لأ» ساعات بتكون أصعب كلمة، وأهم كلمة.","p":"the boy walking home with a calm proud face, school bag on his back, sunset street, palm trees"}
-  ]},
- {"id":"speak-up","title":"أنا معاك","cat":"قيم وأخلاق","emoji":"🗣️","color":"#7a5a9e","moral":"اللي بيقول الحق بيساعد اللي ساكت",
-  "chars":"a seven-year-old Egyptian girl named Dina with braids in a blue dress, a classmate with glasses, and a bigger boy",
-  "pages":[
-   {"t":"في الفصل، ولد كبير كان بياخد شنطة زميلهم الصغير وبيخبيها كل يوم.","p":"a bigger boy holding a small school bag up high while a smaller boy with glasses reaches for it, classroom, afternoon light"},
-   {"t":"دينا كانت بتتفرج وساكتة، وحسّت إن السكوت مش مريحها.","p":"a girl with braids sitting at her desk watching with a worried face, hands on the desk, classroom background"},
-   {"t":"قامت وقالت بصوت واضح: «دي مش حاجتك، سيبهالي.»","b":"دي مش حاجتك","p":"the girl standing beside her desk speaking firmly to the bigger boy, other children watching, classroom, warm light"},
-   {"t":"الولد الكبير اتكسف ورجّع الشنطة، والزميل الصغير شكرها.","p":"the bigger boy handing the bag back with a shy face, the small boy with glasses smiling at the girl, classroom, soft light"},
-   {"t":"من يومها دينا بقت تقول الحق قدام الكل، ولقيت ناس كتير بتقف معاها.","p":"the girl walking in the school yard with several classmates around her, all talking and smiling, sunny day"}
-  ]},
- {"id":"directions","title":"يمين وشمال","cat":"تعليمي","emoji":"🧭","color":"#3a7a9e","moral":"اعرف يمينك من شمالك",
-  "chars":"a six-year-old Egyptian boy named Nabil with curly hair in a green shirt, and his mother in a headscarf",
-  "pages":[
-   {"t":"نبيل كان بيدوّر على المخبز، ومش عارف يروح يمين ولا شمال.","p":"a boy standing at a street corner looking both ways with a confused face, shops and a bakery in the distance, sunny street"},
-   {"t":"ماما قالتله: «شوف إيدك اللي بتكتب بيها، دي اليمين.»","p":"a mother in a headscarf kneeling beside the boy and holding his right hand, street corner, warm morning light"},
-   {"t":"نبيل بص على إيده، وبعدين لف يمين، ولقى المخبز على طول!","b":"لقيت الطريق!","p":"the boy pointing to the right and walking confidently, a bakery with bread in the window ahead, sunny street"},
-   {"t":"في الطريق، قالته ماما: «وانت رايح المدرسة الصبح الشمس بتبقى في وشك، وانت راجع وراك.»","p":"the mother and son walking toward a bright morning sun in the street, long shadows behind them, warm light"},
-   {"t":"من يومها نبيل بيعرف طريقه من غير ما يتوه، وبيعرف يمينه من شماله.","p":"the boy walking to school alone with a confident smile, bakery and shops around, sunny morning"}
-  ]},
- {"id":"forgetful-elephant","title":"الفيل اللي بينسى","cat":"حيوانات","emoji":"🐘","color":"#6a7a8c","moral":"اللي بينسى يلاقي طريقة يفتكر",
-  "chars":"a young grey elephant with big ears, and a small parrot with green feathers",
-  "pages":[
-   {"t":"فيل صغير كان بينسى كل حاجة: المفتاح، والزجاجة، وحتى اسم صاحبه.","p":"a young grey elephant standing in a jungle clearing looking around confused, a water bottle and a key on the ground nearby, green trees"},
-   {"t":"قاله الببغاء: «انت محتاج حاجة تسجّل بيها.»","p":"a small green parrot perched on a branch talking to the elephant, jungle background, warm light"},
-   {"t":"الفيل قعد يربط في ودنه خيوط ملوّنة، كل خيط لحاجة عايز يفتكرها.","p":"the elephant with colorful threads tied around its ear, looking thoughtful, jungle clearing, warm afternoon light"},
-   {"t":"تاني يوم افتكر كل حاجة من الخيوط، ولقى المفتاح والزجاجة!","b":"افتكرت!","p":"the elephant holding up a key and a bottle with a happy face, the parrot flying beside it, jungle, bright light"},
-   {"t":"من يومها بقى بيعلّم أصحابه إن اللي بينسى بيلاقي طريقة يفتكر بيها.","p":"the elephant showing the colored threads to other jungle animals, the parrot on its head, warm golden light"}
-  ]},
- {"id":"horse-protect","title":"الحصان اللي بيحمي","cat":"حيوانات","emoji":"🐎","color":"#8a5a2b","moral":"القوي بيحمي، مش بيخوّف",
-  "chars":"a strong brown horse, small white lambs, and a wolf at the edge of a field",
-  "pages":[
-   {"t":"حصان قوي كان عايش في مزرعة، وكل الحيوانات كانت خايفة منه لأنه كبير.","p":"a strong brown horse standing in a farm field, small animals watching from a distance, fences and trees, morning light"},
-   {"t":"بالليل، جات ذئبة عند السور، والخراف الصغيرة جريت تتخبى.","p":"a wolf standing outside a wooden fence at night, small lambs running away in fear, moonlit farm"},
-   {"t":"الحصان وقف قدام السور وضرب الأرض برجله، فالذئبة خافت ومشيت.","p":"the brown horse standing tall in front of the fence stamping its hoof, the wolf backing away, night, moonlight"},
-   {"t":"الصبح، الخراف راحت للحصان وقعدت جانبه.","b":"انت بتحمينا","p":"the lambs gathering around the horse in the morning sun, the horse lowering its head gently, farm field"},
-   {"t":"ومن يومها الحصان بقى صاحب الكل، وعرف إن قوته للحمية مش للخوف.","p":"the horse standing among the lambs and other animals on the farm at golden hour, peaceful"}
-  ]},
- {"id":"waterfall-hike","title":"الطريق للشلال","cat":"مغامرات","emoji":"💦","color":"#2f8a7a","moral":"التعب في الطريق بيستاهل",
-  "chars":"a nine-year-old Egyptian girl named Sara with a backpack in a purple t-shirt, and her uncle in a khaki shirt",
-  "pages":[
-   {"t":"سارة طلعت مع عمها مشي في الجبل عشان يشوفوا شلال، والطريق كان طويل.","p":"a girl with a backpack walking up a rocky mountain path with her uncle, green slopes, morning light, water bottle in hand"},
-   {"t":"بعد ساعة، رجليها تعبت وقالت: «أنا مش قادرة أكمل.»","p":"the girl sitting on a rock on the trail with a tired face wiping her forehead, the uncle standing beside her, mountain behind"},
-   {"t":"عمها قالها: «خلاص قربنا، اسمعي الصوت.» فسكتت وسمعت صوت المية.","p":"the uncle pointing ahead while the girl listens with a hand near her ear, rocks and trees, bright light"},
-   {"t":"كمّلوا خمس دقايق، وطلعوا على شلال كبير والمية بتلمع.","b":"جمال!","p":"a big waterfall with sparkling water in front of them, the girl with her arms up, mist and rainbow, sunlight"},
-   {"t":"سارة قعدت تتفرج وقالت: «التعب كان يستاهل.»","p":"the girl sitting on a rock looking at the waterfall with a happy calm face, her uncle beside her, warm light"}
-  ]},
- {"id":"house-sleeps","title":"البيت بينام","cat":"قصص قبل النوم","emoji":"🏠","color":"#5a6a9e","moral":"كل حاجة بترتاح بالليل",
-  "chars":"a five-year-old Egyptian boy named Seif in yellow pyjamas, and his mother in a headscarf",
-  "pages":[
-   {"t":"بالليل، سيف سأل ماما: «البيت بينام زيّي؟»","p":"a boy in yellow pyjamas sitting up in bed asking his mother, warm night lamp, cozy bedroom"},
-   {"t":"ماما قالتله: «بص، الشبابيك قفلت عينيها، والستاير سابت نفسها.»","p":"the mother pointing at closed shutters and drawn curtains in the dim room, warm lamp light, night"},
-   {"t":"«والتلاجة بقت ساكتة، والساعة وقفت صوتها، والباب قفل بالراحة.»","p":"close views of a quiet fridge, a wall clock and a closed door in a dim house at night, soft shadows"},
-   {"t":"سيف ضحك وقال: «يبقى أنا كمان أنام معاهم.»","b":"تصبح على خير يا بيت","p":"the boy lying down and pulling the blanket up with a smile, the mother kissing his forehead, night lamp"},
-   {"t":"نام سيف، والبيت نام معاه، لحد ما الشمس صحّت الكل الصبح.","p":"the boy asleep, then morning light through the window with the mother opening the curtains, warm bright room"}
-  ]}
+ {
+  "id": "say-no",
+  "title": "كلمة لأ",
+  "cat": "قيم وأخلاق",
+  "emoji": "✋",
+  "color": "#4a6a8c",
+  "moral": "قول لا للغلط شجاعة",
+  "chars": "a nine-year-old Egyptian boy named Hazem with short hair in a white shirt, and two older boys in the street",
+  "pages": [
+   {
+    "t": "حازم كان راجع من المدرسة، ولقى ولاد أكبر منه بيقولوله: «تعال نكسر شباك الجيران.»",
+    "p": "a boy with a school bag standing on a street corner talking to two older boys who are pointing at a window, dusty street, afternoon light"
+   },
+   {
+    "t": "حازم حسّ إنه عايز يبقى معاهم، بس عارف إن ده غلط.",
+    "p": "close view of the boy looking at the two older boys with an uncertain face, hand gripping his bag strap, street background"
+   },
+   {
+    "t": "قالهم بهدوء: «لأ، أنا مش هعمل كده.» ولفّ وراح.",
+    "b": "لأ، مش هعمل كده",
+    "p": "the boy standing straight and saying no to the older boys then walking away, street, warm light"
+   },
+   {
+    "t": "الولاد ضحكوا عليه، بس واحد منهم مشي وراه وقاله: «أنا كنت خايف أقول لأ.»",
+    "p": "one of the older boys walking beside the younger one on the street, both talking, softer expression, late afternoon"
+   },
+   {
+    "t": "حازم عرف إن «لأ» ساعات بتكون أصعب كلمة، وأهم كلمة.",
+    "p": "the boy walking home with a calm proud face, school bag on his back, sunset street, palm trees"
+   }
+  ]
+ },
+ {
+  "id": "speak-up",
+  "title": "أنا معاك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#7a5a9e",
+  "moral": "اللي بيقول الحق بيساعد اللي ساكت",
+  "chars": "a seven-year-old Egyptian girl named Dina with braids in a blue dress, a classmate with glasses, and a bigger boy",
+  "pages": [
+   {
+    "t": "في الفصل، ولد كبير كان بياخد شنطة زميلهم الصغير وبيخبيها كل يوم.",
+    "p": "a bigger boy holding a small school bag up high while a smaller boy with glasses reaches for it, classroom, afternoon light"
+   },
+   {
+    "t": "دينا كانت بتتفرج وساكتة، وحسّت إن السكوت مش مريحها.",
+    "p": "a girl with braids sitting at her desk watching with a worried face, hands on the desk, classroom background"
+   },
+   {
+    "t": "قامت وقالت بصوت واضح: «دي مش حاجتك، سيبهالي.»",
+    "b": "دي مش حاجتك",
+    "p": "the girl standing beside her desk speaking firmly to the bigger boy, other children watching, classroom, warm light"
+   },
+   {
+    "t": "الولد الكبير اتكسف ورجّع الشنطة، والزميل الصغير شكرها.",
+    "p": "the bigger boy handing the bag back with a shy face, the small boy with glasses smiling at the girl, classroom, soft light"
+   },
+   {
+    "t": "من يومها دينا بقت تقول الحق قدام الكل، ولقيت ناس كتير بتقف معاها.",
+    "p": "the girl walking in the school yard with several classmates around her, all talking and smiling, sunny day"
+   }
+  ]
+ },
+ {
+  "id": "directions",
+  "title": "يمين وشمال",
+  "cat": "تعليمي",
+  "emoji": "🧭",
+  "color": "#3a7a9e",
+  "moral": "اعرف يمينك من شمالك",
+  "chars": "a six-year-old Egyptian boy named Nabil with curly hair in a green shirt, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "نبيل كان بيدوّر على المخبز، ومش عارف يروح يمين ولا شمال.",
+    "p": "a boy standing at a street corner looking both ways with a confused face, shops and a bakery in the distance, sunny street"
+   },
+   {
+    "t": "ماما قالتله: «شوف إيدك اللي بتكتب بيها، دي اليمين.»",
+    "p": "a mother in a headscarf kneeling beside the boy and holding his right hand, street corner, warm morning light"
+   },
+   {
+    "t": "نبيل بص على إيده، وبعدين لف يمين، ولقى المخبز على طول!",
+    "b": "لقيت الطريق!",
+    "p": "the boy pointing to the right and walking confidently, a bakery with bread in the window ahead, sunny street"
+   },
+   {
+    "t": "في الطريق، قالته ماما: «وانت رايح المدرسة الصبح الشمس بتبقى في وشك، وانت راجع وراك.»",
+    "p": "the mother and son walking toward a bright morning sun in the street, long shadows behind them, warm light"
+   },
+   {
+    "t": "من يومها نبيل بيعرف طريقه من غير ما يتوه، وبيعرف يمينه من شماله.",
+    "p": "the boy walking to school alone with a confident smile, bakery and shops around, sunny morning"
+   }
+  ]
+ },
+ {
+  "id": "forgetful-elephant",
+  "title": "الفيل اللي بينسى",
+  "cat": "حيوانات",
+  "emoji": "🐘",
+  "color": "#6a7a8c",
+  "moral": "اللي بينسى يلاقي طريقة يفتكر",
+  "chars": "a young grey elephant with big ears, and a small parrot with green feathers",
+  "pages": [
+   {
+    "t": "فيل صغير كان بينسى كل حاجة: المفتاح، والزجاجة، وحتى اسم صاحبه.",
+    "p": "a young grey elephant standing in a jungle clearing looking around confused, a water bottle and a key on the ground nearby, green trees"
+   },
+   {
+    "t": "قاله الببغاء: «انت محتاج حاجة تسجّل بيها.»",
+    "p": "a small green parrot perched on a branch talking to the elephant, jungle background, warm light"
+   },
+   {
+    "t": "الفيل قعد يربط في ودنه خيوط ملوّنة، كل خيط لحاجة عايز يفتكرها.",
+    "p": "the elephant with colorful threads tied around its ear, looking thoughtful, jungle clearing, warm afternoon light"
+   },
+   {
+    "t": "تاني يوم افتكر كل حاجة من الخيوط، ولقى المفتاح والزجاجة!",
+    "b": "افتكرت!",
+    "p": "the elephant holding up a key and a bottle with a happy face, the parrot flying beside it, jungle, bright light"
+   },
+   {
+    "t": "من يومها بقى بيعلّم أصحابه إن اللي بينسى بيلاقي طريقة يفتكر بيها.",
+    "p": "the elephant showing the colored threads to other jungle animals, the parrot on its head, warm golden light"
+   }
+  ]
+ },
+ {
+  "id": "horse-protect",
+  "title": "الحصان اللي بيحمي",
+  "cat": "حيوانات",
+  "emoji": "🐎",
+  "color": "#8a5a2b",
+  "moral": "القوي بيحمي، مش بيخوّف",
+  "chars": "a strong brown horse, small white lambs, and a wolf at the edge of a field",
+  "pages": [
+   {
+    "t": "حصان قوي كان عايش في مزرعة، وكل الحيوانات كانت خايفة منه لأنه كبير.",
+    "p": "a strong brown horse standing in a farm field, small animals watching from a distance, fences and trees, morning light"
+   },
+   {
+    "t": "بالليل، جات ذئبة عند السور، والخراف الصغيرة جريت تتخبى.",
+    "p": "a wolf standing outside a wooden fence at night, small lambs running away in fear, moonlit farm"
+   },
+   {
+    "t": "الحصان وقف قدام السور وضرب الأرض برجله، فالذئبة خافت ومشيت.",
+    "p": "the brown horse standing tall in front of the fence stamping its hoof, the wolf backing away, night, moonlight"
+   },
+   {
+    "t": "الصبح، الخراف راحت للحصان وقعدت جنبه.",
+    "b": "انت بتحمينا",
+    "p": "the lambs gathering around the horse in the morning sun, the horse lowering its head gently, farm field"
+   },
+   {
+    "t": "ومن يومها الحصان بقى صاحب الكل، وعرف إن قوته للحمية مش للخوف.",
+    "p": "the horse standing among the lambs and other animals on the farm at golden hour, peaceful"
+   }
+  ]
+ },
+ {
+  "id": "waterfall-hike",
+  "title": "الطريق للشلال",
+  "cat": "مغامرات",
+  "emoji": "💦",
+  "color": "#2f8a7a",
+  "moral": "التعب في الطريق بيستاهل",
+  "chars": "a nine-year-old Egyptian girl named Sara with a backpack in a purple t-shirt, and her uncle in a khaki shirt",
+  "pages": [
+   {
+    "t": "سارة طلعت مع عمها مشي في الجبل عشان يشوفوا شلال، والطريق كان طويل.",
+    "p": "a girl with a backpack walking up a rocky mountain path with her uncle, green slopes, morning light, water bottle in hand"
+   },
+   {
+    "t": "بعد ساعة، رجليها تعبت وقالت: «أنا مش قادرة أكمل.»",
+    "p": "the girl sitting on a rock on the trail with a tired face wiping her forehead, the uncle standing beside her, mountain behind"
+   },
+   {
+    "t": "عمها قالها: «خلاص قربنا، اسمعي الصوت.» فسكتت وسمعت صوت المية.",
+    "p": "the uncle pointing ahead while the girl listens with a hand near her ear, rocks and trees, bright light"
+   },
+   {
+    "t": "كمّلوا خمس دقايق، وطلعوا على شلال كبير والمية بتلمع.",
+    "b": "جمال!",
+    "p": "a big waterfall with sparkling water in front of them, the girl with her arms up, mist and rainbow, sunlight"
+   },
+   {
+    "t": "سارة قعدت تتفرج وقالت: «التعب كان يستاهل.»",
+    "p": "the girl sitting on a rock looking at the waterfall with a happy calm face, her uncle beside her, warm light"
+   }
+  ]
+ },
+ {
+  "id": "house-sleeps",
+  "title": "البيت بينام",
+  "cat": "قصص قبل النوم",
+  "emoji": "🏠",
+  "color": "#5a6a9e",
+  "moral": "كل حاجة بترتاح بالليل",
+  "chars": "a five-year-old Egyptian boy named Seif in yellow pyjamas, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "بالليل، سيف سأل ماما: «البيت بينام زيّي؟»",
+    "p": "a boy in yellow pyjamas sitting up in bed asking his mother, warm night lamp, cozy bedroom"
+   },
+   {
+    "t": "ماما قالتله: «بص، الشبابيك قفلت عينيها، والستاير سابت نفسها.»",
+    "p": "the mother pointing at closed shutters and drawn curtains in the dim room, warm lamp light, night"
+   },
+   {
+    "t": "«والتلاجة بقت ساكتة، والساعة وقفت صوتها، والباب قفل بالراحة.»",
+    "p": "close views of a quiet fridge, a wall clock and a closed door in a dim house at night, soft shadows"
+   },
+   {
+    "t": "سيف ضحك وقال: «يبقى أنا كمان أنام معاهم.»",
+    "b": "تصبح على خير يا بيت",
+    "p": "the boy lying down and pulling the blanket up with a smile, the mother kissing his forehead, night lamp"
+   },
+   {
+    "t": "نام سيف، والبيت نام معاه، لحد ما الشمس صحّت الكل الصبح.",
+    "p": "the boy asleep, then morning light through the window with the mother opening the curtains, warm bright room"
+   }
+  ]
+ }
 ]

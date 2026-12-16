@@ -1469,5 +1469,173 @@ var STORIES=[
     "audio": "audio/sea-trip-5.mp3"
    }
   ]
+ },
+ {
+  "id": "clock-time",
+  "title": "عقارب الساعة",
+  "cat": "تعليمي",
+  "emoji": "⏰",
+  "color": "#3a6ea5",
+  "moral": "الوقت بيمشي، خلي كل حاجة في وقتها",
+  "cover": "img/clock-time/cover.webp",
+  "thumb": "img/clock-time/thumb.webp",
+  "pages": [
+   {
+    "t": "ملك كانت دايمًا بتتأخر، وكل يوم تروح المدرسة وهي بتجري.",
+    "b": null,
+    "img": "img/clock-time/1.webp",
+    "audio": "audio/clock-time-1.mp3"
+   },
+   {
+    "t": "بابا جاب ساعة كبيرة وعلّقها في الصالة، وقالها: «تعالي أعلّمك تقريها.»",
+    "b": null,
+    "img": "img/clock-time/2.webp",
+    "audio": "audio/clock-time-2.mp3"
+   },
+   {
+    "t": "العقرب القصير بيقول الساعة، والطويل بيقول الدقايق، ولما الطويل يلف لفة كاملة تبقى ساعة عدت.",
+    "b": null,
+    "img": "img/clock-time/3.webp",
+    "audio": "audio/clock-time-3.mp3"
+   },
+   {
+    "t": "ملك بقيت تبص على الساعة قبل ما تنام، وتصحى بدري، وتوصل المدرسة قبل الجرس.",
+    "b": "أنا جاهزة بدري!",
+    "img": "img/clock-time/4.webp",
+    "audio": "audio/clock-time-4.mp3"
+   },
+   {
+    "t": "بقت ملك تقول لأصحابها: «الوقت بيمشي، خلي كل حاجة في وقتها.»",
+    "b": null,
+    "img": "img/clock-time/5.webp",
+    "audio": "audio/clock-time-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "fish-fly",
+  "title": "السمكة اللي عايزة تطير",
+  "cat": "حيوانات",
+  "emoji": "🐟",
+  "color": "#1f7a8c",
+  "moral": "اللي عندك أحلى من اللي بتتمناه",
+  "cover": "img/fish-fly/cover.webp",
+  "thumb": "img/fish-fly/thumb.webp",
+  "pages": [
+   {
+    "t": "زين سمكة صغيرة عايشة في بحيرة صافية، وكان نفسه يطير زي العصفور اللي فوق.",
+    "b": null,
+    "img": "img/fish-fly/1.webp",
+    "audio": "audio/fish-fly-1.mp3"
+   },
+   {
+    "t": "كان كل يوم يقفز من المية ويقع تاني، ويقول: «ليه مش بقدر أطير؟»",
+    "b": null,
+    "img": "img/fish-fly/2.webp",
+    "audio": "audio/fish-fly-2.mp3"
+   },
+   {
+    "t": "جات السمكة الكبيرة وقالتله: «انت عندك حاجة محدش عنده: بتعوم وتشوف تحت المية كل حاجة.»",
+    "b": null,
+    "img": "img/fish-fly/3.webp",
+    "audio": "audio/fish-fly-3.mp3"
+   },
+   {
+    "t": "زين غطس تحت وشاف الشعاب والصدف والنجوم اللي في القاع، وقال: «دي أحلى من السما!»",
+    "b": "دي أحلى من السما!",
+    "img": "img/fish-fly/4.webp",
+    "audio": "audio/fish-fly-4.mp3"
+   },
+   {
+    "t": "ومن يومها زين بقى يفتخر إنه سمكة، وبيقفز من الفرح بس، مش عشان يطير.",
+    "b": null,
+    "img": "img/fish-fly/5.webp",
+    "audio": "audio/fish-fly-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "warm-blanket",
+  "title": "البطانية اللي بتدفّي",
+  "cat": "قصص قبل النوم",
+  "emoji": "🛏️",
+  "color": "#7a5ba8",
+  "moral": "الدفا مش بطانية بس، الدفا حضن",
+  "cover": "img/warm-blanket/cover.webp",
+  "thumb": "img/warm-blanket/thumb.webp",
+  "pages": [
+   {
+    "t": "بالليل الجو كان برد، وهنا كانت بتلف نفسها في بطانية صوف قديمة.",
+    "b": null,
+    "img": "img/warm-blanket/1.webp",
+    "audio": "audio/warm-blanket-1.mp3"
+   },
+   {
+    "t": "سألت تيتا: «البطانية دي جات منين؟» قالتلها: «أنا اللي عملتها بإيديا زمان.»",
+    "b": null,
+    "img": "img/warm-blanket/2.webp",
+    "audio": "audio/warm-blanket-2.mp3"
+   },
+   {
+    "t": "حكت تيتا إنها عملتها صفحة صفحة، وكل صفحة وهي بتشتغل كانت بتدعي لحفيدتها.",
+    "b": null,
+    "img": "img/warm-blanket/3.webp",
+    "audio": "audio/warm-blanket-3.mp3"
+   },
+   {
+    "t": "هنا حسّت إن البطانية بقت دافية أكتر، كأن فيها حضن كبير.",
+    "b": "كأنها حضن!",
+    "img": "img/warm-blanket/4.webp",
+    "audio": "audio/warm-blanket-4.mp3"
+   },
+   {
+    "t": "نامت هنا وهي مبتسمة، والبطانية حوّطتها زي إيدين تيتا بالظبط.",
+    "b": null,
+    "img": "img/warm-blanket/5.webp",
+    "audio": "audio/warm-blanket-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "library-adventure",
+  "title": "مغامرة في المكتبة",
+  "cat": "مغامرات",
+  "emoji": "📚",
+  "color": "#8a5a2b",
+  "moral": "الكتاب باب تسافر منه وانت مكانك",
+  "cover": "img/library-adventure/cover.webp",
+  "thumb": "img/library-adventure/thumb.webp",
+  "pages": [
+   {
+    "t": "طارق دخل مكتبة كبيرة أول مرة، وشاف رفوف عالية مليانة كتب لحد السقف.",
+    "b": null,
+    "img": "img/library-adventure/1.webp",
+    "audio": "audio/library-adventure-1.mp3"
+   },
+   {
+    "t": "مشى بين الرفوف، وبقى يلف ويدور، وما لقاش باب الخروج.",
+    "b": null,
+    "img": "img/library-adventure/2.webp",
+    "audio": "audio/library-adventure-2.mp3"
+   },
+   {
+    "t": "جات الست أمينة وقالتله: «مش تايه، انت في وسط حكايات كتير. اختار واحدة وأنا أوديك.»",
+    "b": null,
+    "img": "img/library-adventure/3.webp",
+    "audio": "audio/library-adventure-3.mp3"
+   },
+   {
+    "t": "طارق اختار كتاب عن نيل مصر، وقعد يقرا، ولقى نفسه بيسافر ويسأل ويفرح.",
+    "b": "أنا في مصر القديمة!",
+    "img": "img/library-adventure/4.webp",
+    "audio": "audio/library-adventure-4.mp3"
+   },
+   {
+    "t": "من يومها بقى يروح المكتبة كل أسبوع، وعرف إن الكتاب باب تسافر منه وانت مكانك.",
+    "b": null,
+    "img": "img/library-adventure/5.webp",
+    "audio": "audio/library-adventure-5.mp3"
+   }
+  ]
  }
 ];

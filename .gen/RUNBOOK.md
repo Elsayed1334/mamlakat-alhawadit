@@ -40,3 +40,13 @@ pip install -q edge-tts
 1. اكتب ملف الدفعة في صندوق الأدوات (`/tmp/bN.json`) وولّد منه البرومبتات هناك بنفس STYLE اللي في `mkbatch.py`.
 2. `tools workspace put --path /tmp/bN.json` ثم انسخه في `.gen/bN.json` عند البناء.
 3. أو: `python3 .gen/mkbatch.py prompts .gen/bN.json` في صندوق العمل، وابعت كل ملف برومبت لصندوق الأدوات.
+
+## أسرع طريقة للصور (مجرّبة)
+`tools image create` بيقبل `--prompt-file` بمسار في **صندوق العمل** كمان، مش بس صندوق الأدوات:
+```
+python3 .gen/mkbatch.py prompts .gen/bN.json      # يكتب /downloads/prompts/*.txt في صندوق العمل
+# من صندوق الأدوات، من غير أي نقل ملفات:
+tools image create --aspect-ratio 3:4 --image-size 1K --model-mode fast \
+  --output-filename mk-<sid>-<n>.png --prompt-file /downloads/prompts/<sid>-<n>.txt --json --async img-<sid>-<n>
+```
+كده مفيش داعي لنقل البرومبتات بين الصندوقين.

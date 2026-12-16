@@ -1,0 +1,47 @@
+[
+ {"id":"fair-share","title":"بالعدل","cat":"قيم وأخلاق","emoji":"⚖️","color":"#5a7a5a","moral":"العدل بيخلي الكل مبسوط",
+  "chars":"three Egyptian children in a courtyard: Amina with braids, Bilal in a red shirt, and Ragaa in a yellow dress",
+  "pages":[
+   {"t":"تلات أصحاب لقوا كيس حلوى فيه ٩ قطع، واتخانقوا مين ياخد أكتر.","p":"three children in a courtyard around a bag of sweets with nine pieces, arguing faces, sunny afternoon"},
+   {"t":"أمينة قالت: «أنا الكبيرة، يبقى أنا اللي أقسم.»","p":"a girl with braids holding the bag up while the other two protest, courtyard wall behind, warm light"},
+   {"t":"قسمت ٣ لكل واحد، ولقوا كله راضي، ومحدش زعل.","p":"the girl dividing sweets into three small piles on a low wall, the other two watching, sunny courtyard"},
+   {"t":"بلال قال: «دي أحلى قسمة!» وضحكوا كلهم.","b":"بالعدل أحلى","p":"the three children holding their piles and laughing together, warm afternoon light"},
+   {"t":"ومن يومها بقوا أي حاجة يلاقوها يقسموها بالعدل قبل ما يبدأ أي خناق.","p":"the three children sitting together sharing and talking happily, sunset courtyard"}
+  ]},
+ {"id":"give-credit","title":"فضل صاحبي","cat":"قيم وأخلاق","emoji":"🏆","color":"#a5823a","moral":"اللي بيعترف بفضل الناس بيكبر",
+  "chars":"a nine-year-old Egyptian boy named Hossam with short hair in a blue shirt, and his classmate Waleed with glasses",
+  "pages":[
+   {"t":"حسام كسب جايزة أفضل مشروع في المدرسة، ووقف يقول إنه عمل كل حاجة لوحده.","p":"a boy holding a certificate in a school hall with classmates clapping, a stage and banners, warm light"},
+   {"t":"بس وليد هو اللي رسم الخريطة وساعد في الفكرة، ومحدش ذكر اسمه.","p":"a boy with glasses sitting in the audience looking down while the other boy is on stage, school hall"},
+   {"t":"بعد الحفلة، حسام رجع للميكروفون وقال: «الفكرة والخريطة من وليد.»","b":"الفضل لوليد","p":"the boy back at the microphone pointing to his friend in the audience, a teacher smiling, school hall"},
+   {"t":"وليد فرح جدًا، والناس صقّفت له هو كمان.","p":"the boy with glasses standing up while classmates clap and smile at him, school hall, warm light"},
+   {"t":"حسام عرف إن الاعتراف بفضل الناس بيخلي النجاح أحلى.","p":"the two boys walking together in the school yard laughing, sunny day"}
+  ]},
+ {"id":"egg-animals","title":"مين بييجي من بيضة؟","cat":"تعليمي","emoji":"🥚","color":"#8a7a4a","moral":"مش كل الحيوانات بتيجي زي بعضها",
+  "chars":"a seven-year-old Egyptian boy named Ayman with curly hair in a green shirt, and his mother in a headscarf",
+  "pages":[
+   {"t":"أيمن شاف فرخة بتحضن بيض، وسأل ماما: «كل الحيوانات بتيجي من بيضة؟»","p":"a boy looking at a hen sitting on eggs in a farmyard, his mother beside him, morning light, straw and a wooden coop"},
+   {"t":"ماما قالتله: «لأ. القطة والكلب بييجوا من بطن أمهم، والفرخة والسمكة من بيضة.»","p":"the mother explaining with her hands, a cat and a hen nearby in the farmyard, warm light"},
+   {"t":"أيمن افتكر إنه شاف سمكة بتبيض في الحوض، وضحك: «يعني السمكة والفرخة قرايب!»","b":"قرايب!","p":"the boy laughing beside an aquarium with small eggs on a leaf, his mother smiling, warm room"},
+   {"t":"رسم جدول في كراسته: حيوانات من بيضة، وحيوانات من بطن.","p":"the boy drawing two columns in a notebook with a hen and a cat drawn at the top, pencil in hand, sunny desk"},
+   {"t":"وعرضه على الفصل، وكلهم اتعلموا حاجة جديدة.","p":"the boy standing in front of a classroom showing his notebook, classmates looking, bright classroom"}
+  ]},
+ {"id":"sun-safety","title":"الشمس والقبعة","cat":"تعليمي","emoji":"☀️","color":"#c08a2a","moral":"الشمس حلوة بس محتاجة حماية",
+  "chars":"a seven-year-old Egyptian girl named Donia with a ponytail in a yellow shirt, and her father in a grey shirt",
+  "pages":[
+   {"t":"دنيا لعبت في الشمس كتير من غير قبعة، ورجعت البيت وشها أحمر وسخن.","p":"a girl walking into a house with a red flushed face, a sun hat left on the ground outside, bright afternoon"},
+   {"t":"بابا حطّلها كريم بارد وقالها: «الشمس كويسة، بس بتحرق الجلد لو قعدنا كتير.»","p":"a father applying cream to the girl's face in a cool room with curtains closed, warm light"},
+   {"t":"علّمها تلات حاجات: قبعة، ومية تشرب، وظل تستريح فيه.","b":"قبعة ومية وظل","p":"the father showing a hat and a water bottle and pointing at a tree's shade in the courtyard, warm light"},
+   {"t":"تاني يوم، لبست القبعة وشربت مية وقعدت في الظل، وفضلت تلعب براحتها.","p":"the girl in a hat drinking water under a tree's shade while other kids play, sunny park"},
+   {"t":"ورجعت البيت وشها عادي، وقالت: «الشمس حلوة لو عرفنا نلعب معاها.»","p":"the girl smiling at home in the evening with a normal face, her father giving a thumbs up, warm room"}
+  ]},
+ {"id":"gazelle-speed","title":"الغزال السريع","cat":"حيوانات","emoji":"🦌","color":"#8a7a5a","moral":"ميزتك تحميك لو عرفت تستخدمها",
+  "chars":"a young gazelle with thin legs and small horns, a heavy wild boar, and a wise old ibex with curved horns",
+  "pages":[
+   {"t":"غزال صغير كان بيشتكي إن رجليه رفيعين ومش أقوياء زي الحيوانات التانية.","p":"a young gazelle standing by a water hole looking at its thin legs, other animals around, warm light"},
+   {"t":"جات خنزيرة برية كبيرة، والحيوانات جريت، والغزال جري أسرع منهم كلهم.","p":"a big wild boar approaching while animals run away, the gazelle sprinting ahead, dust, warm afternoon"},
+   {"t":"بعد شوية، وقف الغزال وقال: «أنا مش قوي، بس رجليّا أنقذوني.»","b":"رجليّا أنقذوني","p":"the gazelle standing safely on a hill looking back and breathing hard, warm light, wide landscape"},
+   {"t":"الوعل الحكيم قاله: «كل واحد عنده حاجة بتعينه، اعرف حاجتك واستخدمها.»","p":"an old ibex with curved horns talking to the gazelle on a rocky slope, warm light"},
+   {"t":"ومن يومها الغزال بقى يتدرب على الجري، وبقى أسرع وأشجع.","p":"the gazelle running fast across a green plain, graceful and confident, golden light"}
+  ]}
+]

@@ -1,0 +1,47 @@
+[
+ {"id":"listen-first","title":"اللي بيقاطع الكلام","cat":"قيم وأخلاق","emoji":"🗣️","color":"#b5562f","moral":"اسمع لحد ما يخلّص، وبعدين اتكلم",
+  "chars":"a six-year-old Egyptian boy named Ziad with curly black hair and an orange t-shirt, his mother in a teal headscarf, and his grandfather with a white beard",
+  "pages":[
+   {"t":"زياد بيحب يحكي كتير، بس كل ما حد يحكي حاجة، يقاطعه ويحكي هو.","p":"a boy with curly black hair talking eagerly with raised hands at a family table, his mother and grandfather listening, tea glasses on the table, warm living room"},
+   {"t":"يوم من الأيام جدو كان بيحكي حكاية عن زمان، وزياد قاطعه في النص.","p":"the grandfather with a white beard in an armchair mid-story, the boy standing in front of him interrupting with a raised hand, the mother looking from the doorway"},
+   {"t":"جدو سكت وبصله وقاله: «لو كل واحد قاطع التاني، مفيش حد هيسمع حد.»","p":"the grandfather leaning forward speaking gently to the boy who looks down at his feet, warm afternoon light through a window, plants and books behind"},
+   {"t":"زياد قعد يستنى لحد ما جدو خلّص، وبعدين حكى هو، وسمعوه كله.","b":"وبعدين أحكي أنا","p":"the boy sitting cross-legged on a cushion listening with big eyes, then the grandfather and mother smiling as the boy talks, tea and biscuits, cozy room"},
+   {"t":"من يومها زياد بقى يسمع لحد ما الكلام يخلص، ولقى إن الناس بتحكي حاجات أحلى.","p":"the boy and his grandfather walking hand in hand in a sunny street, both laughing, the old man talking and the boy listening, shops and palm trees"}
+  ]},
+ {"id":"clock-time","title":"عقارب الساعة","cat":"تعليمي","emoji":"⏰","color":"#3a6ea5","moral":"الوقت بيمشي، خلي كل حاجة في وقتها",
+  "chars":"a seven-year-old Egyptian girl named Malak with short dark hair and a purple dress, and her father in a grey shirt",
+  "pages":[
+   {"t":"ملك كانت دايمًا بتتأخر، وكل يوم تروح المدرسة وهي بتجري.","p":"a girl with short dark hair running down a sunny street with a school bag bouncing, school gate ahead, other children walking calmly"},
+   {"t":"بابا جاب ساعة كبيرة وعلّقها في الصالة، وقالها: «تعالي أعلّمك تقريها.»","p":"a father hanging a large round wall clock with tick marks and two hands in a bright living room, the girl standing on a chair pointing at it, sofa and plants"},
+   {"t":"العقرب القصير بيقول الساعة، والطويل بيقول الدقايق، ولما الطويل يلف لفة كاملة تبقى ساعة عدت.","p":"close view of a big friendly round wall clock face with simple tick marks and two hands, the girl and her father looking up at it, sunlight on the wall"},
+   {"t":"ملك بقيت تبص على الساعة قبل ما تنام، وتصحى بدري، وتوصل المدرسة قبل الجرس.","b":"أنا جاهزة بدري!","p":"the girl dressed and ready at the door in the morning with her bag, pointing happily at the wall clock, her father smiling with a cup of tea"},
+   {"t":"بقت ملك تقول لأصحابها: «الوقت بيمشي، خلي كل حاجة في وقتها.»","p":"the girl in the schoolyard with her friends around her laughing, sun above, school building behind, morning light"}
+  ]},
+ {"id":"fish-fly","title":"السمكة اللي عايزة تطير","cat":"حيوانات","emoji":"🐟","color":"#1f7a8c","moral":"اللي عندك أحلى من اللي بتتمناه",
+  "chars":"a small orange fish named Zain with big round eyes, a wise old grey fish with long whiskers, and a white seagull",
+  "pages":[
+   {"t":"زين سمكة صغيرة عايشة في بحيرة صافية، وكان نفسه يطير زي العصفور اللي فوق.","p":"underwater view of a small orange fish looking up at a white seagull flying over the water surface, sun rays through clear blue water, green plants"},
+   {"t":"كان كل يوم يقفز من المية ويقع تاني، ويقول: «ليه مش بقدر أطير؟»","p":"the small orange fish leaping out of the water and splashing back, frustrated face, ripples, the seagull circling above, sunny lake"},
+   {"t":"جات السمكة الكبيرة وقالتله: «انت عندك حاجة محدش عنده: بتعوم وتشوف تحت المية كل حاجة.»","p":"a wise old grey fish with long whiskers swimming beside the small fish, calm deep water, colorful coral and small fish around, soft light beams"},
+   {"t":"زين غطس تحت وشاف الشعاب والصدف والنجوم اللي في القاع، وقال: «دي أحلى من السما!»","b":"دي أحلى من السما!","p":"the small orange fish swimming through a bright underwater world with coral, shells and starfish on the sandy bottom, tiny bubbles, warm light"},
+   {"t":"ومن يومها زين بقى يفتخر إنه سمكة، وبيقفز من الفرح بس، مش عشان يطير.","p":"the small orange fish jumping high out of the water with a happy splash, the seagull flying beside it, golden sunset over the lake"}
+  ]},
+ {"id":"warm-blanket","title":"البطانية اللي بتدفّي","cat":"قصص قبل النوم","emoji":"🛏️","color":"#7a5ba8","moral":"الدفا مش بطانية بس، الدفا حضن",
+  "chars":"a five-year-old Egyptian girl named Hana with curly hair and a pink nightgown, and her grandmother in a white headscarf",
+  "pages":[
+   {"t":"بالليل الجو كان برد، وهنا كانت بتلف نفسها في بطانية صوف قديمة.","p":"a cozy bedroom at night, a little girl wrapped in a thick knitted wool blanket sitting by the window, moon and stars outside, warm lamp light"},
+   {"t":"سألت تيتا: «البطانية دي جات منين؟» قالتلها: «أنا اللي عملتها بإيديا زمان.»","p":"an old grandmother in a white headscarf sitting on the edge of the bed with knitting needles and a ball of yarn, the girl holding the blanket, warm lamp glow"},
+   {"t":"حكت تيتا إنها عملتها صفحة صفحة، وكل صفحة وهي بتشتغل كانت بتدعي لحفيدتها.","p":"close view of the grandmother's hands knitting colorful yarn beside a wooden ball of wool, the girl watching closely with her chin on the bed, soft warm light"},
+   {"t":"هنا حسّت إن البطانية بقت دافية أكتر، كأن فيها حضن كبير.","b":"كأنها حضن!","p":"the girl hugging the blanket to her cheek with closed eyes and a happy smile, the grandmother stroking her hair, night lamp, stars in the window"},
+   {"t":"نامت هنا وهي مبتسمة، والبطانية حوّطتها زي إيدين تيتا بالظبط.","p":"the girl asleep under the knitted blanket with a peaceful face, the grandmother quietly leaving the room with the lamp, moonlit window, warm tones"}
+  ]},
+ {"id":"library-adventure","title":"مغامرة في المكتبة","cat":"مغامرات","emoji":"📚","color":"#8a5a2b","moral":"الكتاب باب تسافر منه وانت مكانك",
+  "chars":"an eight-year-old Egyptian boy named Tarek with glasses and a blue t-shirt, and a kind librarian in a green cardigan with her hair in a bun",
+  "pages":[
+   {"t":"طارق دخل مكتبة كبيرة أول مرة، وشاف رفوف عالية مليانة كتب لحد السقف.","p":"a boy with glasses standing in the doorway of a big old library with tall wooden shelves full of books, warm light from high windows, a wooden ladder"},
+   {"t":"مشى بين الرفوف، وبقى يلف ويدور، وما لقاش باب الخروج.","p":"the boy walking between tall bookshelves looking around with a worried face, a long corridor of books, soft dusty light beams"},
+   {"t":"جات الست أمينة وقالتله: «مش تايه، انت في وسط حكايات كتير. اختار واحدة وأنا أوديك.»","p":"a kind librarian in a green cardigan kneeling beside the boy holding an open book, tall shelves behind, warm inviting light"},
+   {"t":"طارق اختار كتاب عن نيل مصر، وقعد يقرا، ولقى نفسه بيسافر ويسأل ويفرح.","b":"أنا في مصر القديمة!","p":"the boy sitting at a wooden table reading a big book with wide eyes and a smile, the librarian pouring water nearby, big windows, plants"},
+   {"t":"من يومها بقى يروح المكتبة كل أسبوع، وعرف إن الكتاب باب تسافر منه وانت مكانك.","p":"the boy leaving the library with three books under his arm in the afternoon sun, waving to the librarian at the door, street with trees"}
+  ]}
+]

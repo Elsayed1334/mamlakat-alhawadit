@@ -1,0 +1,65 @@
+[
+ {"id":"thank-worker","title":"شكرًا يا عم","cat":"قيم وأخلاق","emoji":"🧽","color":"#5a7a8a","moral":"كل واحد بيشتغل بيساعدك، اشكره",
+  "chars":"a seven-year-old Egyptian boy named Galal with short hair in a blue shirt, and a street cleaner in an orange vest",
+  "pages":[
+   {"t":"جالل كان بيرمي ورق الشيبس على الأرض، والعم اللي بينضّف الشارع شاله.","p":"a boy dropping a chip packet on a street pavement, an old cleaner in an orange vest sweeping nearby, sunny street, shops behind"},
+   {"t":"جالل مشي من غير ما يقول حاجة، والعم بصله وسكت.","p":"the boy walking away with his hands in his pockets while the cleaner watches, a dustbin beside him, afternoon light"},
+   {"t":"بابا شاف، وقاله: «الراجل ده بينضّف عشان احنا نعيش في مكان حلو. كلمة شكر مش هتقلّلك.»","p":"a father kneeling beside the boy talking gently and pointing at the cleaner, street with trees, warm light"},
+   {"t":"جالل راح للعم وقاله: «شكرًا يا عم، وأنا آسف.» ورمى الورق في الزبالة.","b":"شكرًا يا عم","p":"the boy standing in front of the cleaner apologizing with the paper in his hand then dropping it in the bin, the cleaner smiling, sunny street"},
+   {"t":"من يومها جالل بيسلّم على كل اللي بيشتغل في الشارع، وبيساعده لو يقدر.","p":"the boy greeting a street cleaner and a delivery man on the street, both smiling, warm morning light"}
+  ]},
+ {"id":"fair-play","title":"لعبة بأمانة","cat":"قيم وأخلاق","emoji":"⚽","color":"#4a8a5a","moral":"اللي بيلعب بأمانة بيكسب احترام",
+  "chars":"two eight-year-old Egyptian boys: Maged in a white shirt and Hamada in a green shirt, playing football in a street",
+  "pages":[
+   {"t":"ماجد وحمادة كانوا بيلعبوا كورة في الشارع، وماجد لمس الكورة بإيده وقال إنها جول.","p":"two boys playing football in a narrow street, one holding the ball up claiming a goal while the other protests, dusty street, warm light"},
+   {"t":"حمادة قاله: «دي مش جول، انت لمستها بإيدك.» وماجد فضل يجادل.","p":"close view of the two boys arguing in the street, the ball between them, other kids watching from a doorway, afternoon light"},
+   {"t":"قعدوا شوية ساكتين، وبعدين ماجد قال: «معاك حق، أنا غلطت. يبقى الكورة ليكم.»","b":"معاك حق","p":"the boy in the white shirt handing the ball to the other with an honest face, street background, warm light"},
+   {"t":"لعبوا من الأول، وحمادة كسب بجول حقيقي، وماجد بارك له.","p":"the two boys playing again and one scoring a real goal, both laughing, other kids cheering, sunny street"},
+   {"t":"ماجد عرف إنه لما يلعب بأمانة، الناس بتحبه أكتر من أي جول.","p":"the boys walking home together with the ball under one arm, sunset street, arms around shoulders"}
+  ]},
+ {"id":"sound-travel","title":"الصوت بيسافر","cat":"تعليمي","emoji":"🔊","color":"#6a5a9e","moral":"الصوت بيمشي ويوصل",
+  "chars":"a seven-year-old Egyptian girl named Heba with braids in a green dress, and her grandfather with a white beard",
+  "pages":[
+   {"t":"هبة خبّطت على الطربيزة، وسمعت الصوت، وسألت جدو: «الصوت ده جاي منين؟»","p":"a girl tapping a wooden table with her hand and looking curious, her grandfather sitting beside her, cozy room, warm light"},
+   {"t":"جدو حطّ إيده على الطربيزة وقالها: «حسّي بالرعشة. الطربيزة بتهتز وبتعمل صوت.»","p":"close view of the grandfather's hand on the table while the girl touches the tabletop, both concentrating, warm light"},
+   {"t":"بعدين جاب كوبايتين وخيط، وربطوهم، وسمعوا صوت بعض من أوضة لأوضة.","p":"the girl and grandfather holding two tin cans connected by a string across a room, talking into one, warm room, bright light"},
+   {"t":"قالها: «الصوت بيمشي في الهوا وفي الحاجات، وبيوصل لودانك.»","b":"سمعتك من بعيد!","p":"the girl laughing while speaking into the can, the grandfather listening at the other end, doorway between rooms, warm light"},
+   {"t":"من يومها هبة بقت تسمع أصوات كتير وتفكر: الصوت ده مشي إزاي لحد عندي؟","p":"the girl sitting by an open window listening to street sounds with a thoughtful smile, morning light"}
+  ]},
+ {"id":"dog-messenger","title":"الكلب اللي بيوصّل","cat":"حيوانات","emoji":"🐕","color":"#8a6a2b","moral":"اللي بيعتمد عليه الناس بيفرح",
+  "chars":"a medium brown dog with a red collar, a baker in a white apron, and an old grandmother",
+  "pages":[
+   {"t":"الكلب بندق كان كل يوم ياخد سلة الخبز من الفرن ويوصّلها لبيت جدته.","p":"a brown dog with a red collar carrying a small basket of bread in its mouth along a sunny street, a bakery behind, morning light"},
+   {"t":"يوم من الأيام، الهوا طيّر الخبز من السلة، وبندق مشي وسبه.","p":"bread rolls falling from the basket onto the dusty street with wind blowing, the dog looking back, warm light"},
+   {"t":"لما وصل، لقى الجدة مستنية، والسلة ناقصة، فحسّ إنه قصّر.","p":"an old woman at a doorway looking at the basket with fewer bread rolls, the dog sitting with lowered head, warm afternoon"},
+   {"t":"رجع بندق يجري وجاب الخبز اللي وقع، ووصل السلة كاملة.","b":"جبتها كلها!","p":"the dog running back with the fallen bread in its mouth then delivering the full basket, the grandmother smiling, warm light"},
+   {"t":"ومن يومها بقى يمشي بالراحة ويبص على السلة، والناس بقت تعتمد عليه.","p":"the dog walking carefully with the basket and a steady head, people greeting him on the street, sunny morning"}
+  ]},
+ {"id":"owl-night","title":"البومة اللي بتصحى بالليل","cat":"حيوانات","emoji":"🦉","color":"#5a6a7a","moral":"مش كل الناس زيك، وده عادي",
+  "chars":"a small grey owl with big round eyes, a rooster, and a group of daytime birds",
+  "pages":[
+   {"t":"البومة كانت بتصحى بالليل وتنام بالنهار، فمحدش كان بيلعب معاها.","p":"a small grey owl sitting awake on a branch at night with other birds asleep in nests, moonlight, quiet forest"},
+   {"t":"الصبح، كل الطيور بتغني، والبومة بتقفل عينيها تعبانة.","p":"the owl with drooping eyes on a branch while other birds sing around it in bright morning light"},
+   {"t":"الديك قالها: «انتي عكسنا!» فقالت: «أنا بشوف في الضلمة، وانتم بتشوفوا في النور.»","p":"a rooster talking to the owl on a fence, the owl opening its big eyes, morning light, farm"},
+   {"t":"في الليل، البومة شافت الفأر بيقرّب من البيض، ونبّهت الكل.","b":"أنا شفت في الضلمة!","p":"the owl flying in the moonlight calling out, a mouse running away, birds waking, night forest"},
+   {"t":"ومن يومها الطيور بقت تحترم البومة، وعرفوا إن اللي مختلف مش غلط.","p":"the owl and the birds together at dawn, the rooster beside the owl, warm sunrise colors"}
+  ]},
+ {"id":"roof-tent","title":"خيمة على السطح","cat":"مغامرات","emoji":"⛺","color":"#7a5a4a","moral":"أي مكان بيبقى مغامرة مع اللي بتحبه",
+  "chars":"an eight-year-old Egyptian boy named Fares with short hair in a green shirt, and his father in a grey shirt",
+  "pages":[
+   {"t":"فارس عايز يخيّم، بس مش مسافرين، فبابا قاله: «تعال نعمل خيمة على السطح.»","p":"a boy and his father on a rooftop carrying a blanket, poles and a rope, city rooftops behind, late afternoon light"},
+   {"t":"شدّوا البطانية بين كرسيين، وحطّوا سجادة وكيس فشار.","p":"a blanket tent stretched between two chairs on a rooftop with a rug and popcorn inside, the boy crawling in, warm light"},
+   {"t":"قعدوا جوه، وبابا حكى حكاية عن أول مرة ركب فيها قطر.","p":"the father and son sitting inside the blanket tent with a small lamp, the father talking and the boy listening, night, warm glow"},
+   {"t":"بعدين بصّوا على السما، وفارس عدّ النجوم لحد ما غلبته عينه.","b":"دي أحلى خيمة!","p":"the boy and his father lying on their backs looking at a starry sky from the rooftop, city lights below, night"},
+   {"t":"الصبح، فارس قال: «مش محتاجين نسافر عشان نتبسط.»","p":"the boy and his father having breakfast beside the tent on the rooftop, morning sun, city rooftops, happy"}
+  ]},
+ {"id":"moon-shapes","title":"القمر بيتغير","cat":"قصص قبل النوم","emoji":"🌗","color":"#4a5a8a","moral":"القمر بيتغير، وفي كل شكل له جماله",
+  "chars":"a six-year-old Egyptian girl named Hala with long hair in a blue nightgown, and her father in a grey shirt",
+  "pages":[
+   {"t":"هالة بتبص على القمر كل ليلة، ولاحظت إنه بيتغير.","p":"a girl in a blue nightgown looking out a window at a crescent moon, night sky with stars, cozy room"},
+   {"t":"سألت بابا: «امبارح كان نص، والنهاردة بقى رفيع!»","p":"the girl pointing at the moon while talking to her father at the window, night, warm room light"},
+   {"t":"بابا جاب كورة وكشّاف، وأضاء الكورة قدامها وقالها: «شوفي قد إيه بيبان منها نور.»","p":"a father holding a ball and a flashlight in a dim room, the lit part of the ball visible, the girl watching closely"},
+   {"t":"«القمر ثابت، بس احنا بنشوف الجزء المنوّر بس، وده اللي بيتغير.»","b":"يعني القمر زي ما هو!","p":"close view of the ball half-lit by the flashlight, the girl's amazed face, dim room"},
+   {"t":"نامت هالة وهي عارفة إن القمر بيغيّر شكله، وفي كل شكل ليه جماله.","p":"the girl asleep in bed with moonlight on the pillow, a full moon outside the window, peaceful"}
+  ]}
+]

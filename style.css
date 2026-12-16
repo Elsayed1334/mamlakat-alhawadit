@@ -91,7 +91,7 @@ main{padding:6px 14px 10px;max-width:760px;margin:0 auto}
 .rbar{display:flex;align-items:center;gap:10px;padding:10px 12px;color:#fff}
 .rbar .iconbtn{background:rgba(255,255,255,.14);color:#fff;box-shadow:none;font-size:15px}
 .rtitle{flex:1;font-weight:900;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.stage{flex:1;position:relative;display:grid;place-items:center;overflow:hidden;padding:0 6px}
+.stage{flex:1;position:relative;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;overflow:hidden;padding:0 6px}
 .stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:16px;display:block}
 .startcard,.moralcard{
   position:absolute;inset:auto 16px 18px 16px;background:rgba(255,253,247,.97);border-radius:24px;

@@ -2477,5 +2477,47 @@ var STORIES=[
     "audio": "audio/count-clouds-5.mp3"
    }
   ]
+ },
+ {
+  "id": "nile-boat",
+  "title": "رحلة في النيل",
+  "cat": "مغامرات",
+  "emoji": "⛵",
+  "color": "#2a7f9e",
+  "moral": "النيل عطية، سيب المكان نضيف",
+  "cover": "img/nile-boat/cover.webp",
+  "thumb": "img/nile-boat/thumb.webp",
+  "pages": [
+   {
+    "t": "ياسين ركب فلوكة مع جدو في النيل أول مرة، والهوا كان بيحرّك الشراع.",
+    "b": null,
+    "img": "img/nile-boat/1.webp",
+    "audio": "audio/nile-boat-1.mp3"
+   },
+   {
+    "t": "شاف المية واسعة، والطير بيطير فوق، والسمك بيقفز جنب القارب.",
+    "b": null,
+    "img": "img/nile-boat/2.webp",
+    "audio": "audio/nile-boat-2.mp3"
+   },
+   {
+    "t": "بس في حتة، لقوا زجاجات وبلاستيك عايمين على المية.",
+    "b": null,
+    "img": "img/nile-boat/3.webp",
+    "audio": "audio/nile-boat-3.mp3"
+   },
+   {
+    "t": "قال جدو: «النيل عطية، اللي بيرمي فيه حاجة بيأذي نفسه.» وياسين لمّ الزبالة في كيس.",
+    "b": "النيل عطية",
+    "img": "img/nile-boat/4.webp",
+    "audio": "audio/nile-boat-4.mp3"
+   },
+   {
+    "t": "رجعوا البيت والقارب نضيف، وياسين بقى يقول لأصحابه: «سيبوا النيل نضيف.»",
+    "b": null,
+    "img": "img/nile-boat/5.webp",
+    "audio": "audio/nile-boat-5.mp3"
+   }
+  ]
  }
 ];

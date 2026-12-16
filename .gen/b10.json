@@ -1,0 +1,65 @@
+[
+ {"id":"help-at-home","title":"أساعد من غير ما حد يطلب","cat":"قيم وأخلاق","emoji":"🧹","color":"#5a8a6a","moral":"ساعد من غير ما حد يطلب",
+  "chars":"a seven-year-old Egyptian boy named Yasser with short hair in a yellow t-shirt, and his mother in a headscarf",
+  "pages":[
+   {"t":"ماما كانت بتشتغل في البيت لوحدها، وياسر قاعد بيلعب وبيتفرج.","p":"a mother in a headscarf carrying a basket of laundry in a sunny apartment, the boy sitting on the floor with toys, afternoon light"},
+   {"t":"شاف وشها تعبان، وحسّ إنه لازم يعمل حاجة من غير ما حد يقولّه.","p":"close view of the boy looking at his mother with a thoughtful face, toys in his hands, warm room light"},
+   {"t":"قام رتّب لعبه، وحطّ الأطباق في المطبخ، وسقى الزرع.","p":"the boy putting toys in a box then carrying a plate to the kitchen, a small watering can beside a plant, bright apartment"},
+   {"t":"لما ماما دخلت، لقيت الأوضة مرتّبة ووشها ضحك.","b":"انت عملت ده كله؟","p":"the mother standing in the doorway with a surprised happy face, the tidy room behind her, the boy smiling, warm light"},
+   {"t":"وياسر عرف إنه لما يساعد من غير ما حد يطلب، الفرحة بتبقى أكبر.","p":"the boy and his mother sitting together on the sofa laughing, tidy room, tea on the table, warm evening light"}
+  ]},
+ {"id":"humble-win","title":"اللي بيكسب ومبيتكبرش","cat":"قيم وأخلاق","emoji":"🏅","color":"#b58a3a","moral":"اللي بيكسب ومبيتكبرش بيكسب أصحابه",
+  "chars":"an eight-year-old Egyptian boy named Zain with curly hair in a red shirt, and his classmates in a school race",
+  "pages":[
+   {"t":"زين كسب سباق المدرسة، وقعد يقول لكل الناس إنه الأسرع في المدرسة كلها.","p":"a boy in a red shirt holding a small trophy in a school yard, other children around him, sunny day"},
+   {"t":"بعد شوية، محدش عايز يلعب معاه، ولقى نفسه لوحده في الفسحة.","p":"the boy standing alone in the school yard with the trophy in his hand, other children playing together far away, afternoon light"},
+   {"t":"المدرب قاله: «السرعة حلوة، بس الكلام الكبير بيخلي الناس تبعد.»","p":"a sports coach talking to the boy on the field with a hand on his shoulder, goal posts behind, warm light"},
+   {"t":"تاني يوم، زين راح للي خسر السباق وقاله: «تعال نتدرب سوا.»","b":"تعال نتدرب سوا","p":"the boy in the red shirt talking to a sad classmate on the field, both with a football, sunny morning"},
+   {"t":"من يومها بقى يساعد أصحابه، وبقى محبوب أكتر من أي كأس.","p":"the boy running and laughing with his classmates on the field, no trophy in hand, bright day"}
+  ]},
+ {"id":"heartbeat","title":"قلبي بيجري معايا","cat":"تعليمي","emoji":"❤️","color":"#b04a5a","moral":"قلبك بيشتغل عشان تلعب",
+  "chars":"a seven-year-old Egyptian boy named Ashraf with short hair in a blue shirt, and his mother in a headscarf",
+  "pages":[
+   {"t":"أشرف جري في الشارع، وبعد شوية حسّ قلبه بيدق بسرعة.","p":"a boy running on a sunny street with his hand on his chest and a surprised expression, houses and trees behind"},
+   {"t":"راح لماما وقالها: «قلبي بيخبط جامد!» حطّت إيدها على صدره وقالتله: «استنى شوية.»","p":"the boy standing in front of his mother in a doorway, her hand on his chest, warm afternoon light"},
+   {"t":"بعد دقيقتين، الدق بقى هادي، فقالتله: «قلبك بيشتغل أسرع لما تجري، عشان يوصل دم لكل جسمك.»","p":"the mother kneeling beside the boy explaining with a hand on his chest and the other pointing at his legs, warm light, simple home"},
+   {"t":"أشرف حطّ إيده على قلبه تاني وحسّه بيدق، وقال: «يعني هو بيساعدني أجري!»","b":"هو بيساعدني!","p":"the boy with his hand on his chest smiling with wide eyes, the mother laughing beside him, sunny doorway"},
+   {"t":"من يومها بقى يلعب ويجري براحته، وبيسيب نفسه يرتاح لما قلبه يدق بسرعة.","p":"the boy sitting on a bench resting after playing and drinking water, warm late afternoon light, park"}
+  ]},
+ {"id":"float-sink","title":"بيطفو ولا بيغرق؟","cat":"تعليمي","emoji":"🥚","color":"#3a8ab5","moral":"جرب وشوف، مش تخمّن",
+  "chars":"a six-year-old Egyptian girl named Yara with a ponytail in a yellow shirt, and her father in a grey shirt",
+  "pages":[
+   {"t":"يارا كانت بتلعب في البانيو، ولقت فلينة بتطفو وملعقة بتغرق.","p":"a girl playing in a bathtub with a cork and a metal spoon, water splashing, bright bathroom, morning light"},
+   {"t":"سألت بابا: «ليه دي بتطفو ودي بتغرق؟» قالها: «تعالي نجرّب حاجات من المطبخ.»","p":"the girl talking to her father at the bathroom door while he holds a small basin, bright hallway"},
+   {"t":"حطّوا في طبق مية: بيضة، وطماطم، وغطا بلاستيك، وعملة معدنية.","p":"a bowl of water on a kitchen table with an egg, a tomato, a plastic lid and a coin beside it, the girl and her father watching, bright light"},
+   {"t":"الغطا والطماطم طفوا، والعملة والبيضة غرقوا — والبيضة طفت لما حطّوا ملح!","b":"الملح غيّر كل حاجة!","p":"the girl dropping salt into the bowl with the egg floating, amazed face, the father pointing, bright kitchen"},
+   {"t":"يارا كتبت النتيجة، وبقت كل يوم تجرب حاجة جديدة وتقول: «جرب وشوف.»","p":"the girl writing results in a notebook beside the bowl, the father bringing more items, sunny kitchen"}
+  ]},
+ {"id":"donkey-talent","title":"الحمار اللي بيغنّي","cat":"حيوانات","emoji":"🫏","color":"#7a6a5a","moral":"كل واحد عنده موهبة، دوّر عليها",
+  "chars":"a grey donkey with long ears, a rooster, and a goat in a farmyard",
+  "pages":[
+   {"t":"الحمار كان بيحاول يعمل زي الديك ويصحّي الناس، بس صوته كان بيخضّهم.","p":"a grey donkey braying loudly in a farmyard at dawn, a rooster on the fence looking at him, farm buildings, early light"},
+   {"t":"الحيوانات قالتله: «صوتك مش حلو.» فقعد لوحده زعلان ورا الحظيرة.","p":"the donkey standing alone behind a barn with a sad face, other animals in the distance, warm afternoon"},
+   {"t":"في الليل، حد غريب دخل المزرعة، فالحمار خبّط برجله ونهق بصوت عالي خضّه.","p":"a dark farmyard at night with a shadowy figure near the gate, the donkey raising its head and stomping, moonlight"},
+   {"t":"صاحب المزرعة صحى وشكر الحمار، والحيوانات عرفت إن صوته مفيد.","b":"صوتك حمانا!","p":"a farmer with a lantern standing beside the donkey, animals gathering around, night, warm lantern light"},
+   {"t":"ومن يومها الحمار بيعرف إن كل واحد عنده حاجة بيعملها أحلى من غيره.","p":"the donkey standing proudly among the farm animals in the morning sun, rooster on the fence, warm light"}
+  ]},
+ {"id":"stage-fear","title":"أغني قدام الكل","cat":"حيوانات","emoji":"🐤","color":"#b59a3a","moral":"لو خفت، خد نفس وابدأ",
+  "chars":"a small yellow canary bird, many birds watching from branches, and a wise old owl",
+  "pages":[
+   {"t":"في حفلة الغابة، الدور جه على الكناري الصغير يغني قدام كل الطيور.","p":"a small yellow canary standing on a branch stage with many birds watching from surrounding branches, jungle clearing, warm light"},
+   {"t":"فتح بقه ومطلعش صوت، وحسّ إن رجليه بترتعش.","p":"close view of the canary with its beak open but silent and wide scared eyes, birds waiting, soft light"},
+   {"t":"البومة الحكيمة قالتله من أول صف: «خد نفس كبير، وبصّ على صاحبك.»","p":"a wise old owl in the front row talking to the canary, the canary looking at a small friend bird nearby, jungle"},
+   {"t":"الكناري خد نفس، وبصّ على صاحبه، وغنّى أحلى غنا في الحفلة.","b":"غنى!","p":"the canary singing with its chest up and eyes bright, birds listening happily, warm golden light"},
+   {"t":"ومن يومها بقى يقول لأي صاحبه خايف: «خد نفس، وابدأ، وهتلاقي نفسك بتغني.»","p":"the canary on a branch teaching a small nervous bird, both with open beaks, sunny jungle"}
+  ]},
+ {"id":"new-school","title":"يوم في مدرسة جديدة","cat":"مغامرات","emoji":"🎒","color":"#4a7a9e","moral":"ابتسم وعرّف نفسك",
+  "chars":"a seven-year-old Egyptian boy named Wael with short hair in a red shirt, and new classmates",
+  "pages":[
+   {"t":"وليد دخل مدرسة جديدة، ووقف في الفصل ومش عارف يقول إيه.","p":"a boy in a red shirt standing at the front of a classroom holding his bag, many children looking at him, sunlight through windows"},
+   {"t":"الفصل كله بصله، فوشّه احمرّ وحسّ إنه عايز يهرب.","p":"close view of the boy with a flushed face looking down at his shoes, classmates in the background, warm classroom light"},
+   {"t":"افتكر كلام ماما: «ابتسم، وقول اسمك، واسأل حد يلعب معاك.»","p":"the boy lifting his head with a small smile, a soft glow around him, classroom background"},
+   {"t":"قال بصوت واطي: «أنا وليد، مين يحب نلعب كورة؟» فطلع له صوتين في نفس الوقت.","b":"أنا! أنا!","p":"the boy smiling and speaking in the classroom while two classmates raise their hands eagerly, bright light"},
+   {"t":"في الفسحة، وليد كان بيلعب مع أصحابه الجدد كأنه في المدرسة من زمان.","p":"the boy playing football in the school yard with new friends and laughing, sunny afternoon"}
+  ]}
+]

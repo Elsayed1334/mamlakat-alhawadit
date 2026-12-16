@@ -30,3 +30,16 @@
   - عند **~٣٠٠ حدوتة**: نقسم البيانات — `stories.js` يبقى فهرس خفيف (id/title/cat/emoji/color/moral/cover/thumb بس) وملف لكل حكاية في `data/<id>.json` بيتحمّل لما الحكاية تفتح. التعديل في `build.py`/`mkbatch.py` + `app.js`.
 - الميديا: ١٠٥ ميجا لـ٧٠ حدوتة (≈١.٥ ميجا للحكاية) → **~١.٥ جيجا عند ١٠٠٠**، وحد GitHub Pages المنشور ١ جيجا.
   - عند **~٤٥٠-٥٠٠ حدوتة**: نقل `img/` و`audio/` لريبو `hawadit-media` وقراءتهم من jsDelivr، مع اختبار على اللايف قبل النقل الكامل (موافقة الأب موجودة).
+
+## خطة جولة ١٢:١٠ بالليل (الأولوية بالترتيب — الحصة ٢١٠ صور)
+١. الناقص من b6: ٧ صور بس (`five-senses` ص٣، `old-house` ص١، `farm-day` ص١ و٣، `big-bed` ص٣، `wait-for-mom` ص٤ و٥) → `finish .gen/b6.json` = ٥ حواديت فورًا.
+٢. بعدها b7 → b8 → b9 → b10 → b11 → b12 → b13 → b14 (٥٠ حدوتة / ٢٥٠ صورة) — كل دفعة ٣٥ صورة: لما تخلص صورها اعمل `finish` وارفع على طول.
+**البرومبتات محضّرة بالفعل** في `.gen/prompts/<sid>-<n>.txt` (صندوق العمل، مش في الريبو):
+```
+tools image create --aspect-ratio 3:4 --image-size 1K --model-mode fast \
+  --output-filename mk-<sid>-<n>.png --prompt-file /downloads/mamlakat/.gen/prompts/<sid>-<n>.txt \
+  --json --async img-<sid>-<n>
+```
+٣. ١٦ صورة بالتوازي في المقدمة (من غير `&`)، واللي يفشل يتعاد فورًا في نفس الجولة.
+٤. أول ما يظهر «daily image limit reached»: وقّف، ارفع أي دفعة كاملة، وبلّغ.
+٥. **الأولوية للصور مش للكتابة** في جولة نص الليل — المحتوى جاهز.

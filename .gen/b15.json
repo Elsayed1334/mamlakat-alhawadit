@@ -1,0 +1,47 @@
+[
+ {"id":"honest-friend","title":"صاحبي الصادق","cat":"قيم وأخلاق","emoji":"🧑‍🤝‍🧑","color":"#4a6a9e","moral":"الصاحب الصادق أنفع من اللي بيقول آه دايماً",
+  "chars":"two nine-year-old Egyptian boys: Karim in a blue shirt and Nader in a green shirt",
+  "pages":[
+   {"t":"كريم كان بيعمل مشروع المدرسة، ونادر صاحبه بيقول له على كل حاجة «حلو».","p":"two boys at a desk with a school project made of cardboard and colors, one nodding approvingly, sunny room"},
+   {"t":"بس المشروع كان فيه غلط كبير، والمدرس قاله إنه لازم يتعدل.","p":"a teacher pointing at the project on a desk while the boy looks confused, classroom, warm light"},
+   {"t":"كريم قال لنادر: «انت قلتلي حلو!» نادر قاله: «أنا مكنتش عايز أزعلك.»","p":"the two boys standing in a school corridor talking, one with a disappointed face, lockers behind"},
+   {"t":"كريم قاله: «أنا محتاج تعرفني الغلط قبل المدرس. ده اللي بيساعدني.»","b":"عرفني الغلط","p":"the boy in the blue shirt talking honestly to his friend, both serious, school yard, warm light"},
+   {"t":"من يومها نادر بقى يقول الحقيقة، والمشروع الجاي طلع أحلى بكتير.","p":"the two boys fixing a new project together at a desk, both smiling, sunny room"}
+  ]},
+ {"id":"kind-words","title":"الكلمة الحلوة","cat":"قيم وأخلاق","emoji":"💬","color":"#b5763a","moral":"الكلمة الحلوة بتفتح القلوب",
+  "chars":"a seven-year-old Egyptian girl named Mai with short hair in a yellow dress, and her grandmother in a white headscarf",
+  "pages":[
+   {"t":"مي كانت بتتكلم بخشونة مع أخوها، وكل مرة يزعل ويسيبها.","p":"a girl in a yellow dress talking with a hard expression to her little brother walking away, living room, warm light"},
+   {"t":"تيتا قالتلها: «الكلمة زي الباب. الحلوة بتفتح، والوحشة بتقفل.»","p":"an old grandmother in a white headscarf sitting beside the girl on a sofa talking gently, warm room"},
+   {"t":"مي جرّبت تطلب من أخوها اللعبة بكلام حلو، فاداها على طول.","b":"ممكن ألعب بيها شوية؟","p":"the girl asking her brother politely while he hands her a toy with a smile, warm light"},
+   {"t":"في المدرسة، قالت لصاحبتها: «رسمتك حلوة أوي.» فصاحبتها فرحت اليوم كله.","p":"the girl talking to a classmate and pointing at a drawing, the classmate beaming, classroom, sunny"},
+   {"t":"ومن يومها مي بقت تختار كلامها، ولقت الناس بتحبها أكتر.","p":"the girl walking home with friends laughing, sunset street, warm colors"}
+  ]},
+ {"id":"baby-tooth","title":"سني وقعت","cat":"تعليمي","emoji":"🦷","color":"#4a8a8a","moral":"سقوط السن علامة إنك بتكبر",
+  "chars":"a six-year-old Egyptian boy named Mokhtar with curly hair in a red shirt, and his mother in a headscarf",
+  "pages":[
+   {"t":"مختار كان بياكل تفاحة، وحسّ إن سنة من سنانه بتتحرك.","p":"a boy eating an apple and touching his mouth with a surprised face, kitchen table, morning light"},
+   {"t":"خاف وقال لماما: «سني هتقع!» قالتله: «دي سنة لبنية، وهتقع عشان تكبر.»","p":"the mother kneeling beside the boy in the bathroom looking at his teeth in a small mirror, warm light"},
+   {"t":"وضّحتله إن السن اللبنية بتقع والتانية بتطلع مكانها أقوى.","p":"the mother drawing a simple tooth on paper with an arrow to a bigger tooth while the boy watches, warm room"},
+   {"t":"بعد أيام، السن وقعت وهو بيلعب، وحطّها تحت المخدة.","b":"وقعت!","p":"the boy holding a small tooth in his hand with a wide smile, bedroom with toys, warm light"},
+   {"t":"بعد أسبوع، طلعت سنة جديدة، ومختار بقى يضحك ويوريها لكل الناس.","p":"the boy smiling in front of a mirror showing his new tooth with his mother laughing behind, bright bathroom"}
+  ]},
+ {"id":"winter-sleep","title":"اللي بينام في الشتا","cat":"تعليمي","emoji":"🐻","color":"#4a6a7a","moral":"كل حيوان بيعرف يحمي نفسه",
+  "chars":"a seven-year-old Egyptian girl named Reem with braids in a green coat, and her grandfather with a white beard",
+  "pages":[
+   {"t":"ريم سألت جدو في الشتا: «الحيوانات بتعمل إيه في البرد؟»","p":"a girl in a green coat walking with her grandfather in a cold garden, bare trees, soft grey light"},
+   {"t":"قالها: «في حيوانات بتنام طول الشتا زي الدب والقنفد.»","p":"the grandfather pointing at a tree hollow while talking, cold garden, warm clothes"},
+   {"t":"«وفي طيور بتسافر بلد دافية، وفي حيوانات بتخبّي أكل قبل الشتا.»","p":"the grandfather showing three things on his fingers while the girl listens, winter garden"},
+   {"t":"ريم قالت: «يعني كل واحد عنده طريقته!»","b":"كل واحد ليه طريقته","p":"the girl smiling and counting on her fingers while the grandfather nods, cold garden, warm light"},
+   {"t":"رجعوا البيت، ورسمت صفحة عن كل حيوان وطريقته في الشتا.","p":"the girl drawing animals in a notebook at a warm table with tea, winter window behind"}
+  ]},
+ {"id":"ant-rain","title":"النملة والمطر","cat":"حيوانات","emoji":"🐜","color":"#5a5a6a","moral":"الاستعداد بيحميك",
+  "chars":"a small black ant, a line of ants, and dark rain clouds over a garden",
+  "pages":[
+   {"t":"النمل كانوا شايلين أكل للمخزن، والدنيا كانت هادية.","p":"a line of ants carrying crumbs across a garden path, sunny sky, green plants"},
+   {"t":"نملة صغيرة شافت سحابة سودا في السما وقالت: «المطر جاي.»","p":"a small ant looking up at dark clouds gathering over the garden path, wind in the leaves"},
+   {"t":"صحابها ضحكوا وقالوا: «لسه الشمس طالعة!»","p":"several ants standing near the path while others keep working, a sunny patch on the ground"},
+   {"t":"النملة الصغيرة كمّلت شيل وسدّت باب المخزن، وأول ما نزل المطر، كانوا كلهم جوه.","b":"قفلت الباب!","p":"the small ant closing the nest entrance with soil while rain starts, other ants inside, dark sky"},
+   {"t":"لما المطر خلص، النمل التاني كان بيحاول يدخل، ولقى المخزن سليم وشبعان.","p":"the ant nest intact after the rain with ants coming out, wet garden, sunlight returning"}
+  ]}
+]

@@ -1,0 +1,47 @@
+[
+ {"id":"new-baby","title":"أخويا الجديد","cat":"قيم وأخلاق","emoji":"👶","color":"#c26a8a","moral":"الحب مابيتقسمش، بيكبر",
+  "chars":"a five-year-old Egyptian girl named Mariam with short hair in a red dress, her mother holding a newborn baby, and her father",
+  "pages":[
+   {"t":"مريم كانت مبسوطة إن عندها أخ جديد، بس لما شافته بياخد حضن ماما كله، زعلت.","p":"a little girl in a red dress standing at the doorway looking at her mother holding a newborn baby in a blanket, warm bedroom, soft light, her face sad"},
+   {"t":"بقت تقعد لوحدها في الأوضة، ومش عايزة تتكلم مع حد.","p":"the girl sitting alone on the floor of her room hugging her knees, toys untouched around her, afternoon light through the window"},
+   {"t":"بابا قعد جانبها وقالها: «الحب مش حاجة بتتقسم. الحب بيكبر لما يبقى فيه حد جديد.»","p":"a father sitting on the floor beside the girl talking gently with his hand on her shoulder, warm room, soft evening light"},
+   {"t":"مريم راحت لبابا وماما وقالت: «أنا عايزة أساعدكم.» وشالت إيد البيبي.","b":"أنا الكبيرة!","p":"the girl standing by the bed reaching to hold the baby's tiny hand, the mother and father smiling, warm golden light"},
+   {"t":"بعد شهور، البيبي بقى يضحك لما يشوفها، ومريم عرفت إن الحب كبر مش قلّ.","p":"the girl sitting on the floor playing with the crawling baby, both laughing, toys around, bright sunny room"}
+  ]},
+ {"id":"shadow-fun","title":"الظل","cat":"تعليمي","emoji":"🌞","color":"#d99a2b","moral":"الظل بيوريك الشمس فين",
+  "chars":"a six-year-old Egyptian boy named Selim with curly hair and a yellow t-shirt, in a sunny courtyard",
+  "pages":[
+   {"t":"سليم كان بيلعب في الحوش، ولقى حاجة سودا ماشية معاه على الأرض.","p":"a boy in a yellow t-shirt walking in a sunny courtyard looking down at his own long shadow on the ground with a puzzled face, mud brick wall"},
+   {"t":"جري، الظل جري معاه. وقف، الظل وقف. ضحك وقال: «انت مين؟»","p":"the boy running across the courtyard with his shadow following, arms out, dust in the air, warm sunlight, energetic pose"},
+   {"t":"بابا قاله: «ده ظلك. بيظهر لما الشمس تضرب فيك، ومكانه بيتغير مع الشمس.»","p":"a father kneeling beside the boy pointing at the shadow and up at the sun, both looking, courtyard with a tree"},
+   {"t":"قعد سليم يجرّب: الصبح ظله طويل، والضهر قصير، وقبل المغرب رجع طويل تاني.","b":"بقى قصير!","p":"the same boy in one courtyard at different times of day with short and long shadows, sunny, warm light"},
+   {"t":"بقى سليم يعرف الوقت من ظله، ويقول لأصحابه: «شوفوا الشمس فين!»","p":"the boy showing his friends his shadow in the courtyard, kids pointing at the sky, bright afternoon, cheerful"}
+  ]},
+ {"id":"nest-build","title":"العصفور اللي بنى عشّه","cat":"حيوانات","emoji":"🪺","color":"#6b8f4e","moral":"البيت بيتعب فيه، وبيستاهل",
+  "chars":"a small brown sparrow with a striped chest, in a green garden",
+  "pages":[
+   {"t":"عصفور صغير كان عايش على شجرة، وجات ريح قوية كسرت عشّه.","p":"a small brown sparrow perched on a broken nest in a garden tree after a storm, twigs scattered on the ground, grey sky clearing"},
+   {"t":"قعد يجمّع قش وورق وخيوط، وبنى من تاني، بس الريح رجعت كسرته.","p":"the sparrow carrying a twig in its beak to a half-built nest, wind blowing leaves, determined little bird, garden background"},
+   {"t":"جرب تالت مرة، وبنى العش في حتة مستخبية بين الفروع.","p":"the sparrow weaving twigs into a deep nest hidden between thick branches, focused, soft green light, leaves around"},
+   {"t":"المرة دي العش ثبت، وحطّ فيه تلات بيضات صغيرة.","b":"خلصت!","p":"the finished nest with three small eggs inside, the sparrow sitting proudly beside it, warm sunlight through leaves"},
+   {"t":"لما الكتاكيت طلعت، العصفور بص للعش وقال: «تعبان، بس ده بيتي أنا.»","p":"three tiny chicks with open beaks in the nest, the parent sparrow feeding them, green garden, golden morning light"}
+  ]},
+ {"id":"zoo-day","title":"يوم في حديقة الحيوانات","cat":"مغامرات","emoji":"🦁","color":"#b8763a","moral":"الحيوانات ليها بيوت، سيبها في حالها",
+  "chars":"a seven-year-old Egyptian boy named Yehia with a green cap, his little sister in a pink dress, and their mother",
+  "pages":[
+   {"t":"يهيا وأخته راحوا حديقة الحيوانات مع ماما، وكانوا مبسوطين جدًا.","p":"a boy in a green cap and his little sister in a pink dress walking hand in hand with their mother at a zoo entrance, trees, sunny morning"},
+   {"t":"عند القفص، لقوا ولد بيخبّط على الزجاج عشان النمر يتحرك.","p":"a child banging on the glass of a tiger enclosure, the tiger stepping back nervous, other visitors watching, the boy looking concerned"},
+   {"t":"يهيا قاله: «بلاش، هو في بيته، واحنا الضيوف.»","b":"احنا الضيوف!","p":"the boy in the green cap talking to the other child with a serious face and a raised hand, the tiger watching from inside, zoo path"},
+   {"t":"الولد بطّل، والنمر رجع قعد في مكانه وفتح عينه بهدوء.","p":"the tiger lying down calmly in its enclosure looking at the visitors, the children watching quietly from a distance, warm light"},
+   {"t":"رجعوا البيت ويهيا بيقول: «الحيوانات ليها بيوت، سيبها في حالها.»","p":"the boy and his sister walking out of the zoo gate with their mother, sunset light, both smiling and talking"}
+  ]},
+ {"id":"hero-dream","title":"بطل قبل النوم","cat":"قصص قبل النوم","emoji":"🦸","color":"#4a6fa5","moral":"خيالك بيخليك شجاع",
+  "chars":"a six-year-old Egyptian boy named Tamer in blue pyjamas, and his mother in a headscarf",
+  "pages":[
+   {"t":"بالليل، تمر كان بيخاف من الصوت اللي في الشارع، ومش عارف ينام.","p":"a boy in blue pyjamas sitting up in bed at night hugging his knees, listening, moonlight through the window, a shadow on the wall"},
+   {"t":"ماما دخلت وقالتله: «تخيل نفسك بطل بيحمي البيت.»","p":"a mother in a headscarf sitting on the edge of the bed talking to the boy, warm night lamp, gentle smile"},
+   {"t":"قفل تمر عينيه وتخيل نفسه بطل لابس عباية، بيمشي في الشارع ويطمن الناس.","p":"the boy with his eyes closed smiling, a dreamy glow around him, an imagined small hero in a cape walking a moonlit street"},
+   {"t":"فتح عينه، لقى الصوت بقى عادي، وقال: «أنا مش خايف.»","b":"أنا مش خايف","p":"the boy lying down with a confident smile, blanket up to his chest, warm lamp, calm room"},
+   {"t":"نام تمر وهو حاسس إنه بطل، وفي الصبح حكى لماما كل حاجة.","p":"the boy asleep peacefully with morning light through the window, then sitting at breakfast telling his mother with excited hands, sunny kitchen"}
+  ]}
+]

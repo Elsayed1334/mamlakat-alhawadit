@@ -2519,5 +2519,131 @@ var STORIES=[
     "audio": "audio/nile-boat-5.mp3"
    }
   ]
+ },
+ {
+  "id": "shadow-fun",
+  "title": "الظل",
+  "cat": "تعليمي",
+  "emoji": "🌞",
+  "color": "#d99a2b",
+  "moral": "الظل بيوريك الشمس فين",
+  "cover": "img/shadow-fun/cover.webp",
+  "thumb": "img/shadow-fun/thumb.webp",
+  "pages": [
+   {
+    "t": "سليم كان بيلعب في الحوش، ولقى حاجة سودا ماشية معاه على الأرض.",
+    "b": null,
+    "img": "img/shadow-fun/1.webp",
+    "audio": "audio/shadow-fun-1.mp3"
+   },
+   {
+    "t": "جري، الظل جري معاه. وقف، الظل وقف. ضحك وقال: «انت مين؟»",
+    "b": null,
+    "img": "img/shadow-fun/2.webp",
+    "audio": "audio/shadow-fun-2.mp3"
+   },
+   {
+    "t": "بابا قاله: «ده ظلك. بيظهر لما الشمس تضرب فيك، ومكانه بيتغير مع الشمس.»",
+    "b": null,
+    "img": "img/shadow-fun/3.webp",
+    "audio": "audio/shadow-fun-3.mp3"
+   },
+   {
+    "t": "قعد سليم يجرّب: الصبح ظله طويل، والضهر قصير، وقبل المغرب رجع طويل تاني.",
+    "b": "بقى قصير!",
+    "img": "img/shadow-fun/4.webp",
+    "audio": "audio/shadow-fun-4.mp3"
+   },
+   {
+    "t": "بقى سليم يعرف الوقت من ظله، ويقول لأصحابه: «شوفوا الشمس فين!»",
+    "b": null,
+    "img": "img/shadow-fun/5.webp",
+    "audio": "audio/shadow-fun-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "nest-build",
+  "title": "العصفور اللي بنى عشّه",
+  "cat": "حيوانات",
+  "emoji": "🪺",
+  "color": "#6b8f4e",
+  "moral": "البيت بيتعب فيه، وبيستاهل",
+  "cover": "img/nest-build/cover.webp",
+  "thumb": "img/nest-build/thumb.webp",
+  "pages": [
+   {
+    "t": "عصفور صغير كان عايش على شجرة، وجات ريح قوية كسرت عشّه.",
+    "b": null,
+    "img": "img/nest-build/1.webp",
+    "audio": "audio/nest-build-1.mp3"
+   },
+   {
+    "t": "قعد يجمّع قش وورق وخيوط، وبنى من تاني، بس الريح رجعت كسرته.",
+    "b": null,
+    "img": "img/nest-build/2.webp",
+    "audio": "audio/nest-build-2.mp3"
+   },
+   {
+    "t": "جرب تالت مرة، وبنى العش في حتة مستخبية بين الفروع.",
+    "b": null,
+    "img": "img/nest-build/3.webp",
+    "audio": "audio/nest-build-3.mp3"
+   },
+   {
+    "t": "المرة دي العش ثبت، وحطّ فيه تلات بيضات صغيرة.",
+    "b": "خلصت!",
+    "img": "img/nest-build/4.webp",
+    "audio": "audio/nest-build-4.mp3"
+   },
+   {
+    "t": "لما الكتاكيت طلعت، العصفور بص للعش وقال: «تعبان، بس ده بيتي أنا.»",
+    "b": null,
+    "img": "img/nest-build/5.webp",
+    "audio": "audio/nest-build-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "hero-dream",
+  "title": "بطل قبل النوم",
+  "cat": "قصص قبل النوم",
+  "emoji": "🦸",
+  "color": "#4a6fa5",
+  "moral": "خيالك بيخليك شجاع",
+  "cover": "img/hero-dream/cover.webp",
+  "thumb": "img/hero-dream/thumb.webp",
+  "pages": [
+   {
+    "t": "بالليل، تمر كان بيخاف من الصوت اللي في الشارع، ومش عارف ينام.",
+    "b": null,
+    "img": "img/hero-dream/1.webp",
+    "audio": "audio/hero-dream-1.mp3"
+   },
+   {
+    "t": "ماما دخلت وقالتله: «تخيل نفسك بطل بيحمي البيت.»",
+    "b": null,
+    "img": "img/hero-dream/2.webp",
+    "audio": "audio/hero-dream-2.mp3"
+   },
+   {
+    "t": "قفل تمر عينيه وتخيل نفسه بطل لابس عباية، بيمشي في الشارع ويطمن الناس.",
+    "b": null,
+    "img": "img/hero-dream/3.webp",
+    "audio": "audio/hero-dream-3.mp3"
+   },
+   {
+    "t": "فتح عينه، لقى الصوت بقى عادي، وقال: «أنا مش خايف.»",
+    "b": "أنا مش خايف",
+    "img": "img/hero-dream/4.webp",
+    "audio": "audio/hero-dream-4.mp3"
+   },
+   {
+    "t": "نام تمر وهو حاسس إنه بطل، وفي الصبح حكى لماما كل حاجة.",
+    "b": null,
+    "img": "img/hero-dream/5.webp",
+    "audio": "audio/hero-dream-5.mp3"
+   }
+  ]
  }
 ];

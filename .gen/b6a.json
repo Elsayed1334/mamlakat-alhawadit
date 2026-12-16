@@ -1,0 +1,162 @@
+[
+ {
+  "id": "stand-by-friend",
+  "title": "صاحبي وقت الضيق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🫂",
+  "color": "#4a7a8c",
+  "moral": "الصاحب الحقيقي بيفضل جنبك",
+  "chars": "two eight-year-old Egyptian boys: Adel with a blue cap and a striped shirt, and Sameh with curly hair and a green shirt on crutches",
+  "pages": [
+   {
+    "t": "سماح رجلُه اتكسرت وبقى ماشي بعكاز، وأصحابه في الفصل بعدوا عنه.",
+    "p": "a boy with curly hair walking on crutches in a school corridor, other children walking away from him, lockers and windows, afternoon light"
+   },
+   {
+    "t": "عادل كان الوحيد اللي قعد جانبه في الفسحة، وقسم معاه السندوتش.",
+    "p": "two boys sitting together on a school bench, one sharing half a sandwich, the other smiling, school yard, warm sunlight"
+   },
+   {
+    "t": "سماح قاله: «انت مش زهقت مني؟» عادل ضحك: «أنا صاحبك، مش صاحب رجلك.»",
+    "b": "أنا صاحبك",
+    "p": "close view of the two boys talking on the bench, the boy with the cap laughing kindly, crutches leaning beside them"
+   },
+   {
+    "t": "بعد شهر، سماح شال العكاز، وأول واحد جري عليه يلعبوا كورة كان عادل.",
+    "p": "a boy running happily on a football field without crutches, his friend running to meet him, school yard, bright day"
+   },
+   {
+    "t": "ومن يومها بقوا أصحاب أكتر، وسماح عرف مين الصاحب الحقيقي.",
+    "p": "the two boys walking home together with arms around shoulders, sunset street, happy and relaxed"
+   }
+  ]
+ },
+ {
+  "id": "do-it-myself",
+  "title": "أنا أعملها لوحدي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#b5763a",
+  "moral": "جرب لوحدك، ولو محتاج مساعدة اطلبها",
+  "chars": "a five-year-old Egyptian boy named Zeyad with short hair in a green t-shirt, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "زياد كان عايز يلبس الجزمة لوحده، بس الشرايط كانت بتتلفّ حواليه.",
+    "p": "a small boy sitting on the floor by the door trying to tie his shoelaces, tangled laces, frustrated face, shoes and toys around, morning light"
+   },
+   {
+    "t": "حاول تاني وتالت، والشريط فلت من إيده تاني.",
+    "p": "close view of the boy's hands struggling with the laces, his tongue out in concentration, wooden floor, soft light"
+   },
+   {
+    "t": "ماما جات عشان تساعد، بس هو قالها: «سيبيني أجرب.»",
+    "b": "سيبيني أجرب",
+    "p": "a mother in a headscarf kneeling beside the boy with her hand out, the boy looking up determined, hallway, warm light"
+   },
+   {
+    "t": "جرّب مرة كمان، وعمل عقدة صغيرة مش مظبوطة، بس مشيت.",
+    "p": "the boy standing up with a proudly knotted lace, shoes on, arms raised, the mother clapping, hallway with a mirror"
+   },
+   {
+    "t": "بعدها بقى يلبس لوحده، ولما يتعب يقول: «ممكن تساعديني؟» من غير كسوف.",
+    "p": "the boy tying his shoes quickly by the door then holding his mother's hand, ready to go out, bright morning"
+   }
+  ]
+ },
+ {
+  "id": "heavy-light",
+  "title": "تقيل وخفيف",
+  "cat": "تعليمي",
+  "emoji": "⚖️",
+  "color": "#3f7a6a",
+  "moral": "القياس أدق من التخمين",
+  "chars": "a seven-year-old Egyptian boy named Kareem with glasses in a yellow shirt, and his older sister in a blue dress",
+  "pages": [
+   {
+    "t": "كريم شال شنطة أخته وقال: «دي تقيلة أوي!» قالتله: «جرب تشيل شنطتك انت.»",
+    "p": "a boy lifting a school bag with effort, his sister watching with a smile, hallway with bags on the floor, morning light"
+   },
+   {
+    "t": "شال شنطته ولقاها خفيفة، فقرروا يعرفوا الأثقل بجد.",
+    "p": "the boy holding his own small bag easily, both children looking curious, doorway, warm light"
+   },
+   {
+    "t": "جابوا ميزان البيت، وحطّوا الشنطتين واحدة واحدة.",
+    "p": "the children putting the two bags on a home scale on a table, watching the needle, kitchen background, bright light"
+   },
+   {
+    "t": "الشنطة الكبيرة طلعت تقيلة، بس فيها كتب خفيفة كتير.",
+    "b": "أهو الميزان بيقول!",
+    "p": "close view of the scale dial showing a weight, the children leaning in, books beside the scale, warm kitchen light"
+   },
+   {
+    "t": "كريم عرف إن الشكل مش كل حاجة، وإن الميزان بيقول الحقيقة.",
+    "p": "the boy writing numbers in a small notebook next to the scale, his sister pointing, bright kitchen"
+   }
+  ]
+ },
+ {
+  "id": "caterpillar-butterfly",
+  "title": "الدودة اللي بقت فراشة",
+  "cat": "حيوانات",
+  "emoji": "🦋",
+  "color": "#c47a3a",
+  "moral": "كل واحد بيكبر ويتغير",
+  "chars": "a small green caterpillar with tiny feet, a butterfly with orange wings, and a big green leaf",
+  "pages": [
+   {
+    "t": "دودة صغيرة كانت بتاكل ورق طول اليوم، وكانت زعلانة إنها مش بتطير زي الفراشات.",
+    "p": "a small green caterpillar eating a leaf on a branch, colorful butterflies flying above, sunny garden, flowers below"
+   },
+   {
+    "t": "قالتلها فراشة: «استني شوية، كلنا كنا زيك.»",
+    "p": "an orange butterfly landing beside the caterpillar on the leaf, both close up, soft morning light, dew drops"
+   },
+   {
+    "t": "بعد أيام، الدودة حسّت إنها عايزة تنام، فلفّت نفسها في خيط رفيع.",
+    "p": "the caterpillar wrapped in a silk cocoon hanging from a twig, quiet garden, soft light filtering through leaves"
+   },
+   {
+    "t": "لما فتحت، لقيت جناحين برتقالي، وطارت لفوق!",
+    "b": "أنا بطر!",
+    "p": "a new butterfly emerging from the cocoon with orange wings spread, sunlight, tiny sparkles, garden background"
+   },
+   {
+    "t": "راحت للدودة الصغيرة اللي على الورقة وقالتلها: «استني شوية، كلنا كنا زيك.»",
+    "p": "the butterfly landing beside a tiny new caterpillar on a leaf, warm golden light, flowers"
+   }
+  ]
+ },
+ {
+  "id": "fox-trick",
+  "title": "الثعلب اللي بيخدع",
+  "cat": "حيوانات",
+  "emoji": "🦊",
+  "color": "#a85a3a",
+  "moral": "الخداع بيخلي الناس تسيبك",
+  "chars": "an orange fox with a bushy tail, a rabbit with long ears, and a rooster with a red comb",
+  "pages": [
+   {
+    "t": "الثعلب كان بيوعد الحيوانات بحاجات وبياخد منهم الأكل ومش بيرجع حاجة.",
+    "p": "an orange fox talking to a rabbit and a rooster in a farmyard, gesturing with a sly smile, baskets of food nearby, morning light"
+   },
+   {
+    "t": "يوم ورا يوم، لقى الجنينة فاضية ومحدش بيكلمه.",
+    "p": "the fox standing alone in an empty farmyard, scattered leaves, closed doors and windows, grey afternoon light"
+   },
+   {
+    "t": "راح للأرنب وقال: «أنا آسف، أنا خدعتكم.» الأرنب قاله: «الكلام سهل.»",
+    "p": "the fox standing at the rabbit's burrow door apologizing, the rabbit looking at him with arms crossed, garden background"
+   },
+   {
+    "t": "فالثعلب رجّع كل حاجة أخدها، وقعد يستنى برا من غير ما يطلب حاجة.",
+    "b": "خد حاجتك",
+    "p": "the fox returning baskets and a bag to the farmyard animals, head lowered, warm light"
+   },
+   {
+    "t": "بعد وقت طويل، الحيوانات رجعوا يلعبوا معاه، بس بقوا ياخدوا بالهم منه الأول.",
+    "p": "the fox playing with the rabbit and rooster in the farmyard, all running, sunny field"
+   }
+  ]
+ }
+]

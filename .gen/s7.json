@@ -1,0 +1,47 @@
+[
+ {"id":"lion-sorry","title":"الأسد اللي اتعلّم يقول آسف","cat":"قيم وأخلاق","emoji":"🦁","color":"#c1663b","moral":"الاعتذار مش ضعف، ده شجاعة",
+  "chars":"a big friendly lion with a golden mane and a small grey mouse boy in a yellow shirt",
+  "pages":[
+   {"t":"زعيم الأسد كان قوي وكل الحيوانات بتحبه، بس ساعات كان بيزقّ حد وهو ماشي ومش بيقول حاجة.","p":"a big friendly lion with a golden mane walking proudly along a sunny savanna path, small animals stepping aside, a tiny grey mouse in a yellow shirt knocked over beside a spilled basket of berries"},
+   {"t":"يوم من الأيام زقّ الفأر الصغير، وقع منه كيس الفول، والفأر زعل جدًا.","p":"the little grey mouse sitting on the ground with beans spilled from a torn cloth bag, sad face, the lion looking back over his shoulder, warm afternoon light"},
+   {"t":"البومة الحكيمة قالتله: «لما تغلط، قول آسف. الكلمة دي بتصلّح القلب.»","p":"a wise old owl with round glasses perched on a low branch talking to the lion, the lion looking down thoughtfully, forest edge, soft golden light"},
+   {"t":"رجع الأسد للفأر وقاله: «أنا آسف يا صاحبي، أنا اللي زقيتك.»","b":"أنا آسف يا صاحبي","p":"the lion kneeling down to the little mouse's level with one paw on his own chest in apology, the mouse looking up surprised, beans on the ground, warm golden light"},
+   {"t":"الفأر سامحه وبقوا أصحاب، والزعيم اتعلّم إن «آسف» بتخلي القلب كبير.","p":"the lion and the mouse walking side by side laughing, the mouse riding on the lion's back holding his mane, other animals smiling around, sunset savanna"}
+  ]},
+ {"id":"found-wallet","title":"المحفظة اللي لقيتها في الشارع","cat":"قيم وأخلاق","emoji":"👜","color":"#2f8f83","moral":"اللي مش بتاعك ترجّعه لصاحبه",
+  "chars":"a seven-year-old Egyptian boy named Adam with short black hair, striped green t-shirt and blue shorts, and an old fruit seller in a white galabeya with a wooden cart",
+  "pages":[
+   {"t":"آدم كان راجع من المدرسة، ولقى محفظة بني على الأرض جنب الرصيف.","p":"a young Egyptian boy crouching on a sunny street pavement picking up a small brown leather wallet, school bag on his back, shops and a fruit cart behind"},
+   {"t":"فتحها ولقى فيها فلوس كتير وصورة واحدة. آدم استغرب وقال: «دي بتاعة مين؟»","b":"دي بتاعة مين؟","p":"the boy sitting on a doorstep opening the wallet with banknotes and a small photo inside, curious expression, warm afternoon street light"},
+   {"t":"فكر ياخد الفلوس يشتري بيها حاجة، بس افتكر ماما وهي بتقول: «اللي مش بتاعك ترجّعه.»","p":"the boy standing still and thinking with one hand on his chin, a sweet shop window full of candy behind him, soft evening light"},
+   {"t":"رجع على طول للمكان اللي لقى فيه المحفظة، ولقى راجل كبير بيدوّر عليها.","p":"the boy running back down the street handing the wallet to an old fruit seller in a white galabeya beside his cart, both with wide eyes, busy market street"},
+   {"t":"الراجل فرح جدًا ودعا له، وآدم حسّ بفرحة أكبر من أي حاجة كان هيشتريها.","p":"the old seller smiling warmly with his hand on the boy's head in blessing, the boy smiling shyly, fruit cart with oranges and bananas, golden sunset light"}
+  ]},
+ {"id":"save-water","title":"الحنفية اللي بتسيل","cat":"تعليمي","emoji":"💧","color":"#2d7dd2","moral":"المية غالية، سكّر الحنفية",
+  "chars":"a six-year-old Egyptian girl named Nour with two braids and a yellow dress, and her mother in a floral housedress",
+  "pages":[
+   {"t":"نور كانت بتغسل إيديها، وسابت الحنفية مفتوحة وراحت تجري تلعب.","p":"a little girl with two braids running out of a bright tiled bathroom, the tap left running with water splashing into the sink, towel falling, sunny hallway"},
+   {"t":"المية فضلت تسيل وتسيل، لحد ما الحوض اتملى ووقع على الأرض.","p":"close view of water overflowing a bathroom sink and spilling onto the floor tiles, a small puddle spreading, morning light from the window"},
+   {"t":"ماما نادتها: «نور، المية دي غالية جدًا. في ناس بتتمنى شربة مية.»","p":"a mother in a floral housedress kneeling by the bathroom door talking gently to the girl, hand pointing at the running tap, mop in her other hand, soft light"},
+   {"t":"نور قفلت الحنفية كويس، ومسحت الأرض، ووعدت ماما إنها مش هتسيبها تسيل تاني.","b":"قفلتها كويس!","p":"the girl standing on a small stool closing the tap firmly with both hands, proud smile, the mother watching with a warm smile, clean bathroom"},
+   {"t":"من يومها نور بقت «حارسة المية» في البيت، وبتفكّر أخوها كل مرة.","p":"the girl wearing a paper crown standing proudly by the bathroom sink pointing at the closed tap, her little brother beside her, warm evening light"}
+  ]},
+ {"id":"teddy-bedtime","title":"الدبدوب اللي بيسهر","cat":"قصص قبل النوم","emoji":"🧸","color":"#8e6bbf","moral":"النوم بدري بيخليك تلعب أحلى",
+  "chars":"a fluffy brown teddy bear with a stitched smile and one blue button eye, and a five-year-old Egyptian boy named Youssef in blue pajamas",
+  "pages":[
+   {"t":"بالليل، يوسف نام، لكن الدبدوب بتاعه قرر إنه مش عايز ينام خالص.","p":"a cosy child's bedroom at night, a little boy asleep under a star blanket, a fluffy brown teddy bear sitting upright with wide open eyes, moonlight through the window"},
+   {"t":"قام الدبدوب يلعب لوحده: نط على السرير، وفتح الكتب، وقلب اللعب كلها.","p":"the teddy bear jumping on the bed with toys scattered everywhere, books open on the floor, blocks and a ball, dark room lit by a warm night lamp"},
+   {"t":"الصبح يوسف صحي ولقى الغرفة مقلوبة، والدبدوب نايم مكانه ومش قادر يفتح عينه.","p":"morning light in the bedroom, the boy standing surprised at the messy room with his hands on his head, the teddy bear slumped face-down on the bed"},
+   {"t":"يوسف ضحك وقاله: «شكلك تعبان جدًا! النوم بدري أحسن.»","b":"النوم بدري أحسن!","p":"the boy sitting on the bed holding the sleepy teddy bear in his lap, both laughing, messy toys around, bright morning light"},
+   {"t":"من يومها الدبدوب بينام مع يوسف بدري، وفي الصبح بيصحى نشيط ويلعبوا سوا.","p":"the boy and the teddy bear asleep together under the star blanket, peaceful faces, warm night lamp glow, stars outside the window"}
+  ]},
+ {"id":"sea-trip","title":"يوم في البحر","cat":"مغامرات","emoji":"🌊","color":"#1f8fa8","moral":"في البحر خلي إيدك في إيد اللي بيعرف",
+  "chars":"a seven-year-old Egyptian boy named Omar in a red swimsuit and straw hat, and his father in a light blue shirt and shorts",
+  "pages":[
+   {"t":"عمر راح البحر مع بابا أول مرة، ولما شاف المية جري عليها على طول.","p":"a wide sunny beach with turquoise waves, a boy in a red swimsuit running toward the water with arms open, his father behind carrying a beach bag and umbrella"},
+   {"t":"بابا نادى عليه: «استنى! البحر كبير، ومتسبش إيدي.»","b":"استنى! متسبش إيدي","p":"the father reaching out to hold the boy's hand at the water's edge, gentle waves around their ankles, seagulls and a lifeguard tower in the background"},
+   {"t":"لعبوا سوا في المية الضحلة، وعمر بنى قلعة رمل كبيرة، وحطّ عليها صدفة.","p":"the boy and his father kneeling on wet sand building a big sandcastle with shells, buckets and spades, bright sun, gentle waves"},
+   {"t":"موجة كبيرة جات فجأة، وعمر خاف، لكن بابا كان ماسك إيده فما اتزحلقش.","p":"a big foamy wave splashing around the father and the boy holding hands tightly, the boy surprised and wet, the sandcastle partly washed, sea spray"},
+   {"t":"عمر اتعلم إن البحر حلو، بس لازم يفضل ماسك إيد اللي بيعرف يعوم.","p":"the boy and his father sitting on the sand wrapped in one big towel watching the sunset over the sea, sandcastle beside them, warm orange sky"}
+  ]}
+]

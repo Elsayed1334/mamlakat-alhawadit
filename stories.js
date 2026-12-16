@@ -1259,5 +1259,215 @@ var STORIES=[
     "audio": "audio/market-lost-5.mp3"
    }
   ]
+ },
+ {
+  "id": "lion-sorry",
+  "title": "الأسد اللي اتعلّم يقول آسف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🦁",
+  "color": "#c1663b",
+  "moral": "الاعتذار مش ضعف، ده شجاعة",
+  "cover": "img/lion-sorry/cover.webp",
+  "thumb": "img/lion-sorry/thumb.webp",
+  "pages": [
+   {
+    "t": "زعيم الأسد كان قوي وكل الحيوانات بتحبه، بس ساعات كان بيزقّ حد وهو ماشي ومش بيقول حاجة.",
+    "b": null,
+    "img": "img/lion-sorry/1.webp",
+    "audio": "audio/lion-sorry-1.mp3"
+   },
+   {
+    "t": "يوم من الأيام زقّ الفأر الصغير، وقع منه كيس الفول، والفأر زعل جدًا.",
+    "b": null,
+    "img": "img/lion-sorry/2.webp",
+    "audio": "audio/lion-sorry-2.mp3"
+   },
+   {
+    "t": "البومة الحكيمة قالتله: «لما تغلط، قول آسف. الكلمة دي بتصلّح القلب.»",
+    "b": null,
+    "img": "img/lion-sorry/3.webp",
+    "audio": "audio/lion-sorry-3.mp3"
+   },
+   {
+    "t": "رجع الأسد للفأر وقاله: «أنا آسف يا صاحبي، أنا اللي زقيتك.»",
+    "b": "أنا آسف يا صاحبي",
+    "img": "img/lion-sorry/4.webp",
+    "audio": "audio/lion-sorry-4.mp3"
+   },
+   {
+    "t": "الفأر سامحه وبقوا أصحاب، والزعيم اتعلّم إن «آسف» بتخلي القلب كبير.",
+    "b": null,
+    "img": "img/lion-sorry/5.webp",
+    "audio": "audio/lion-sorry-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "found-wallet",
+  "title": "المحفظة اللي لقيتها في الشارع",
+  "cat": "قيم وأخلاق",
+  "emoji": "👜",
+  "color": "#2f8f83",
+  "moral": "اللي مش بتاعك ترجّعه لصاحبه",
+  "cover": "img/found-wallet/cover.webp",
+  "thumb": "img/found-wallet/thumb.webp",
+  "pages": [
+   {
+    "t": "آدم كان راجع من المدرسة، ولقى محفظة بني على الأرض جنب الرصيف.",
+    "b": null,
+    "img": "img/found-wallet/1.webp",
+    "audio": "audio/found-wallet-1.mp3"
+   },
+   {
+    "t": "فتحها ولقى فيها فلوس كتير وصورة واحدة. آدم استغرب وقال: «دي بتاعة مين؟»",
+    "b": "دي بتاعة مين؟",
+    "img": "img/found-wallet/2.webp",
+    "audio": "audio/found-wallet-2.mp3"
+   },
+   {
+    "t": "فكر ياخد الفلوس يشتري بيها حاجة، بس افتكر ماما وهي بتقول: «اللي مش بتاعك ترجّعه.»",
+    "b": null,
+    "img": "img/found-wallet/3.webp",
+    "audio": "audio/found-wallet-3.mp3"
+   },
+   {
+    "t": "رجع على طول للمكان اللي لقى فيه المحفظة، ولقى راجل كبير بيدوّر عليها.",
+    "b": null,
+    "img": "img/found-wallet/4.webp",
+    "audio": "audio/found-wallet-4.mp3"
+   },
+   {
+    "t": "الراجل فرح جدًا ودعا له، وآدم حسّ بفرحة أكبر من أي حاجة كان هيشتريها.",
+    "b": null,
+    "img": "img/found-wallet/5.webp",
+    "audio": "audio/found-wallet-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "save-water",
+  "title": "الحنفية اللي بتسيل",
+  "cat": "تعليمي",
+  "emoji": "💧",
+  "color": "#2d7dd2",
+  "moral": "المية غالية، سكّر الحنفية",
+  "cover": "img/save-water/cover.webp",
+  "thumb": "img/save-water/thumb.webp",
+  "pages": [
+   {
+    "t": "نور كانت بتغسل إيديها، وسابت الحنفية مفتوحة وراحت تجري تلعب.",
+    "b": null,
+    "img": "img/save-water/1.webp",
+    "audio": "audio/save-water-1.mp3"
+   },
+   {
+    "t": "المية فضلت تسيل وتسيل، لحد ما الحوض اتملى ووقع على الأرض.",
+    "b": null,
+    "img": "img/save-water/2.webp",
+    "audio": "audio/save-water-2.mp3"
+   },
+   {
+    "t": "ماما نادتها: «نور، المية دي غالية جدًا. في ناس بتتمنى شربة مية.»",
+    "b": null,
+    "img": "img/save-water/3.webp",
+    "audio": "audio/save-water-3.mp3"
+   },
+   {
+    "t": "نور قفلت الحنفية كويس، ومسحت الأرض، ووعدت ماما إنها مش هتسيبها تسيل تاني.",
+    "b": "قفلتها كويس!",
+    "img": "img/save-water/4.webp",
+    "audio": "audio/save-water-4.mp3"
+   },
+   {
+    "t": "من يومها نور بقت «حارسة المية» في البيت، وبتفكّر أخوها كل مرة.",
+    "b": null,
+    "img": "img/save-water/5.webp",
+    "audio": "audio/save-water-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "teddy-bedtime",
+  "title": "الدبدوب اللي بيسهر",
+  "cat": "قصص قبل النوم",
+  "emoji": "🧸",
+  "color": "#8e6bbf",
+  "moral": "النوم بدري بيخليك تلعب أحلى",
+  "cover": "img/teddy-bedtime/cover.webp",
+  "thumb": "img/teddy-bedtime/thumb.webp",
+  "pages": [
+   {
+    "t": "بالليل، يوسف نام، لكن الدبدوب بتاعه قرر إنه مش عايز ينام خالص.",
+    "b": null,
+    "img": "img/teddy-bedtime/1.webp",
+    "audio": "audio/teddy-bedtime-1.mp3"
+   },
+   {
+    "t": "قام الدبدوب يلعب لوحده: نط على السرير، وفتح الكتب، وقلب اللعب كلها.",
+    "b": null,
+    "img": "img/teddy-bedtime/2.webp",
+    "audio": "audio/teddy-bedtime-2.mp3"
+   },
+   {
+    "t": "الصبح يوسف صحي ولقى الغرفة مقلوبة، والدبدوب نايم مكانه ومش قادر يفتح عينه.",
+    "b": null,
+    "img": "img/teddy-bedtime/3.webp",
+    "audio": "audio/teddy-bedtime-3.mp3"
+   },
+   {
+    "t": "يوسف ضحك وقاله: «شكلك تعبان جدًا! النوم بدري أحسن.»",
+    "b": "النوم بدري أحسن!",
+    "img": "img/teddy-bedtime/4.webp",
+    "audio": "audio/teddy-bedtime-4.mp3"
+   },
+   {
+    "t": "من يومها الدبدوب بينام مع يوسف بدري، وفي الصبح بيصحى نشيط ويلعبوا سوا.",
+    "b": null,
+    "img": "img/teddy-bedtime/5.webp",
+    "audio": "audio/teddy-bedtime-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "sea-trip",
+  "title": "يوم في البحر",
+  "cat": "مغامرات",
+  "emoji": "🌊",
+  "color": "#1f8fa8",
+  "moral": "في البحر خلي إيدك في إيد اللي بيعرف",
+  "cover": "img/sea-trip/cover.webp",
+  "thumb": "img/sea-trip/thumb.webp",
+  "pages": [
+   {
+    "t": "عمر راح البحر مع بابا أول مرة، ولما شاف المية جري عليها على طول.",
+    "b": null,
+    "img": "img/sea-trip/1.webp",
+    "audio": "audio/sea-trip-1.mp3"
+   },
+   {
+    "t": "بابا نادى عليه: «استنى! البحر كبير، ومتسبش إيدي.»",
+    "b": "استنى! متسبش إيدي",
+    "img": "img/sea-trip/2.webp",
+    "audio": "audio/sea-trip-2.mp3"
+   },
+   {
+    "t": "لعبوا سوا في المية الضحلة، وعمر بنى قلعة رمل كبيرة، وحطّ عليها صدفة.",
+    "b": null,
+    "img": "img/sea-trip/3.webp",
+    "audio": "audio/sea-trip-3.mp3"
+   },
+   {
+    "t": "موجة كبيرة جات فجأة، وعمر خاف، لكن بابا كان ماسك إيده فما اتزحلقش.",
+    "b": null,
+    "img": "img/sea-trip/4.webp",
+    "audio": "audio/sea-trip-4.mp3"
+   },
+   {
+    "t": "عمر اتعلم إن البحر حلو، بس لازم يفضل ماسك إيد اللي بيعرف يعوم.",
+    "b": null,
+    "img": "img/sea-trip/5.webp",
+    "audio": "audio/sea-trip-5.mp3"
+   }
+  ]
  }
 ];

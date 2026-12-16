@@ -2687,5 +2687,47 @@ var STORIES=[
     "audio": "audio/zoo-day-5.mp3"
    }
   ]
+ },
+ {
+  "id": "new-baby",
+  "title": "أخويا الجديد",
+  "cat": "قيم وأخلاق",
+  "emoji": "👶",
+  "color": "#c26a8a",
+  "moral": "الحب مابيتقسمش، بيكبر",
+  "cover": "img/new-baby/cover.webp",
+  "thumb": "img/new-baby/thumb.webp",
+  "pages": [
+   {
+    "t": "مريم كانت مبسوطة إن عندها أخ جديد، بس لما شافته بياخد حضن ماما كله، زعلت.",
+    "b": null,
+    "img": "img/new-baby/1.webp",
+    "audio": "audio/new-baby-1.mp3"
+   },
+   {
+    "t": "بقت تقعد لوحدها في الأوضة، ومش عايزة تتكلم مع حد.",
+    "b": null,
+    "img": "img/new-baby/2.webp",
+    "audio": "audio/new-baby-2.mp3"
+   },
+   {
+    "t": "بابا قعد جانبها وقالها: «الحب مش حاجة بتتقسم. الحب بيكبر لما يبقى فيه حد جديد.»",
+    "b": null,
+    "img": "img/new-baby/3.webp",
+    "audio": "audio/new-baby-3.mp3"
+   },
+   {
+    "t": "مريم راحت لبابا وماما وقالت: «أنا عايزة أساعدكم.» وشالت إيد البيبي.",
+    "b": "أنا الكبيرة!",
+    "img": "img/new-baby/4.webp",
+    "audio": "audio/new-baby-4.mp3"
+   },
+   {
+    "t": "بعد شهور، البيبي بقى يضحك لما يشوفها، ومريم عرفت إن الحب كبر مش قلّ.",
+    "b": null,
+    "img": "img/new-baby/5.webp",
+    "audio": "audio/new-baby-5.mp3"
+   }
+  ]
  }
 ];

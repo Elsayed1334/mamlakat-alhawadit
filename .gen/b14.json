@@ -1,0 +1,47 @@
+[
+ {"id":"honest-sale","title":"لعبة قديمة","cat":"قيم وأخلاق","emoji":"🚲","color":"#4a7a9e","moral":"الصدق بيبيع والكذب بيفضح",
+  "chars":"a nine-year-old Egyptian boy named Osman with short hair in a blue shirt, and a younger boy with a cap",
+  "pages":[
+   {"t":"عثمان كان بيبيع عربيته القديمة، وجاله ولد صغير عايز يشتريها.","p":"a boy standing beside an old bicycle in a street, a younger boy looking at it with interest, sunny afternoon"},
+   {"t":"عثمان افتكر إن العجلة فيها عيب في الفرامل، بس قال لنفسه: «مش هياخد باله.»","p":"close view of the boy looking at the bicycle brake with a hesitant face while the younger boy counts money nearby, warm light"},
+   {"t":"الولد مشي شوية، والعجلة ما وقفتش، فوقع. عثمان حسّ إنه غلطان.","p":"the younger boy fallen off the bicycle in the street with the older boy running toward him, dusty road, afternoon light"},
+   {"t":"رجع الفلوس وقاله: «الفرامل بايظة، وأنا كنت عارف. آسف.»","b":"أنا كنت عارف","p":"the older boy handing money back and pointing at the brake with an honest face while the younger boy listens, warm light"},
+   {"t":"الولد قاله: «شكرًا إنك قلت الحقيقة.» وجهّزوا العجلة سوا، وباعها بعد كده بضمير مرتاح.","p":"the two boys fixing the bicycle together in a courtyard with tools around, sunny day"}
+  ]},
+ {"id":"punctual","title":"معاد عم صابر","cat":"قيم وأخلاق","emoji":"⏰","color":"#7a6a3a","moral":"اللي بيحترم وقت الناس بيحبوه",
+  "chars":"an eight-year-old Egyptian boy named Hamza with curly hair in a green shirt, and his neighbour Uncle Saber with a white beard",
+  "pages":[
+   {"t":"حمزة اتفق مع عم صابر إنه يجي يساعده في الجنينة الساعة ٥.","p":"a boy talking to an old neighbour with a white beard at a garden gate, sunny afternoon, plants behind"},
+   {"t":"بس حمزة قعد يلعب كورة ونسي، وجه ٦ ونص.","p":"the boy playing football in the street with other kids while the sun goes down, warm light"},
+   {"t":"لقى عم صابر قاعد لوحده على كرسي، مستني، والشمس غربت.","p":"an old man sitting alone on a chair in a garden holding a small watering can, long shadows, evening light"},
+   {"t":"حمزة قال: «أنا آسف، اتأخرت. مش هيحصل تاني.» واشتغل معاه لحد ما خلّصوا.","b":"مش هيحصل تاني","p":"the boy watering plants beside the old man, both working in the garden, warm evening light"},
+   {"t":"ومن يومها حمزة بيحطّ منبّه، وبقى عم صابر بيثق فيه في أي حاجة.","p":"the boy arriving at the garden gate on time with a small clock in his hand, the old man smiling at the door, sunny afternoon"}
+  ]},
+ {"id":"thunder-light","title":"البرق والرعد","cat":"تعليمي","emoji":"⚡","color":"#4a5a8a","moral":"الضوء بيوصل قبل الصوت",
+  "chars":"a seven-year-old Egyptian girl named Farah with long hair in a pink shirt, and her father in a grey shirt",
+  "pages":[
+   {"t":"في ليلة مطيرة، شافت فرح برق في السما، وبعد ثانيتين سمعت رعد قوي.","p":"a girl at a window at night watching lightning light up the sky, rain on the glass, dark room, warm lamp"},
+   {"t":"خافت وقالت لبابا: «ليه الصوت بيجي بعد النور؟»","p":"the girl sitting beside her father on a sofa with a worried face, rain visible through the window, warm light"},
+   {"t":"بابا قالها: «النور بيمشي أسرع بكتير من الصوت، فبتشوفي البرق الأول وبعدين تسمعي الرعد.»","p":"the father explaining with his hands in a warm living room, rain outside, soft lamp light"},
+   {"t":"عدّوا الثواني بين البرق والرعد، وقال: «كل ٣ ثواني تعني إن العاصفة بعيدة كيلومتر.»","b":"٣ ثواني = كيلومتر","p":"the girl counting on her fingers while lightning flashes outside, the father beside her, dark room"},
+   {"t":"ومن يومها فرح بقت تعدّ بدل ما تخاف، وبقت تحب تشوف البرق.","p":"the girl smiling at the window during a storm and counting on her fingers, warm lamp, rain"}
+  ]},
+ {"id":"bee-homing","title":"النحلة اللي عرفت ترجع","cat":"حيوانات","emoji":"🐝","color":"#b58a2a","moral":"في حاجة جواك بتعرف ترجعك",
+  "chars":"a small honeybee with a striped body and clear wings, a big field of flowers, and the hive on a tree",
+  "pages":[
+   {"t":"نحلة صغيرة طارت بعيد ورا وردة جميلة، ولما خلصت، مش لاقية الخلية.","p":"a small bee flying over a wide flower field with the hive far away on a tree, blue sky, warm light"},
+   {"t":"لفّت ودارت، وحست إنها ضايعة، وخافت.","p":"the bee hovering above flowers looking around, confused, wide field, afternoon light"},
+   {"t":"وقفت شوية على ورقة، وسكتت، وبعدين حسّت إن فيها حاجة بتقولها الاتجاه.","p":"close view of the bee resting on a leaf, calm, sunlight through petals, soft focus"},
+   {"t":"طارت في الاتجاه ده، ولقت الخلية وكل صاحباتها مستنيينها.","b":"لقيتها!","p":"the bee arriving at the hive on the tree with other bees around it, warm golden light"},
+   {"t":"ومن يومها عرفت إنها حتى لو بعدت، فيها حاجة بترجّعها لبيتها.","p":"the bee flying confidently toward the hive over the field at sunset, warm colors"}
+  ]},
+ {"id":"big-city","title":"رحلة المدينة","cat":"مغامرات","emoji":"🏙️","color":"#5a6a8a","moral":"كل مكان فيه حاجة تتعلمها",
+  "chars":"a nine-year-old Egyptian boy named Sayed with a cap in a white shirt, and his uncle in a blue shirt",
+  "pages":[
+   {"t":"سيد من القرية راح المدينة مع عمه أول مرة، ووقف مبهور من العمارات.","p":"a boy in a cap standing on a city pavement looking up at tall buildings, cars and people around, sunny day"},
+   {"t":"شاف المترو، والإشارات، والناس بتمشي بسرعة، وحسّ إنه تايه.","p":"the boy holding his uncle's hand at a busy street corner, traffic lights and crowds, warm light"},
+   {"t":"عمه قاله: «خد بالك من الإشارة، وامشي مع الناس، واسأل لو مش عارف.»","p":"the uncle pointing at a pedestrian light while talking to the boy, busy street, daylight"},
+   {"t":"سيد سأل راجل عن الطريق، والراجل ورّاه وضحكله، فحسّ إن المدينة مش مخيفة.","b":"شكرًا يا عم","p":"the boy talking to a friendly man on the street who is pointing the way, city buildings behind, warm light"},
+   {"t":"رجع القرية وهو بيحكي: «في المدينة كل حاجة جديدة، وأنا عرفت أمشي فيها.»","p":"the boy sitting with village kids under a tree telling them about the city, sunset, warm light"}
+  ]}
+]

@@ -43,3 +43,10 @@ tools image create --aspect-ratio 3:4 --image-size 1K --model-mode fast \
 ٣. ١٦ صورة بالتوازي في المقدمة (من غير `&`)، واللي يفشل يتعاد فورًا في نفس الجولة.
 ٤. أول ما يظهر «daily image limit reached»: وقّف، ارفع أي دفعة كاملة، وبلّغ.
 ٥. **الأولوية للصور مش للكتابة** في جولة نص الليل — المحتوى جاهز.
+
+## تغيير صوت الراوي (مطلوب من المستخدم: صوت «Sadaltager»)
+- **مانع:** أداة `tools speak` **مش متاحة لوكيل مهمة** — الرد: «speak cannot be called in the task agent. Main-agent only.» فالتوليد لازم يتم من main.
+- المشغّل **مش بيستخدم speechSynthesis** أصلاً: `app.js` بيشغّل mp3 جاهز لكل صفحة (`audio/<sid>-<n>.mp3`).
+- جاهز للتركيب: `.gen/install_voice.py <مجلد>` — بيعاين، وبيتحقق من الأسماء والمدد، وبيغطي كل صفحة، و`--commit` بيحوّل wav→mp3 بنفس سلسلة الصوت، بيزوّد ASSET_V والكاش، ويرفع.
+- ملفات مساعدة: `/downloads/voice/rabbit-patience-texts.txt` (نصوص ٥ صفحات لعيّنة) و`/downloads/voice/gen-sample.sh` (أوامر `tools speak` للعيّنة، تُشغَّل من main).
+- بدائل جاهزة كعينات (edge-tts، مجانية): `/downloads/s2-hamed-sa.mp3` (سعودي رجالي)، `s3-laith-sy.mp3` (شامي رجالي)، `s5-layla-lb.mp3` (لبنانية نسائي)، `s4-salma-raw.mp3` (سلمى من غير فلتر)، `s6-salma-fast.mp3` (سلمى أسرع).

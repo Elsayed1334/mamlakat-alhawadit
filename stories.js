@@ -2729,5 +2729,215 @@ var STORIES=[
     "audio": "audio/new-baby-5.mp3"
    }
   ]
+ },
+ {
+  "id": "stand-by-friend",
+  "title": "صاحبي وقت الضيق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🫂",
+  "color": "#4a7a8c",
+  "moral": "الصاحب الحقيقي بيفضل جنبك",
+  "cover": "img/stand-by-friend/cover.webp",
+  "thumb": "img/stand-by-friend/thumb.webp",
+  "pages": [
+   {
+    "t": "سماح رجلُه اتكسرت وبقى ماشي بعكاز، وأصحابه في الفصل بعدوا عنه.",
+    "b": null,
+    "img": "img/stand-by-friend/1.webp",
+    "audio": "audio/stand-by-friend-1.mp3"
+   },
+   {
+    "t": "عادل كان الوحيد اللي قعد جانبه في الفسحة، وقسم معاه السندوتش.",
+    "b": null,
+    "img": "img/stand-by-friend/2.webp",
+    "audio": "audio/stand-by-friend-2.mp3"
+   },
+   {
+    "t": "سماح قاله: «انت مش زهقت مني؟» عادل ضحك: «أنا صاحبك، مش صاحب رجلك.»",
+    "b": "أنا صاحبك",
+    "img": "img/stand-by-friend/3.webp",
+    "audio": "audio/stand-by-friend-3.mp3"
+   },
+   {
+    "t": "بعد شهر، سماح شال العكاز، وأول واحد جري عليه يلعبوا كورة كان عادل.",
+    "b": null,
+    "img": "img/stand-by-friend/4.webp",
+    "audio": "audio/stand-by-friend-4.mp3"
+   },
+   {
+    "t": "ومن يومها بقوا أصحاب أكتر، وسماح عرف مين الصاحب الحقيقي.",
+    "b": null,
+    "img": "img/stand-by-friend/5.webp",
+    "audio": "audio/stand-by-friend-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "do-it-myself",
+  "title": "أنا أعملها لوحدي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#b5763a",
+  "moral": "جرب لوحدك، ولو محتاج مساعدة اطلبها",
+  "cover": "img/do-it-myself/cover.webp",
+  "thumb": "img/do-it-myself/thumb.webp",
+  "pages": [
+   {
+    "t": "زياد كان عايز يلبس الجزمة لوحده، بس الشرايط كانت بتتلفّ حواليه.",
+    "b": null,
+    "img": "img/do-it-myself/1.webp",
+    "audio": "audio/do-it-myself-1.mp3"
+   },
+   {
+    "t": "حاول تاني وتالت، والشريط فلت من إيده تاني.",
+    "b": null,
+    "img": "img/do-it-myself/2.webp",
+    "audio": "audio/do-it-myself-2.mp3"
+   },
+   {
+    "t": "ماما جات عشان تساعد، بس هو قالها: «سيبيني أجرب.»",
+    "b": "سيبيني أجرب",
+    "img": "img/do-it-myself/3.webp",
+    "audio": "audio/do-it-myself-3.mp3"
+   },
+   {
+    "t": "جرّب مرة كمان، وعمل عقدة صغيرة مش مظبوطة، بس مشيت.",
+    "b": null,
+    "img": "img/do-it-myself/4.webp",
+    "audio": "audio/do-it-myself-4.mp3"
+   },
+   {
+    "t": "بعدها بقى يلبس لوحده، ولما يتعب يقول: «ممكن تساعديني؟» من غير كسوف.",
+    "b": null,
+    "img": "img/do-it-myself/5.webp",
+    "audio": "audio/do-it-myself-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "heavy-light",
+  "title": "تقيل وخفيف",
+  "cat": "تعليمي",
+  "emoji": "⚖️",
+  "color": "#3f7a6a",
+  "moral": "القياس أدق من التخمين",
+  "cover": "img/heavy-light/cover.webp",
+  "thumb": "img/heavy-light/thumb.webp",
+  "pages": [
+   {
+    "t": "كريم شال شنطة أخته وقال: «دي تقيلة أوي!» قالتله: «جرب تشيل شنطتك انت.»",
+    "b": null,
+    "img": "img/heavy-light/1.webp",
+    "audio": "audio/heavy-light-1.mp3"
+   },
+   {
+    "t": "شال شنطته ولقاها خفيفة، فقرروا يعرفوا الأثقل بجد.",
+    "b": null,
+    "img": "img/heavy-light/2.webp",
+    "audio": "audio/heavy-light-2.mp3"
+   },
+   {
+    "t": "جابوا ميزان البيت، وحطّوا الشنطتين واحدة واحدة.",
+    "b": null,
+    "img": "img/heavy-light/3.webp",
+    "audio": "audio/heavy-light-3.mp3"
+   },
+   {
+    "t": "الشنطة الكبيرة طلعت تقيلة، بس فيها كتب خفيفة كتير.",
+    "b": "أهو الميزان بيقول!",
+    "img": "img/heavy-light/4.webp",
+    "audio": "audio/heavy-light-4.mp3"
+   },
+   {
+    "t": "كريم عرف إن الشكل مش كل حاجة، وإن الميزان بيقول الحقيقة.",
+    "b": null,
+    "img": "img/heavy-light/5.webp",
+    "audio": "audio/heavy-light-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "caterpillar-butterfly",
+  "title": "الدودة اللي بقت فراشة",
+  "cat": "حيوانات",
+  "emoji": "🦋",
+  "color": "#c47a3a",
+  "moral": "كل واحد بيكبر ويتغير",
+  "cover": "img/caterpillar-butterfly/cover.webp",
+  "thumb": "img/caterpillar-butterfly/thumb.webp",
+  "pages": [
+   {
+    "t": "دودة صغيرة كانت بتاكل ورق طول اليوم، وكانت زعلانة إنها مش بتطير زي الفراشات.",
+    "b": null,
+    "img": "img/caterpillar-butterfly/1.webp",
+    "audio": "audio/caterpillar-butterfly-1.mp3"
+   },
+   {
+    "t": "قالتلها فراشة: «استني شوية، كلنا كنا زيك.»",
+    "b": null,
+    "img": "img/caterpillar-butterfly/2.webp",
+    "audio": "audio/caterpillar-butterfly-2.mp3"
+   },
+   {
+    "t": "بعد أيام، الدودة حسّت إنها عايزة تنام، فلفّت نفسها في خيط رفيع.",
+    "b": null,
+    "img": "img/caterpillar-butterfly/3.webp",
+    "audio": "audio/caterpillar-butterfly-3.mp3"
+   },
+   {
+    "t": "لما فتحت، لقيت جناحين برتقالي، وطارت لفوق!",
+    "b": "أنا بطر!",
+    "img": "img/caterpillar-butterfly/4.webp",
+    "audio": "audio/caterpillar-butterfly-4.mp3"
+   },
+   {
+    "t": "راحت للدودة الصغيرة اللي على الورقة وقالتلها: «استني شوية، كلنا كنا زيك.»",
+    "b": null,
+    "img": "img/caterpillar-butterfly/5.webp",
+    "audio": "audio/caterpillar-butterfly-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "fox-trick",
+  "title": "الثعلب اللي بيخدع",
+  "cat": "حيوانات",
+  "emoji": "🦊",
+  "color": "#a85a3a",
+  "moral": "الخداع بيخلي الناس تسيبك",
+  "cover": "img/fox-trick/cover.webp",
+  "thumb": "img/fox-trick/thumb.webp",
+  "pages": [
+   {
+    "t": "الثعلب كان بيوعد الحيوانات بحاجات وبياخد منهم الأكل ومش بيرجع حاجة.",
+    "b": null,
+    "img": "img/fox-trick/1.webp",
+    "audio": "audio/fox-trick-1.mp3"
+   },
+   {
+    "t": "يوم ورا يوم، لقى الجنينة فاضية ومحدش بيكلمه.",
+    "b": null,
+    "img": "img/fox-trick/2.webp",
+    "audio": "audio/fox-trick-2.mp3"
+   },
+   {
+    "t": "راح للأرنب وقال: «أنا آسف، أنا خدعتكم.» الأرنب قاله: «الكلام سهل.»",
+    "b": null,
+    "img": "img/fox-trick/3.webp",
+    "audio": "audio/fox-trick-3.mp3"
+   },
+   {
+    "t": "فالثعلب رجّع كل حاجة أخدها، وقعد يستنى برا من غير ما يطلب حاجة.",
+    "b": "خد حاجتك",
+    "img": "img/fox-trick/4.webp",
+    "audio": "audio/fox-trick-4.mp3"
+   },
+   {
+    "t": "بعد وقت طويل، الحيوانات رجعوا يلعبوا معاه، بس بقوا ياخدوا بالهم منه الأول.",
+    "b": null,
+    "img": "img/fox-trick/5.webp",
+    "audio": "audio/fox-trick-5.mp3"
+   }
+  ]
  }
 ];

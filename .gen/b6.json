@@ -1,0 +1,322 @@
+[
+ {
+  "id": "stand-by-friend",
+  "title": "صاحبي وقت الضيق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🫂",
+  "color": "#4a7a8c",
+  "moral": "الصاحب الحقيقي بيفضل جنبك",
+  "chars": "two eight-year-old Egyptian boys: Adel with a blue cap and a striped shirt, and Sameh with curly hair and a green shirt on crutches",
+  "pages": [
+   {
+    "t": "سماح رجلُه اتكسرت وبقى ماشي بعكاز، وأصحابه في الفصل بعدوا عنه.",
+    "p": "a boy with curly hair walking on crutches in a school corridor, other children walking away from him, lockers and windows, afternoon light"
+   },
+   {
+    "t": "عادل كان الوحيد اللي قعد جانبه في الفسحة، وقسم معاه السندوتش.",
+    "p": "two boys sitting together on a school bench, one sharing half a sandwich, the other smiling, school yard, warm sunlight"
+   },
+   {
+    "t": "سماح قاله: «انت مش زهقت مني؟» عادل ضحك: «أنا صاحبك، مش صاحب رجلك.»",
+    "b": "أنا صاحبك",
+    "p": "close view of the two boys talking on the bench, the boy with the cap laughing kindly, crutches leaning beside them"
+   },
+   {
+    "t": "بعد شهر، سماح شال العكاز، وأول واحد جري عليه يلعبوا كورة كان عادل.",
+    "p": "a boy running happily on a football field without crutches, his friend running to meet him, school yard, bright day"
+   },
+   {
+    "t": "ومن يومها بقوا أصحاب أكتر، وسماح عرف مين الصاحب الحقيقي.",
+    "p": "the two boys walking home together with arms around shoulders, sunset street, happy and relaxed"
+   }
+  ]
+ },
+ {
+  "id": "do-it-myself",
+  "title": "أنا أعملها لوحدي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#b5763a",
+  "moral": "جرب لوحدك، ولو محتاج مساعدة اطلبها",
+  "chars": "a five-year-old Egyptian boy named Zeyad with short hair in a green t-shirt, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "زياد كان عايز يلبس الجزمة لوحده، بس الشرايط كانت بتتلفّ حواليه.",
+    "p": "a small boy sitting on the floor by the door trying to tie his shoelaces, tangled laces, frustrated face, shoes and toys around, morning light"
+   },
+   {
+    "t": "حاول تاني وتالت، والشريط فلت من إيده تاني.",
+    "p": "close view of the boy's hands struggling with the laces, his tongue out in concentration, wooden floor, soft light"
+   },
+   {
+    "t": "ماما جات عشان تساعد، بس هو قالها: «سيبيني أجرب.»",
+    "b": "سيبيني أجرب",
+    "p": "a mother in a headscarf kneeling beside the boy with her hand out, the boy looking up determined, hallway, warm light"
+   },
+   {
+    "t": "جرّب مرة كمان، وعمل عقدة صغيرة مش مظبوطة، بس مشيت.",
+    "p": "the boy standing up with a proudly knotted lace, shoes on, arms raised, the mother clapping, hallway with a mirror"
+   },
+   {
+    "t": "بعدها بقى يلبس لوحده، ولما يتعب يقول: «ممكن تساعديني؟» من غير كسوف.",
+    "p": "the boy tying his shoes quickly by the door then holding his mother's hand, ready to go out, bright morning"
+   }
+  ]
+ },
+ {
+  "id": "five-senses",
+  "title": "خمسة أبواب",
+  "cat": "تعليمي",
+  "emoji": "🖐️",
+  "color": "#7a5aa8",
+  "moral": "حواسك بتعرّفك على الدنيا",
+  "chars": "a six-year-old Egyptian girl named Aya with a ponytail in an orange dress, and her grandfather with a white beard",
+  "pages": [
+   {
+    "t": "آية قعدت مع جدو في الجنينة، وقالها: «عندك خمسة أبواب بتعرفي بيهم الدنيا.»",
+    "p": "a girl and her grandfather sitting on a bench in a green garden, the old man holding up his open hand, flowers and a tree behind"
+   },
+   {
+    "t": "شمّت ياسمين وقال جدو: «ده باب الريحة.» وسمعت صوت عصفور: «وده باب السمع.»",
+    "p": "close view of the girl smelling a white jasmine flower with closed eyes, then turning her head toward a bird on a branch"
+   },
+   {
+    "t": "لمست ورق الشجرة وقال: «وده باب اللمس.» وشافت فراشة ملوّنة: «وده باب النظر.»",
+    "p": "the girl touching a leaf with her fingertips, a butterfly nearby, her grandfather pointing, dappled sunlight"
+   },
+   {
+    "t": "أخيرًا دوقت حبة توت من الشجرة، وقالت: «وده أحلى باب!»",
+    "b": "حلو أوي!",
+    "p": "the girl eating a berry from her hand with a delighted face, purple on her fingers, the grandfather laughing, garden light"
+   },
+   {
+    "t": "من يومها آية بتعدّ الحواس الخمسة كل يوم، وبتلاقي حاجة جديدة تتعلمها.",
+    "p": "the girl walking in the garden counting on her fingers with a happy face, flowers, trees and birds around, warm afternoon"
+   }
+  ]
+ },
+ {
+  "id": "heavy-light",
+  "title": "تقيل وخفيف",
+  "cat": "تعليمي",
+  "emoji": "⚖️",
+  "color": "#3f7a6a",
+  "moral": "القياس أدق من التخمين",
+  "chars": "a seven-year-old Egyptian boy named Kareem with glasses in a yellow shirt, and his older sister in a blue dress",
+  "pages": [
+   {
+    "t": "كريم شال شنطة أخته وقال: «دي تقيلة أوي!» قالتله: «جرب تشيل شنطتك انت.»",
+    "p": "a boy lifting a school bag with effort, his sister watching with a smile, hallway with bags on the floor, morning light"
+   },
+   {
+    "t": "شال شنطته ولقاها خفيفة، فقرروا يعرفوا الأثقل بجد.",
+    "p": "the boy holding his own small bag easily, both children looking curious, doorway, warm light"
+   },
+   {
+    "t": "جابوا ميزان البيت، وحطّوا الشنطتين واحدة واحدة.",
+    "p": "the children putting the two bags on a home scale on a table, watching the needle, kitchen background, bright light"
+   },
+   {
+    "t": "الشنطة الكبيرة طلعت تقيلة، بس فيها كتب خفيفة كتير.",
+    "b": "أهو الميزان بيقول!",
+    "p": "close view of the scale dial showing a weight, the children leaning in, books beside the scale, warm kitchen light"
+   },
+   {
+    "t": "كريم عرف إن الشكل مش كل حاجة، وإن الميزان بيقول الحقيقة.",
+    "p": "the boy writing numbers in a small notebook next to the scale, his sister pointing, bright kitchen"
+   }
+  ]
+ },
+ {
+  "id": "caterpillar-butterfly",
+  "title": "الدودة اللي بقت فراشة",
+  "cat": "حيوانات",
+  "emoji": "🦋",
+  "color": "#c47a3a",
+  "moral": "كل واحد بيكبر ويتغير",
+  "chars": "a small green caterpillar with tiny feet, a butterfly with orange wings, and a big green leaf",
+  "pages": [
+   {
+    "t": "دودة صغيرة كانت بتاكل ورق طول اليوم، وكانت زعلانة إنها مش بتطير زي الفراشات.",
+    "p": "a small green caterpillar eating a leaf on a branch, colorful butterflies flying above, sunny garden, flowers below"
+   },
+   {
+    "t": "قالتلها فراشة: «استني شوية، كلنا كنا زيك.»",
+    "p": "an orange butterfly landing beside the caterpillar on the leaf, both close up, soft morning light, dew drops"
+   },
+   {
+    "t": "بعد أيام، الدودة حسّت إنها عايزة تنام، فلفّت نفسها في خيط رفيع.",
+    "p": "the caterpillar wrapped in a silk cocoon hanging from a twig, quiet garden, soft light filtering through leaves"
+   },
+   {
+    "t": "لما فتحت، لقيت جناحين برتقالي، وطارت لفوق!",
+    "b": "أنا بطر!",
+    "p": "a new butterfly emerging from the cocoon with orange wings spread, sunlight, tiny sparkles, garden background"
+   },
+   {
+    "t": "راحت للدودة الصغيرة اللي على الورقة وقالتلها: «استني شوية، كلنا كنا زيك.»",
+    "p": "the butterfly landing beside a tiny new caterpillar on a leaf, warm golden light, flowers"
+   }
+  ]
+ },
+ {
+  "id": "fox-trick",
+  "title": "الثعلب اللي بيخدع",
+  "cat": "حيوانات",
+  "emoji": "🦊",
+  "color": "#a85a3a",
+  "moral": "الخداع بيخلي الناس تسيبك",
+  "chars": "an orange fox with a bushy tail, a rabbit with long ears, and a rooster with a red comb",
+  "pages": [
+   {
+    "t": "الثعلب كان بيوعد الحيوانات بحاجات وبياخد منهم الأكل ومش بيرجع حاجة.",
+    "p": "an orange fox talking to a rabbit and a rooster in a farmyard, gesturing with a sly smile, baskets of food nearby, morning light"
+   },
+   {
+    "t": "يوم ورا يوم، لقى الجنينة فاضية ومحدش بيكلمه.",
+    "p": "the fox standing alone in an empty farmyard, scattered leaves, closed doors and windows, grey afternoon light"
+   },
+   {
+    "t": "راح للأرنب وقال: «أنا آسف، أنا خدعتكم.» الأرنب قاله: «الكلام سهل.»",
+    "p": "the fox standing at the rabbit's burrow door apologizing, the rabbit looking at him with arms crossed, garden background"
+   },
+   {
+    "t": "فالثعلب رجّع كل حاجة أخدها، وقعد يستنى برا من غير ما يطلب حاجة.",
+    "b": "خد حاجتك",
+    "p": "the fox returning baskets and a bag to the farmyard animals, head lowered, warm light"
+   },
+   {
+    "t": "بعد وقت طويل، الحيوانات رجعوا يلعبوا معاه، بس بقوا ياخدوا بالهم منه الأول.",
+    "p": "the fox playing with the rabbit and rooster in the farmyard, all running, sunny field"
+   }
+  ]
+ },
+ {
+  "id": "old-house",
+  "title": "البيت القديم",
+  "cat": "مغامرات",
+  "emoji": "🏚️",
+  "color": "#8a6a4a",
+  "moral": "كل بيت فيه حكاية",
+  "chars": "a nine-year-old Egyptian boy named Hesham with a backpack, and his grandmother in a black abaya and white headscarf",
+  "pages": [
+   {
+    "t": "هشام راح مع تيتا تزور البيت اللي عاشت فيه وهي صغيرة، ولقاه قديم جدًا.",
+    "p": "a boy and his grandmother standing in front of an old mud brick house with a wooden door, dusty lane, palm tree, warm afternoon"
+   },
+   {
+    "t": "تيتا فتحت الباب وقالت: «هنا كنت بنام، وهنا كانت أوضة جدك.»",
+    "p": "the grandmother opening the old wooden door into a dim room with an old bed and a window, the boy peeking in, dust in the light"
+   },
+   {
+    "t": "لقوا على الحيطة خطوط بالقلم، وقالت: «دي طولك انت وانت صغير.»",
+    "p": "close view of pencil marks on a plastered wall with dates scratched beside them, the boy's hand touching them, warm light"
+   },
+   {
+    "t": "وفي الدولاب، لقوا صندوق فيه صور قديمة وحلق فضة.",
+    "b": "دي صورك يا تيتا؟",
+    "p": "the boy kneeling by an old wooden cupboard opening a small box with black and white photos and a silver earring, the grandmother beside him"
+   },
+   {
+    "t": "رجعوا البيت وهشام بيقول: «البيت ده فيه حكايات أكتر من المدرسة.»",
+    "p": "the boy and his grandmother walking away down the lane at sunset, the old house behind, long shadows, warm colors"
+   }
+  ]
+ },
+ {
+  "id": "farm-day",
+  "title": "يوم في المزرعة",
+  "cat": "مغامرات",
+  "emoji": "🌾",
+  "color": "#7a8a3a",
+  "moral": "الأكل بييجي من تعب، فمتضيّعوش",
+  "chars": "a seven-year-old Egyptian girl named Hoda with a straw hat and blue overalls, her uncle the farmer in a galabeya, and a brown cow",
+  "pages": [
+   {
+    "t": "هدى راحت مزرعة عمها، وقعدت تجمع البيض من القفص وهي مبسوطة.",
+    "p": "a girl in a straw hat collecting eggs in a basket in a farmyard, hens around her, wooden coop, bright morning light"
+   },
+   {
+    "t": "عمها ورّاها البقرة وهي بتتحلب، والقمح اللي بيتزرع في الأرض.",
+    "p": "a farmer milking a brown cow with a metal pail, the girl watching closely, wheat field behind, warm sunlight"
+   },
+   {
+    "t": "هدى جرّبت تحمل كيس القمح، ولقيته تقيل جدًا ومش قادرة ترفعه.",
+    "p": "the girl trying to lift a heavy sack of wheat with both hands, straining, the farmer smiling behind her, farmyard"
+   },
+   {
+    "t": "عمها قالها: «كل حاجة على السفرة وراها تعب كبير.»",
+    "b": "تعب كبير!",
+    "p": "the farmer and the girl sitting on a bench with bread and cheese, the sack beside them, warm afternoon light"
+   },
+   {
+    "t": "من يومها هدى بقت تاكل كل حاجة في طبقها، ومش بترمي عيش.",
+    "p": "the girl eating her plate clean at a table, her family around, sunny kitchen, satisfied smile"
+   }
+  ]
+ },
+ {
+  "id": "big-bed",
+  "title": "سريري الجديد",
+  "cat": "قصص قبل النوم",
+  "emoji": "🛌",
+  "color": "#5a6f9e",
+  "moral": "الكبير بيخليك مسؤول",
+  "chars": "a five-year-old Egyptian boy named Amin in blue pyjamas, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "أمين كان بينام في سرير صغير أوي، ورجليه بقت تخرج منه.",
+    "p": "a small boy in blue pyjamas lying in a tiny bed with his feet sticking out, funny pose, bedroom at night, warm lamp"
+   },
+   {
+    "t": "بابا وماما جابوا سرير كبير، وأمين خاف ينام فيه لوحده.",
+    "p": "a new big wooden bed in a bright bedroom, the boy standing at the door looking at it nervously, morning light, blanket folded"
+   },
+   {
+    "t": "ماما قالتله: «السرير الكبير للولاد الكبيرة، وانت بطل دلوقتي.»",
+    "p": "the mother in a headscarf sitting on the edge of the big bed talking to the boy, teddy bear on the pillow, warm room"
+   },
+   {
+    "t": "أمين نام في النص، وحطّ دبّه جانبه، وغطّى نفسه لوحده.",
+    "b": "أنا بطل كبير",
+    "p": "the boy lying in the middle of the big bed with a teddy bear beside him pulling the blanket up himself, proud smile, night lamp"
+   },
+   {
+    "t": "الصبح صحى مبسوط، ورتّب سريره زي ما ماما علّمته.",
+    "p": "the boy making his big bed in the morning with the blanket spread, sunlight through the window, satisfied face"
+   }
+  ]
+ },
+ {
+  "id": "wait-for-mom",
+  "title": "مستني ماما",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌙",
+  "color": "#6a5a8c",
+  "moral": "اللي بيحبك بيرجع",
+  "chars": "a six-year-old Egyptian girl named Rania with curly hair in pink pyjamas, her grandmother in a white headscarf, and her mother in a work headscarf",
+  "pages": [
+   {
+    "t": "ماما كانت بتشتغل لحد بالليل، ورانيا كانت بتقعد على الشباك تستناها.",
+    "p": "a girl in pink pyjamas kneeling on a sofa looking out the window at night, street lamp outside, warm room, grandmother knitting behind"
+   },
+   {
+    "t": "كل ما تسمع عربية، تقوم تجري على الباب وتفتحه، ومفيش حد.",
+    "p": "the girl running to the apartment door and opening it to an empty corridor, warm hallway light, disappointed face"
+   },
+   {
+    "t": "تيتا قالتلها: «تعالي نعمل ساندوتش لماما، هتيجي تلاقيه جاهز.»",
+    "p": "the grandmother and the girl in a small kitchen making a sandwich together, bread and cheese on the counter, warm light"
+   },
+   {
+    "t": "قعدوا يستنوا، وفي الآخر سمعوا مفتاح في الباب!",
+    "b": "ماما جات!",
+    "p": "the girl turning toward the door with a big smile, the door opening with light from the corridor, the grandmother smiling"
+   },
+   {
+    "t": "ماما حضنتها وقالتلها: «أنا دايمًا هرجعلك.» ورانيا نامت وهي مبسوطة.",
+    "p": "the mother in a work headscarf hugging the girl at the door, then the girl asleep in bed smiling, night lamp, warm room"
+   }
+  ]
+ }
+]

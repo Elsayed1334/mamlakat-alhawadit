@@ -18,6 +18,10 @@
 ## إصلاح اتعمل (١٦ ديسمبر ٠٨:٣٥)
 `style.css`: `.stage` بقى `grid-template-rows:minmax(0,1fr)` — قبل كده صورة الصفحة كانت بتتقطع من تحت على الشاشات العريضة والنص المكتوب على الرسمة كان مختفي (اتأكدت من اللايف بسكرين شوت قبل وبعد). `style.css?v=131`.
 
+## بلاغ معلّق (١٨:٢٦) — قناة الأب راجعة «object not found»
+النص الكامل محفوظ في `/downloads/reports/pending-2026-12-16-1826.md`. أعِد المحاولة كل جولة لحد ما تعدّي.
+عيّنة صوت جاهزة: `/downloads/voice/sample/SAMPLE-shakir-rabbit-patience.mp3` (Shakir مصري رجالي، ٤٥ث، ٥ صفحات) — البديل الوحيد المتاح لأن `speak` main-only.
+
 ## ملاحظات تشغيلية (١٨:١٢)
 - بعد إعادة تشغيل الصندوق، `git push` بيرجع «could not read Username» — الحل: `git config credential.helper '!f(){ echo username=Elsayed1334; echo password=<PAT>; };f'` مع PAT من `~/.vault/github-pat-39b78a/password`.
 - `mkbatch.py prompts` بيكتب في `/tmp/prompts` (مش `.gen/prompts`) — لازم `cp -n /tmp/prompts/*.txt .gen/prompts/` بعدها، والاستخدام بـ`--prompt-file /downloads/mamlakat/.gen/prompts/<sid>-<n>.txt`.

@@ -1,0 +1,65 @@
+[
+ {"id":"queue-patience","title":"دوري هييجي","cat":"قيم وأخلاق","emoji":"🎠","color":"#8a6aa5","moral":"دورك هييجي، استنى",
+  "chars":"a six-year-old Egyptian boy named Rami with curly hair in a red shirt, and other children in a playground",
+  "pages":[
+   {"t":"رامي راح الملاهي، ولقى طابور طويل قدام المرجيحة.","p":"a boy in a red shirt standing at the end of a long queue of children at a playground swing, colorful rides behind, sunny day"},
+   {"t":"حاول يزقّ نفسه قدام، فالأولاد زعقوا فيه وقالوا: «استنى دورك!»","p":"the boy pushing forward in the queue, other children turning to him with annoyed faces, playground, warm light"},
+   {"t":"قعد رامي يعدّ اللي قدامه، ولقى نفسه بيضحك معاهم وهو مستني.","p":"the boy counting on his fingers in the queue while chatting and laughing with the children ahead, sunny playground"},
+   {"t":"لما جاء دوره، طار في المرجيحة لفوق وحسّ إن الاستنى كان يستاهل.","b":"دوري!","p":"the boy swinging high on the swing with a big smile, other children waiting, blue sky, warm light"},
+   {"t":"من يومها رامي بيستنى دوره في أي طابور، وبيعرف يعدّ لحد ما يجي.","p":"the boy standing calmly in a queue at a shop with his mother, counting on his fingers, sunny street"}
+  ]},
+ {"id":"happy-for-friend","title":"فرحان لصاحبي","cat":"قيم وأخلاق","emoji":"🎉","color":"#b06a8a","moral":"افرح لصاحبك، الفرحة بتكبر",
+  "chars":"two seven-year-old Egyptian boys: Tamer with a red cap in a blue shirt, and Zaki with curly hair in a yellow shirt holding a new bicycle",
+  "pages":[
+   {"t":"زكي جاب عجلة جديدة، وطارق حسّ بضيق إنه لسه ماعندوش عجلة.","p":"a boy with a red cap standing with a slightly sad face looking at his friend's shiny new bicycle in a courtyard, warm afternoon light"},
+   {"t":"طارق كان هيقول حاجة وحشة، بس سكت وفكر.","p":"close view of the boy in the red cap with his mouth half open then pressing his lips, thinking, courtyard background"},
+   {"t":"راح لزكي وقاله: «عجلة جميلة أوي! مبروك يا صاحبي.»","b":"مبروك يا صاحبي","p":"the two boys standing beside the new bicycle, the one in the red cap smiling and touching the handlebar, the other beaming, sunny"},
+   {"t":"زكي قاله: «تعال أعلّمك تسوقها، وبعدين نلف بيها الشارع.»","p":"the boy in the yellow shirt holding the bicycle steady while his friend sits on it, both laughing, sunny street"},
+   {"t":"طارق عرف إنه لما يفرح لصاحبه، الفرحة بتبقى أكبر من حاجة واحدة.","p":"the two boys riding the bicycle together down a quiet street at sunset, happy and relaxed"}
+  ]},
+ {"id":"shapes-hunt","title":"الأشكال حوالينا","cat":"تعليمي","emoji":"🔺","color":"#3a8a7a","moral":"كل حاجة ليها شكل",
+  "chars":"a six-year-old Egyptian girl named Menna with two braids in a green dress, and her mother in a headscarf",
+  "pages":[
+   {"t":"منة كانت بتلعب بالسكرين، وماما قالتلها: «شوفي، الساعة دي دايرة.»","p":"a girl sitting on a rug with a wooden shape-sorter toy, her mother pointing at a round wall clock, cozy living room, morning light"},
+   {"t":"منة بصت حوالين الأوضة، ولقت الشباك مربع، والباب مستطيل.","p":"the girl standing and looking around a bright room, a square window and a rectangular door visible, curtains, warm daylight"},
+   {"t":"في المطبخ، لقوا سندوتش مثلث، وطبق دايرة، وعلبة مربعة.","p":"the girl and her mother in a kitchen looking at a triangular sandwich on a round plate beside a square box, bright light"},
+   {"t":"منة رسمت الأشكال في كراسة، وحطّت جانب كل شكل حاجة من البيت.","b":"دي دايرة زي الطبق!","p":"the girl drawing shapes in a notebook at a table with a plate, a box and a sandwich beside her, focused face, warm light"},
+   {"t":"بقى عندها لعبة جديدة: تعدّ الأشكال في أي مكان تروحه.","p":"the girl walking in a street pointing at round car wheels and a square sign, her mother beside her, sunny street"}
+  ]},
+ {"id":"day-night","title":"الليل والنهار","cat":"تعليمي","emoji":"🌍","color":"#3a5f9e","moral":"الأرض بتلف فبيبقى فيه ليل ونهار",
+  "chars":"a seven-year-old Egyptian girl named Sherine with long hair in a pink shirt, and her father in a grey shirt",
+  "pages":[
+   {"t":"شيرين سألت بابا: «ليه الدنيا بتضلم وبعدين تنوّر تاني؟»","p":"a girl looking out a window at the evening sky talking to her father, warm room light, city rooftops outside"},
+   {"t":"بابا جاب كورة وشمعة، وحطّ الكورة قدام الشمعة في أوضة ضلمة.","p":"a father holding a ball in front of a lit candle in a dark room, the girl watching closely, warm candle glow"},
+   {"t":"لفّ الكورة شوية شوية، وشيرين شافت النص اللي قدام الشمعة منوّر والباقي ضلمة.","b":"زي الأرض بالظبط!","p":"close view of the ball lit on one side and dark on the other, the girl's amazed face, candle light, dark room"},
+   {"t":"قالها: «الأرض كورة كبيرة بتلف حوالين الشمس، فالجزء اللي بياخد نور يبقى نهار، والتاني ليل.»","p":"the father pointing at the ball then at the window where the sun is setting, the girl nodding, warm light"},
+   {"t":"من يومها شيرين بقت تفهم ليه بنصحى في النور وبننام في الضلمة.","p":"the girl lying in bed looking at the moonlit window, peaceful, warm night light"}
+  ]},
+ {"id":"small-ant","title":"النملة والفتلة","cat":"حيوانات","emoji":"🐜","color":"#7a5a3a","moral":"حتى لو صغير، تقدر تعمل حاجة كبيرة",
+  "chars":"a tiny black ant, a big crumb of bread, and a group of ants on a kitchen floor",
+  "pages":[
+   {"t":"نملة صغيرة لقيت كسرة عيش كبيرة أوي، وحاولت تشيلها لوحدها.","p":"a tiny black ant standing beside a large bread crumb on a tiled kitchen floor, pulling with all its strength, warm light"},
+   {"t":"جربت من هنا ومن هنا، والكسرة ما اتحركتش.","p":"the ant circling the bread crumb trying different sides, determined, close view, kitchen floor tiles"},
+   {"t":"راحت جابت صاحباتها، وكل واحدة شالت حتة صغيرة.","p":"a line of ants arriving and each carrying a small piece of the bread crumb, organized trail, kitchen floor, warm light"},
+   {"t":"الكسرة الكبيرة اتقسمت على الكل، وكلهم شبعوا.","b":"مع بعض نقدر!","p":"many ants carrying pieces of bread along a trail toward a crack in the wall, teamwork, close view"},
+   {"t":"والنملة الصغيرة عرفت إن اللي لوحده صعب، مع الأصحاب بيبقى سهل.","p":"the small ant walking at the front of the line of ants all carrying crumbs, warm morning light, kitchen"}
+  ]},
+ {"id":"clever-crow","title":"الغراب العطشان","cat":"حيوانات","emoji":"🪶","color":"#6a6a8a","moral":"الفكرة الذكية بتغلب القوة",
+  "chars":"a thirsty black crow with shiny feathers, a tall clay jug with a little water, and small pebbles on the ground",
+  "pages":[
+   {"t":"غراب كان عطشان جدًا، ولقى زير فيه مية قليلة في القاع.","p":"a black crow standing beside a tall clay jug on dry ground, peeking inside, dusty yard, hot sunny day"},
+   {"t":"حاول يوصل بمنقاره، بس المية كانت بعيدة أوي.","p":"the crow stretching its beak into the jug with effort, water far below, dry ground, harsh sunlight"},
+   {"t":"فكر شوية، وبعدين بدأ ياخد حصوات صغيرة ويرميها جوه الزير.","p":"the crow carrying a small pebble in its beak and dropping it into the jug, pebbles scattered on the ground, warm light"},
+   {"t":"الحصوات نزلت تحت، والمية طلعت لفوق، وشرب الغراب وارتاح.","b":"المية طلعت!","p":"the crow drinking from the jug with the water level raised, pebbles inside, close view, warm light"},
+   {"t":"من يومها بقى يقول لأصحابه: «لو مش قادر بالقوة، فكر وحلّها بذكاء.»","p":"the crow standing proudly beside the jug talking to other birds on a wall, dry yard, warm afternoon"}
+  ]},
+ {"id":"first-bike","title":"عجلة جديدة","cat":"مغامرات","emoji":"🚲","color":"#2f7a5a","moral":"الوقوع جزء من التعلم",
+  "chars":"a seven-year-old Egyptian boy named Osama with short hair in a blue t-shirt, and his older sister in a pink shirt",
+  "pages":[
+   {"t":"أسامة جاب عجلة جديدة من غير عجل صغيرة، وحسّ إنه مش هيعرف يسوقها.","p":"a boy standing beside a new bicycle without training wheels on a quiet street, nervous face, his sister beside him, sunny morning"},
+   {"t":"ركب ووقع على طول، وجرح إيده شوية.","p":"the boy fallen on the pavement beside the bicycle, holding his hand, the sister running to him, street, warm light"},
+   {"t":"قال: «مش هجرب تاني.» أخته قالتله: «كلنا وقعنا الأول. جرب وأنا ماسك العجلة.»","p":"the sister kneeling beside the boy talking to him with a reassuring smile, holding the bicycle, quiet street, warm light"},
+   {"t":"جرّب تاني وتالت، وفي الرابعة مشي شوية لوحده!","b":"أنا بسوق!","p":"the boy riding the bicycle with his sister running behind holding the seat then letting go, both laughing, sunny street"},
+   {"t":"من يومها أسامة بيسوق كل يوم، وعرف إن الوقوع جزء من التعلم.","p":"the boy riding confidently down a tree-lined street, his sister clapping, warm afternoon light"}
+  ]}
+]

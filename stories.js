@@ -1679,5 +1679,341 @@ var STORIES=[
     "audio": "audio/listen-first-5.mp3"
    }
   ]
+ },
+ {
+  "id": "camel-help",
+  "title": "الجمل اللي شايل كل حاجة",
+  "cat": "حيوانات",
+  "emoji": "🐪",
+  "color": "#b8860b",
+  "moral": "متستحيش تطلب مساعدة",
+  "cover": "img/camel-help/cover.webp",
+  "thumb": "img/camel-help/thumb.webp",
+  "pages": [
+   {
+    "t": "جميل الجمل كان بيشيل كل حاجة لوحده: شنط، وجوالين، وحتى كرسي قديم.",
+    "b": null,
+    "img": "img/camel-help/1.webp",
+    "audio": "audio/camel-help-1.mp3"
+   },
+   {
+    "t": "كل يوم يزيد الحمل، وجميل بيتعب ومش بيقول لحد حاجة.",
+    "b": null,
+    "img": "img/camel-help/2.webp",
+    "audio": "audio/camel-help-2.mp3"
+   },
+   {
+    "t": "جات الحمارة الصغيرة وقالتله: «خدني أشيل معاك شوية. مش عيب إن حد يساعدك.»",
+    "b": null,
+    "img": "img/camel-help/3.webp",
+    "audio": "audio/camel-help-3.mp3"
+   },
+   {
+    "t": "قسموا الحمل بينهم، وجميل حسّ إنه خفيف وسعيد.",
+    "b": "بقى خفيف أوي!",
+    "img": "img/camel-help/4.webp",
+    "audio": "audio/camel-help-4.mp3"
+   },
+   {
+    "t": "من يومها جميل بقى يقول: «محتاج مساعدة» من غير ما يستحي، والحمل بقى أخف على الكل.",
+    "b": null,
+    "img": "img/camel-help/5.webp",
+    "audio": "audio/camel-help-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "seasons-year",
+  "title": "أربع فصول وأربع حكايات",
+  "cat": "تعليمي",
+  "emoji": "🍂",
+  "color": "#4f8a3d",
+  "moral": "كل فصل له حلاوته",
+  "cover": "img/seasons-year/cover.webp",
+  "thumb": "img/seasons-year/thumb.webp",
+  "pages": [
+   {
+    "t": "سلمى كان عندها شجرة في وسط الحوش، وكانت بتسألها كل يوم: «انت زي بعضك ليه؟»",
+    "b": null,
+    "img": "img/seasons-year/1.webp",
+    "audio": "audio/seasons-year-1.mp3"
+   },
+   {
+    "t": "في الربيع الشجرة لبست ورق أخضر جديد، وطلع فيها ورد أبيض صغير.",
+    "b": null,
+    "img": "img/seasons-year/2.webp",
+    "audio": "audio/seasons-year-2.mp3"
+   },
+   {
+    "t": "في الصيف الشجرة بقت ضلّ كبير، وسلمى كانت تقعد تحتها وتاكل بطيخ.",
+    "b": null,
+    "img": "img/seasons-year/3.webp",
+    "audio": "audio/seasons-year-3.mp3"
+   },
+   {
+    "t": "في الخريف الورق بقى أصفر وبنّي، ووقع على الأرض زي مطر.",
+    "b": "ورق بيتنطط!",
+    "img": "img/seasons-year/4.webp",
+    "audio": "audio/seasons-year-4.mp3"
+   },
+   {
+    "t": "وفي الشتا الشجرة فضلت واقفة من غير ورق، وسلمى عرفت إنها بترتاح وتستنى الربيع تاني.",
+    "b": null,
+    "img": "img/seasons-year/5.webp",
+    "audio": "audio/seasons-year-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "keep-promise",
+  "title": "الوعد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#2f6f8f",
+  "moral": "اللي بيوعد يخلّص وعده",
+  "cover": "img/keep-promise/cover.webp",
+  "thumb": "img/keep-promise/thumb.webp",
+  "pages": [
+   {
+    "t": "حسن وعد صاحبه كريم إنه هيجي يلعب معاه كورة بعد المدرسة.",
+    "b": null,
+    "img": "img/keep-promise/1.webp",
+    "audio": "audio/keep-promise-1.mp3"
+   },
+   {
+    "t": "بس لما رجع البيت، لقى لعبة جديدة مستنياه، ونسي الوعد خالص.",
+    "b": null,
+    "img": "img/keep-promise/2.webp",
+    "audio": "audio/keep-promise-2.mp3"
+   },
+   {
+    "t": "كريم استنى في الملعب لحد ما الشمس غربت، وزعل جدًا ورجع بيته.",
+    "b": null,
+    "img": "img/keep-promise/3.webp",
+    "audio": "audio/keep-promise-3.mp3"
+   },
+   {
+    "t": "تاني يوم حسن افتكر، وراح يجري على كريم وقاله: «أنا آسف، أنا وعدت ونسيت. تعال نلعب دلوقتي.»",
+    "b": "تعال نلعب دلوقتي",
+    "img": "img/keep-promise/4.webp",
+    "audio": "audio/keep-promise-4.mp3"
+   },
+   {
+    "t": "لعبوا سوا، وحسن بقى يكتب وعوده في ورقة عشان ما ينساهاش تاني.",
+    "b": null,
+    "img": "img/keep-promise/5.webp",
+    "audio": "audio/keep-promise-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "nightingale-song",
+  "title": "البلبل اللي بيغني",
+  "cat": "قصص قبل النوم",
+  "emoji": "🐦",
+  "color": "#6a4c93",
+  "moral": "الغنا الحلو بيهدّي القلب",
+  "cover": "img/nightingale-song/cover.webp",
+  "thumb": "img/nightingale-song/thumb.webp",
+  "pages": [
+   {
+    "t": "بالليل، علي كان بيفتح عينه كل شوية ويقول: «أنا مش قادر أنام.»",
+    "b": null,
+    "img": "img/nightingale-song/1.webp",
+    "audio": "audio/nightingale-song-1.mp3"
+   },
+   {
+    "t": "سمع صوت غنا جاي من الشجرة اللي جنب الشباك، صوت هادي وحلو.",
+    "b": null,
+    "img": "img/nightingale-song/2.webp",
+    "audio": "audio/nightingale-song-2.mp3"
+   },
+   {
+    "t": "قام علي قعد جنب الشباك وسمع، والصوت بقى يهدّي قلبه شوية شوية.",
+    "b": null,
+    "img": "img/nightingale-song/3.webp",
+    "audio": "audio/nightingale-song-3.mp3"
+   },
+   {
+    "t": "غنى البلبل لحد ما علي حسّ إن عينيه بقت تقيلة، ورجع السرير.",
+    "b": "غني تاني",
+    "img": "img/nightingale-song/4.webp",
+    "audio": "audio/nightingale-song-4.mp3"
+   },
+   {
+    "t": "نام علي وهو مبتسم، والبلبل فضل يغني لحد الصبح.",
+    "b": null,
+    "img": "img/nightingale-song/5.webp",
+    "audio": "audio/nightingale-song-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "secret-garden",
+  "title": "الباب اللي في الحديقة",
+  "cat": "مغامرات",
+  "emoji": "🌿",
+  "color": "#3d7a5c",
+  "moral": "فيه حاجات حلوة مستخبية حواليك",
+  "cover": "img/secret-garden/cover.webp",
+  "thumb": "img/secret-garden/thumb.webp",
+  "pages": [
+   {
+    "t": "فريدة كانت بتلعب في جنينة تيتا، ولقت باب خشب صغير مستخبي ورا الشجر.",
+    "b": null,
+    "img": "img/secret-garden/1.webp",
+    "audio": "audio/secret-garden-1.mp3"
+   },
+   {
+    "t": "فتحت الباب، ولقت جنينة تانية مليانة فراشات وورد ألوانه غريبة.",
+    "b": null,
+    "img": "img/secret-garden/2.webp",
+    "audio": "audio/secret-garden-2.mp3"
+   },
+   {
+    "t": "دخلت وجريت ورا الفراشات، ولقت شجرة عليها حاجات صغيرة لامعة.",
+    "b": null,
+    "img": "img/secret-garden/3.webp",
+    "audio": "audio/secret-garden-3.mp3"
+   },
+   {
+    "t": "نادت تيتا، ولقيتها بتقولها: «دي جنتي لما كنت صغيرة. خدينا نتمشى فيها سوا.»",
+    "b": "جنتك يا تيتا؟",
+    "img": "img/secret-garden/4.webp",
+    "audio": "audio/secret-garden-4.mp3"
+   },
+   {
+    "t": "قعدوا الاتنين تحت الشجرة، وفريدة عرفت إن فيه حاجات حلوة مستخبية حوالينا.",
+    "b": null,
+    "img": "img/secret-garden/5.webp",
+    "audio": "audio/secret-garden-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "duck-teach",
+  "title": "البطة اللي بتعلّم أخوها",
+  "cat": "حيوانات",
+  "emoji": "🦆",
+  "color": "#d9a521",
+  "moral": "اللي بيتعلم بيساعد اللي بعده",
+  "cover": "img/duck-teach/cover.webp",
+  "thumb": "img/duck-teach/thumb.webp",
+  "pages": [
+   {
+    "t": "بطوطة كانت أول مرة تدخل المية، وكانت خايفة تسبح لوحدها.",
+    "b": null,
+    "img": "img/duck-teach/1.webp",
+    "audio": "audio/duck-teach-1.mp3"
+   },
+   {
+    "t": "ماما قالتلها: «حرّكي رجليك واحدة واحدة، وأنا جنبك.»",
+    "b": null,
+    "img": "img/duck-teach/2.webp",
+    "audio": "audio/duck-teach-2.mp3"
+   },
+   {
+    "t": "بعد شوية، بطوطة بقت بتسبح لوحدها وبتضحك.",
+    "b": "أنا بعرف أسبح!",
+    "img": "img/duck-teach/3.webp",
+    "audio": "audio/duck-teach-3.mp3"
+   },
+   {
+    "t": "تاني يوم، أخوها الصغير خاف ينزل، فبطوطة مسكت إيده وعلّمته زي ما ماما عملت معاها.",
+    "b": null,
+    "img": "img/duck-teach/4.webp",
+    "audio": "audio/duck-teach-4.mp3"
+   },
+   {
+    "t": "بقوا الاتنين بيسبحوا مع بعض، وبطوطة بقت تعلّم أي كتكوت جديد.",
+    "b": null,
+    "img": "img/duck-teach/5.webp",
+    "audio": "audio/duck-teach-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands",
+  "title": "إيدين نضيفة",
+  "cat": "تعليمي",
+  "emoji": "🧼",
+  "color": "#2f8f4e",
+  "moral": "النضافة بتحميك",
+  "cover": "img/wash-hands/cover.webp",
+  "thumb": "img/wash-hands/thumb.webp",
+  "pages": [
+   {
+    "t": "مروان كان بيلعب في التراب، وبعدين قعد ياكل من غير ما يغسل إيده.",
+    "b": null,
+    "img": "img/wash-hands/1.webp",
+    "audio": "audio/wash-hands-1.mp3"
+   },
+   {
+    "t": "بعد شوية، حسّ إن بطنه بتوجعه، وقعد على السرير مش عارف يعمل إيه.",
+    "b": null,
+    "img": "img/wash-hands/2.webp",
+    "audio": "audio/wash-hands-2.mp3"
+   },
+   {
+    "t": "ماما قالتله: «التراب فيه حاجات صغيرة جدًا مش بنشوفها، وبتدخل جوه بطنك من إيدك.»",
+    "b": null,
+    "img": "img/wash-hands/3.webp",
+    "audio": "audio/wash-hands-3.mp3"
+   },
+   {
+    "t": "قام مروان غسل إيده بالصابون عشرين ثانية، وبقى يغسل قبل كل أكل وبعد الحمام.",
+    "b": "عشرين ثانية!",
+    "img": "img/wash-hands/4.webp",
+    "audio": "audio/wash-hands-4.mp3"
+   },
+   {
+    "t": "ومن يومها مروان بقى يعلّم أصحابه في الحضانة يغسلوا إيديهم قبل الأكل.",
+    "b": null,
+    "img": "img/wash-hands/5.webp",
+    "audio": "audio/wash-hands-5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "no-gossip",
+  "title": "الكلام عن الناس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤐",
+  "color": "#b04a6b",
+  "moral": "متتكلمش عن حد من ورا ظهره",
+  "cover": "img/no-gossip/cover.webp",
+  "thumb": "img/no-gossip/thumb.webp",
+  "pages": [
+   {
+    "t": "ندى وحبيبة كانوا بيقعدوا يتكلموا عن مريم في الفصل، ويضحكوا على نضارتها.",
+    "b": null,
+    "img": "img/no-gossip/1.webp",
+    "audio": "audio/no-gossip-1.mp3"
+   },
+   {
+    "t": "مريم سمعتهم، وسكتت، وبقى وشها حزين وهي راجعة البيت.",
+    "b": null,
+    "img": "img/no-gossip/2.webp",
+    "audio": "audio/no-gossip-2.mp3"
+   },
+   {
+    "t": "المدرسة شافت مريم زعلانة، وحكت لندى وحبيبة إن الكلام من ورا الظهر بيوجع أكتر من الضرب.",
+    "b": null,
+    "img": "img/no-gossip/3.webp",
+    "audio": "audio/no-gossip-3.mp3"
+   },
+   {
+    "t": "راحوا الاتنين لمريم وقالوا: «إحنا آسفين، ومش هنقول حاجة عن حد تاني.»",
+    "b": "إحنا آسفين",
+    "img": "img/no-gossip/4.webp",
+    "audio": "audio/no-gossip-4.mp3"
+   },
+   {
+    "t": "من يومها بقوا أصحاب تلاتة، واتعلموا إن الكلام الحلو بس هو اللي يتقال.",
+    "b": null,
+    "img": "img/no-gossip/5.webp",
+    "audio": "audio/no-gossip-5.mp3"
+   }
+  ]
  }
 ];

@@ -1,0 +1,92 @@
+[
+ {"id":"camel-help","title":"الجمل اللي شايل كل حاجة","cat":"حيوانات","emoji":"🐪","color":"#b8860b","moral":"متستحيش تطلب مساعدة",
+  "chars":"a tall brown camel with a kind face, a small grey donkey with long ears, and an old farmer in a white galabeya",
+  "pages":[
+   {"t":"جميل الجمل كان بيشيل كل حاجة لوحده: شنط، وجوالين، وحتى كرسي قديم.","p":"a tall brown camel walking on a sandy village road loaded with sacks, bags and a small chair on its back, an old farmer walking beside it, palm trees"},
+   {"t":"كل يوم يزيد الحمل، وجميل بيتعب ومش بيقول لحد حاجة.","p":"the camel standing still with a drooping head and tired eyes under a heavy pile of sacks, sunset light, the farmer looking at him worried"},
+   {"t":"جات الحمارة الصغيرة وقالتله: «خدني أشيل معاك شوية. مش عيب إن حد يساعدك.»","p":"a small grey donkey with long ears standing beside the camel offering its back, the camel looking down surprised, warm afternoon light, village wall"},
+   {"t":"قسموا الحمل بينهم، وجميل حسّ إنه خفيف وسعيد.","b":"بقى خفيف أوي!","p":"the camel and the donkey walking side by side each carrying a small bundle, both smiling, the farmer clapping, golden light, dusty road"},
+   {"t":"من يومها جميل بقى يقول: «محتاج مساعدة» من غير ما يستحي، والحمل بقى أخف على الكل.","p":"the camel, the donkey and the farmer resting together under a palm tree, sacks piled beside them, sunset, warm friendly mood"}
+  ]},
+ {"id":"seasons-year","title":"أربع فصول وأربع حكايات","cat":"تعليمي","emoji":"🍂","color":"#4f8a3d","moral":"كل فصل له حلاوته",
+  "chars":"a six-year-old Egyptian girl named Salma with long dark hair and a green dress, and a big leafy tree in a courtyard",
+  "pages":[
+   {"t":"سلمى كان عندها شجرة في وسط الحوش، وكانت بتسألها كل يوم: «انت زي بعضك ليه؟»","p":"a girl with long dark hair standing in a sunny courtyard looking up at a big leafy green tree, mud brick wall, birds in the branches"},
+   {"t":"في الربيع الشجرة لبست ورق أخضر جديد، وطلع فيها ورد أبيض صغير.","p":"the same tree covered in fresh green leaves and tiny white blossoms, butterflies and bees around, the girl dancing below, bright spring light"},
+   {"t":"في الصيف الشجرة بقت ضلّ كبير، وسلمى كانت تقعد تحتها وتاكل بطيخ.","p":"the tree with thick deep green leaves casting a big shade, the girl sitting under it eating a watermelon slice, sunny hot day, water jar beside her"},
+   {"t":"في الخريف الورق بقى أصفر وبنّي، ووقع على الأرض زي مطر.","b":"ورق بيتنطط!","p":"the tree with golden and brown leaves falling like rain, the girl jumping and catching leaves, warm orange light, windy afternoon"},
+   {"t":"وفي الشتا الشجرة فضلت واقفة من غير ورق، وسلمى عرفت إنها بترتاح وتستنى الربيع تاني.","p":"the bare tree on a cool winter morning, the girl in a warm jacket hugging the trunk, soft grey sky, a small bird on a branch"}
+  ]},
+ {"id":"keep-promise","title":"الوعد","cat":"قيم وأخلاق","emoji":"🤝","color":"#2f6f8f","moral":"اللي بيوعد يخلّص وعده",
+  "chars":"a seven-year-old Egyptian boy named Hassan with short hair and a red t-shirt, and his friend Karim in a yellow shirt holding a football",
+  "pages":[
+   {"t":"حسن وعد صاحبه كريم إنه هيجي يلعب معاه كورة بعد المدرسة.","p":"two boys on a sunny street, one in a red t-shirt promising with his hand on his chest, the other holding a football and smiling, school wall behind"},
+   {"t":"بس لما رجع البيت، لقى لعبة جديدة مستنياه، ونسي الوعد خالص.","p":"the boy sitting on the floor of his room playing with a colorful new toy, toys scattered around, warm afternoon light, football forgotten by the door"},
+   {"t":"كريم استنى في الملعب لحد ما الشمس غربت، وزعل جدًا ورجع بيته.","p":"a boy standing alone in an empty football field holding his ball, a long evening shadow, sunset orange sky, goal posts"},
+   {"t":"تاني يوم حسن افتكر، وراح يجري على كريم وقاله: «أنا آسف، أنا وعدت ونسيت. تعال نلعب دلوقتي.»","b":"تعال نلعب دلوقتي","p":"the boy in red running to his friend with an apologetic face, the friend looking up, school yard, bright morning light"},
+   {"t":"لعبوا سوا، وحسن بقى يكتب وعوده في ورقة عشان ما ينساهاش تاني.","p":"the two boys playing football together laughing, then the boy in red writing in a small notebook, sunny field, happy mood"}
+  ]},
+ {"id":"nightingale-song","title":"البلبل اللي بيغني","cat":"قصص قبل النوم","emoji":"🐦","color":"#6a4c93","moral":"الغنا الحلو بيهدّي القلب",
+  "chars":"a small brown nightingale with a cream chest, a five-year-old Egyptian boy named Ali in blue pyjamas, and a big fig tree outside the window",
+  "pages":[
+   {"t":"بالليل، علي كان بيفتح عينه كل شوية ويقول: «أنا مش قادر أنام.»","p":"a small boy in blue pyjamas lying awake in bed at night, moonlight through the window, blanket kicked aside, dark cozy room"},
+   {"t":"سمع صوت غنا جاي من الشجرة اللي جنب الشباك، صوت هادي وحلو.","p":"a small brown nightingale perched on a fig tree branch outside an open window, singing with its beak open, moon and stars behind"},
+   {"t":"قام علي قعد جنب الشباك وسمع، والصوت بقى يهدّي قلبه شوية شوية.","p":"the boy kneeling by the open window listening with a calm smile, the nightingale singing outside, moonlight on the sill, curtains moving"},
+   {"t":"غنى البلبل لحد ما علي حسّ إن عينيه بقت تقيلة، ورجع السرير.","b":"غني تاني","p":"the boy walking back to his bed with sleepy eyes, the bird still singing outside, soft warm night lamp, moonlit room"},
+   {"t":"نام علي وهو مبتسم، والبلبل فضل يغني لحد الصبح.","p":"the boy asleep peacefully under the blanket, the nightingale on the branch in the early dawn light, quiet street, soft pink sky"}
+  ]},
+ {"id":"secret-garden","title":"الباب اللي في الحديقة","cat":"مغامرات","emoji":"🌿","color":"#3d7a5c","moral":"فيه حاجات حلوة مستخبية حواليك",
+  "chars":"a seven-year-old Egyptian girl named Farida with curly hair and a pink dress, and her grandmother in a white headscarf",
+  "pages":[
+   {"t":"فريدة كانت بتلعب في جنينة تيتا، ولقت باب خشب صغير مستخبي ورا الشجر.","p":"a girl in a pink dress pushing leaves aside to find a small old wooden door in a stone garden wall, tall trees, dappled sunlight"},
+   {"t":"فتحت الباب، ولقت جنينة تانية مليانة فراشات وورد ألوانه غريبة.","p":"the small wooden door open revealing a hidden garden full of colorful butterflies and bright flowers, the girl peeking in with wide eyes"},
+   {"t":"دخلت وجريت ورا الفراشات، ولقت شجرة عليها حاجات صغيرة لامعة.","p":"the girl running after butterflies in the hidden garden, a big tree with small shiny round fruits hanging, tall grass, magical warm light"},
+   {"t":"نادت تيتا، ولقيتها بتقولها: «دي جنتي لما كنت صغيرة. خدينا نتمشى فيها سوا.»","b":"جنتك يا تيتا؟","p":"an old grandmother in a white headscarf standing at the little door smiling, the girl running to hold her hand, hidden garden behind, golden light"},
+   {"t":"قعدوا الاتنين تحت الشجرة، وفريدة عرفت إن فيه حاجات حلوة مستخبية حوالينا.","p":"the grandmother and the girl sitting together under the big tree in the hidden garden, butterflies around, afternoon golden light, peaceful"}
+  ]},
+ {"id":"duck-teach","title":"البطة اللي بتعلّم أخوها","cat":"حيوانات","emoji":"🦆","color":"#d9a521","moral":"اللي بيتعلم بيساعد اللي بعده",
+  "chars":"a small yellow duckling girl, her even smaller duckling brother, and their mother duck with a green head",
+  "pages":[
+   {"t":"بطوطة كانت أول مرة تدخل المية، وكانت خايفة تسبح لوحدها.","p":"a small yellow duckling standing at the edge of a pond looking at the water nervously, her mother duck and tiny brother behind her, green reeds, morning light"},
+   {"t":"ماما قالتلها: «حرّكي رجليك واحدة واحدة، وأنا جنبك.»","p":"the mother duck swimming beside the duckling in shallow water, the duckling paddling with tiny feet, ripples, sunlight on the pond"},
+   {"t":"بعد شوية، بطوطة بقت بتسبح لوحدها وبتضحك.","b":"أنا بعرف أسبح!","p":"the duckling swimming confidently with her chest up and a happy face, splashes, the mother duck watching proudly, lotus leaves"},
+   {"t":"تاني يوم، أخوها الصغير خاف ينزل، فبطوطة مسكت إيده وعلّمته زي ما ماما عملت معاها.","p":"the duckling beside her tiny brother at the water edge gently nudging him forward, the brother looking unsure, the mother watching, warm afternoon"},
+   {"t":"بقوا الاتنين بيسبحوا مع بعض، وبطوطة بقت تعلّم أي كتكوت جديد.","p":"the two ducklings swimming side by side in the pond, other small ducklings following them, golden sunset, reeds and warm light"}
+  ]},
+ {"id":"nile-boat","title":"رحلة في النيل","cat":"مغامرات","emoji":"⛵","color":"#2a7f9e","moral":"النيل عطية، سيب المكان نضيف",
+  "chars":"a nine-year-old Egyptian boy named Yassin in a white shirt, his grandfather in a grey galabeya and white cap, and an old wooden felucca with a white sail",
+  "pages":[
+   {"t":"ياسين ركب فلوكة مع جدو في النيل أول مرة، والهوا كان بيحرّك الشراع.","p":"a wooden felucca with a big white sail on the Nile, a boy and his grandfather sitting on the deck, palm trees and buildings on the bank, bright morning"},
+   {"t":"شاف المية واسعة، والطير بيطير فوق، والسمك بيقفز جنب القارب.","p":"view from the boat deck of wide blue river water, birds flying above, fish jumping beside the hull, the boy leaning on the rail with a smile"},
+   {"t":"بس في حتة، لقوا زجاجات وبلاستيك عايمين على المية.","p":"plastic bottles and rubbish floating on the river surface near the boat, the boy looking at them with a sad face, the grandfather pointing, reeds"},
+   {"t":"قال جدو: «النيل عطية، اللي بيرمي فيه حاجة بيأذي نفسه.» وياسين لمّ الزبالة في كيس.","b":"النيل عطية","p":"the boy holding a cloth bag collecting floating bottles from the water with a net, the grandfather steering, determined faces, warm light"},
+   {"t":"رجعوا البيت والقارب نضيف، وياسين بقى يقول لأصحابه: «سيبوا النيل نضيف.»","p":"the felucca sailing back at sunset with a clean deck, the boy waving at the bank, golden water reflections, palm tree silhouettes"}
+  ]},
+ {"id":"wash-hands","title":"إيدين نضيفة","cat":"تعليمي","emoji":"🧼","color":"#2f8f4e","moral":"النضافة بتحميك",
+  "chars":"a five-year-old Egyptian boy named Marwan with short hair and a green t-shirt, and his mother in a yellow dress",
+  "pages":[
+   {"t":"مروان كان بيلعب في التراب، وبعدين قعد ياكل من غير ما يغسل إيده.","p":"a small boy sitting in a sandy courtyard playing with a toy truck with dirty hands, then sitting at a table about to eat bread, sunny afternoon"},
+   {"t":"بعد شوية، حسّ إن بطنه بتوجعه، وقعد على السرير مش عارف يعمل إيه.","p":"the boy lying on a bed holding his stomach with a pained face, toys around, soft window light, worried expression"},
+   {"t":"ماما قالتله: «التراب فيه حاجات صغيرة جدًا مش بنشوفها، وبتدخل جوه بطنك من إيدك.»","p":"the mother sitting on the edge of the bed talking gently to the boy and pointing at his hands, a small magnifying glass on the table, warm room"},
+   {"t":"قام مروان غسل إيده بالصابون عشرين ثانية، وبقى يغسل قبل كل أكل وبعد الحمام.","b":"عشرين ثانية!","p":"the boy standing at a bathroom sink washing his hands with soap and bubbles, water running, smiling at his reflection, bright tiles"},
+   {"t":"ومن يومها مروان بقى يعلّم أصحابه في الحضانة يغسلوا إيديهم قبل الأكل.","p":"the boy in a kindergarten with other children at a row of small sinks washing hands, soap bubbles, colorful walls, cheerful light"}
+  ]},
+ {"id":"no-gossip","title":"الكلام عن الناس","cat":"قيم وأخلاق","emoji":"🤐","color":"#b04a6b","moral":"متتكلمش عن حد من ورا ظهره",
+  "chars":"two eight-year-old Egyptian girls, Nada with a ponytail in a blue dress and Habiba with braids in a pink dress, and their classmate Mariam with glasses",
+  "pages":[
+   {"t":"ندى وحبيبة كانوا بيقعدوا يتكلموا عن مريم في الفصل، ويضحكوا على نضارتها.","p":"two girls sitting at a classroom desk whispering and giggling while looking at another girl with glasses across the room, school desks, sunlight"},
+   {"t":"مريم سمعتهم، وسكتت، وبقى وشها حزين وهي راجعة البيت.","p":"the girl with glasses walking alone on the way home with a sad face and lowered head, school bag, afternoon street, other kids in the distance"},
+   {"t":"المدرسة شافت مريم زعلانة، وحكت لندى وحبيبة إن الكلام من ورا الظهر بيوجع أكتر من الضرب.","p":"a teacher in a headscarf kneeling and talking to the two girls in an empty classroom, serious gentle expression, blackboard behind"},
+   {"t":"راحوا الاتنين لمريم وقالوا: «إحنا آسفين، ومش هنقول حاجة عن حد تاني.»","b":"إحنا آسفين","p":"the two girls standing in front of the girl with glasses apologizing with honest faces, classroom door, warm afternoon light"},
+   {"t":"من يومها بقوا أصحاب تلاتة، واتعلموا إن الكلام الحلو بس هو اللي يتقال.","p":"the three girls sitting together at a desk laughing and drawing with colorful pencils, sunlight through the window, warm classroom"}
+  ]},
+ {"id":"candle-night","title":"ليلة من غير كهربا","cat":"قصص قبل النوم","emoji":"🕯️","color":"#a86a2b","moral":"اللمة أحلى من أي حاجة",
+  "chars":"a seven-year-old Egyptian boy named Bassem in pyjamas, his little sister in a pink nightgown, and their father in a grey shirt",
+  "pages":[
+   {"t":"بالليل، الكهربا قطعت فجأة، والبيت بقى ضلمة خالص.","p":"a dark living room at night, a boy and his little sister standing still with surprised faces, the television off, moonlight through the window"},
+   {"t":"بابا جاب شمعة وولّعها، وقعدوا كلهم حوالين الطربيزة.","p":"a father lighting a candle on a wooden table, a warm small glow, the two children sitting around it with wide curious eyes, dark room"},
+   {"t":"بابا حكى لهم حكاية عن زمان لما مكنش فيه كهربا، والأطفال كانوا بيلعبوا في الشارع بالقمر.","p":"the father telling a story with his hands moving, the children listening with chins on their hands, candlelight on their faces, cozy shadows"},
+   {"t":"ضحكوا كتير، وبسمة قال: «دي أحلى ليلة!»","b":"دي أحلى ليلة!","p":"the family laughing together around the candle, the little sister clapping, warm golden light, dark room with soft shadows"},
+   {"t":"لما الكهربا رجعت، قعدوا سوا بردو، وعرفوا إن اللمة هي أحلى حاجة.","p":"the lights back on in the living room, the family still sitting together on the sofa with the candle beside them, warm lamps, happy faces"}
+  ]}
+]

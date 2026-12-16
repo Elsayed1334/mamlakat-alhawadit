@@ -1,0 +1,162 @@
+[
+ {
+  "id": "gentle-sibling",
+  "title": "إيدي على أخويا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤲",
+  "color": "#8a6a9e",
+  "moral": "الرفق بيخلي اللي حواليك يحبوك",
+  "chars": "an eight-year-old Egyptian girl named Zeinab with braids in a pink dress, and her three-year-old little brother in a blue shirt",
+  "pages": [
+   {
+    "t": "زينب كانت بتذاكر، وأخوها الصغير شدّ الكراسة وبوّظ الرسمة.",
+    "p": "a girl with braids sitting at a desk studying, her little brother pulling the notebook and a drawing getting crumpled, warm room, daylight"
+   },
+   {
+    "t": "زينب زعقت فيه، فقعد على الأرض يعيط.",
+    "p": "the little boy sitting on the floor crying, the girl standing with an angry face, papers on the desk, warm light"
+   },
+   {
+    "t": "ماما دخلت وقالتلها: «هو صغير ومش فاهم. لو زعقتي، هيخاف منك مش هيتعلم.»",
+    "p": "a mother kneeling between the two children talking gently, the girl listening with a softened face, cozy room"
+   },
+   {
+    "t": "زينب قعدت جانبه وقالتله: «تعال أوريك ترسم على ورقة لوحدك.»",
+    "b": "تعال أوريك",
+    "p": "the girl sitting on the floor beside her brother with a blank sheet and a pencil, both drawing, warm light"
+   },
+   {
+    "t": "من يومها بقى يجري عليها أول ما يشوفها، وبقى يحافظ على حاجتها.",
+    "p": "the little brother running to hug his sister at the door, both laughing, sunny apartment"
+   }
+  ]
+ },
+ {
+  "id": "sick-patience",
+  "title": "لما أتعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤒",
+  "color": "#6a8a9e",
+  "moral": "الصبر والراحة بيخلوك ترجع أقوى",
+  "chars": "a seven-year-old Egyptian boy named Sherif with short hair in a green shirt, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "شريف كان سخن ومش قادر يلعب، وكان زعلان عشان أصحابه في الملعب.",
+    "p": "a boy lying on a sofa with a blanket and a thermometer, looking out the window at kids playing football, warm room, daylight"
+   },
+   {
+    "t": "قال لماما: «أنا عايز أطلع ألعب.» قالتله: «لو طلعت دلوقتي هتتعب أكتر.»",
+    "p": "the mother sitting beside him with a cup of tea and medicine on the table, talking gently, warm light"
+   },
+   {
+    "t": "قعد شوية، وماما قرتله حكاية، وشرب الدوا في وقته.",
+    "p": "the mother reading a book to the boy on the sofa, the boy listening with a small smile, cozy room"
+   },
+   {
+    "t": "بعد تلات أيام، حسّ إنه بقى قادر يلعب تاني.",
+    "b": "أنا أحسن!",
+    "p": "the boy standing up stretching happily in his room, sunlight through the window, mother smiling at the door"
+   },
+   {
+    "t": "رجع الملعب، ولعب أحلى من الأول، وعرف إن الراحة جزء من العلاج.",
+    "p": "the boy running and playing football with friends in the school yard, bright sunny day"
+   }
+  ]
+ },
+ {
+  "id": "color-mix",
+  "title": "بنخلط ألوان",
+  "cat": "تعليمي",
+  "emoji": "🎨",
+  "color": "#b56a3a",
+  "moral": "لما نخلط بنعمل ألوان جديدة",
+  "chars": "a six-year-old Egyptian girl named Riham with curly hair in a white shirt, and her mother in a headscarf",
+  "pages": [
+   {
+    "t": "ريهام كانت بترسم، وخلص الأزرق والأصفر عندها، فزعلت.",
+    "p": "a girl at a table with paints and brushes, two paint jars nearly empty, sad face, warm room, daylight"
+   },
+   {
+    "t": "ماما قالتلها: «جرّبي تحطي شوية أزرق مع شوية أصفر.»",
+    "p": "the mother pointing at two paint palettes on the table, the girl holding a brush, bright light"
+   },
+   {
+    "t": "خلطت الاتنين، وطلع لون أخضر!",
+    "b": "بقى أخضر!",
+    "p": "close view of the girl mixing blue and yellow paint into green on a palette, amazed face, warm light"
+   },
+   {
+    "t": "جرّبت أحمر مع أصفر، فطلع برتقالي، وأحمر مع أزرق، فطلع بنفسجي.",
+    "p": "three palettes with green, orange and purple paint on a table, the girl's hands and brush, bright room"
+   },
+   {
+    "t": "ريهام رسمت جنينة بكل الألوان اللي عملتها بنفسها.",
+    "p": "the girl showing her painting of a garden with green grass, orange flowers and purple sky, mother clapping, sunny room"
+   }
+  ]
+ },
+ {
+  "id": "pigeon-letter",
+  "title": "حمامة ورسالة",
+  "cat": "حيوانات",
+  "emoji": "🕊️",
+  "color": "#4a7a8c",
+  "moral": "الرسالة بتربط الناس",
+  "chars": "a grey pigeon with a small paper tube on its leg, an old man in a galabeya, and his granddaughter",
+  "pages": [
+   {
+    "t": "جدو كان بيكتب رسالة لحفيدته في القرية، وربطها في رجل الحمامة.",
+    "p": "an old man in a galabeya tying a small rolled paper to a grey pigeon's leg on a rooftop, city rooftops behind, morning light"
+   },
+   {
+    "t": "الحمامة طارت بعيد، فوق البيوت والزرع، لحد ما وصلت القرية.",
+    "p": "the pigeon flying high over rooftops and green fields, blue sky, warm light"
+   },
+   {
+    "t": "نزلت قدام البنت، وهي عرفت الرسالة من الختم.",
+    "p": "a young girl in a village courtyard reaching for the pigeon on a wall, a paper tube visible, sunny day"
+   },
+   {
+    "t": "فتحت الرسالة وقريت: «وحشتيني. جدو.» ففرحت جدًا.",
+    "b": "وحشتيني",
+    "p": "the girl holding the small letter open with a happy face, the pigeon on the wall beside her, warm light"
+   },
+   {
+    "t": "ردّت بخط كبير: «وأنا كمان، هزورك الجمعة.» وربطت الرسالة تاني.",
+    "p": "the girl writing on a small paper at a table then tying it to the pigeon's leg, the pigeon ready, warm afternoon"
+   }
+  ]
+ },
+ {
+  "id": "fishing-day",
+  "title": "يوم صيد",
+  "cat": "مغامرات",
+  "emoji": "🎣",
+  "color": "#3a7a6a",
+  "moral": "الصبر في الصيد، والرزق بييجي في وقته",
+  "chars": "a nine-year-old Egyptian boy named Nader with a straw hat in a blue shirt, and his grandfather in a white galabeya with a fishing rod",
+  "pages": [
+   {
+    "t": "نادر راح يصطاد مع جدو على البحر، ورمى السنارة واستنى.",
+    "p": "a boy in a straw hat sitting on a wooden boat with a fishing rod, his grandfather beside him, calm blue sea, morning light"
+   },
+   {
+    "t": "بعد ربع ساعة مفيش حاجة، فبدأ يتحرك ويقول: «مفيش سمك النهاردة.»",
+    "p": "the boy fidgeting on the boat looking at his empty line, the grandfather sitting calmly, sea and sky, warm light"
+   },
+   {
+    "t": "جدو قاله: «الصياد بيستنى. اسمع الصوت وسيب السنارة في المية.»",
+    "p": "the grandfather pointing at the water and speaking calmly, the boy settling down, boat on the sea, soft light"
+   },
+   {
+    "t": "فجأة الشناية اتهزّت، ونادر شدّ وطلع سمكة كبيرة!",
+    "b": "طلعت سمكة!",
+    "p": "the boy pulling hard on the rod with a big fish jumping out of the water, the grandfather reaching to help, splashes, bright sun"
+   },
+   {
+    "t": "رجعوا البيت، ونادر بيقول: «الصبر جاب أحلى سمكة.»",
+    "p": "the boy and grandfather on the boat holding a big fish, both laughing, sunset over the sea, warm colors"
+   }
+  ]
+ }
+]

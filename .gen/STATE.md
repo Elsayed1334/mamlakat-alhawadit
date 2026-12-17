@@ -104,3 +104,9 @@
 - الناقص صور: pigeon-letter-3 (b12)، piggy-save-1/5 (b18).
 - الطابور المكتوب خلص (b1..b18) — **لازم كتابة دفعات جديدة (b19+) لحد ١٠٠٠**.
 - قناة main لسه بتفشل (`object not found`).
+
+## ١:٢٣ص
+- **١٤٤ حدوتة** (٩٤ بصوت، ٥٠ بدون صوت = ٢٥٠ صفحة). القايمة: `.gen/audio-needed.csv` + `/downloads/hawadit-audio-needed-10.csv`.
+- الناقص صور: pigeon-letter-3 (b12)، lost-way-2، share-lunch-3، sorry-first-5 (b19).
+- b19 مكتوبة (٥ حدوتات): street-safety, recycle-paper, lost-way, share-lunch, sorry-first.
+- الحصة المتبقية النهاردة: ~٦٠ صورة → تكفي b20 لو كتبتها.

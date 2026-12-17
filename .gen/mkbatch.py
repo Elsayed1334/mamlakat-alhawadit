@@ -212,6 +212,14 @@ def bump_version():
         n = int(m.group(1)) + 1
         open(p, "w").write(src.replace(m.group(0), f'var ASSET_V = "?v={n}";'))
         print("ASSET_V ->", n)
+    # stories.js في index.html: لازم يتغير عشان الكاش بتاع الـCDN
+    ip = BASE + "/index.html"
+    isrc = open(ip).read()
+    m2 = re.search(r'stories\.js\?v=(\d+)', isrc)
+    if m2:
+        isrc = isrc.replace(m2.group(0), 'stories.js?v=%d' % (int(m2.group(1)) + 1))
+        open(ip, "w").write(isrc)
+        print("stories.js?v ->", int(m2.group(1)) + 1)
     p = BASE + "/sw.js"
     src = open(p).read()
     m = re.search(r'const CACHE = "mk-v(\d+)";', src)

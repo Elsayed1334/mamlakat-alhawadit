@@ -3317,5 +3317,425 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "borrow-return",
+  "title": "الحاجة المسلّفة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔧",
+  "color": "#6a7f9e",
+  "moral": "اللي بيستلف حاجة يرجعها زي ما هي",
+  "cover": "img/borrow-return/cover.webp",
+  "thumb": "img/borrow-return/thumb.webp",
+  "pages": [
+   {
+    "t": "أنس استلف من جاره عم صابر مفتاح ومفك، عشان يصلّح عجلته.",
+    "b": null,
+    "img": "img/borrow-return/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "صلّح العجلة، وبعدين ساب الأدوات برا في الشارع، وجات مطر.",
+    "b": null,
+    "img": "img/borrow-return/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم عم صابر طلب أدواته، فأنس لقى المفتاح صدّى والمفك ضايع.",
+    "b": null,
+    "img": "img/borrow-return/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "نضّف المفتاح، وجاب مفك جديد، وراح يعتذر وياخدله الأدوات.",
+    "b": "أنا آسف يا عم",
+    "img": "img/borrow-return/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عم صابر ضحك وقاله: «الأمانة مش بس ترجّع، الأمانة ترجّع زي ما خدت.»",
+    "b": null,
+    "img": "img/borrow-return/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "ask-permission",
+  "title": "استأذن الأول",
+  "cat": "قيم وأخلاق",
+  "emoji": "✋",
+  "color": "#8a5a7a",
+  "moral": "استأذن قبل ما تاخد",
+  "cover": "img/ask-permission/cover.webp",
+  "thumb": "img/ask-permission/thumb.webp",
+  "pages": [
+   {
+    "t": "نورهان كانت بتلعب في أوضة أخوها الكبير من غير ما تستأذن، وخدت أقلامه.",
+    "b": null,
+    "img": "img/ask-permission/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخوها رجع ولقى أقلامه مرمية ومكسورة، وزعل جدًا.",
+    "b": null,
+    "img": "img/ask-permission/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالتلها: «دي حاجته. لازم تستأذني قبل ما تاخدي أي حاجة مش بتاعتك.»",
+    "b": null,
+    "img": "img/ask-permission/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "نورهان راحت لأخوها وقالت: «ممكن ألعب بأقلامك؟ وأنا هحافظ عليهم.»",
+    "b": "ممكن ألعب بيهم؟",
+    "img": "img/ask-permission/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخوها وافق، وقعدوا يرسموا سوا، ونورهان بقت تستأذن على كل حاجة.",
+    "b": null,
+    "img": "img/ask-permission/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "medicine-care",
+  "title": "الدوا مش حلوى",
+  "cat": "تعليمي",
+  "emoji": "💊",
+  "color": "#4a8a9e",
+  "moral": "الدوا مش حلوى، خده زي ما الدكتور قال",
+  "cover": "img/medicine-care/cover.webp",
+  "thumb": "img/medicine-care/thumb.webp",
+  "pages": [
+   {
+    "t": "فادي كان تعبان، والدكتور كتبله دوا يشربه كل يوم مرتين.",
+    "b": null,
+    "img": "img/medicine-care/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد يومين بقى أحسن، ففكر يشرب دوا زيادة عشان يخف أسرع.",
+    "b": null,
+    "img": "img/medicine-care/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما شافته وقالتله: «الدوا مش حلوى. لو خدت أكتر من اللي الدكتور قال، ممكن تتعب أكتر.»",
+    "b": null,
+    "img": "img/medicine-care/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "فادي سمع الكلام، وخد الدوا في وقته بالظبط لحد ما خف.",
+    "b": "الدوا في وقته",
+    "img": "img/medicine-care/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ولما خف، بقى يقول لأصحابه: «الدوا مش حلوى، خده زي ما الدكتور قال.»",
+    "b": null,
+    "img": "img/medicine-care/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "queue-patience",
+  "title": "دوري هييجي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎠",
+  "color": "#8a6aa5",
+  "moral": "دورك هييجي، استنى",
+  "cover": "img/queue-patience/cover.webp",
+  "thumb": "img/queue-patience/thumb.webp",
+  "pages": [
+   {
+    "t": "رامي راح الملاهي، ولقى طابور طويل قدام المرجيحة.",
+    "b": null,
+    "img": "img/queue-patience/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حاول يزقّ نفسه قدام، فالأولاد زعقوا فيه وقالوا: «استنى دورك!»",
+    "b": null,
+    "img": "img/queue-patience/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعد رامي يعدّ اللي قدامه، ولقى نفسه بيضحك معاهم وهو مستني.",
+    "b": null,
+    "img": "img/queue-patience/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما جاء دوره، طار في المرجيحة لفوق وحسّ إن الاستنى كان يستاهل.",
+    "b": "دوري!",
+    "img": "img/queue-patience/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها رامي بيستنى دوره في أي طابور، وبيعرف يعدّ لحد ما يجي.",
+    "b": null,
+    "img": "img/queue-patience/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "happy-for-friend",
+  "title": "فرحان لصاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎉",
+  "color": "#b06a8a",
+  "moral": "افرح لصاحبك، الفرحة بتكبر",
+  "cover": "img/happy-for-friend/cover.webp",
+  "thumb": "img/happy-for-friend/thumb.webp",
+  "pages": [
+   {
+    "t": "زكي جاب عجلة جديدة، وطارق حسّ بضيق إنه لسه ماعندوش عجلة.",
+    "b": null,
+    "img": "img/happy-for-friend/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق كان هيقول حاجة وحشة، بس سكت وفكر.",
+    "b": null,
+    "img": "img/happy-for-friend/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "راح لزكي وقاله: «عجلة جميلة أوي! مبروك يا صاحبي.»",
+    "b": "مبروك يا صاحبي",
+    "img": "img/happy-for-friend/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "زكي قاله: «تعال أعلّمك تسوقها، وبعدين نلف بيها الشارع.»",
+    "b": null,
+    "img": "img/happy-for-friend/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق عرف إنه لما يفرح لصاحبه، الفرحة بتبقى أكبر من حاجة واحدة.",
+    "b": null,
+    "img": "img/happy-for-friend/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "shapes-hunt",
+  "title": "الأشكال حوالينا",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#3a8a7a",
+  "moral": "كل حاجة ليها شكل",
+  "cover": "img/shapes-hunt/cover.webp",
+  "thumb": "img/shapes-hunt/thumb.webp",
+  "pages": [
+   {
+    "t": "منة كانت بتلعب بالسكرين، وماما قالتلها: «شوفي، الساعة دي دايرة.»",
+    "b": null,
+    "img": "img/shapes-hunt/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "منة بصت حوالين الأوضة، ولقت الشباك مربع، والباب مستطيل.",
+    "b": null,
+    "img": "img/shapes-hunt/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "في المطبخ، لقوا سندوتش مثلث، وطبق دايرة، وعلبة مربعة.",
+    "b": null,
+    "img": "img/shapes-hunt/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "منة رسمت الأشكال في كراسة، وحطّت جانب كل شكل حاجة من البيت.",
+    "b": "دي دايرة زي الطبق!",
+    "img": "img/shapes-hunt/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى عندها لعبة جديدة: تعدّ الأشكال في أي مكان تروحه.",
+    "b": null,
+    "img": "img/shapes-hunt/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "day-night",
+  "title": "الليل والنهار",
+  "cat": "تعليمي",
+  "emoji": "🌍",
+  "color": "#3a5f9e",
+  "moral": "الأرض بتلف فبيبقى فيه ليل ونهار",
+  "cover": "img/day-night/cover.webp",
+  "thumb": "img/day-night/thumb.webp",
+  "pages": [
+   {
+    "t": "شيرين سألت بابا: «ليه الدنيا بتضلم وبعدين تنوّر تاني؟»",
+    "b": null,
+    "img": "img/day-night/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا جاب كورة وشمعة، وحطّ الكورة قدام الشمعة في أوضة ضلمة.",
+    "b": null,
+    "img": "img/day-night/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لفّ الكورة شوية شوية، وشيرين شافت النص اللي قدام الشمعة منوّر والباقي ضلمة.",
+    "b": "زي الأرض بالظبط!",
+    "img": "img/day-night/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالها: «الأرض كورة كبيرة بتلف حوالين الشمس، فالجزء اللي بياخد نور يبقى نهار، والتاني ليل.»",
+    "b": null,
+    "img": "img/day-night/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها شيرين بقت تفهم ليه بنصحى في النور وبننام في الضلمة.",
+    "b": null,
+    "img": "img/day-night/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "small-ant",
+  "title": "النملة والكسرة",
+  "cat": "حيوانات",
+  "emoji": "🐜",
+  "color": "#7a5a3a",
+  "moral": "حتى لو صغير، تقدر تعمل حاجة كبيرة",
+  "cover": "img/small-ant/cover.webp",
+  "thumb": "img/small-ant/thumb.webp",
+  "pages": [
+   {
+    "t": "نملة صغيرة لقيت كسرة عيش كبيرة أوي، وحاولت تشيلها لوحدها.",
+    "b": null,
+    "img": "img/small-ant/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "جربت من هنا ومن هنا، والكسرة ما اتحركتش.",
+    "b": null,
+    "img": "img/small-ant/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "راحت جابت صاحباتها، وكل واحدة شالت حتة صغيرة.",
+    "b": null,
+    "img": "img/small-ant/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الكسرة الكبيرة اتقسمت على الكل، وكلهم شبعوا.",
+    "b": "مع بعض نقدر!",
+    "img": "img/small-ant/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "والنملة الصغيرة عرفت إن اللي لوحده صعب، مع الأصحاب بيبقى سهل.",
+    "b": null,
+    "img": "img/small-ant/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "clever-crow",
+  "title": "الغراب العطشان",
+  "cat": "حيوانات",
+  "emoji": "🪶",
+  "color": "#6a6a8a",
+  "moral": "الفكرة الذكية بتغلب القوة",
+  "cover": "img/clever-crow/cover.webp",
+  "thumb": "img/clever-crow/thumb.webp",
+  "pages": [
+   {
+    "t": "غراب كان عطشان جدًا، ولقى زير فيه مية قليلة في القاع.",
+    "b": null,
+    "img": "img/clever-crow/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حاول يوصل بمنقاره، بس المية كانت بعيدة أوي.",
+    "b": null,
+    "img": "img/clever-crow/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فكر شوية، وبعدين بدأ ياخد حصوات صغيرة ويرميها جوه الزير.",
+    "b": null,
+    "img": "img/clever-crow/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الحصوات نزلت تحت، والمية طلعت لفوق، وشرب الغراب وارتاح.",
+    "b": "المية طلعت!",
+    "img": "img/clever-crow/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها بقى يقول لأصحابه: «لو مش قادر بالقوة، فكر وحلّها بذكاء.»",
+    "b": null,
+    "img": "img/clever-crow/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "first-bike",
+  "title": "عجلة جديدة",
+  "cat": "مغامرات",
+  "emoji": "🚲",
+  "color": "#2f7a5a",
+  "moral": "الوقوع جزء من التعلم",
+  "cover": "img/first-bike/cover.webp",
+  "thumb": "img/first-bike/thumb.webp",
+  "pages": [
+   {
+    "t": "أسامة جاب عجلة جديدة من غير عجل صغيرة، وحسّ إنه مش هيعرف يسوقها.",
+    "b": null,
+    "img": "img/first-bike/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ركب ووقع على طول، وجرح إيده شوية.",
+    "b": null,
+    "img": "img/first-bike/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قال: «مش هجرب تاني.» أخته قالتله: «كلنا وقعنا الأول. جرب وأنا ماسك العجلة.»",
+    "b": null,
+    "img": "img/first-bike/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جرّب تاني وتالت، وفي الرابعة مشي شوية لوحده!",
+    "b": "أنا بسوق!",
+    "img": "img/first-bike/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها أسامة بيسوق كل يوم، وعرف إن الوقوع جزء من التعلم.",
+    "b": null,
+    "img": "img/first-bike/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

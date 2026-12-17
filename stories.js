@@ -6047,5 +6047,89 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "share-lunch",
+  "title": "ساندوتش النص",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#d68910",
+  "moral": "اللي بيشارك أكله بيكسب صاحب",
+  "cover": "img/share-lunch/cover.webp",
+  "thumb": "img/share-lunch/thumb.webp",
+  "pages": [
+   {
+    "t": "في الفسحة، طارق فتح ساندوتشه، وشاف زميله الجديد سامي قاعد لوحده من غير أكل.",
+    "b": null,
+    "img": "img/share-lunch/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق فكّر: «أنا جعان»، بس بصّ لسامي وقال: «تعالى نقسمه»",
+    "b": "تعالى نقسمه",
+    "img": "img/share-lunch/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سامي ضحك أول مرة من يوم ما جه المدرسة، وحكوا مع بعض.",
+    "b": null,
+    "img": "img/share-lunch/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم سامي جاب ساندوتشين، وقال: «ده ليك، أنا مش هنسى»",
+    "b": "ده ليك",
+    "img": "img/share-lunch/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق عرف إن نص الساندوتش اللي اتقسم بقى صاحب، والصاحب أغلى من الأكل.",
+    "b": null,
+    "img": "img/share-lunch/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "sorry-first",
+  "title": "أنا آسف الأول",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#8e44ad",
+  "moral": "اللي يعتذر الأول هو الأشجع",
+  "cover": "img/sorry-first/cover.webp",
+  "thumb": "img/sorry-first/thumb.webp",
+  "pages": [
+   {
+    "t": "هادي وباسل اتخانقوا على كورة، وكل واحد قال: «أنا مش هكلمه تاني»",
+    "b": null,
+    "img": "img/sorry-first/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عدّت يومين، وهادي حسّ إن اللعب لوحده مش حلو خالص.",
+    "b": null,
+    "img": "img/sorry-first/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "راح لباسل وقال: «أنا آسف، أنا اللي بدأت»، وباسل قال: «وأنا كمان»",
+    "b": "أنا آسف",
+    "img": "img/sorry-first/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لعبوا تاني مع بعض، والكورة بقت أحلى من الأول.",
+    "b": null,
+    "img": "img/sorry-first/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "هادي عرف إن الاعتذار مش ضعف، ده أقوى حاجة يعملها.",
+    "b": null,
+    "img": "img/sorry-first/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

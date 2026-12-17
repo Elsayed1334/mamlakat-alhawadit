@@ -1,4 +1,4 @@
-const CACHE = "mk-v38";
+const CACHE = "mk-v40";
 const CORE = ["./", "index.html", "style.css", "app.js", "stories.js", "manifest.json",
   "icon-192.png", "icon-512.png", "fonts/Cairo-Bold.ttf"];
 

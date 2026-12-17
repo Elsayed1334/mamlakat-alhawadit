@@ -4535,5 +4535,89 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "gentle-sibling",
+  "title": "إيدي على أخويا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤲",
+  "color": "#8a6a9e",
+  "moral": "الرفق بيخلي اللي حواليك يحبوك",
+  "cover": "img/gentle-sibling/cover.webp",
+  "thumb": "img/gentle-sibling/thumb.webp",
+  "pages": [
+   {
+    "t": "زينب كانت بتذاكر، وأخوها الصغير شدّ الكراسة وبوّظ الرسمة.",
+    "b": null,
+    "img": "img/gentle-sibling/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "زينب زعقت فيه، فقعد على الأرض يعيط.",
+    "b": null,
+    "img": "img/gentle-sibling/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما دخلت وقالتلها: «هو صغير ومش فاهم. لو زعقتي، هيخاف منك مش هيتعلم.»",
+    "b": null,
+    "img": "img/gentle-sibling/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "زينب قعدت جانبه وقالتله: «تعال أوريك ترسم على ورقة لوحدك.»",
+    "b": "تعال أوريك",
+    "img": "img/gentle-sibling/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها بقى يجري عليها أول ما يشوفها، وبقى يحافظ على حاجتها.",
+    "b": null,
+    "img": "img/gentle-sibling/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "fishing-day",
+  "title": "يوم صيد",
+  "cat": "مغامرات",
+  "emoji": "🎣",
+  "color": "#3a7a6a",
+  "moral": "الصبر في الصيد، والرزق بييجي في وقته",
+  "cover": "img/fishing-day/cover.webp",
+  "thumb": "img/fishing-day/thumb.webp",
+  "pages": [
+   {
+    "t": "نادر راح يصطاد مع جدو على البحر، ورمى السنارة واستنى.",
+    "b": null,
+    "img": "img/fishing-day/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد ربع ساعة مفيش حاجة، فبدأ يتحرك ويقول: «مفيش سمك النهاردة.»",
+    "b": null,
+    "img": "img/fishing-day/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "جدو قاله: «الصياد بيستنى. اسمع الصوت وسيب السنارة في المية.»",
+    "b": null,
+    "img": "img/fishing-day/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "فجأة الشناية اتهزّت، ونادر شدّ وطلع سمكة كبيرة!",
+    "b": "طلعت سمكة!",
+    "img": "img/fishing-day/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجعوا البيت، ونادر بيقول: «الصبر جاب أحلى سمكة.»",
+    "b": null,
+    "img": "img/fishing-day/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

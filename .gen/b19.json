@@ -1,0 +1,166 @@
+[
+ {
+  "id": "street-safety",
+  "title": "إشارة الشارع",
+  "cat": "تعليمي",
+  "emoji": "🚦",
+  "color": "#c0392b",
+  "moral": "اللي يستنى الإشارة بيوصل سالم",
+  "chars": "a seven-year-old Egyptian boy named Omar in a blue t-shirt, and a traffic policeman in a white uniform",
+  "pages": [
+   {
+    "t": "عمر كان مستعجل عشان يلحق أصحابه، وشاف الشارع فاضي وعايز يعدي بسرعة.",
+    "p": "a boy standing at a street corner looking at an empty road, cars parked on the sides"
+   },
+   {
+    "t": "أمه مسكت إيده وقالت: «استنى الإشارة، الشارع مش بيقولك أنا فاضي»",
+    "b": "استنى الإشارة",
+    "p": "a mother in a headscarf holding her son's hand at a pedestrian crossing"
+   },
+   {
+    "t": "الإشارة بقت خضرا، وعمر عدى من الخط الأبيض وهو باصص يمين وشمال.",
+    "p": "a boy and his mother crossing the road on a zebra crossing with a green light"
+   },
+   {
+    "t": "شرطي المرور قاله: «شاطر، اللي بيعرف يستنى بيعرف يوصل»",
+    "b": "اللي بيستنى بيوصل",
+    "p": "a traffic policeman in white uniform smiling and raising his hand to the boy"
+   },
+   {
+    "t": "عمر بقى كل يوم يعدي من الخط ويستنى الإشارة، وعلّم أصحابه يعملوا زيه.",
+    "p": "children waiting at a crossing on a sunny street"
+   }
+  ]
+ },
+ {
+  "id": "recycle-paper",
+  "title": "الورق اللي بقى جديد",
+  "cat": "تعليمي",
+  "emoji": "♻️",
+  "color": "#2e8b57",
+  "moral": "حاجة قديمة ممكن تبقى جديدة في إيد شاطرة",
+  "chars": "an eight-year-old Egyptian girl named Jana with braids in a green dress, and her art teacher",
+  "pages": [
+   {
+    "t": "جنّة شافت سلة فيها ورق مكتوب ومقطّع، وقالت: «ده كتير أوي، فين نرميه؟»",
+    "p": "a girl looking at a basket full of used paper in a classroom"
+   },
+   {
+    "t": "المعلمة قالت: «الورق ده مش زبالة، ده ورق نقدر نعمل منه حاجة جديدة»",
+    "b": "مش زبالة",
+    "p": "a teacher showing a stack of used paper to pupils in an art class"
+   },
+   {
+    "t": "قصّوا الورق وحطّوا عليه ألوان، وعملوا منه كروت ومراكب وعلب صغيرة.",
+    "p": "children cutting and colouring paper making cards and small boats on a table"
+   },
+   {
+    "t": "جنّة عملت كارت مكتوب عليه «بحبك يا ماما» وهدّته لمامتها.",
+    "b": "بحبك يا ماما",
+    "p": "a girl handing a handmade card to her mother in a kitchen"
+   },
+   {
+    "t": "من يومها الفصل بقى يجمع الورق المستعمل، وكل حاجة بتتحول لحاجة جديدة.",
+    "p": "a classroom with a labelled paper box, children smiling"
+   }
+  ]
+ },
+ {
+  "id": "lost-way",
+  "title": "أنا تايه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧭",
+  "color": "#7f8c8d",
+  "moral": "لما تتوه، اسأل كبير واقف في مكانه",
+  "chars": "a five-year-old Egyptian boy named Hassan in a yellow shirt, and a shopkeeper with a moustache",
+  "pages": [
+   {
+    "t": "حسن مشي ورا بالونة في السوق، ولقى نفسه لوحده وسط ناس كتير.",
+    "p": "a small boy in a crowded Egyptian market looking around, colourful balloons in the distance"
+   },
+   {
+    "t": "خاف وعيّط، بس افتكر كلام ماما: «لو توهت، اسأل راجل في دكان»",
+    "b": "اسأل راجل في دكان",
+    "p": "the boy standing in front of a small shop, a shopkeeper behind the counter"
+   },
+   {
+    "t": "صاحب الدكان قاله: «متخفش، أنا هساعدك»، وسأله اسمه واسم مامته.",
+    "p": "a shopkeeper with a moustache talking kindly to the boy inside a shop"
+   },
+   {
+    "t": "بعد شوية ماما جت تجري وحضنته، وقالت لصاحب الدكان: «شكرًا، انت أنقذته»",
+    "b": "انت أنقذته",
+    "p": "a mother hugging her son in front of the shop, the shopkeeper smiling"
+   },
+   {
+    "t": "حسن عرف إن سؤال الكبار أأمن من المشي لوحده، وإن الضياع مش نهايته.",
+    "p": "the boy holding his mother's hand walking out of the market"
+   }
+  ]
+ },
+ {
+  "id": "share-lunch",
+  "title": "ساندوتش النص",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#d68910",
+  "moral": "اللي بيشارك أكله بيكسب صاحب",
+  "chars": "a seven-year-old Egyptian boy named Tarek in a grey shirt, and a new classmate named Sami",
+  "pages": [
+   {
+    "t": "في الفسحة، طارق فتح ساندوتشه، وشاف زميله الجديد سامي قاعد لوحده من غير أكل.",
+    "p": "a boy opening his sandwich in a schoolyard, another boy sitting alone on a bench"
+   },
+   {
+    "t": "طارق فكّر: «أنا جعان»، بس بصّ لسامي وقال: «تعالى نقسمه»",
+    "b": "تعالى نقسمه",
+    "p": "two boys sitting together on a bench sharing a sandwich"
+   },
+   {
+    "t": "سامي ضحك أول مرة من يوم ما جه المدرسة، وحكوا مع بعض.",
+    "p": "the two boys laughing together in the schoolyard"
+   },
+   {
+    "t": "تاني يوم سامي جاب ساندوتشين، وقال: «ده ليك، أنا مش هنسى»",
+    "b": "ده ليك",
+    "p": "the new boy handing a sandwich to his friend at school"
+   },
+   {
+    "t": "طارق عرف إن نص الساندوتش اللي اتقسم بقى صاحب، والصاحب أغلى من الأكل.",
+    "p": "the two boys walking home together, school bags on their backs"
+   }
+  ]
+ },
+ {
+  "id": "sorry-first",
+  "title": "أنا آسف الأول",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#8e44ad",
+  "moral": "اللي يعتذر الأول هو الأشجع",
+  "chars": "two eight-year-old Egyptian boys: Hady in a red cap and Basel in a green shirt",
+  "pages": [
+   {
+    "t": "هادي وباسل اتخانقوا على كورة، وكل واحد قال: «أنا مش هكلمه تاني»",
+    "p": "two boys standing apart with crossed arms on a small football pitch"
+   },
+   {
+    "t": "عدّت يومين، وهادي حسّ إن اللعب لوحده مش حلو خالص.",
+    "p": "a boy sitting alone on a doorstep with a ball beside him, sad"
+   },
+   {
+    "t": "راح لباسل وقال: «أنا آسف، أنا اللي بدأت»، وباسل قال: «وأنا كمان»",
+    "b": "أنا آسف",
+    "p": "two boys facing each other, one extending his hand"
+   },
+   {
+    "t": "لعبوا تاني مع بعض، والكورة بقت أحلى من الأول.",
+    "p": "two boys playing football together on a sunny pitch"
+   },
+   {
+    "t": "هادي عرف إن الاعتذار مش ضعف، ده أقوى حاجة يعملها.",
+    "p": "the two boys walking home with their arms around each other's shoulders"
+   }
+  ]
+ }
+]

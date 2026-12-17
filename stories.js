@@ -5921,5 +5921,131 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "piggy-save",
+  "title": "علبة التوفير",
+  "cat": "تعليمي",
+  "emoji": "🐖",
+  "color": "#e0a33a",
+  "moral": "القرش فوق القرش بيعمل حاجة كبيرة",
+  "cover": "img/piggy-save/cover.webp",
+  "thumb": "img/piggy-save/thumb.webp",
+  "pages": [
+   {
+    "t": "ندى كان نفسها في دراجة، بس سعرها كبير أوي على مصروفها.",
+    "b": null,
+    "img": "img/piggy-save/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قالها: «لو حوشتي كل أسبوع حاجة صغيرة، هتوصل»",
+    "b": "لو حوشتي هتوصل",
+    "img": "img/piggy-save/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ندى جابت علبة وحطّت فيها أول قرش، وبقت تعدّ كل أسبوع.",
+    "b": null,
+    "img": "img/piggy-save/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شهور فتحت العلبة، ولقت مبلغ خلّاها تقدر تشتري الدراجة.",
+    "b": null,
+    "img": "img/piggy-save/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ركبت الدراجة في الشارع، وعرفت إن الصبر مع التوفير بيجيب اللي نفسك فيه.",
+    "b": null,
+    "img": "img/piggy-save/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "street-safety",
+  "title": "إشارة الشارع",
+  "cat": "تعليمي",
+  "emoji": "🚦",
+  "color": "#c0392b",
+  "moral": "اللي يستنى الإشارة بيوصل سالم",
+  "cover": "img/street-safety/cover.webp",
+  "thumb": "img/street-safety/thumb.webp",
+  "pages": [
+   {
+    "t": "عمر كان مستعجل عشان يلحق أصحابه، وشاف الشارع فاضي وعايز يعدي بسرعة.",
+    "b": null,
+    "img": "img/street-safety/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمه مسكت إيده وقالت: «استنى الإشارة، الشارع مش بيقولك أنا فاضي»",
+    "b": "استنى الإشارة",
+    "img": "img/street-safety/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "الإشارة بقت خضرا، وعمر عدى من الخط الأبيض وهو باصص يمين وشمال.",
+    "b": null,
+    "img": "img/street-safety/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "شرطي المرور قاله: «شاطر، اللي بيعرف يستنى بيعرف يوصل»",
+    "b": "اللي بيستنى بيوصل",
+    "img": "img/street-safety/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمر بقى كل يوم يعدي من الخط ويستنى الإشارة، وعلّم أصحابه يعملوا زيه.",
+    "b": null,
+    "img": "img/street-safety/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "recycle-paper",
+  "title": "الورق اللي بقى جديد",
+  "cat": "تعليمي",
+  "emoji": "♻️",
+  "color": "#2e8b57",
+  "moral": "حاجة قديمة ممكن تبقى جديدة في إيد شاطرة",
+  "cover": "img/recycle-paper/cover.webp",
+  "thumb": "img/recycle-paper/thumb.webp",
+  "pages": [
+   {
+    "t": "جنّة شافت سلة فيها ورق مكتوب ومقطّع، وقالت: «ده كتير أوي، فين نرميه؟»",
+    "b": null,
+    "img": "img/recycle-paper/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «الورق ده مش زبالة، ده ورق نقدر نعمل منه حاجة جديدة»",
+    "b": "مش زبالة",
+    "img": "img/recycle-paper/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قصّوا الورق وحطّوا عليه ألوان، وعملوا منه كروت ومراكب وعلب صغيرة.",
+    "b": null,
+    "img": "img/recycle-paper/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جنّة عملت كارت مكتوب عليه «بحبك يا ماما» وهدّته لمامتها.",
+    "b": "بحبك يا ماما",
+    "img": "img/recycle-paper/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها الفصل بقى يجمع الورق المستعمل، وكل حاجة بتتحول لحاجة جديدة.",
+    "b": null,
+    "img": "img/recycle-paper/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

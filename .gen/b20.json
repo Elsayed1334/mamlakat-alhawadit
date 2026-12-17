@@ -1,0 +1,165 @@
+[
+ {
+  "id": "doctor-visit",
+  "title": "أول مرة عند الدكتور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🩺",
+  "color": "#2980b9",
+  "moral": "الشجاعة إنك تعمل الصح وانت خايف",
+  "chars": "a six-year-old Egyptian boy named Youssef in a green shirt, and a kind doctor in a white coat",
+  "pages": [
+   {
+    "t": "يوسف كان خايف يروح للدكتور، وقال لماما: «أنا مش عايز، الحقنة بتوجع»",
+    "p": "a small boy holding his mother's hand outside a clinic door, worried face"
+   },
+   {
+    "t": "ماما قالت: «ممكن توجع شوية، بس بتخليك أحسن»، ويوسف دخل وهو بيكلّم نفسه.",
+    "b": "بتخليك أحسن",
+    "p": "mother and son walking into a bright clinic corridor"
+   },
+   {
+    "t": "الدكتور ضحك وقاله: «هعد لحد تلاتة، وخلاص»، ويوسف قفل عينه ومسك إيد ماما.",
+    "p": "a doctor in a white coat preparing a small injection, the boy holding his mother's hand"
+   },
+   {
+    "t": "خلصت بسرعة، ويوسف قال: «دي مش وحشة خالص!» وكل الناس ضحكت.",
+    "b": "دي مش وحشة خالص!",
+    "p": "the boy smiling with surprise in the clinic room"
+   },
+   {
+    "t": "رجع البيت وهو بيلعب، وعرف إن الشجاعة مش إنك متخافش، الشجاعة إنك تعمل الصح وانت خايف.",
+    "p": "the boy playing happily in a courtyard at home"
+   }
+  ]
+ },
+ {
+  "id": "tidy-room",
+  "title": "أوضتي المرتبة",
+  "cat": "تعليمي",
+  "emoji": "🧸",
+  "color": "#16a085",
+  "moral": "المكان المرتب بيخلي اليوم أحلى",
+  "chars": "a seven-year-old Egyptian girl named Malak with curly hair in a purple dress",
+  "pages": [
+   {
+    "t": "أوضة ملك كانت مليانة لعب وكتب ومريلة على الأرض، ومكانش فيها مكان تمشي.",
+    "p": "a messy child's bedroom with toys and books scattered on the floor"
+   },
+   {
+    "t": "ماما قالت: «لو رتبتي أوضتك، هتلاقي حاجاتك اللي ضاعت»",
+    "b": "هتلاقي حاجاتك",
+    "p": "a mother in a headscarf standing at the bedroom door talking to her daughter"
+   },
+   {
+    "t": "ملك قسّمت الأوضة: رف للكتب، صندوق للعب، وسلة للملابس.",
+    "p": "a girl sorting toys and books into boxes and shelves"
+   },
+   {
+    "t": "لقيت شرابها المفقود وعلبة ألوانها القديمة، وفرحت بيهم أكتر من أي حاجة جديدة.",
+    "p": "the girl holding a lost sock and a box of colours, laughing"
+   },
+   {
+    "t": "من يومها بقت ترتب أوضتها قبل ما تنام، وعرفت إن الترتيب بيخلي اليوم أحلى.",
+    "p": "a tidy bedroom with the girl sleeping peacefully, moonlight through the window"
+   }
+  ]
+ },
+ {
+  "id": "team-help",
+  "title": "فصلنا ساعد بعضه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧑‍🤝‍🧑",
+  "color": "#8e44ad",
+  "moral": "لما نساعد بعض، الشغل بيخلص أسرع وأحلى",
+  "chars": "a class of Egyptian children with their teacher, led by a girl named Rania in a blue dress",
+  "pages": [
+   {
+    "t": "المعلمة قالت للفصل: «محتاجين ننضف الفصل ونرتب المكتبة قبل آخر اليوم»",
+    "p": "a teacher talking to a classroom of children, books and desks around"
+   },
+   {
+    "t": "كل واحد قال: «ده شغل كتير»، ومحدش بدأ.",
+    "p": "children sitting at desks looking at each other, hesitant"
+   },
+   {
+    "t": "رانيا قالت: «تعالوا نقسّم الشغل: ناس للكتب وناس للأرض وناس للسبورة»",
+    "b": "تعالوا نقسّم الشغل",
+    "p": "a girl standing and organising her classmates in a classroom"
+   },
+   {
+    "t": "في نص ساعة الفصل بقى زي الجديد، وكل واحد كان فخور بحاجة عملها.",
+    "p": "children cleaning and arranging books together, classroom looking tidy"
+   },
+   {
+    "t": "المعلمة قالت: «شكرًا»، ورانيا عرفت إن الفريق بيخلص اللي محدش يقدر يعمله لوحده.",
+    "p": "the teacher smiling with the children in a clean classroom"
+   }
+  ]
+ },
+ {
+  "id": "dark-room",
+  "title": "الظلام مش وحش",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌙",
+  "color": "#34495e",
+  "moral": "الخيال بيعمل خوف من غير سبب",
+  "chars": "a five-year-old Egyptian girl named Lina with short hair in a pink pyjama, and her father",
+  "pages": [
+   {
+    "t": "بالليل، لينا شافت خيال طويل على الحيطة وقامت تجري لماما.",
+    "p": "a little girl sitting up in bed at night, a shadow on the wall"
+   },
+   {
+    "t": "بابا دخل وفتح النور شوية، وقال: «تعالي نشوف الخيال ده إيه»",
+    "b": "تعالي نشوف",
+    "p": "a father and daughter looking at a shadow on the bedroom wall"
+   },
+   {
+    "t": "طلع الخيال بتاع كرسي عليه بلوفر معلّق، مش حاجة تخوّف.",
+    "p": "a chair with a hanging sweater casting a tall shadow on the wall"
+   },
+   {
+    "t": "بابا ساب نور صغير في الأوضة، ولينا نامت وهي مطمنة.",
+    "b": "نور صغير وبس",
+    "p": "the girl sleeping peacefully with a small night light on"
+   },
+   {
+    "t": "لينا عرفت إن الخيال بيعمل خوف من غير سبب، وإن الهدوء بيكشف الحقيقة.",
+    "p": "the girl sleeping with a calm face, stars outside the window"
+   }
+  ]
+ },
+ {
+  "id": "ask-help",
+  "title": "لما تحتاج، اسأل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙋",
+  "color": "#d35400",
+  "moral": "طلب المساعدة مش عيب، ده ذكاء",
+  "chars": "a seven-year-old Egyptian boy named Seif in a striped shirt, and his older cousin",
+  "pages": [
+   {
+    "t": "سيف كان بيحل واجب رياضيات، ووقف عند مسألة مش فاهمها، وقعد يستنى لوحده.",
+    "p": "a boy sitting at a desk with a maths notebook, pencil in hand, stuck"
+   },
+   {
+    "t": "افتكر إنه لو سأل يبقى «مش شاطر»، فقفل الكراسة.",
+    "b": "مش شاطر؟",
+    "p": "the boy closing his notebook, looking down"
+   },
+   {
+    "t": "ابن خالته شافه وقاله: «أنا كمان كنت بوقف هنا، تعالوا نحلها مع بعض»",
+    "p": "an older cousin sitting beside the boy at the desk"
+   },
+   {
+    "t": "فهمها في دقيقتين، وسيف حل مسألتين لوحده بعدها.",
+    "b": "فهمتها!",
+    "p": "the boy writing happily in his notebook"
+   },
+   {
+    "t": "سيف عرف إن السؤال بيفتح الباب، والسكوت بيسيبك واقف مكانك.",
+    "p": "the boy raising his hand in a classroom the next day"
+   }
+  ]
+ }
+]

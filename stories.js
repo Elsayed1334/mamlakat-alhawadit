@@ -2939,5 +2939,383 @@ var STORIES=[
     "audio": "audio/fox-trick-5.mp3"
    }
   ]
+ },
+ {
+  "id": "old-house",
+  "title": "البيت القديم",
+  "cat": "مغامرات",
+  "emoji": "🏚️",
+  "color": "#8a6a4a",
+  "moral": "كل بيت فيه حكاية",
+  "cover": "img/old-house/cover.webp",
+  "thumb": "img/old-house/thumb.webp",
+  "pages": [
+   {
+    "t": "هشام راح مع تيتا تزور البيت اللي عاشت فيه وهي صغيرة، ولقاه قديم جدًا.",
+    "b": null,
+    "img": "img/old-house/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "تيتا فتحت الباب وقالت: «هنا كنت بنام، وهنا كانت أوضة جدك.»",
+    "b": null,
+    "img": "img/old-house/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لقوا على الحيطة خطوط بالقلم، وقالت: «دي طولك انت وانت صغير.»",
+    "b": null,
+    "img": "img/old-house/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "وفي الدولاب، لقوا صندوق فيه صور قديمة وحلق فضة.",
+    "b": "دي صورك يا تيتا؟",
+    "img": "img/old-house/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجعوا البيت وهشام بيقول: «البيت ده فيه حكايات أكتر من المدرسة.»",
+    "b": null,
+    "img": "img/old-house/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "farm-day",
+  "title": "يوم في المزرعة",
+  "cat": "مغامرات",
+  "emoji": "🌾",
+  "color": "#7a8a3a",
+  "moral": "الأكل بييجي من تعب، فمتضيّعوش",
+  "cover": "img/farm-day/cover.webp",
+  "thumb": "img/farm-day/thumb.webp",
+  "pages": [
+   {
+    "t": "هدى راحت مزرعة عمها، وقعدت تجمع البيض من القفص وهي مبسوطة.",
+    "b": null,
+    "img": "img/farm-day/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمها ورّاها البقرة وهي بتتحلب، والقمح اللي بيتزرع في الأرض.",
+    "b": null,
+    "img": "img/farm-day/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "هدى جرّبت تحمل كيس القمح، ولقيته تقيل جدًا ومش قادرة ترفعه.",
+    "b": null,
+    "img": "img/farm-day/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمها قالها: «كل حاجة على السفرة وراها تعب كبير.»",
+    "b": "تعب كبير!",
+    "img": "img/farm-day/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها هدى بقت تاكل كل حاجة في طبقها، ومش بترمي عيش.",
+    "b": null,
+    "img": "img/farm-day/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "five-senses",
+  "title": "خمسة أبواب",
+  "cat": "تعليمي",
+  "emoji": "🖐️",
+  "color": "#7a5aa8",
+  "moral": "حواسك بتعرّفك على الدنيا",
+  "cover": "img/five-senses/cover.webp",
+  "thumb": "img/five-senses/thumb.webp",
+  "pages": [
+   {
+    "t": "آية قعدت مع جدو في الجنينة، وقالها: «عندك خمسة أبواب بتعرفي بيهم الدنيا.»",
+    "b": null,
+    "img": "img/five-senses/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "شمّت ياسمين وقال جدو: «ده باب الريحة.» وسمعت صوت عصفور: «وده باب السمع.»",
+    "b": null,
+    "img": "img/five-senses/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لمست ورق الشجرة وقال: «وده باب اللمس.» وشافت فراشة ملوّنة: «وده باب النظر.»",
+    "b": null,
+    "img": "img/five-senses/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخيرًا دوقت حبة توت من الشجرة، وقالت: «وده أحلى باب!»",
+    "b": "حلو أوي!",
+    "img": "img/five-senses/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها آية بتعدّ الحواس الخمسة كل يوم، وبتلاقي حاجة جديدة تتعلمها.",
+    "b": null,
+    "img": "img/five-senses/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "big-bed",
+  "title": "سريري الجديد",
+  "cat": "قصص قبل النوم",
+  "emoji": "🛌",
+  "color": "#5a6f9e",
+  "moral": "الكبير بيخليك مسؤول",
+  "cover": "img/big-bed/cover.webp",
+  "thumb": "img/big-bed/thumb.webp",
+  "pages": [
+   {
+    "t": "أمين كان بينام في سرير صغير أوي، ورجليه بقت تخرج منه.",
+    "b": null,
+    "img": "img/big-bed/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا وماما جابوا سرير كبير، وأمين خاف ينام فيه لوحده.",
+    "b": null,
+    "img": "img/big-bed/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالتله: «السرير الكبير للولاد الكبيرة، وانت بطل دلوقتي.»",
+    "b": null,
+    "img": "img/big-bed/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمين نام في النص، وحطّ دبّه جانبه، وغطّى نفسه لوحده.",
+    "b": "أنا بطل كبير",
+    "img": "img/big-bed/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح صحى مبسوط، ورتّب سريره زي ما ماما علّمته.",
+    "b": null,
+    "img": "img/big-bed/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "wait-for-mom",
+  "title": "مستني ماما",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌙",
+  "color": "#6a5a8c",
+  "moral": "اللي بيحبك بيرجع",
+  "cover": "img/wait-for-mom/cover.webp",
+  "thumb": "img/wait-for-mom/thumb.webp",
+  "pages": [
+   {
+    "t": "ماما كانت بتشتغل لحد بالليل، ورانيا كانت بتقعد على الشباك تستناها.",
+    "b": null,
+    "img": "img/wait-for-mom/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل ما تسمع عربية، تقوم تجري على الباب وتفتحه، ومفيش حد.",
+    "b": null,
+    "img": "img/wait-for-mom/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "تيتا قالتلها: «تعالي نعمل ساندوتش لماما، هتيجي تلاقيه جاهز.»",
+    "b": null,
+    "img": "img/wait-for-mom/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعدوا يستنوا، وفي الآخر سمعوا مفتاح في الباب!",
+    "b": "ماما جات!",
+    "img": "img/wait-for-mom/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما حضنتها وقالتلها: «أنا دايمًا هرجعلك.» ورانيا نامت وهي مبسوطة.",
+    "b": null,
+    "img": "img/wait-for-mom/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "water-cycle",
+  "title": "المية بتلف وترجع",
+  "cat": "تعليمي",
+  "emoji": "💧",
+  "color": "#3a7ab5",
+  "moral": "المية بتلف وترجع",
+  "cover": "img/water-cycle/cover.webp",
+  "thumb": "img/water-cycle/thumb.webp",
+  "pages": [
+   {
+    "t": "هاجر كانت بتراقب المية اللي بتغلي في الحلة، وشافتها بتطلع دخان.",
+    "b": null,
+    "img": "img/water-cycle/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "سألت بابا: «المية راحت فين؟» قالها: «طلعت في الهوا بخار.»",
+    "b": null,
+    "img": "img/water-cycle/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا حطّ غطا على الحلة، وبعد شوية لقوا قطرات مية على الغطا.",
+    "b": null,
+    "img": "img/water-cycle/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالها: «البخار بيرجع مية تاني لما يبرد، وبعدين ينزل مطر.»",
+    "b": "يعني بترجع تاني!",
+    "img": "img/water-cycle/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها هاجر بتحكي لأصحابها إن المية بتلف في السما وترجع مطر.",
+    "b": null,
+    "img": "img/water-cycle/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "turtle-house",
+  "title": "بيتها معاها",
+  "cat": "حيوانات",
+  "emoji": "🐢",
+  "color": "#5a8a4a",
+  "moral": "بيتك معاك فين ما تروح",
+  "cover": "img/turtle-house/cover.webp",
+  "thumb": "img/turtle-house/thumb.webp",
+  "pages": [
+   {
+    "t": "السلحفاة كانت ماشية في الجبل، والطيور بتطير فوقها وتضحك عليها.",
+    "b": null,
+    "img": "img/turtle-house/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالتلها الطيور: «انتي بطيئة ومش عندك مكان تنامي فيه!»",
+    "b": null,
+    "img": "img/turtle-house/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "جات ريح ومطر، فالطيور اتخبّت تحت ورق، والسلحفاة دخّلت راسها ورجليها في بيتها.",
+    "b": null,
+    "img": "img/turtle-house/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما المطر خلص، السلحفاة طلعت وقالت: «أنا بيتي معايا فين ما أروح.»",
+    "b": "بيتي معايا",
+    "img": "img/turtle-house/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها الطيور بقت تحترمها، والسلحفاة بقيت تلف الجبل وبيتها معاها.",
+    "b": null,
+    "img": "img/turtle-house/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "monkey-laugh",
+  "title": "القرد اللي بيضحك",
+  "cat": "حيوانات",
+  "emoji": "🐒",
+  "color": "#a5742b",
+  "moral": "الضحك بيخلي اليوم أحلى",
+  "cover": "img/monkey-laugh/cover.webp",
+  "thumb": "img/monkey-laugh/thumb.webp",
+  "pages": [
+   {
+    "t": "قرد صغير كان بيضحك على أي حاجة، وكان دايماً مبسوط.",
+    "b": null,
+    "img": "img/monkey-laugh/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفيل الصغير كان زعلان عشان وقع في الطين، فالقرد قعد يقلده ويضحكه.",
+    "b": null,
+    "img": "img/monkey-laugh/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفيل ضحك، وبعدين كل الحيوانات قعدوا يضحكوا مع بعض.",
+    "b": null,
+    "img": "img/monkey-laugh/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الببغاء قال: «الضحك بيخلي اليوم أحلى من أي حاجة.»",
+    "b": "هههههه",
+    "img": "img/monkey-laugh/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها بقوا يتجمعوا كل عصر يضحكوا ويحكوا، والغابة بقت أهدى وأحلى.",
+    "b": null,
+    "img": "img/monkey-laugh/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "sandstorm",
+  "title": "العاصفة",
+  "cat": "مغامرات",
+  "emoji": "🌪️",
+  "color": "#b58a4a",
+  "moral": "لما تخاف، دوّر على مكان آمن واسمع الكبير",
+  "cover": "img/sandstorm/cover.webp",
+  "thumb": "img/sandstorm/thumb.webp",
+  "pages": [
+   {
+    "t": "مجدى كان مع بابا في الصحرا، وفجأة شافوا حيطة بنية كبيرة جاية في السما.",
+    "b": null,
+    "img": "img/sandstorm/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قاله: «دي عاصفة رملية. تعال بسرعة، نقفل العربية وندخل جوه.»",
+    "b": null,
+    "img": "img/sandstorm/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعدوا جوه والعاصفة خبّطت في العربية، ومجدى كان خايف فمسك إيد بابا.",
+    "b": null,
+    "img": "img/sandstorm/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية، الدنيا صفيت، وبابا فتح الباب وطلعوا برا.",
+    "b": "خلصت!",
+    "img": "img/sandstorm/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مجدى عرف إن الخوف طبيعي، بس الصح إنه يسمع الكبير ويدور على مكان آمن.",
+    "b": null,
+    "img": "img/sandstorm/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

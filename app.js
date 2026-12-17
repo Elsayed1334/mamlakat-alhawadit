@@ -5,7 +5,7 @@
   var state = { cat: "الكل", story: null, page: 0, playing: false, auto: true };
   var SITE = "https://elsayed1334.github.io/mamlakat-alhawadit/";
   var BASE = (location.protocol === "file:") ? SITE : "";
-  var ASSET_V = "?v=23";
+  var ASSET_V = "?v=24";
   function asset(p) { return p ? (BASE + p + (p.indexOf("?") < 0 ? ASSET_V : "")) : p; }
   var audio = new Audio();
   audio.preload = "metadata";
@@ -116,6 +116,13 @@
     $("dots").innerHTML = dots;
 
     paintPlay();
+
+    // الصوت: زرار التشغيل بيختفي لو الصفحة مفيهاش ملف صوت (دفعات لسه مستنية صوت الراوي)
+    var pageHasAudio = !!(pg && pg.audio), storyHasAudio = false;
+    for (var k = 0; k < n; k++) { if (s.pages[k].audio) { storyHasAudio = true; break; } }
+    if ($("playBtn")) $("playBtn").style.visibility = pageHasAudio ? "" : "hidden";
+    if ($("listenBtn")) $("listenBtn").style.visibility = storyHasAudio ? "" : "hidden";
+    if ($("againBtn")) $("againBtn").style.visibility = storyHasAudio ? "" : "hidden";
 
     if (!onStart && !onEnd) saveProgress(s.id, state.page);
     else if (onEnd) saveProgress(s.id, n);

@@ -4829,5 +4829,257 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "sick-patience",
+  "title": "لما أتعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤒",
+  "color": "#6a8a9e",
+  "moral": "الصبر والراحة بيخلوك ترجع أقوى",
+  "cover": "img/sick-patience/cover.webp",
+  "thumb": "img/sick-patience/thumb.webp",
+  "pages": [
+   {
+    "t": "شريف كان سخن ومش قادر يلعب، وكان زعلان عشان أصحابه في الملعب.",
+    "b": null,
+    "img": "img/sick-patience/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قال لماما: «أنا عايز أطلع ألعب.» قالتله: «لو طلعت دلوقتي هتتعب أكتر.»",
+    "b": null,
+    "img": "img/sick-patience/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعد شوية، وماما قرتله حكاية، وشرب الدوا في وقته.",
+    "b": null,
+    "img": "img/sick-patience/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد تلات أيام، حسّ إنه بقى قادر يلعب تاني.",
+    "b": "أنا أحسن!",
+    "img": "img/sick-patience/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجع الملعب، ولعب أحلى من الأول، وعرف إن الراحة جزء من العلاج.",
+    "b": null,
+    "img": "img/sick-patience/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "color-mix",
+  "title": "بنخلط ألوان",
+  "cat": "تعليمي",
+  "emoji": "🎨",
+  "color": "#b56a3a",
+  "moral": "لما نخلط بنعمل ألوان جديدة",
+  "cover": "img/color-mix/cover.webp",
+  "thumb": "img/color-mix/thumb.webp",
+  "pages": [
+   {
+    "t": "ريهام كانت بترسم، وخلص الأزرق والأصفر عندها، فزعلت.",
+    "b": null,
+    "img": "img/color-mix/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالتلها: «جرّبي تحطي شوية أزرق مع شوية أصفر.»",
+    "b": null,
+    "img": "img/color-mix/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "خلطت الاتنين، وطلع لون أخضر!",
+    "b": "بقى أخضر!",
+    "img": "img/color-mix/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جرّبت أحمر مع أصفر، فطلع برتقالي، وأحمر مع أزرق، فطلع بنفسجي.",
+    "b": null,
+    "img": "img/color-mix/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ريهام رسمت جنينة بكل الألوان اللي عملتها بنفسها.",
+    "b": null,
+    "img": "img/color-mix/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "honest-sale",
+  "title": "لعبة قديمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚲",
+  "color": "#4a7a9e",
+  "moral": "الصدق بيبيع والكذب بيفضح",
+  "cover": "img/honest-sale/cover.webp",
+  "thumb": "img/honest-sale/thumb.webp",
+  "pages": [
+   {
+    "t": "عثمان كان بيبيع عربيته القديمة، وجاله ولد صغير عايز يشتريها.",
+    "b": null,
+    "img": "img/honest-sale/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عثمان افتكر إن العجلة فيها عيب في الفرامل، بس قال لنفسه: «مش هياخد باله.»",
+    "b": null,
+    "img": "img/honest-sale/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "الولد مشي شوية، والعجلة ما وقفتش، فوقع. عثمان حسّ إنه غلطان.",
+    "b": null,
+    "img": "img/honest-sale/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجع الفلوس وقاله: «الفرامل بايظة، وأنا كنت عارف. آسف.»",
+    "b": "أنا كنت عارف",
+    "img": "img/honest-sale/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الولد قاله: «شكرًا إنك قلت الحقيقة.» وجهّزوا العجلة سوا، وباعها بعد كده بضمير مرتاح.",
+    "b": null,
+    "img": "img/honest-sale/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "punctual",
+  "title": "معاد عم صابر",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#7a6a3a",
+  "moral": "اللي بيحترم وقت الناس بيحبوه",
+  "cover": "img/punctual/cover.webp",
+  "thumb": "img/punctual/thumb.webp",
+  "pages": [
+   {
+    "t": "حمزة اتفق مع عم صابر إنه يجي يساعده في الجنينة الساعة ٥.",
+    "b": null,
+    "img": "img/punctual/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بس حمزة قعد يلعب كورة ونسي، وجه ٦ ونص.",
+    "b": null,
+    "img": "img/punctual/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لقى عم صابر قاعد لوحده على كرسي، مستني، والشمس غربت.",
+    "b": null,
+    "img": "img/punctual/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "حمزة قال: «أنا آسف، اتأخرت. مش هيحصل تاني.» واشتغل معاه لحد ما خلّصوا.",
+    "b": "مش هيحصل تاني",
+    "img": "img/punctual/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها حمزة بيحطّ منبّه، وبقى عم صابر بيثق فيه في أي حاجة.",
+    "b": null,
+    "img": "img/punctual/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "thunder-light",
+  "title": "البرق والرعد",
+  "cat": "تعليمي",
+  "emoji": "⚡",
+  "color": "#4a5a8a",
+  "moral": "الضوء بيوصل قبل الصوت",
+  "cover": "img/thunder-light/cover.webp",
+  "thumb": "img/thunder-light/thumb.webp",
+  "pages": [
+   {
+    "t": "في ليلة مطيرة، شافت فرح برق في السما، وبعد ثانيتين سمعت رعد قوي.",
+    "b": null,
+    "img": "img/thunder-light/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "خافت وقالت لبابا: «ليه الصوت بيجي بعد النور؟»",
+    "b": null,
+    "img": "img/thunder-light/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قالها: «النور بيمشي أسرع بكتير من الصوت، فبتشوفي البرق الأول وبعدين تسمعي الرعد.»",
+    "b": null,
+    "img": "img/thunder-light/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "عدّوا الثواني بين البرق والرعد، وقال: «كل ٣ ثواني تعني إن العاصفة بعيدة كيلومتر.»",
+    "b": "٣ ثواني = كيلومتر",
+    "img": "img/thunder-light/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها فرح بقت تعدّ بدل ما تخاف، وبقت تحب تشوف البرق.",
+    "b": null,
+    "img": "img/thunder-light/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "bee-homing",
+  "title": "النحلة اللي عرفت ترجع",
+  "cat": "حيوانات",
+  "emoji": "🐝",
+  "color": "#b58a2a",
+  "moral": "في حاجة جواك بتعرف ترجعك",
+  "cover": "img/bee-homing/cover.webp",
+  "thumb": "img/bee-homing/thumb.webp",
+  "pages": [
+   {
+    "t": "نحلة صغيرة طارت بعيد ورا وردة جميلة، ولما خلصت، مش لاقية الخلية.",
+    "b": null,
+    "img": "img/bee-homing/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "لفّت ودارت، وحست إنها ضايعة، وخافت.",
+    "b": null,
+    "img": "img/bee-homing/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "وقفت شوية على ورقة، وسكتت، وبعدين حسّت إن فيها حاجة بتقولها الاتجاه.",
+    "b": null,
+    "img": "img/bee-homing/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارت في الاتجاه ده، ولقت الخلية وكل صاحباتها مستنيينها.",
+    "b": "لقيتها!",
+    "img": "img/bee-homing/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها عرفت إنها حتى لو بعدت، فيها حاجة بترجّعها لبيتها.",
+    "b": null,
+    "img": "img/bee-homing/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

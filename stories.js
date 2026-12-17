@@ -3947,5 +3947,299 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "help-at-home",
+  "title": "أساعد من غير ما حد يطلب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#5a8a6a",
+  "moral": "ساعد من غير ما حد يطلب",
+  "cover": "img/help-at-home/cover.webp",
+  "thumb": "img/help-at-home/thumb.webp",
+  "pages": [
+   {
+    "t": "ماما كانت بتشتغل في البيت لوحدها، وياسر قاعد بيلعب وبيتفرج.",
+    "b": null,
+    "img": "img/help-at-home/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "شاف وشها تعبان، وحسّ إنه لازم يعمل حاجة من غير ما حد يقولّه.",
+    "b": null,
+    "img": "img/help-at-home/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قام رتّب لعبه، وحطّ الأطباق في المطبخ، وسقى الزرع.",
+    "b": null,
+    "img": "img/help-at-home/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما ماما دخلت، لقيت الأوضة مرتّبة ووشها ضحك.",
+    "b": "انت عملت ده كله؟",
+    "img": "img/help-at-home/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "وياسر عرف إنه لما يساعد من غير ما حد يطلب، الفرحة بتبقى أكبر.",
+    "b": null,
+    "img": "img/help-at-home/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "humble-win",
+  "title": "اللي بيكسب ومبيتكبرش",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏅",
+  "color": "#b58a3a",
+  "moral": "اللي بيكسب ومبيتكبرش بيكسب أصحابه",
+  "cover": "img/humble-win/cover.webp",
+  "thumb": "img/humble-win/thumb.webp",
+  "pages": [
+   {
+    "t": "زين كسب سباق المدرسة، وقعد يقول لكل الناس إنه الأسرع في المدرسة كلها.",
+    "b": null,
+    "img": "img/humble-win/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية، محدش عايز يلعب معاه، ولقى نفسه لوحده في الفسحة.",
+    "b": null,
+    "img": "img/humble-win/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المدرب قاله: «السرعة حلوة، بس الكلام الكبير بيخلي الناس تبعد.»",
+    "b": null,
+    "img": "img/humble-win/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم، زين راح للي خسر السباق وقاله: «تعال نتدرب سوا.»",
+    "b": "تعال نتدرب سوا",
+    "img": "img/humble-win/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها بقى يساعد أصحابه، وبقى محبوب أكتر من أي كأس.",
+    "b": null,
+    "img": "img/humble-win/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "heartbeat",
+  "title": "قلبي بيجري معايا",
+  "cat": "تعليمي",
+  "emoji": "❤️",
+  "color": "#b04a5a",
+  "moral": "قلبك بيشتغل عشان تلعب",
+  "cover": "img/heartbeat/cover.webp",
+  "thumb": "img/heartbeat/thumb.webp",
+  "pages": [
+   {
+    "t": "أشرف جري في الشارع، وبعد شوية حسّ قلبه بيدق بسرعة.",
+    "b": null,
+    "img": "img/heartbeat/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "راح لماما وقالها: «قلبي بيخبط جامد!» حطّت إيدها على صدره وقالتله: «استنى شوية.»",
+    "b": null,
+    "img": "img/heartbeat/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد دقيقتين، الدق بقى هادي، فقالتله: «قلبك بيشتغل أسرع لما تجري، عشان يوصل دم لكل جسمك.»",
+    "b": null,
+    "img": "img/heartbeat/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أشرف حطّ إيده على قلبه تاني وحسّه بيدق، وقال: «يعني هو بيساعدني أجري!»",
+    "b": "هو بيساعدني!",
+    "img": "img/heartbeat/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها بقى يلعب ويجري براحته، وبيسيب نفسه يرتاح لما قلبه يدق بسرعة.",
+    "b": null,
+    "img": "img/heartbeat/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "float-sink",
+  "title": "بيطفو ولا بيغرق؟",
+  "cat": "تعليمي",
+  "emoji": "🥚",
+  "color": "#3a8ab5",
+  "moral": "جرب وشوف، مش تخمّن",
+  "cover": "img/float-sink/cover.webp",
+  "thumb": "img/float-sink/thumb.webp",
+  "pages": [
+   {
+    "t": "يارا كانت بتلعب في البانيو، ولقت فلينة بتطفو وملعقة بتغرق.",
+    "b": null,
+    "img": "img/float-sink/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "سألت بابا: «ليه دي بتطفو ودي بتغرق؟» قالها: «تعالي نجرّب حاجات من المطبخ.»",
+    "b": null,
+    "img": "img/float-sink/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "حطّوا في طبق مية: بيضة، وطماطم، وغطا بلاستيك، وعملة معدنية.",
+    "b": null,
+    "img": "img/float-sink/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الغطا والطماطم طفوا، والعملة والبيضة غرقوا — والبيضة طفت لما حطّوا ملح!",
+    "b": "الملح غيّر كل حاجة!",
+    "img": "img/float-sink/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "يارا كتبت النتيجة، وبقت كل يوم تجرب حاجة جديدة وتقول: «جرب وشوف.»",
+    "b": null,
+    "img": "img/float-sink/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "donkey-talent",
+  "title": "الحمار اللي بيغنّي",
+  "cat": "حيوانات",
+  "emoji": "🫏",
+  "color": "#7a6a5a",
+  "moral": "كل واحد عنده موهبة، دوّر عليها",
+  "cover": "img/donkey-talent/cover.webp",
+  "thumb": "img/donkey-talent/thumb.webp",
+  "pages": [
+   {
+    "t": "الحمار كان بيحاول يعمل زي الديك ويصحّي الناس، بس صوته كان بيخضّهم.",
+    "b": null,
+    "img": "img/donkey-talent/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الحيوانات قالتله: «صوتك مش حلو.» فقعد لوحده زعلان ورا الحظيرة.",
+    "b": null,
+    "img": "img/donkey-talent/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "في الليل، حد غريب دخل المزرعة، فالحمار خبّط برجله ونهق بصوت عالي خضّه.",
+    "b": null,
+    "img": "img/donkey-talent/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحب المزرعة صحى وشكر الحمار، والحيوانات عرفت إن صوته مفيد.",
+    "b": "صوتك حمانا!",
+    "img": "img/donkey-talent/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها الحمار بيعرف إن كل واحد عنده حاجة بيعملها أحلى من غيره.",
+    "b": null,
+    "img": "img/donkey-talent/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "stage-fear",
+  "title": "أغني قدام الكل",
+  "cat": "حيوانات",
+  "emoji": "🐤",
+  "color": "#b59a3a",
+  "moral": "لو خفت، خد نفس وابدأ",
+  "cover": "img/stage-fear/cover.webp",
+  "thumb": "img/stage-fear/thumb.webp",
+  "pages": [
+   {
+    "t": "في حفلة الغابة، الدور جه على الكناري الصغير يغني قدام كل الطيور.",
+    "b": null,
+    "img": "img/stage-fear/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "فتح بقه ومطلعش صوت، وحسّ إن رجليه بترتعش.",
+    "b": null,
+    "img": "img/stage-fear/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "البومة الحكيمة قالتله من أول صف: «خد نفس كبير، وبصّ على صاحبك.»",
+    "b": null,
+    "img": "img/stage-fear/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الكناري خد نفس، وبصّ على صاحبه، وغنّى أحلى غنا في الحفلة.",
+    "b": "غنى!",
+    "img": "img/stage-fear/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها بقى يقول لأي صاحبه خايف: «خد نفس، وابدأ، وهتلاقي نفسك بتغني.»",
+    "b": null,
+    "img": "img/stage-fear/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "new-school",
+  "title": "يوم في مدرسة جديدة",
+  "cat": "مغامرات",
+  "emoji": "🎒",
+  "color": "#4a7a9e",
+  "moral": "ابتسم وعرّف نفسك",
+  "cover": "img/new-school/cover.webp",
+  "thumb": "img/new-school/thumb.webp",
+  "pages": [
+   {
+    "t": "وليد دخل مدرسة جديدة، ووقف في الفصل ومش عارف يقول إيه.",
+    "b": null,
+    "img": "img/new-school/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفصل كله بصله، فوشّه احمرّ وحسّ إنه عايز يهرب.",
+    "b": null,
+    "img": "img/new-school/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "افتكر كلام ماما: «ابتسم، وقول اسمك، واسأل حد يلعب معاك.»",
+    "b": null,
+    "img": "img/new-school/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قال بصوت واطي: «أنا وليد، مين يحب نلعب كورة؟» فطلع له صوتين في نفس الوقت.",
+    "b": "أنا! أنا!",
+    "img": "img/new-school/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "في الفسحة، وليد كان بيلعب مع أصحابه الجدد كأنه في المدرسة من زمان.",
+    "b": null,
+    "img": "img/new-school/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

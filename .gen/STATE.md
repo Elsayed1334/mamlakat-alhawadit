@@ -122,3 +122,7 @@
 - الناقص صور: pigeon-letter-3 (b12)، lost-way-2، share-lunch-3، sorry-first-5 (b19).
 - b19 مكتوبة (٥ حدوتات): street-safety, recycle-paper, lost-way, share-lunch, sorry-first.
 - الحصة المتبقية النهاردة: ~٦٠ صورة → تكفي b20 لو كتبتها.
+
+## ١:٤٨ص
+- **١٤٩ حدوتة** (٩٤ بصوت، ٥٥ بدون صوت = ٢٧٥ صفحة). b20 مكتوبة (doctor-visit, tidy-room, team-help, dark-room, ask-help) — ٣ منهم اتنشروا.
+- الناقص صور: pigeon-letter-3 (b12)، team-help-3، dark-room-2/3/4/5، ask-help-1/2/3/4/5.

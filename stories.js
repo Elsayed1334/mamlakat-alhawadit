@@ -4241,5 +4241,257 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "thank-worker",
+  "title": "شكرًا يا عم",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#5a7a8a",
+  "moral": "كل واحد بيشتغل بيساعدك، اشكره",
+  "cover": "img/thank-worker/cover.webp",
+  "thumb": "img/thank-worker/thumb.webp",
+  "pages": [
+   {
+    "t": "جالل كان بيرمي ورق الشيبس على الأرض، والعم اللي بينضّف الشارع شاله.",
+    "b": null,
+    "img": "img/thank-worker/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "جالل مشي من غير ما يقول حاجة، والعم بصله وسكت.",
+    "b": null,
+    "img": "img/thank-worker/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا شاف، وقاله: «الراجل ده بينضّف عشان احنا نعيش في مكان حلو. كلمة شكر مش هتقلّلك.»",
+    "b": null,
+    "img": "img/thank-worker/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جالل راح للعم وقاله: «شكرًا يا عم، وأنا آسف.» ورمى الورق في الزبالة.",
+    "b": "شكرًا يا عم",
+    "img": "img/thank-worker/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها جالل بيسلّم على كل اللي بيشتغل في الشارع، وبيساعده لو يقدر.",
+    "b": null,
+    "img": "img/thank-worker/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "fair-play",
+  "title": "لعبة بأمانة",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#4a8a5a",
+  "moral": "اللي بيلعب بأمانة بيكسب احترام",
+  "cover": "img/fair-play/cover.webp",
+  "thumb": "img/fair-play/thumb.webp",
+  "pages": [
+   {
+    "t": "ماجد وحمادة كانوا بيلعبوا كورة في الشارع، وماجد لمس الكورة بإيده وقال إنها جول.",
+    "b": null,
+    "img": "img/fair-play/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حمادة قاله: «دي مش جول، انت لمستها بإيدك.» وماجد فضل يجادل.",
+    "b": null,
+    "img": "img/fair-play/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعدوا شوية ساكتين، وبعدين ماجد قال: «معاك حق، أنا غلطت. يبقى الكورة ليكم.»",
+    "b": "معاك حق",
+    "img": "img/fair-play/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لعبوا من الأول، وحمادة كسب بجول حقيقي، وماجد بارك له.",
+    "b": null,
+    "img": "img/fair-play/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماجد عرف إنه لما يلعب بأمانة، الناس بتحبه أكتر من أي جول.",
+    "b": null,
+    "img": "img/fair-play/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "sound-travel",
+  "title": "الصوت بيسافر",
+  "cat": "تعليمي",
+  "emoji": "🔊",
+  "color": "#6a5a9e",
+  "moral": "الصوت بيمشي ويوصل",
+  "cover": "img/sound-travel/cover.webp",
+  "thumb": "img/sound-travel/thumb.webp",
+  "pages": [
+   {
+    "t": "هبة خبّطت على الطربيزة، وسمعت الصوت، وسألت جدو: «الصوت ده جاي منين؟»",
+    "b": null,
+    "img": "img/sound-travel/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "جدو حطّ إيده على الطربيزة وقالها: «حسّي بالرعشة. الطربيزة بتهتز وبتعمل صوت.»",
+    "b": null,
+    "img": "img/sound-travel/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعدين جاب كوبايتين وخيط، وربطوهم، وسمعوا صوت بعض من أوضة لأوضة.",
+    "b": null,
+    "img": "img/sound-travel/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالها: «الصوت بيمشي في الهوا وفي الحاجات، وبيوصل لودانك.»",
+    "b": "سمعتك من بعيد!",
+    "img": "img/sound-travel/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها هبة بقت تسمع أصوات كتير وتفكر: الصوت ده مشي إزاي لحد عندي؟",
+    "b": null,
+    "img": "img/sound-travel/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "dog-messenger",
+  "title": "الكلب اللي بيوصّل",
+  "cat": "حيوانات",
+  "emoji": "🐕",
+  "color": "#8a6a2b",
+  "moral": "اللي بيعتمد عليه الناس بيفرح",
+  "cover": "img/dog-messenger/cover.webp",
+  "thumb": "img/dog-messenger/thumb.webp",
+  "pages": [
+   {
+    "t": "الكلب بندق كان كل يوم ياخد سلة الخبز من الفرن ويوصّلها لبيت جدته.",
+    "b": null,
+    "img": "img/dog-messenger/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "يوم من الأيام، الهوا طيّر الخبز من السلة، وبندق مشي وسبه.",
+    "b": null,
+    "img": "img/dog-messenger/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما وصل، لقى الجدة مستنية، والسلة ناقصة، فحسّ إنه قصّر.",
+    "b": null,
+    "img": "img/dog-messenger/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجع بندق يجري وجاب الخبز اللي وقع، ووصل السلة كاملة.",
+    "b": "جبتها كلها!",
+    "img": "img/dog-messenger/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها بقى يمشي بالراحة ويبص على السلة، والناس بقت تعتمد عليه.",
+    "b": null,
+    "img": "img/dog-messenger/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "owl-night",
+  "title": "البومة اللي بتصحى بالليل",
+  "cat": "حيوانات",
+  "emoji": "🦉",
+  "color": "#5a6a7a",
+  "moral": "مش كل الناس زيك، وده عادي",
+  "cover": "img/owl-night/cover.webp",
+  "thumb": "img/owl-night/thumb.webp",
+  "pages": [
+   {
+    "t": "البومة كانت بتصحى بالليل وتنام بالنهار، فمحدش كان بيلعب معاها.",
+    "b": null,
+    "img": "img/owl-night/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح، كل الطيور بتغني، والبومة بتقفل عينيها تعبانة.",
+    "b": null,
+    "img": "img/owl-night/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "الديك قالها: «انتي عكسنا!» فقالت: «أنا بشوف في الضلمة، وانتم بتشوفوا في النور.»",
+    "b": null,
+    "img": "img/owl-night/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "في الليل، البومة شافت الفأر بيقرّب من البيض، ونبّهت الكل.",
+    "b": "أنا شفت في الضلمة!",
+    "img": "img/owl-night/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها الطيور بقت تحترم البومة، وعرفوا إن اللي مختلف مش غلط.",
+    "b": null,
+    "img": "img/owl-night/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "moon-shapes",
+  "title": "القمر بيتغير",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌗",
+  "color": "#4a5a8a",
+  "moral": "القمر بيتغير، وفي كل شكل له جماله",
+  "cover": "img/moon-shapes/cover.webp",
+  "thumb": "img/moon-shapes/thumb.webp",
+  "pages": [
+   {
+    "t": "هالة بتبص على القمر كل ليلة، ولاحظت إنه بيتغير.",
+    "b": null,
+    "img": "img/moon-shapes/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "سألت بابا: «امبارح كان نص، والنهاردة بقى رفيع!»",
+    "b": null,
+    "img": "img/moon-shapes/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا جاب كورة وكشّاف، وأضاء الكورة قدامها وقالها: «شوفي قد إيه بيبان منها نور.»",
+    "b": null,
+    "img": "img/moon-shapes/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "«القمر ثابت، بس احنا بنشوف الجزء المنوّر بس، وده اللي بيتغير.»",
+    "b": "يعني القمر زي ما هو!",
+    "img": "img/moon-shapes/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نامت هالة وهي عارفة إن القمر بيغيّر شكله، وفي كل شكل ليه جماله.",
+    "b": null,
+    "img": "img/moon-shapes/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

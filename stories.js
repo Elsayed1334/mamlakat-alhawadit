@@ -5081,5 +5081,89 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "winter-sleep",
+  "title": "اللي بينام في الشتا",
+  "cat": "تعليمي",
+  "emoji": "🐻",
+  "color": "#4a6a7a",
+  "moral": "كل حيوان بيعرف يحمي نفسه",
+  "cover": "img/winter-sleep/cover.webp",
+  "thumb": "img/winter-sleep/thumb.webp",
+  "pages": [
+   {
+    "t": "ريم سألت جدو في الشتا: «الحيوانات بتعمل إيه في البرد؟»",
+    "b": null,
+    "img": "img/winter-sleep/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالها: «في حيوانات بتنام طول الشتا زي الدب والقنفد.»",
+    "b": null,
+    "img": "img/winter-sleep/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "«وفي طيور بتسافر بلد دافية، وفي حيوانات بتخبّي أكل قبل الشتا.»",
+    "b": null,
+    "img": "img/winter-sleep/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ريم قالت: «يعني كل واحد عنده طريقته!»",
+    "b": "كل واحد ليه طريقته",
+    "img": "img/winter-sleep/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجعوا البيت، ورسمت صفحة عن كل حيوان وطريقته في الشتا.",
+    "b": null,
+    "img": "img/winter-sleep/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "ant-rain",
+  "title": "النملة والمطر",
+  "cat": "حيوانات",
+  "emoji": "🐜",
+  "color": "#5a5a6a",
+  "moral": "الاستعداد بيحميك",
+  "cover": "img/ant-rain/cover.webp",
+  "thumb": "img/ant-rain/thumb.webp",
+  "pages": [
+   {
+    "t": "النمل كانوا شايلين أكل للمخزن، والدنيا كانت هادية.",
+    "b": null,
+    "img": "img/ant-rain/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "نملة صغيرة شافت سحابة سودا في السما وقالت: «المطر جاي.»",
+    "b": null,
+    "img": "img/ant-rain/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "صحابها ضحكوا وقالوا: «لسه الشمس طالعة!»",
+    "b": null,
+    "img": "img/ant-rain/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "النملة الصغيرة كمّلت شيل وسدّت باب المخزن، وأول ما نزل المطر، كانوا كلهم جوه.",
+    "b": "قفلت الباب!",
+    "img": "img/ant-rain/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما المطر خلص، النمل التاني كان بيحاول يدخل، ولقى المخزن سليم وشبعان.",
+    "b": null,
+    "img": "img/ant-rain/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

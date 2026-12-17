@@ -3737,5 +3737,215 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "say-no",
+  "title": "كلمة لأ",
+  "cat": "قيم وأخلاق",
+  "emoji": "✋",
+  "color": "#4a6a8c",
+  "moral": "قول لا للغلط شجاعة",
+  "cover": "img/say-no/cover.webp",
+  "thumb": "img/say-no/thumb.webp",
+  "pages": [
+   {
+    "t": "حازم كان راجع من المدرسة، ولقى ولاد أكبر منه بيقولوله: «تعال نكسر شباك الجيران.»",
+    "b": null,
+    "img": "img/say-no/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حازم حسّ إنه عايز يبقى معاهم، بس عارف إن ده غلط.",
+    "b": null,
+    "img": "img/say-no/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالهم بهدوء: «لأ، أنا مش هعمل كده.» ولفّ وراح.",
+    "b": "لأ، مش هعمل كده",
+    "img": "img/say-no/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الولاد ضحكوا عليه، بس واحد منهم مشي وراه وقاله: «أنا كنت خايف أقول لأ.»",
+    "b": null,
+    "img": "img/say-no/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "حازم عرف إن «لأ» ساعات بتكون أصعب كلمة، وأهم كلمة.",
+    "b": null,
+    "img": "img/say-no/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "forgetful-elephant",
+  "title": "الفيل اللي بينسى",
+  "cat": "حيوانات",
+  "emoji": "🐘",
+  "color": "#6a7a8c",
+  "moral": "اللي بينسى يلاقي طريقة يفتكر",
+  "cover": "img/forgetful-elephant/cover.webp",
+  "thumb": "img/forgetful-elephant/thumb.webp",
+  "pages": [
+   {
+    "t": "فيل صغير كان بينسى كل حاجة: المفتاح، والزجاجة، وحتى اسم صاحبه.",
+    "b": null,
+    "img": "img/forgetful-elephant/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قاله الببغاء: «انت محتاج حاجة تسجّل بيها.»",
+    "b": null,
+    "img": "img/forgetful-elephant/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفيل قعد يربط في ودنه خيوط ملوّنة، كل خيط لحاجة عايز يفتكرها.",
+    "b": null,
+    "img": "img/forgetful-elephant/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم افتكر كل حاجة من الخيوط، ولقى المفتاح والزجاجة!",
+    "b": "افتكرت!",
+    "img": "img/forgetful-elephant/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها بقى بيعلّم أصحابه إن اللي بينسى بيلاقي طريقة يفتكر بيها.",
+    "b": null,
+    "img": "img/forgetful-elephant/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "horse-protect",
+  "title": "الحصان اللي بيحمي",
+  "cat": "حيوانات",
+  "emoji": "🐎",
+  "color": "#8a5a2b",
+  "moral": "القوي بيحمي، مش بيخوّف",
+  "cover": "img/horse-protect/cover.webp",
+  "thumb": "img/horse-protect/thumb.webp",
+  "pages": [
+   {
+    "t": "حصان قوي كان عايش في مزرعة، وكل الحيوانات كانت خايفة منه لأنه كبير.",
+    "b": null,
+    "img": "img/horse-protect/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بالليل، جات ذئبة عند السور، والخراف الصغيرة جريت تتخبى.",
+    "b": null,
+    "img": "img/horse-protect/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "الحصان وقف قدام السور وضرب الأرض برجله، فالذئبة خافت ومشيت.",
+    "b": null,
+    "img": "img/horse-protect/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح، الخراف راحت للحصان وقعدت جنبه.",
+    "b": "انت بتحمينا",
+    "img": "img/horse-protect/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها الحصان بقى صاحب الكل، وعرف إن قوته للحمية مش للخوف.",
+    "b": null,
+    "img": "img/horse-protect/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "waterfall-hike",
+  "title": "الطريق للشلال",
+  "cat": "مغامرات",
+  "emoji": "💦",
+  "color": "#2f8a7a",
+  "moral": "التعب في الطريق بيستاهل",
+  "cover": "img/waterfall-hike/cover.webp",
+  "thumb": "img/waterfall-hike/thumb.webp",
+  "pages": [
+   {
+    "t": "سارة طلعت مع عمها مشي في الجبل عشان يشوفوا شلال، والطريق كان طويل.",
+    "b": null,
+    "img": "img/waterfall-hike/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد ساعة، رجليها تعبت وقالت: «أنا مش قادرة أكمل.»",
+    "b": null,
+    "img": "img/waterfall-hike/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمها قالها: «خلاص قربنا، اسمعي الصوت.» فسكتت وسمعت صوت المية.",
+    "b": null,
+    "img": "img/waterfall-hike/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "كمّلوا خمس دقايق، وطلعوا على شلال كبير والمية بتلمع.",
+    "b": "جمال!",
+    "img": "img/waterfall-hike/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "سارة قعدت تتفرج وقالت: «التعب كان يستاهل.»",
+    "b": null,
+    "img": "img/waterfall-hike/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "house-sleeps",
+  "title": "البيت بينام",
+  "cat": "قصص قبل النوم",
+  "emoji": "🏠",
+  "color": "#5a6a9e",
+  "moral": "كل حاجة بترتاح بالليل",
+  "cover": "img/house-sleeps/cover.webp",
+  "thumb": "img/house-sleeps/thumb.webp",
+  "pages": [
+   {
+    "t": "بالليل، سيف سأل ماما: «البيت بينام زيّي؟»",
+    "b": null,
+    "img": "img/house-sleeps/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالتله: «بص، الشبابيك قفلت عينيها، والستاير سابت نفسها.»",
+    "b": null,
+    "img": "img/house-sleeps/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "«والتلاجة بقت ساكتة، والساعة وقفت صوتها، والباب قفل بالراحة.»",
+    "b": null,
+    "img": "img/house-sleeps/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "سيف ضحك وقال: «يبقى أنا كمان أنام معاهم.»",
+    "b": "تصبح على خير يا بيت",
+    "img": "img/house-sleeps/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نام سيف، والبيت نام معاه، لحد ما الشمس صحّت الكل الصبح.",
+    "b": null,
+    "img": "img/house-sleeps/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

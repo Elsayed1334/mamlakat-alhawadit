@@ -98,3 +98,9 @@
 - b12: ٣ حدوتات اتنشروا (sick-patience, color-mix, gentle-sibling... + fishing-day)؛ b13 كامل (٥)؛ b14: ٣ من ٥.
 - b15: مبنية جزئيًا. الناقص صور: honest-friend-4, kind-words-5, baby-tooth-4 (وpunctual/big-city من b14: big-city-4/5، وb12: pigeon-letter-3).
 - **السبب المتكرر للفشل: البرومبتات الطويلة** → النسخ المختصرة في `/tmp/pshort` بتنجح.
+
+## ١:١٨ص — الحالة بعد جولة نص الليل
+- **١٤١ حدوتة** في stories.js (٩٤ بصوت، ٤٧ بدون صوت = ٢٣٥ صفحة محتاجة صوت). القايمة: `.gen/audio-needed.csv` + `/downloads/hawadit-audio-needed-9.csv`.
+- الناقص صور: pigeon-letter-3 (b12)، piggy-save-1/5 (b18).
+- الطابور المكتوب خلص (b1..b18) — **لازم كتابة دفعات جديدة (b19+) لحد ١٠٠٠**.
+- قناة main لسه بتفشل (`object not found`).

@@ -1,0 +1,166 @@
+[
+ {
+  "id": "kind-to-cat",
+  "title": "القطة اللي لقت بيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🐱",
+  "color": "#7a8fa6",
+  "moral": "الرحمة بالحيوان بتفرّح القلب",
+  "chars": "a seven-year-old Egyptian girl named Salma with two braids in a school uniform, and a small wet grey cat",
+  "pages": [
+   {
+    "t": "سلمى رجعت من المدرسة ولقت قطة صغيرة مبلولة تحت السلم، بترتعش من البرد.",
+    "p": "a girl in a school uniform crouching beside a small wet grey cat under an old stone staircase, rain outside"
+   },
+   {
+    "t": "قالت: «يا حرام! هجيبلك حاجة تدفيك»، وجابت فوطة قديمة وحطّتها عليها.",
+    "b": "هجيبلك حاجة تدفيك",
+    "p": "the girl wrapping a small cat in an old towel, warm indoor light"
+   },
+   {
+    "t": "القطة بقت تنام عند باب البيت كل يوم، وكل ما تشوف سلمى تيجي تجري عليها.",
+    "p": "a small cat running happily toward the girl at the doorway of an Egyptian house"
+   },
+   {
+    "t": "ماما قالت: «الرحمة بالحيوان مش كلام، هي حاجة بنعملها كل يوم».",
+    "b": "الرحمة حاجة بنعملها",
+    "p": "a mother in a headscarf talking gently with her daughter in a warm kitchen"
+   },
+   {
+    "t": "سلمى سمّت القطة «مشمش»، وبقت صاحبتها، وعرفت إن القلب الطيب بيفرح قبل ما يفرّح.",
+    "p": "the girl hugging a clean fluffy cat in a sunny courtyard"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella",
+  "title": "شمسية وسعت لاتنين",
+  "cat": "قيم وأخلاق",
+  "emoji": "☔",
+  "color": "#4f7fa8",
+  "moral": "المشاركة بتدفّي أكتر من الشمسية",
+  "chars": "two eight-year-old Egyptian boys: Youssef in a yellow raincoat and Samer, the new classmate, in a blue shirt",
+  "pages": [
+   {
+    "t": "في يوم مطر، يوسف كان واقف بشمسيته، وشاف زميله الجديد سامر مبلول ومش معاه شمسية.",
+    "p": "two boys outside a school gate in the rain, one holding an umbrella, the other getting wet"
+   },
+   {
+    "t": "يوسف فكّر: «لو مشيت لوحدي هبقى أسرع»، بس بصّ لسامر المبلول ووقف.",
+    "b": "لو مشيت لوحدي هبقى أسرع",
+    "p": "the boy with the umbrella pausing and looking back at his wet classmate, rainy street"
+   },
+   {
+    "t": "قال: «تعالى تحت الشمسية، إحنا الاتنين هنوسع»، واتمشوا مع بعض لحد البيت.",
+    "p": "two boys walking together under one umbrella on a wet Egyptian street"
+   },
+   {
+    "t": "سامر ضحك وقال: «انت أحسن صاحب»، ويوسف حسّ بدفا مش من الشمسية بس.",
+    "p": "the two boys laughing together at a doorstep, rain behind them"
+   },
+   {
+    "t": "عرف يوسف إن المشاركة مش بتنقص حاجة، بالعكس بتزيد.",
+    "p": "the two boys waving goodbye, warm afternoon light after rain"
+   }
+  ]
+ },
+ {
+  "id": "broken-vase",
+  "title": "المزهرية المكسورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏺",
+  "color": "#b5651d",
+  "moral": "الصدق بيريّح القلب",
+  "chars": "a seven-year-old Egyptian boy named Karim in a red t-shirt, and his mother in a headscarf",
+  "pages": [
+   {
+    "t": "كريم كان بيلعب كورة في الصالة، والكورة خبطت مزهرية ماما ووقعت اتكسرت.",
+    "p": "a boy in a living room looking shocked at a broken vase on the floor, a ball nearby"
+   },
+   {
+    "t": "خاف أوي وفكّر يقول إن القطة عملتها، بس القطة كانت نايمة برّه.",
+    "b": "أقول إن القطة عملتها؟",
+    "p": "the boy thinking, a cat sleeping peacefully outside the window"
+   },
+   {
+    "t": "ماما دخلت وسألت: «مين كسر المزهرية؟» كريم بلع ريقه وقال: «أنا يا ماما، أنا آسف».",
+    "p": "a mother standing in the doorway asking, the boy looking down honestly"
+   },
+   {
+    "t": "ماما حضنته وقالت: «المزهرية بتتشترى، إنما الصدق مش بيتشترى».",
+    "b": "الصدق مش بيتشترى",
+    "p": "the mother hugging her son warmly in the living room"
+   },
+   {
+    "t": "ساعدها تجمع الشقف، ومن يومها بقى يلعب الكورة برّه، وعرف إن الاعتراف بيريّح القلب.",
+    "p": "mother and son picking up pieces together, then the boy playing ball in a courtyard"
+   }
+  ]
+ },
+ {
+  "id": "fair-loss",
+  "title": "ماتش خسرناه بأدب",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#3f7d4e",
+  "moral": "اللي يعرف يخسر بأدب يعرف يكسب",
+  "chars": "a nine-year-old Egyptian boy named Yassin in a green football kit, and a rival team captain in a blue kit",
+  "pages": [
+   {
+    "t": "فريق ياسين خسر الماتش في آخر دقيقة، وياسين زعل وقعد على الأرض.",
+    "p": "a boy in a green football kit sitting on the grass after a lost match, teammates behind"
+   },
+   {
+    "t": "شاف الفريق التاني بيفرح، وحسّ إنه عايز يزعل منهم، بس افتكر إنه كان مكانهم قبل كده.",
+    "b": "هما كسبوا بجد",
+    "p": "the boy watching the other team celebrating on a small neighbourhood pitch"
+   },
+   {
+    "t": "راح سلّم على كابتن الفريق التاني وقاله: «مبروك، لعبتم أحسن».",
+    "p": "two boys shaking hands at the end of a match, sunset light"
+   },
+   {
+    "t": "الكوتش قاله: «اللاعب الحقيقي بيتعرف لما يخسر».",
+    "b": "اللاعب الحقيقي بيتعرف لما يخسر",
+    "p": "a coach talking with the boy on the sideline, hand on his shoulder"
+   },
+   {
+    "t": "تدرّب ياسين أكتر، وفي الماتش الجاي كسب، وفرحته كانت أكبر لأنه عرف يخسر بأدب.",
+    "p": "the boy scoring in a later match with his team cheering"
+   }
+  ]
+ },
+ {
+  "id": "neighbor-help",
+  "title": "شنطة جدو سالم",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧺",
+  "color": "#8a6d3b",
+  "moral": "الجار ليه حق، ومساعدته بتقرّب القلوب",
+  "chars": "an eight-year-old Egyptian girl named Mariam in a pink dress, and an old neighbour grandfather in a white galabeya and turban",
+  "pages": [
+   {
+    "t": "جدو سالم جارهم العجوز، كان بيطلع السلم ببطء وبيشيل شنطة تقيلة.",
+    "p": "an old man in a white galabeya carrying a heavy bag climbing stairs slowly"
+   },
+   {
+    "t": "مريم شافته وقالت: «أنا هساعدك يا جدو»، وشالت معاه الشنطة لحد الباب.",
+    "b": "أنا هساعدك يا جدو",
+    "p": "a girl helping the old man carry a bag up the stairs"
+   },
+   {
+    "t": "جدو سالم ضحك وقالها: «ربنا يخليكي، انتي بنت طيبة»، وجابلها حلوى من البيت.",
+    "p": "the old man smiling and handing sweets to the girl at his door"
+   },
+   {
+    "t": "ماما عرفت وقالت: «الجار ليه حق، ومساعدة الناس من غير ما حد يطلبها أجمل».",
+    "b": "الجار ليه حق",
+    "p": "a mother in a headscarf talking with her daughter in a hallway"
+   },
+   {
+    "t": "من يومها مريم بقت تسلم على جدو سالم كل يوم، وبقت تعرف كل حكاياته القديمة.",
+    "p": "the girl sitting with the old man on a doorstep listening to his stories, warm afternoon"
+   }
+  ]
+ }
+]

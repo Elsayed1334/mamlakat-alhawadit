@@ -1,0 +1,165 @@
+[
+ {
+  "id": "lost-toy",
+  "title": "اللعبة اللي رجعت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#c98b5e",
+  "moral": "اللي بيحافظ على حاجته بيلاقيها",
+  "chars": "a six-year-old Egyptian boy named Adam with curly hair in a blue t-shirt",
+  "pages": [
+   {
+    "t": "آدم ساب دبدوبه في حديقة المدرسة ورجع البيت من غيره، وما خدش باله غير وقت النوم.",
+    "p": "a boy in a school playground leaving a teddy bear on a bench, afternoon light"
+   },
+   {
+    "t": "دوّر تحت السرير وفوق الدولاب، وبكى: «دبدوبي فين؟!»",
+    "b": "دبدوبي فين؟!",
+    "p": "the boy searching under a bed in a child's bedroom, sad face"
+   },
+   {
+    "t": "تاني يوم راح المدرسة بدري، ولقى الدبدوب على نفس المقعد، نضيف ومحدش خده.",
+    "p": "the boy finding his teddy bear on a bench in the school playground at sunrise"
+   },
+   {
+    "t": "قال: «من دلوقتي هحط حاجتي في مكانها قبل ما أمشي»",
+    "b": "هحط حاجتي في مكانها",
+    "p": "the boy putting the teddy bear into his school bag carefully"
+   },
+   {
+    "t": "ومن يومها بقى دبدوبه معاه في كل مكان، وعرف إن الحفاظ على الحاجة أسهل من الدوّر عليها.",
+    "p": "the boy hugging the teddy bear happily at home"
+   }
+  ]
+ },
+ {
+  "id": "rainy-picnic",
+  "title": "فسحة في المطر",
+  "cat": "مغامرات",
+  "emoji": "🌧️",
+  "color": "#5d8aa8",
+  "moral": "لو الخطة اتغيرت، الفرحة ممكن تتغير معاها",
+  "chars": "a seven-year-old Egyptian girl named Habiba with a ponytail in a yellow dress, and her family",
+  "pages": [
+   {
+    "t": "العيلة كانت مجهزة فسحة في الحديقة، وفي الصبح صحيت على صوت مطر شديد.",
+    "p": "a family car packed for a picnic parked in front of a house, heavy rain outside"
+   },
+   {
+    "t": "حبيبة زعلت وقالت: «الفسحة خربت!»",
+    "b": "الفسحة خربت!",
+    "p": "a girl looking sadly out of a rainy window"
+   },
+   {
+    "t": "بابا قال: «تعالوا نعمل فسحة في البيت» وفرشوا سجادة وطلعوا الساندوتشات.",
+    "p": "a family having an indoor picnic on a rug in a living room, food on a mat"
+   },
+   {
+    "t": "عملوا حكايات وضحكوا، وسمعوا صوت المطر وهو بيخبط على الشباك.",
+    "p": "children laughing with their parents indoors while rain hits the window"
+   },
+   {
+    "t": "حبيبة قالت: «دي كانت أحلى فسحة»، وعرفت إن الفرحة مش في المكان.",
+    "b": "دي كانت أحلى فسحة",
+    "p": "the girl smiling warmly with her family, rain stopping outside"
+   }
+  ]
+ },
+ {
+  "id": "new-glasses",
+  "title": "نظارة آدم الجديدة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👓",
+  "color": "#7b6aa8",
+  "moral": "اللي بيساعدك تشوف أحسن مش حاجة تتعيّب منها",
+  "chars": "an eight-year-old Egyptian boy named Adam with round glasses in a green shirt, and his classmates",
+  "pages": [
+   {
+    "t": "آدم استلم نظارة جديدة، وخاف يلبسها في المدرسة عشان أصحابه يضحكوا عليه.",
+    "p": "a boy holding round glasses in his hand in front of a school gate, hesitant"
+   },
+   {
+    "t": "في الحصة مكنش شايف الكلمة على السبورة، وقعد يخمّن غلط.",
+    "p": "a boy squinting at a blackboard in a classroom"
+   },
+   {
+    "t": "المعلمة قالت: «آدم، متلبسش النظارة؟» فلبسها وشاف الكلمة على طول.",
+    "b": "أهو شفتها!",
+    "p": "a teacher pointing at the blackboard, the boy wearing glasses and smiling"
+   },
+   {
+    "t": "أصحابه قالوا: «شكلها حلو عليك»، ومحدش ضحك خالص.",
+    "p": "three children smiling with the boy wearing glasses in a classroom"
+   },
+   {
+    "t": "آدم بقى يلبسها كل يوم، وعرف إن اللي بيساعده يبقى أحسن، مش حاجة يتكسف منها.",
+    "p": "the boy reading a book confidently with glasses, sunny classroom"
+   }
+  ]
+ },
+ {
+  "id": "piggy-save",
+  "title": "علبة التوفير",
+  "cat": "تعليمي",
+  "emoji": "🐖",
+  "color": "#e0a33a",
+  "moral": "القرش فوق القرش بيعمل حاجة كبيرة",
+  "chars": "a seven-year-old Egyptian girl named Nada with short hair in a pink shirt",
+  "pages": [
+   {
+    "t": "ندى كان نفسها في دراجة، بس سعرها كبير أوي على مصروفها.",
+    "p": "a girl looking at a bicycle in a shop window, small purse in her hand"
+   },
+   {
+    "t": "بابا قالها: «لو حوشتي كل أسبوع حاجة صغيرة، هتوصل»",
+    "b": "لو حوشتي هتوصل",
+    "p": "a father talking with his daughter in a kitchen, a small money box on the table"
+   },
+   {
+    "t": "ندى جابت علبة وحطّت فيها أول قرش، وبقت تعدّ كل أسبوع.",
+    "p": "the girl putting a coin into a decorated money box on a desk"
+   },
+   {
+    "t": "بعد شهور فتحت العلبة، ولقت مبلغ خلّاها تقدر تشتري الدراجة.",
+    "p": "the girl opening a full money box with coins spread on the table, excited"
+   },
+   {
+    "t": "ركبت الدراجة في الشارع، وعرفت إن الصبر مع التوفير بيجيب اللي نفسك فيه.",
+    "p": "the girl riding a new bicycle in a sunny street"
+   }
+  ]
+ },
+ {
+  "id": "clean-street",
+  "title": "شارعنا النضيف",
+  "cat": "تعليمي",
+  "emoji": "🧹",
+  "color": "#4f8a5b",
+  "moral": "اللي بينضف مكانه بيخليه أحلى للكل",
+  "chars": "a nine-year-old Egyptian boy named Ziad in an orange t-shirt, and his neighbours",
+  "pages": [
+   {
+    "t": "زياد لاحظ إن شارعهم مليان أكياس وورق، ومحدش بيلقط حاجة.",
+    "p": "a narrow Egyptian street with scattered paper and bags on the ground"
+   },
+   {
+    "t": "قرر يبدأ لوحده، وجاب كيس كبير ولقط الورق قدام بيتهم.",
+    "p": "a boy picking up paper into a big bag in front of a house"
+   },
+   {
+    "t": "جيرانه شافوه، فطلعوا كل واحد بكيس، والشارع اتلمّ في نص ساعة.",
+    "b": "أنا هساعد كمان!",
+    "p": "neighbours of different ages cleaning the street together"
+   },
+   {
+    "t": "أبو زياد قال: «الشارع النضيف مش شغل حد لوحده، هو شغل كلنا»",
+    "b": "هو شغل كلنا",
+    "p": "a father talking with the boy, clean street behind them"
+   },
+   {
+    "t": "من يومها بقى لكل بيت سلة، والشارع بقى أحلى مكان يلعبوا فيه.",
+    "p": "children playing in a clean sunny street with bins near the houses"
+   }
+  ]
+ }
+]

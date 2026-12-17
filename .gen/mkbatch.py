@@ -63,7 +63,8 @@ def cmd_finish(batchfile):
     os.makedirs(AUD, exist_ok=True)
 
     # ١) الصوت
-    import asyncio, re, edge_tts
+    import asyncio, re
+    edge_tts = None  # TTS متعطّل: الصوت بييجي من main بصوت Sadaltager
     jobs = []
     for s in stories:
         for i, pg in enumerate(s["pages"], 1):
@@ -118,9 +119,9 @@ def cmd_finish(batchfile):
             else:
                 print("ENC FAIL", sid, n)
 
-    if jobs:
+    if False and jobs:
         asyncio.run(_gather(jobs, one))
-    print("audio done", len(jobs))
+    print("audio SKIPPED (Sadaltager comes from main):", len(jobs), "pages pending")
 
     # ٢) الصور المطبوعة + stories.js
     js = open(BASE + "/stories.js").read()
@@ -149,7 +150,7 @@ def cmd_finish(batchfile):
         im.resize((330, int(im.height * 330 / im.width)), Image.LANCZOS).save(
             os.path.join(d, "thumb.webp"), "WEBP", quality=72, method=6)
         pages = [{"t": pg["t"], "b": pg.get("b"), "img": f"img/{s['id']}/{i}.webp",
-                  "audio": f"audio/{s['id']}-{i}.mp3"} for i, pg in enumerate(s["pages"], 1)]
+                  "audio": ""} for i, pg in enumerate(s["pages"], 1)]
         live.append({"id": s["id"], "title": s["title"], "cat": s["cat"], "emoji": s["emoji"],
                      "color": s["color"], "moral": s["moral"],
                      "cover": f"img/{s['id']}/cover.webp", "thumb": f"img/{s['id']}/thumb.webp",
@@ -168,6 +169,9 @@ def cmd_finish(batchfile):
     bump_version()
 
     # ٤) كوميت + رفع (rebase أول لو حد تاني رفع)
+    if "--no-push" in sys.argv:
+        print("no-push: بنيت محليًا بس")
+        return
     if not os.path.exists(PAT):
         print("مفيش توكن — شغّل: tools vault write-file --name 'GitHub PAT' --key password --return-channel whatsapp")
         return

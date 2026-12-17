@@ -5333,5 +5333,173 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "no-mocking",
+  "title": "الضحك على حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "😔",
+  "color": "#6a5a8a",
+  "moral": "السخرية بتجرح",
+  "cover": "img/no-mocking/cover.webp",
+  "thumb": "img/no-mocking/thumb.webp",
+  "pages": [
+   {
+    "t": "طارق ضحك على نظارة هاني قدام الفصل، والفصل كله ضحك.",
+    "b": null,
+    "img": "img/no-mocking/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "هاني سكت ومشى، وبعدها بقى يقعد لوحده في الفسحة.",
+    "b": null,
+    "img": "img/no-mocking/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المدرس لاحظ، وقال لطارق: «الضحك على شكل حد بيجرحه أكتر من أي كلمة.»",
+    "b": null,
+    "img": "img/no-mocking/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق افتكر لما صحابه ضحكوا على جزمة قديمة كان لابسها، وقال: «أنا عارف الإحساس ده.»",
+    "b": "أنا عارف الإحساس",
+    "img": "img/no-mocking/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "راح لهاني في الفسحة وقاله: «أنا آسف، تعالى نلعب مع بعض.» وفضلوا صحاب.",
+    "b": null,
+    "img": "img/no-mocking/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "my-turn",
+  "title": "دوري في الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥖",
+  "color": "#b5763a",
+  "moral": "اللي بياخد دوره بيكسب احترام الناس",
+  "cover": "img/my-turn/cover.webp",
+  "thumb": "img/my-turn/thumb.webp",
+  "pages": [
+   {
+    "t": "فارس كان مستني دوره في طابور الفرن، وكان زهقان.",
+    "b": null,
+    "img": "img/my-turn/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "جه راجل وحاول يزقّ نفسه قدام الكل، والناس زعلت.",
+    "b": null,
+    "img": "img/my-turn/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فارس قال بهدوء: «لو سمحت، إحنا كلنا مستنيين.»",
+    "b": null,
+    "img": "img/my-turn/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الراجل اتكسف ورجع آخر الطابور، والناس شكرت فارس.",
+    "b": "كلنا مستنيين",
+    "img": "img/my-turn/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ولما وصل دوره، العيش كان طالع سخن، وفارس رجع البيت فرحان.",
+    "b": null,
+    "img": "img/my-turn/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "copy-monkey",
+  "title": "القرد اللي بيقلّد",
+  "cat": "حيوانات",
+  "emoji": "🐒",
+  "color": "#6a7a3a",
+  "moral": "فكّر بنفسك مش بس قلّد",
+  "cover": "img/copy-monkey/cover.webp",
+  "thumb": "img/copy-monkey/thumb.webp",
+  "pages": [
+   {
+    "t": "كان في قرد صغير بيقلّد كل حاجة يشوفها من غير ما يفكر.",
+    "b": null,
+    "img": "img/copy-monkey/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "شاف نجار بيقطع خشب وبيحط إيده على الجذع، فحط إيده هو كمان.",
+    "b": null,
+    "img": "img/copy-monkey/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "القرد الكبير قاله: «استنى! فكّر الأول. هو ليه بيعمل كده؟»",
+    "b": null,
+    "img": "img/copy-monkey/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "القرد الصغير فكّر، ولقى إن النجار بيحط إيده بعيد عن السكينة عشان ميجرحش نفسه.",
+    "b": "فكّرت ليه؟",
+    "img": "img/copy-monkey/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها بقى يقلّد بس اللي فهمه، وبقى أذكى قرد في الغابة.",
+    "b": null,
+    "img": "img/copy-monkey/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "food-energy",
+  "title": "الأكل راح فين؟",
+  "cat": "تعليمي",
+  "emoji": "🍞",
+  "color": "#b5763a",
+  "moral": "الأكل بيتحول لطاقة",
+  "cover": "img/food-energy/cover.webp",
+  "thumb": "img/food-energy/thumb.webp",
+  "pages": [
+   {
+    "t": "زياد أكل عيش وجبنة، وبعدها سأل: «الأكل ده راح فين؟»",
+    "b": null,
+    "img": "img/food-energy/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قاله: «بطنك بتطحن الأكل زي المطحنة، بس بهدوء ومن غير صوت.»",
+    "b": null,
+    "img": "img/food-energy/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "«وبعدين الأكل بيتحول لطاقة تخليك تجري وتلعب وتفكر.»",
+    "b": null,
+    "img": "img/food-energy/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "زياد حسّ إنه شبع، وقال: «فهمت! أنا بقيت طاقة!»",
+    "b": "أنا بقيت طاقة",
+    "img": "img/food-energy/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "وبقى ياكل أكله كله عشان عنده شغل كتير: جري ولعب وتفكير.",
+    "b": null,
+    "img": "img/food-energy/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

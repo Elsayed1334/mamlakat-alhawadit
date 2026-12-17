@@ -4619,5 +4619,215 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "fair-share",
+  "title": "بالعدل",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚖️",
+  "color": "#5a7a5a",
+  "moral": "العدل بيخلي الكل مبسوط",
+  "cover": "img/fair-share/cover.webp",
+  "thumb": "img/fair-share/thumb.webp",
+  "pages": [
+   {
+    "t": "تلات أصحاب لقوا كيس حلوى فيه ٩ قطع، واتخانقوا مين ياخد أكتر.",
+    "b": null,
+    "img": "img/fair-share/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمينة قالت: «أنا الكبيرة، يبقى أنا اللي أقسم.»",
+    "b": null,
+    "img": "img/fair-share/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قسمت ٣ لكل واحد، ولقوا كله راضي، ومحدش زعل.",
+    "b": null,
+    "img": "img/fair-share/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بلال قال: «دي أحلى قسمة!» وضحكوا كلهم.",
+    "b": "بالعدل أحلى",
+    "img": "img/fair-share/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها بقوا أي حاجة يلاقوها يقسموها بالعدل قبل ما يبدأ أي خناق.",
+    "b": null,
+    "img": "img/fair-share/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "give-credit",
+  "title": "فضل صاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏆",
+  "color": "#a5823a",
+  "moral": "اللي بيعترف بفضل الناس بيكبر",
+  "cover": "img/give-credit/cover.webp",
+  "thumb": "img/give-credit/thumb.webp",
+  "pages": [
+   {
+    "t": "حسام كسب جايزة أفضل مشروع في المدرسة، ووقف يقول إنه عمل كل حاجة لوحده.",
+    "b": null,
+    "img": "img/give-credit/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بس وليد هو اللي رسم الخريطة وساعد في الفكرة، ومحدش ذكر اسمه.",
+    "b": null,
+    "img": "img/give-credit/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد الحفلة، حسام رجع للميكروفون وقال: «الفكرة والخريطة من وليد.»",
+    "b": "الفضل لوليد",
+    "img": "img/give-credit/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "وليد فرح جدًا، والناس صقّفت له هو كمان.",
+    "b": null,
+    "img": "img/give-credit/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "حسام عرف إن الاعتراف بفضل الناس بيخلي النجاح أحلى.",
+    "b": null,
+    "img": "img/give-credit/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "egg-animals",
+  "title": "مين بييجي من بيضة؟",
+  "cat": "تعليمي",
+  "emoji": "🥚",
+  "color": "#8a7a4a",
+  "moral": "مش كل الحيوانات بتيجي زي بعضها",
+  "cover": "img/egg-animals/cover.webp",
+  "thumb": "img/egg-animals/thumb.webp",
+  "pages": [
+   {
+    "t": "أيمن شاف فرخة بتحضن بيض، وسأل ماما: «كل الحيوانات بتيجي من بيضة؟»",
+    "b": null,
+    "img": "img/egg-animals/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالتله: «لأ. القطة والكلب بييجوا من بطن أمهم، والفرخة والسمكة من بيضة.»",
+    "b": null,
+    "img": "img/egg-animals/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أيمن افتكر إنه شاف سمكة بتبيض في الحوض، وضحك: «يعني السمكة والفرخة قرايب!»",
+    "b": "قرايب!",
+    "img": "img/egg-animals/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "رسم جدول في كراسته: حيوانات من بيضة، وحيوانات من بطن.",
+    "b": null,
+    "img": "img/egg-animals/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "وعرضه على الفصل، وكلهم اتعلموا حاجة جديدة.",
+    "b": null,
+    "img": "img/egg-animals/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "sun-safety",
+  "title": "الشمس والقبعة",
+  "cat": "تعليمي",
+  "emoji": "☀️",
+  "color": "#c08a2a",
+  "moral": "الشمس حلوة بس محتاجة حماية",
+  "cover": "img/sun-safety/cover.webp",
+  "thumb": "img/sun-safety/thumb.webp",
+  "pages": [
+   {
+    "t": "دنيا لعبت في الشمس كتير من غير قبعة، ورجعت البيت وشها أحمر وسخن.",
+    "b": null,
+    "img": "img/sun-safety/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا حطّلها كريم بارد وقالها: «الشمس كويسة، بس بتحرق الجلد لو قعدنا كتير.»",
+    "b": null,
+    "img": "img/sun-safety/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "علّمها تلات حاجات: قبعة، ومية تشرب، وظل تستريح فيه.",
+    "b": "قبعة ومية وظل",
+    "img": "img/sun-safety/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم، لبست القبعة وشربت مية وقعدت في الظل، وفضلت تلعب براحتها.",
+    "b": null,
+    "img": "img/sun-safety/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ورجعت البيت وشها عادي، وقالت: «الشمس حلوة لو عرفنا نلعب معاها.»",
+    "b": null,
+    "img": "img/sun-safety/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "gazelle-speed",
+  "title": "الغزال السريع",
+  "cat": "حيوانات",
+  "emoji": "🦌",
+  "color": "#8a7a5a",
+  "moral": "ميزتك تحميك لو عرفت تستخدمها",
+  "cover": "img/gazelle-speed/cover.webp",
+  "thumb": "img/gazelle-speed/thumb.webp",
+  "pages": [
+   {
+    "t": "غزال صغير كان بيشتكي إن رجليه رفيعين ومش أقوياء زي الحيوانات التانية.",
+    "b": null,
+    "img": "img/gazelle-speed/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "جات خنزيرة برية كبيرة، والحيوانات جريت، والغزال جري أسرع منهم كلهم.",
+    "b": null,
+    "img": "img/gazelle-speed/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية، وقف الغزال وقال: «أنا مش قوي، بس رجليّا أنقذوني.»",
+    "b": "رجليّا أنقذوني",
+    "img": "img/gazelle-speed/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الوعل الحكيم قاله: «كل واحد عنده حاجة بتعينه، اعرف حاجتك واستخدمها.»",
+    "b": null,
+    "img": "img/gazelle-speed/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ومن يومها الغزال بقى يتدرب على الجري، وبقى أسرع وأشجع.",
+    "b": null,
+    "img": "img/gazelle-speed/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

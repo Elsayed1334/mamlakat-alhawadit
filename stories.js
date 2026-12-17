@@ -2954,31 +2954,31 @@ var STORIES=[
     "t": "هشام راح مع تيتا تزور البيت اللي عاشت فيه وهي صغيرة، ولقاه قديم جدًا.",
     "b": null,
     "img": "img/old-house/1.webp",
-    "audio": ""
+    "audio": "audio/old-house-1.mp3"
    },
    {
     "t": "تيتا فتحت الباب وقالت: «هنا كنت بنام، وهنا كانت أوضة جدك.»",
     "b": null,
     "img": "img/old-house/2.webp",
-    "audio": ""
+    "audio": "audio/old-house-2.mp3"
    },
    {
     "t": "لقوا على الحيطة خطوط بالقلم، وقالت: «دي طولك انت وانت صغير.»",
     "b": null,
     "img": "img/old-house/3.webp",
-    "audio": ""
+    "audio": "audio/old-house-3.mp3"
    },
    {
     "t": "وفي الدولاب، لقوا صندوق فيه صور قديمة وحلق فضة.",
     "b": "دي صورك يا تيتا؟",
     "img": "img/old-house/4.webp",
-    "audio": ""
+    "audio": "audio/old-house-4.mp3"
    },
    {
     "t": "رجعوا البيت وهشام بيقول: «البيت ده فيه حكايات أكتر من المدرسة.»",
     "b": null,
     "img": "img/old-house/5.webp",
-    "audio": ""
+    "audio": "audio/old-house-5.mp3"
    }
   ]
  },
@@ -2996,31 +2996,31 @@ var STORIES=[
     "t": "هدى راحت مزرعة عمها، وقعدت تجمع البيض من القفص وهي مبسوطة.",
     "b": null,
     "img": "img/farm-day/1.webp",
-    "audio": ""
+    "audio": "audio/farm-day-1.mp3"
    },
    {
     "t": "عمها ورّاها البقرة وهي بتتحلب، والقمح اللي بيتزرع في الأرض.",
     "b": null,
     "img": "img/farm-day/2.webp",
-    "audio": ""
+    "audio": "audio/farm-day-2.mp3"
    },
    {
     "t": "هدى جرّبت تحمل كيس القمح، ولقيته تقيل جدًا ومش قادرة ترفعه.",
     "b": null,
     "img": "img/farm-day/3.webp",
-    "audio": ""
+    "audio": "audio/farm-day-3.mp3"
    },
    {
     "t": "عمها قالها: «كل حاجة على السفرة وراها تعب كبير.»",
     "b": "تعب كبير!",
     "img": "img/farm-day/4.webp",
-    "audio": ""
+    "audio": "audio/farm-day-4.mp3"
    },
    {
     "t": "من يومها هدى بقت تاكل كل حاجة في طبقها، ومش بترمي عيش.",
     "b": null,
     "img": "img/farm-day/5.webp",
-    "audio": ""
+    "audio": "audio/farm-day-5.mp3"
    }
   ]
  },
@@ -3038,31 +3038,31 @@ var STORIES=[
     "t": "آية قعدت مع جدو في الجنينة، وقالها: «عندك خمسة أبواب بتعرفي بيهم الدنيا.»",
     "b": null,
     "img": "img/five-senses/1.webp",
-    "audio": ""
+    "audio": "audio/five-senses-1.mp3"
    },
    {
     "t": "شمّت ياسمين وقال جدو: «ده باب الريحة.» وسمعت صوت عصفور: «وده باب السمع.»",
     "b": null,
     "img": "img/five-senses/2.webp",
-    "audio": ""
+    "audio": "audio/five-senses-2.mp3"
    },
    {
     "t": "لمست ورق الشجرة وقال: «وده باب اللمس.» وشافت فراشة ملوّنة: «وده باب النظر.»",
     "b": null,
     "img": "img/five-senses/3.webp",
-    "audio": ""
+    "audio": "audio/five-senses-3.mp3"
    },
    {
     "t": "أخيرًا دوقت حبة توت من الشجرة، وقالت: «وده أحلى باب!»",
     "b": "حلو أوي!",
     "img": "img/five-senses/4.webp",
-    "audio": ""
+    "audio": "audio/five-senses-4.mp3"
    },
    {
     "t": "من يومها آية بتعدّ الحواس الخمسة كل يوم، وبتلاقي حاجة جديدة تتعلمها.",
     "b": null,
     "img": "img/five-senses/5.webp",
-    "audio": ""
+    "audio": "audio/five-senses-5.mp3"
    }
   ]
  },
@@ -3080,31 +3080,31 @@ var STORIES=[
     "t": "أمين كان بينام في سرير صغير أوي، ورجليه بقت تخرج منه.",
     "b": null,
     "img": "img/big-bed/1.webp",
-    "audio": ""
+    "audio": "audio/big-bed-1.mp3"
    },
    {
     "t": "بابا وماما جابوا سرير كبير، وأمين خاف ينام فيه لوحده.",
     "b": null,
     "img": "img/big-bed/2.webp",
-    "audio": ""
+    "audio": "audio/big-bed-2.mp3"
    },
    {
     "t": "ماما قالتله: «السرير الكبير للولاد الكبيرة، وانت بطل دلوقتي.»",
     "b": null,
     "img": "img/big-bed/3.webp",
-    "audio": ""
+    "audio": "audio/big-bed-3.mp3"
    },
    {
     "t": "أمين نام في النص، وحطّ دبّه جانبه، وغطّى نفسه لوحده.",
     "b": "أنا بطل كبير",
     "img": "img/big-bed/4.webp",
-    "audio": ""
+    "audio": "audio/big-bed-4.mp3"
    },
    {
     "t": "الصبح صحى مبسوط، ورتّب سريره زي ما ماما علّمته.",
     "b": null,
     "img": "img/big-bed/5.webp",
-    "audio": ""
+    "audio": "audio/big-bed-5.mp3"
    }
   ]
  },
@@ -3122,31 +3122,31 @@ var STORIES=[
     "t": "ماما كانت بتشتغل لحد بالليل، ورانيا كانت بتقعد على الشباك تستناها.",
     "b": null,
     "img": "img/wait-for-mom/1.webp",
-    "audio": ""
+    "audio": "audio/wait-for-mom-1.mp3"
    },
    {
     "t": "كل ما تسمع عربية، تقوم تجري على الباب وتفتحه، ومفيش حد.",
     "b": null,
     "img": "img/wait-for-mom/2.webp",
-    "audio": ""
+    "audio": "audio/wait-for-mom-2.mp3"
    },
    {
     "t": "تيتا قالتلها: «تعالي نعمل ساندوتش لماما، هتيجي تلاقيه جاهز.»",
     "b": null,
     "img": "img/wait-for-mom/3.webp",
-    "audio": ""
+    "audio": "audio/wait-for-mom-3.mp3"
    },
    {
     "t": "قعدوا يستنوا، وفي الآخر سمعوا مفتاح في الباب!",
     "b": "ماما جات!",
     "img": "img/wait-for-mom/4.webp",
-    "audio": ""
+    "audio": "audio/wait-for-mom-4.mp3"
    },
    {
     "t": "ماما حضنتها وقالتلها: «أنا دايمًا هرجعلك.» ورانيا نامت وهي مبسوطة.",
     "b": null,
     "img": "img/wait-for-mom/5.webp",
-    "audio": ""
+    "audio": "audio/wait-for-mom-5.mp3"
    }
   ]
  },
@@ -3164,31 +3164,31 @@ var STORIES=[
     "t": "هاجر كانت بتراقب المية اللي بتغلي في الحلة، وشافتها بتطلع دخان.",
     "b": null,
     "img": "img/water-cycle/1.webp",
-    "audio": ""
+    "audio": "audio/water-cycle-1.mp3"
    },
    {
     "t": "سألت بابا: «المية راحت فين؟» قالها: «طلعت في الهوا بخار.»",
     "b": null,
     "img": "img/water-cycle/2.webp",
-    "audio": ""
+    "audio": "audio/water-cycle-2.mp3"
    },
    {
     "t": "بابا حطّ غطا على الحلة، وبعد شوية لقوا قطرات مية على الغطا.",
     "b": null,
     "img": "img/water-cycle/3.webp",
-    "audio": ""
+    "audio": "audio/water-cycle-3.mp3"
    },
    {
     "t": "قالها: «البخار بيرجع مية تاني لما يبرد، وبعدين ينزل مطر.»",
     "b": "يعني بترجع تاني!",
     "img": "img/water-cycle/4.webp",
-    "audio": ""
+    "audio": "audio/water-cycle-4.mp3"
    },
    {
     "t": "من يومها هاجر بتحكي لأصحابها إن المية بتلف في السما وترجع مطر.",
     "b": null,
     "img": "img/water-cycle/5.webp",
-    "audio": ""
+    "audio": "audio/water-cycle-5.mp3"
    }
   ]
  },
@@ -3206,31 +3206,31 @@ var STORIES=[
     "t": "السلحفاة كانت ماشية في الجبل، والطيور بتطير فوقها وتضحك عليها.",
     "b": null,
     "img": "img/turtle-house/1.webp",
-    "audio": ""
+    "audio": "audio/turtle-house-1.mp3"
    },
    {
     "t": "قالتلها الطيور: «انتي بطيئة ومش عندك مكان تنامي فيه!»",
     "b": null,
     "img": "img/turtle-house/2.webp",
-    "audio": ""
+    "audio": "audio/turtle-house-2.mp3"
    },
    {
     "t": "جات ريح ومطر، فالطيور اتخبّت تحت ورق، والسلحفاة دخّلت راسها ورجليها في بيتها.",
     "b": null,
     "img": "img/turtle-house/3.webp",
-    "audio": ""
+    "audio": "audio/turtle-house-3.mp3"
    },
    {
     "t": "لما المطر خلص، السلحفاة طلعت وقالت: «أنا بيتي معايا فين ما أروح.»",
     "b": "بيتي معايا",
     "img": "img/turtle-house/4.webp",
-    "audio": ""
+    "audio": "audio/turtle-house-4.mp3"
    },
    {
     "t": "من يومها الطيور بقت تحترمها، والسلحفاة بقيت تلف الجبل وبيتها معاها.",
     "b": null,
     "img": "img/turtle-house/5.webp",
-    "audio": ""
+    "audio": "audio/turtle-house-5.mp3"
    }
   ]
  },
@@ -3248,31 +3248,31 @@ var STORIES=[
     "t": "قرد صغير كان بيضحك على أي حاجة، وكان دايماً مبسوط.",
     "b": null,
     "img": "img/monkey-laugh/1.webp",
-    "audio": ""
+    "audio": "audio/monkey-laugh-1.mp3"
    },
    {
     "t": "الفيل الصغير كان زعلان عشان وقع في الطين، فالقرد قعد يقلده ويضحكه.",
     "b": null,
     "img": "img/monkey-laugh/2.webp",
-    "audio": ""
+    "audio": "audio/monkey-laugh-2.mp3"
    },
    {
     "t": "الفيل ضحك، وبعدين كل الحيوانات قعدوا يضحكوا مع بعض.",
     "b": null,
     "img": "img/monkey-laugh/3.webp",
-    "audio": ""
+    "audio": "audio/monkey-laugh-3.mp3"
    },
    {
     "t": "الببغاء قال: «الضحك بيخلي اليوم أحلى من أي حاجة.»",
     "b": "هههههه",
     "img": "img/monkey-laugh/4.webp",
-    "audio": ""
+    "audio": "audio/monkey-laugh-4.mp3"
    },
    {
     "t": "ومن يومها بقوا يتجمعوا كل عصر يضحكوا ويحكوا، والغابة بقت أهدى وأحلى.",
     "b": null,
     "img": "img/monkey-laugh/5.webp",
-    "audio": ""
+    "audio": "audio/monkey-laugh-5.mp3"
    }
   ]
  },
@@ -3290,31 +3290,31 @@ var STORIES=[
     "t": "مجدى كان مع بابا في الصحرا، وفجأة شافوا حيطة بنية كبيرة جاية في السما.",
     "b": null,
     "img": "img/sandstorm/1.webp",
-    "audio": ""
+    "audio": "audio/sandstorm-1.mp3"
    },
    {
     "t": "بابا قاله: «دي عاصفة رملية. تعال بسرعة، نقفل العربية وندخل جوه.»",
     "b": null,
     "img": "img/sandstorm/2.webp",
-    "audio": ""
+    "audio": "audio/sandstorm-2.mp3"
    },
    {
     "t": "قعدوا جوه والعاصفة خبّطت في العربية، ومجدى كان خايف فمسك إيد بابا.",
     "b": null,
     "img": "img/sandstorm/3.webp",
-    "audio": ""
+    "audio": "audio/sandstorm-3.mp3"
    },
    {
     "t": "بعد شوية، الدنيا صفيت، وبابا فتح الباب وطلعوا برا.",
     "b": "خلصت!",
     "img": "img/sandstorm/4.webp",
-    "audio": ""
+    "audio": "audio/sandstorm-4.mp3"
    },
    {
     "t": "مجدى عرف إن الخوف طبيعي، بس الصح إنه يسمع الكبير ويدور على مكان آمن.",
     "b": null,
     "img": "img/sandstorm/5.webp",
-    "audio": ""
+    "audio": "audio/sandstorm-5.mp3"
    }
   ]
  },
@@ -3332,31 +3332,31 @@ var STORIES=[
     "t": "أنس استلف من جاره عم صابر مفتاح ومفك، عشان يصلّح عجلته.",
     "b": null,
     "img": "img/borrow-return/1.webp",
-    "audio": ""
+    "audio": "audio/borrow-return-1.mp3"
    },
    {
     "t": "صلّح العجلة، وبعدين ساب الأدوات برا في الشارع، وجات مطر.",
     "b": null,
     "img": "img/borrow-return/2.webp",
-    "audio": ""
+    "audio": "audio/borrow-return-2.mp3"
    },
    {
     "t": "تاني يوم عم صابر طلب أدواته، فأنس لقى المفتاح صدّى والمفك ضايع.",
     "b": null,
     "img": "img/borrow-return/3.webp",
-    "audio": ""
+    "audio": "audio/borrow-return-3.mp3"
    },
    {
     "t": "نضّف المفتاح، وجاب مفك جديد، وراح يعتذر وياخدله الأدوات.",
     "b": "أنا آسف يا عم",
     "img": "img/borrow-return/4.webp",
-    "audio": ""
+    "audio": "audio/borrow-return-4.mp3"
    },
    {
     "t": "عم صابر ضحك وقاله: «الأمانة مش بس ترجّع، الأمانة ترجّع زي ما خدت.»",
     "b": null,
     "img": "img/borrow-return/5.webp",
-    "audio": ""
+    "audio": "audio/borrow-return-5.mp3"
    }
   ]
  },
@@ -3374,31 +3374,31 @@ var STORIES=[
     "t": "نورهان كانت بتلعب في أوضة أخوها الكبير من غير ما تستأذن، وخدت أقلامه.",
     "b": null,
     "img": "img/ask-permission/1.webp",
-    "audio": ""
+    "audio": "audio/ask-permission-1.mp3"
    },
    {
     "t": "أخوها رجع ولقى أقلامه مرمية ومكسورة، وزعل جدًا.",
     "b": null,
     "img": "img/ask-permission/2.webp",
-    "audio": ""
+    "audio": "audio/ask-permission-2.mp3"
    },
    {
     "t": "ماما قالتلها: «دي حاجته. لازم تستأذني قبل ما تاخدي أي حاجة مش بتاعتك.»",
     "b": null,
     "img": "img/ask-permission/3.webp",
-    "audio": ""
+    "audio": "audio/ask-permission-3.mp3"
    },
    {
     "t": "نورهان راحت لأخوها وقالت: «ممكن ألعب بأقلامك؟ وأنا هحافظ عليهم.»",
     "b": "ممكن ألعب بيهم؟",
     "img": "img/ask-permission/4.webp",
-    "audio": ""
+    "audio": "audio/ask-permission-4.mp3"
    },
    {
     "t": "أخوها وافق، وقعدوا يرسموا سوا، ونورهان بقت تستأذن على كل حاجة.",
     "b": null,
     "img": "img/ask-permission/5.webp",
-    "audio": ""
+    "audio": "audio/ask-permission-5.mp3"
    }
   ]
  },
@@ -3416,31 +3416,31 @@ var STORIES=[
     "t": "فادي كان تعبان، والدكتور كتبله دوا يشربه كل يوم مرتين.",
     "b": null,
     "img": "img/medicine-care/1.webp",
-    "audio": ""
+    "audio": "audio/medicine-care-1.mp3"
    },
    {
     "t": "بعد يومين بقى أحسن، ففكر يشرب دوا زيادة عشان يخف أسرع.",
     "b": null,
     "img": "img/medicine-care/2.webp",
-    "audio": ""
+    "audio": "audio/medicine-care-2.mp3"
    },
    {
     "t": "ماما شافته وقالتله: «الدوا مش حلوى. لو خدت أكتر من اللي الدكتور قال، ممكن تتعب أكتر.»",
     "b": null,
     "img": "img/medicine-care/3.webp",
-    "audio": ""
+    "audio": "audio/medicine-care-3.mp3"
    },
    {
     "t": "فادي سمع الكلام، وخد الدوا في وقته بالظبط لحد ما خف.",
     "b": "الدوا في وقته",
     "img": "img/medicine-care/4.webp",
-    "audio": ""
+    "audio": "audio/medicine-care-4.mp3"
    },
    {
     "t": "ولما خف، بقى يقول لأصحابه: «الدوا مش حلوى، خده زي ما الدكتور قال.»",
     "b": null,
     "img": "img/medicine-care/5.webp",
-    "audio": ""
+    "audio": "audio/medicine-care-5.mp3"
    }
   ]
  },
@@ -3458,31 +3458,31 @@ var STORIES=[
     "t": "رامي راح الملاهي، ولقى طابور طويل قدام المرجيحة.",
     "b": null,
     "img": "img/queue-patience/1.webp",
-    "audio": ""
+    "audio": "audio/queue-patience-1.mp3"
    },
    {
     "t": "حاول يزقّ نفسه قدام، فالأولاد زعقوا فيه وقالوا: «استنى دورك!»",
     "b": null,
     "img": "img/queue-patience/2.webp",
-    "audio": ""
+    "audio": "audio/queue-patience-2.mp3"
    },
    {
     "t": "قعد رامي يعدّ اللي قدامه، ولقى نفسه بيضحك معاهم وهو مستني.",
     "b": null,
     "img": "img/queue-patience/3.webp",
-    "audio": ""
+    "audio": "audio/queue-patience-3.mp3"
    },
    {
     "t": "لما جاء دوره، طار في المرجيحة لفوق وحسّ إن الاستنى كان يستاهل.",
     "b": "دوري!",
     "img": "img/queue-patience/4.webp",
-    "audio": ""
+    "audio": "audio/queue-patience-4.mp3"
    },
    {
     "t": "من يومها رامي بيستنى دوره في أي طابور، وبيعرف يعدّ لحد ما يجي.",
     "b": null,
     "img": "img/queue-patience/5.webp",
-    "audio": ""
+    "audio": "audio/queue-patience-5.mp3"
    }
   ]
  },
@@ -3500,31 +3500,31 @@ var STORIES=[
     "t": "زكي جاب عجلة جديدة، وطارق حسّ بضيق إنه لسه ماعندوش عجلة.",
     "b": null,
     "img": "img/happy-for-friend/1.webp",
-    "audio": ""
+    "audio": "audio/happy-for-friend-1.mp3"
    },
    {
     "t": "طارق كان هيقول حاجة وحشة، بس سكت وفكر.",
     "b": null,
     "img": "img/happy-for-friend/2.webp",
-    "audio": ""
+    "audio": "audio/happy-for-friend-2.mp3"
    },
    {
     "t": "راح لزكي وقاله: «عجلة جميلة أوي! مبروك يا صاحبي.»",
     "b": "مبروك يا صاحبي",
     "img": "img/happy-for-friend/3.webp",
-    "audio": ""
+    "audio": "audio/happy-for-friend-3.mp3"
    },
    {
     "t": "زكي قاله: «تعال أعلّمك تسوقها، وبعدين نلف بيها الشارع.»",
     "b": null,
     "img": "img/happy-for-friend/4.webp",
-    "audio": ""
+    "audio": "audio/happy-for-friend-4.mp3"
    },
    {
     "t": "طارق عرف إنه لما يفرح لصاحبه، الفرحة بتبقى أكبر من حاجة واحدة.",
     "b": null,
     "img": "img/happy-for-friend/5.webp",
-    "audio": ""
+    "audio": "audio/happy-for-friend-5.mp3"
    }
   ]
  },
@@ -3542,31 +3542,31 @@ var STORIES=[
     "t": "منة كانت بتلعب بالسكرين، وماما قالتلها: «شوفي، الساعة دي دايرة.»",
     "b": null,
     "img": "img/shapes-hunt/1.webp",
-    "audio": ""
+    "audio": "audio/shapes-hunt-1.mp3"
    },
    {
     "t": "منة بصت حوالين الأوضة، ولقت الشباك مربع، والباب مستطيل.",
     "b": null,
     "img": "img/shapes-hunt/2.webp",
-    "audio": ""
+    "audio": "audio/shapes-hunt-2.mp3"
    },
    {
     "t": "في المطبخ، لقوا سندوتش مثلث، وطبق دايرة، وعلبة مربعة.",
     "b": null,
     "img": "img/shapes-hunt/3.webp",
-    "audio": ""
+    "audio": "audio/shapes-hunt-3.mp3"
    },
    {
     "t": "منة رسمت الأشكال في كراسة، وحطّت جانب كل شكل حاجة من البيت.",
     "b": "دي دايرة زي الطبق!",
     "img": "img/shapes-hunt/4.webp",
-    "audio": ""
+    "audio": "audio/shapes-hunt-4.mp3"
    },
    {
     "t": "بقى عندها لعبة جديدة: تعدّ الأشكال في أي مكان تروحه.",
     "b": null,
     "img": "img/shapes-hunt/5.webp",
-    "audio": ""
+    "audio": "audio/shapes-hunt-5.mp3"
    }
   ]
  },
@@ -3584,31 +3584,31 @@ var STORIES=[
     "t": "شيرين سألت بابا: «ليه الدنيا بتضلم وبعدين تنوّر تاني؟»",
     "b": null,
     "img": "img/day-night/1.webp",
-    "audio": ""
+    "audio": "audio/day-night-1.mp3"
    },
    {
     "t": "بابا جاب كورة وشمعة، وحطّ الكورة قدام الشمعة في أوضة ضلمة.",
     "b": null,
     "img": "img/day-night/2.webp",
-    "audio": ""
+    "audio": "audio/day-night-2.mp3"
    },
    {
     "t": "لفّ الكورة شوية شوية، وشيرين شافت النص اللي قدام الشمعة منوّر والباقي ضلمة.",
     "b": "زي الأرض بالظبط!",
     "img": "img/day-night/3.webp",
-    "audio": ""
+    "audio": "audio/day-night-3.mp3"
    },
    {
     "t": "قالها: «الأرض كورة كبيرة بتلف حوالين الشمس، فالجزء اللي بياخد نور يبقى نهار، والتاني ليل.»",
     "b": null,
     "img": "img/day-night/4.webp",
-    "audio": ""
+    "audio": "audio/day-night-4.mp3"
    },
    {
     "t": "من يومها شيرين بقت تفهم ليه بنصحى في النور وبننام في الضلمة.",
     "b": null,
     "img": "img/day-night/5.webp",
-    "audio": ""
+    "audio": "audio/day-night-5.mp3"
    }
   ]
  },
@@ -3626,31 +3626,31 @@ var STORIES=[
     "t": "نملة صغيرة لقيت كسرة عيش كبيرة أوي، وحاولت تشيلها لوحدها.",
     "b": null,
     "img": "img/small-ant/1.webp",
-    "audio": ""
+    "audio": "audio/small-ant-1.mp3"
    },
    {
     "t": "جربت من هنا ومن هنا، والكسرة ما اتحركتش.",
     "b": null,
     "img": "img/small-ant/2.webp",
-    "audio": ""
+    "audio": "audio/small-ant-2.mp3"
    },
    {
     "t": "راحت جابت صاحباتها، وكل واحدة شالت حتة صغيرة.",
     "b": null,
     "img": "img/small-ant/3.webp",
-    "audio": ""
+    "audio": "audio/small-ant-3.mp3"
    },
    {
     "t": "الكسرة الكبيرة اتقسمت على الكل، وكلهم شبعوا.",
     "b": "مع بعض نقدر!",
     "img": "img/small-ant/4.webp",
-    "audio": ""
+    "audio": "audio/small-ant-4.mp3"
    },
    {
     "t": "والنملة الصغيرة عرفت إن اللي لوحده صعب، مع الأصحاب بيبقى سهل.",
     "b": null,
     "img": "img/small-ant/5.webp",
-    "audio": ""
+    "audio": "audio/small-ant-5.mp3"
    }
   ]
  },
@@ -3668,31 +3668,31 @@ var STORIES=[
     "t": "غراب كان عطشان جدًا، ولقى زير فيه مية قليلة في القاع.",
     "b": null,
     "img": "img/clever-crow/1.webp",
-    "audio": ""
+    "audio": "audio/clever-crow-1.mp3"
    },
    {
     "t": "حاول يوصل بمنقاره، بس المية كانت بعيدة أوي.",
     "b": null,
     "img": "img/clever-crow/2.webp",
-    "audio": ""
+    "audio": "audio/clever-crow-2.mp3"
    },
    {
     "t": "فكر شوية، وبعدين بدأ ياخد حصوات صغيرة ويرميها جوه الزير.",
     "b": null,
     "img": "img/clever-crow/3.webp",
-    "audio": ""
+    "audio": "audio/clever-crow-3.mp3"
    },
    {
     "t": "الحصوات نزلت تحت، والمية طلعت لفوق، وشرب الغراب وارتاح.",
     "b": "المية طلعت!",
     "img": "img/clever-crow/4.webp",
-    "audio": ""
+    "audio": "audio/clever-crow-4.mp3"
    },
    {
     "t": "من يومها بقى يقول لأصحابه: «لو مش قادر بالقوة، فكر وحلّها بذكاء.»",
     "b": null,
     "img": "img/clever-crow/5.webp",
-    "audio": ""
+    "audio": "audio/clever-crow-5.mp3"
    }
   ]
  },
@@ -3710,31 +3710,31 @@ var STORIES=[
     "t": "أسامة جاب عجلة جديدة من غير عجل صغيرة، وحسّ إنه مش هيعرف يسوقها.",
     "b": null,
     "img": "img/first-bike/1.webp",
-    "audio": ""
+    "audio": "audio/first-bike-1.mp3"
    },
    {
     "t": "ركب ووقع على طول، وجرح إيده شوية.",
     "b": null,
     "img": "img/first-bike/2.webp",
-    "audio": ""
+    "audio": "audio/first-bike-2.mp3"
    },
    {
     "t": "قال: «مش هجرب تاني.» أخته قالتله: «كلنا وقعنا الأول. جرب وأنا ماسك العجلة.»",
     "b": null,
     "img": "img/first-bike/3.webp",
-    "audio": ""
+    "audio": "audio/first-bike-3.mp3"
    },
    {
     "t": "جرّب تاني وتالت، وفي الرابعة مشي شوية لوحده!",
     "b": "أنا بسوق!",
     "img": "img/first-bike/4.webp",
-    "audio": ""
+    "audio": "audio/first-bike-4.mp3"
    },
    {
     "t": "من يومها أسامة بيسوق كل يوم، وعرف إن الوقوع جزء من التعلم.",
     "b": null,
     "img": "img/first-bike/5.webp",
-    "audio": ""
+    "audio": "audio/first-bike-5.mp3"
    }
   ]
  },
@@ -3752,31 +3752,31 @@ var STORIES=[
     "t": "حازم كان راجع من المدرسة، ولقى ولاد أكبر منه بيقولوله: «تعال نكسر شباك الجيران.»",
     "b": null,
     "img": "img/say-no/1.webp",
-    "audio": ""
+    "audio": "audio/say-no-1.mp3"
    },
    {
     "t": "حازم حسّ إنه عايز يبقى معاهم، بس عارف إن ده غلط.",
     "b": null,
     "img": "img/say-no/2.webp",
-    "audio": ""
+    "audio": "audio/say-no-2.mp3"
    },
    {
     "t": "قالهم بهدوء: «لأ، أنا مش هعمل كده.» ولفّ وراح.",
     "b": "لأ، مش هعمل كده",
     "img": "img/say-no/3.webp",
-    "audio": ""
+    "audio": "audio/say-no-3.mp3"
    },
    {
     "t": "الولاد ضحكوا عليه، بس واحد منهم مشي وراه وقاله: «أنا كنت خايف أقول لأ.»",
     "b": null,
     "img": "img/say-no/4.webp",
-    "audio": ""
+    "audio": "audio/say-no-4.mp3"
    },
    {
     "t": "حازم عرف إن «لأ» ساعات بتكون أصعب كلمة، وأهم كلمة.",
     "b": null,
     "img": "img/say-no/5.webp",
-    "audio": ""
+    "audio": "audio/say-no-5.mp3"
    }
   ]
  },
@@ -3794,31 +3794,31 @@ var STORIES=[
     "t": "فيل صغير كان بينسى كل حاجة: المفتاح، والزجاجة، وحتى اسم صاحبه.",
     "b": null,
     "img": "img/forgetful-elephant/1.webp",
-    "audio": ""
+    "audio": "audio/forgetful-elephant-1.mp3"
    },
    {
     "t": "قاله الببغاء: «انت محتاج حاجة تسجّل بيها.»",
     "b": null,
     "img": "img/forgetful-elephant/2.webp",
-    "audio": ""
+    "audio": "audio/forgetful-elephant-2.mp3"
    },
    {
     "t": "الفيل قعد يربط في ودنه خيوط ملوّنة، كل خيط لحاجة عايز يفتكرها.",
     "b": null,
     "img": "img/forgetful-elephant/3.webp",
-    "audio": ""
+    "audio": "audio/forgetful-elephant-3.mp3"
    },
    {
     "t": "تاني يوم افتكر كل حاجة من الخيوط، ولقى المفتاح والزجاجة!",
     "b": "افتكرت!",
     "img": "img/forgetful-elephant/4.webp",
-    "audio": ""
+    "audio": "audio/forgetful-elephant-4.mp3"
    },
    {
     "t": "من يومها بقى بيعلّم أصحابه إن اللي بينسى بيلاقي طريقة يفتكر بيها.",
     "b": null,
     "img": "img/forgetful-elephant/5.webp",
-    "audio": ""
+    "audio": "audio/forgetful-elephant-5.mp3"
    }
   ]
  },
@@ -3836,31 +3836,31 @@ var STORIES=[
     "t": "حصان قوي كان عايش في مزرعة، وكل الحيوانات كانت خايفة منه لأنه كبير.",
     "b": null,
     "img": "img/horse-protect/1.webp",
-    "audio": ""
+    "audio": "audio/horse-protect-1.mp3"
    },
    {
     "t": "بالليل، جات ذئبة عند السور، والخراف الصغيرة جريت تتخبى.",
     "b": null,
     "img": "img/horse-protect/2.webp",
-    "audio": ""
+    "audio": "audio/horse-protect-2.mp3"
    },
    {
     "t": "الحصان وقف قدام السور وضرب الأرض برجله، فالذئبة خافت ومشيت.",
     "b": null,
     "img": "img/horse-protect/3.webp",
-    "audio": ""
+    "audio": "audio/horse-protect-3.mp3"
    },
    {
     "t": "الصبح، الخراف راحت للحصان وقعدت جنبه.",
     "b": "انت بتحمينا",
     "img": "img/horse-protect/4.webp",
-    "audio": ""
+    "audio": "audio/horse-protect-4.mp3"
    },
    {
     "t": "ومن يومها الحصان بقى صاحب الكل، وعرف إن قوته للحمية مش للخوف.",
     "b": null,
     "img": "img/horse-protect/5.webp",
-    "audio": ""
+    "audio": "audio/horse-protect-5.mp3"
    }
   ]
  },
@@ -3878,31 +3878,31 @@ var STORIES=[
     "t": "سارة طلعت مع عمها مشي في الجبل عشان يشوفوا شلال، والطريق كان طويل.",
     "b": null,
     "img": "img/waterfall-hike/1.webp",
-    "audio": ""
+    "audio": "audio/waterfall-hike-1.mp3"
    },
    {
     "t": "بعد ساعة، رجليها تعبت وقالت: «أنا مش قادرة أكمل.»",
     "b": null,
     "img": "img/waterfall-hike/2.webp",
-    "audio": ""
+    "audio": "audio/waterfall-hike-2.mp3"
    },
    {
     "t": "عمها قالها: «خلاص قربنا، اسمعي الصوت.» فسكتت وسمعت صوت المية.",
     "b": null,
     "img": "img/waterfall-hike/3.webp",
-    "audio": ""
+    "audio": "audio/waterfall-hike-3.mp3"
    },
    {
     "t": "كمّلوا خمس دقايق، وطلعوا على شلال كبير والمية بتلمع.",
     "b": "جمال!",
     "img": "img/waterfall-hike/4.webp",
-    "audio": ""
+    "audio": "audio/waterfall-hike-4.mp3"
    },
    {
     "t": "سارة قعدت تتفرج وقالت: «التعب كان يستاهل.»",
     "b": null,
     "img": "img/waterfall-hike/5.webp",
-    "audio": ""
+    "audio": "audio/waterfall-hike-5.mp3"
    }
   ]
  },
@@ -3920,31 +3920,31 @@ var STORIES=[
     "t": "بالليل، سيف سأل ماما: «البيت بينام زيّي؟»",
     "b": null,
     "img": "img/house-sleeps/1.webp",
-    "audio": ""
+    "audio": "audio/house-sleeps-1.mp3"
    },
    {
     "t": "ماما قالتله: «بص، الشبابيك قفلت عينيها، والستاير سابت نفسها.»",
     "b": null,
     "img": "img/house-sleeps/2.webp",
-    "audio": ""
+    "audio": "audio/house-sleeps-2.mp3"
    },
    {
     "t": "«والتلاجة بقت ساكتة، والساعة وقفت صوتها، والباب قفل بالراحة.»",
     "b": null,
     "img": "img/house-sleeps/3.webp",
-    "audio": ""
+    "audio": "audio/house-sleeps-3.mp3"
    },
    {
     "t": "سيف ضحك وقال: «يبقى أنا كمان أنام معاهم.»",
     "b": "تصبح على خير يا بيت",
     "img": "img/house-sleeps/4.webp",
-    "audio": ""
+    "audio": "audio/house-sleeps-4.mp3"
    },
    {
     "t": "نام سيف، والبيت نام معاه، لحد ما الشمس صحّت الكل الصبح.",
     "b": null,
     "img": "img/house-sleeps/5.webp",
-    "audio": ""
+    "audio": "audio/house-sleeps-5.mp3"
    }
   ]
  },

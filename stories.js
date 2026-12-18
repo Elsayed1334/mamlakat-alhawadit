@@ -7608,7 +7608,8 @@ var STORIES=[
     "img": "img/water-drink/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/water-drink.mp3"
  },
  {
   "id": "tie-shoes",
@@ -7650,7 +7651,8 @@ var STORIES=[
     "img": "img/tie-shoes/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/tie-shoes.mp3"
  },
  {
   "id": "quiet-voice",
@@ -7692,7 +7694,8 @@ var STORIES=[
     "img": "img/quiet-voice/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/quiet-voice.mp3"
  },
  {
   "id": "own-mistake",
@@ -7734,7 +7737,8 @@ var STORIES=[
     "img": "img/own-mistake/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/own-mistake.mp3"
  },
  {
   "id": "save-power",
@@ -7776,6 +7780,7 @@ var STORIES=[
     "img": "img/save-power/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/save-power.mp3"
  }
 ];

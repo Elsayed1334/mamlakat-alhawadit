@@ -137,3 +137,32 @@ main{padding:6px 14px 10px;max-width:760px;margin:0 auto}
 .playbtn .ic{width:32px;height:32px;color:#3a2500}
 .card .fav{display:grid;place-items:center;padding:0}
 .card .fav .ic{width:18px;height:18px}
+
+/* ================= THEME v2 — مملكة الحواديت ================= */
+:root{--v2-gold:#e8a33c;--v2-line:rgba(120,80,30,.12)}
+html{overflow-x:clip}
+body{overflow-x:clip;max-width:100%;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+.card{
+  border-radius:20px;
+  border:1px solid var(--v2-line);
+  box-shadow:0 12px 26px -20px rgba(120,80,30,.55);
+  transition:transform .22s, box-shadow .22s, border-color .22s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 22px 38px -22px rgba(120,80,30,.5);border-color:rgba(232,163,60,.55)}
+.card .bar span{font-weight:800;letter-spacing:0}
+.secthead{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:0}
+.secthead::before{content:"✦";color:var(--v2-gold);font-size:.7em;line-height:1}
+.bigbtn,.startcard,.contGo{
+  border-radius:999px;font-weight:800;
+  box-shadow:0 14px 26px -18px rgba(232,163,60,.95);
+  transition:transform .18s, filter .18s;
+}
+.bigbtn:hover,.contGo:hover{filter:brightness(1.04);transform:translateY(-1px)}
+.ghostbtn,.navbtn,.iconbtn{border-radius:14px;transition:background .2s,border-color .2s}
+.chip{border-radius:999px;transition:background .2s,border-color .2s}
+:focus-visible{outline:2px solid var(--v2-gold);outline-offset:2px}
+@media (max-width:640px){
+  .chip,.navbtn,.iconbtn,.bigbtn,.ghostbtn{min-height:44px}
+  .card{border-radius:18px}
+}

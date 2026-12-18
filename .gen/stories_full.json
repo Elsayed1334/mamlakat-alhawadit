@@ -8338,7 +8338,8 @@
     "img": "img/brush-alone/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/brush-alone.mp3"
  },
  {
   "id": "loud-music",
@@ -8380,7 +8381,8 @@
     "img": "img/loud-music/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/loud-music.mp3"
  },
  {
   "id": "find-belong",
@@ -8422,7 +8424,8 @@
     "img": "img/find-belong/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/find-belong.mp3"
  },
  {
   "id": "eat-slow",
@@ -8464,6 +8467,7 @@
     "img": "img/eat-slow/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/eat-slow.mp3"
  }
 ]

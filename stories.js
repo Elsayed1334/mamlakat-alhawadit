@@ -8298,5 +8298,177 @@ var STORIES=[
    }
   ],
   "audio": "audio/safe-cross.mp3"
+ },
+ {
+  "id": "brush-alone",
+  "title": "أنا بغسل سناني",
+  "cat": "تعليمي",
+  "emoji": "🪥",
+  "color": "#039be5",
+  "moral": "الفرشاة مرتين في اليوم بتحمي سنانك",
+  "cover": "img/brush-alone/cover.webp",
+  "thumb": "img/brush-alone/thumb.webp",
+  "pages": [
+   {
+    "t": "مريم كانت بتغسل سنانها بسرعة وخلاص، وأحيانًا بتنسى.",
+    "b": null,
+    "img": "img/brush-alone/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الدكتور قالها: «مرتين في اليوم، دقيقتين كل مرة»",
+    "b": "دقيقتين كل مرة",
+    "img": "img/brush-alone/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "مريم جابت ساعة صغيرة وحطتها في الحمام، وبقت تعدّ مع الفرشاة.",
+    "b": null,
+    "img": "img/brush-alone/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شهر، الدكتور قالها سنانك نضيفة.",
+    "b": "سنانك نضيفة",
+    "img": "img/brush-alone/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مريم عرفت إن الحاجة اللي بتتعمل كل يوم بتحمي من وجع كبير.",
+    "b": null,
+    "img": "img/brush-alone/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/brush-alone.mp3"
+ },
+ {
+  "id": "loud-music",
+  "title": "صوت واطي في الأتوبيس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎧",
+  "color": "#6d4c41",
+  "moral": "راحتك بتبدأ من راحة اللي جنبك",
+  "cover": "img/loud-music/cover.webp",
+  "thumb": "img/loud-music/thumb.webp",
+  "pages": [
+   {
+    "t": "عمار كان سامع أغاني بصوت عالي في الأتوبيس من الموبايل.",
+    "b": null,
+    "img": "img/loud-music/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الراجل اللي جنبه كان تعبان وبيلف وشه.",
+    "b": null,
+    "img": "img/loud-music/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمار لاحظ، وحط السماعة في ودنه ووطّى الصوت.",
+    "b": "أوطّى الصوت",
+    "img": "img/loud-music/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الراجل ارتاح وقاله: «شكرًا يا ابني»",
+    "b": null,
+    "img": "img/loud-music/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمار عرف إن الأدب أحيانًا صوت واطي.",
+    "b": null,
+    "img": "img/loud-music/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/loud-music.mp3"
+ },
+ {
+  "id": "find-belong",
+  "title": "حاجة مش بتاعتي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔍",
+  "color": "#795548",
+  "moral": "اللي تلاقيه وترجّعه أحسن من اللي تاخده",
+  "cover": "img/find-belong/cover.webp",
+  "thumb": "img/find-belong/thumb.webp",
+  "pages": [
+   {
+    "t": "عادل لقى ميدالية صغيرة على الأرض في الفصل.",
+    "b": null,
+    "img": "img/find-belong/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كان عاجبه شكلها، وفكّر ياخدها لنفسه.",
+    "b": "دي بتاعتي؟",
+    "img": "img/find-belong/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بس افتكر إن صاحبها أكيد زعلان، وراح للمعلمة.",
+    "b": null,
+    "img": "img/find-belong/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة لقت صاحبها، وطلع زميله في الفصل.",
+    "b": "دي بتاعتي!",
+    "img": "img/find-belong/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عادل حس بفرحة أكبر من إنه ياخدها.",
+    "b": null,
+    "img": "img/find-belong/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/find-belong.mp3"
+ },
+ {
+  "id": "eat-slow",
+  "title": "أكل بالراحة",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الأكل بالراحة أسهل على معدتك",
+  "cover": "img/eat-slow/cover.webp",
+  "thumb": "img/eat-slow/thumb.webp",
+  "pages": [
+   {
+    "t": "زياد كان بياكل بسرعة عشان يلحق يلعب، وبعدها معدته توجعه.",
+    "b": null,
+    "img": "img/eat-slow/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "تيتة قالت: «امضغ كويس، اللعب مستنيك برضه»",
+    "b": "امضغ كويس",
+    "img": "img/eat-slow/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "زياد بقى ياكل بهدوء ويمضغ كل لقمة.",
+    "b": null,
+    "img": "img/eat-slow/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "معدته بقت مرتاحة، ونام كويس.",
+    "b": "معدتي مرتاحة",
+    "img": "img/eat-slow/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن العجلة في الأكل بتتعب، مش بتوفّر.",
+    "b": null,
+    "img": "img/eat-slow/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/eat-slow.mp3"
  }
 ];

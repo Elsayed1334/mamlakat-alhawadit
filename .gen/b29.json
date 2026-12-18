@@ -1,0 +1,133 @@
+[
+ {
+  "id": "brush-alone",
+  "title": "أنا بغسل سناني",
+  "cat": "تعليمي",
+  "emoji": "🪥",
+  "color": "#039be5",
+  "moral": "الفرشاة مرتين في اليوم بتحمي سنانك",
+  "chars": "a six-year-old Egyptian girl named Mariam in a pink t-shirt",
+  "pages": [
+   {
+    "t": "مريم كانت بتغسل سنانها بسرعة وخلاص، وأحيانًا بتنسى.",
+    "p": "a girl quickly brushing her teeth at a bathroom sink"
+   },
+   {
+    "t": "الدكتور قالها: «مرتين في اليوم، دقيقتين كل مرة»",
+    "b": "دقيقتين كل مرة",
+    "p": "a dentist explaining with a tooth model in a clinic"
+   },
+   {
+    "t": "مريم جابت ساعة صغيرة وحطتها في الحمام، وبقت تعدّ مع الفرشاة.",
+    "p": "a girl brushing her teeth with a small clock on the shelf"
+   },
+   {
+    "t": "بعد شهر، الدكتور قالها سنانك نضيفة.",
+    "b": "سنانك نضيفة",
+    "p": "a dentist smiling at the girl in the clinic"
+   },
+   {
+    "t": "مريم عرفت إن الحاجة اللي بتتعمل كل يوم بتحمي من وجع كبير.",
+    "p": "the girl smiling while holding her toothbrush"
+   }
+  ]
+ },
+ {
+  "id": "loud-music",
+  "title": "صوت واطي في الأتوبيس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎧",
+  "color": "#6d4c41",
+  "moral": "راحتك بتبدأ من راحة اللي جنبك",
+  "chars": "a nine-year-old Egyptian boy named Ammar in a grey t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "عمار كان سامع أغاني بصوت عالي في الأتوبيس من الموبايل.",
+    "p": "a boy on a bus playing loud music from a phone"
+   },
+   {
+    "t": "الراجل اللي جنبه كان تعبان وبيلف وشه.",
+    "p": "an older passenger on a bus covering his ears"
+   },
+   {
+    "t": "عمار لاحظ، وحط السماعة في ودنه ووطّى الصوت.",
+    "b": "أوطّى الصوت",
+    "p": "the boy putting earphones in on the bus"
+   },
+   {
+    "t": "الراجل ارتاح وقاله: «شكرًا يا ابني»",
+    "p": "the older passenger thanking the boy on the bus"
+   },
+   {
+    "t": "عمار عرف إن الأدب أحيانًا صوت واطي.",
+    "p": "the boy smiling quietly by the bus window"
+   }
+  ]
+ },
+ {
+  "id": "find-belong",
+  "title": "حاجة مش بتاعتي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔍",
+  "color": "#795548",
+  "moral": "اللي تلاقيه وترجّعه أحسن من اللي تاخده",
+  "chars": "a seven-year-old Egyptian boy named Adel in a green t-shirt, in a school yard",
+  "pages": [
+   {
+    "t": "عادل لقى ميدالية صغيرة على الأرض في الفصل.",
+    "p": "a boy picking up a small medal from a classroom floor"
+   },
+   {
+    "t": "كان عاجبه شكلها، وفكّر ياخدها لنفسه.",
+    "b": "دي بتاعتي؟",
+    "p": "the boy holding a medal and looking at it"
+   },
+   {
+    "t": "بس افتكر إن صاحبها أكيد زعلان، وراح للمعلمة.",
+    "p": "the boy handing the medal to his teacher"
+   },
+   {
+    "t": "المعلمة لقت صاحبها، وطلع زميله في الفصل.",
+    "b": "دي بتاعتي!",
+    "p": "a classmate happily receiving the medal from the teacher"
+   },
+   {
+    "t": "عادل حس بفرحة أكبر من إنه ياخدها.",
+    "p": "the two boys smiling at each other in the classroom"
+   }
+  ]
+ },
+ {
+  "id": "eat-slow",
+  "title": "أكل بالراحة",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الأكل بالراحة أسهل على معدتك",
+  "chars": "a seven-year-old Egyptian boy named Ziad in a blue t-shirt, and his grandmother",
+  "pages": [
+   {
+    "t": "زياد كان بياكل بسرعة عشان يلحق يلعب، وبعدها معدته توجعه.",
+    "p": "a boy eating fast at a table with food in front of him"
+   },
+   {
+    "t": "تيتة قالت: «امضغ كويس، اللعب مستنيك برضه»",
+    "b": "امضغ كويس",
+    "p": "a grandmother sitting beside her grandson at a table"
+   },
+   {
+    "t": "زياد بقى ياكل بهدوء ويمضغ كل لقمة.",
+    "p": "the boy eating slowly at the table"
+   },
+   {
+    "t": "معدته بقت مرتاحة، ونام كويس.",
+    "b": "معدتي مرتاحة",
+    "p": "the boy lying comfortably on a sofa after eating"
+   },
+   {
+    "t": "عرف إن العجلة في الأكل بتتعب، مش بتوفّر.",
+    "p": "the boy washing his hands after a calm meal"
+   }
+  ]
+ }
+]

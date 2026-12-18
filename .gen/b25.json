@@ -1,0 +1,167 @@
+[
+ {
+  "id": "help-blind",
+  "title": "عصاية عم فتحي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🦯",
+  "color": "#5d6d7e",
+  "moral": "مساعدة حد مش شايف بتخليه يمشي مرتاح",
+  "chars": "an eight-year-old Egyptian boy named Yassin in a white shirt, and a blind neighbour with a cane",
+  "pages": [
+   {
+    "t": "ياسين شاف عم فتحي جارهم بيمشي بالعصاية على الرصيف، والعربيات بتعدي قريبة.",
+    "p": "a blind man with a white cane walking on a busy pavement"
+   },
+   {
+    "t": "ياسين قرب وقال: «أنا أقدر أعدّيك يا عم فتحي»، ومسك إيده بهدوء.",
+    "b": "أنا أقدر أعدّيك",
+    "p": "a boy gently holding a blind man's arm at a crossing"
+   },
+   {
+    "t": "عدّوا الشارع مع بعض، وعم فتحي قاله: «انت عيني النهاردة».",
+    "p": "the boy and the blind man crossing the street together"
+   },
+   {
+    "t": "من يومها ياسين بيسأله لو محتاج حاجة، وبيمشي معاه لحد الدكان.",
+    "b": "انت عيني النهاردة",
+    "p": "the boy walking beside the blind man toward a shop"
+   },
+   {
+    "t": "ياسين عرف إن المساعدة مش شفقة، هي إنك تخلي حد يمشي مرتاح.",
+    "p": "the boy waving goodbye to the man at the shop door"
+   }
+  ]
+ },
+ {
+  "id": "fix-toy",
+  "title": "العربية المكسورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔧",
+  "color": "#b9770e",
+  "moral": "حاجة مكسورة ممكن ترجع أحسن من الأول",
+  "chars": "a seven-year-old Egyptian boy named Zain in a green shirt, and his uncle",
+  "pages": [
+   {
+    "t": "زين كان بيلعب بعربية صغيرة، وقعت منه واتكسرت عجلة.",
+    "p": "a boy holding a broken toy car with a missing wheel"
+   },
+   {
+    "t": "زعل وزينها هيرميها، بس عمه قاله: «تعالوا نجرب نصلّحها»",
+    "b": "تعالوا نصلّحها",
+    "p": "an uncle sitting with the boy at a small table with tools"
+   },
+   {
+    "t": "فكّوا العجلة وثبتوها بسلك رفيع، ورجعوا ركّبوها.",
+    "p": "hands fixing a toy car wheel with a thin wire at a table"
+   },
+   {
+    "t": "العربية رجعت تمشي تاني، وزين فرح بيها أكتر من الأول.",
+    "b": "رجعت!",
+    "p": "the boy playing with the repaired toy car on the floor"
+   },
+   {
+    "t": "عرف إن حاجة مكسورة ممكن ترجع، وممكن تبقى أحب لقلبك لأنك صلّحتها.",
+    "p": "the boy putting the toy car carefully in a box"
+   }
+  ]
+ },
+ {
+  "id": "stranger-safety",
+  "title": "لو حد غريب كلّمك",
+  "cat": "تعليمي",
+  "emoji": "🚸",
+  "color": "#c0392b",
+  "moral": "لو حد غريب طلب منك حاجة، اسأل ماما أو بابا الأول",
+  "chars": "a six-year-old Egyptian girl named Jana in a pink dress, and a stranger at the street",
+  "pages": [
+   {
+    "t": "جنّة كانت واقفة قدام البيت، وجاء راجل غريب وقالها: «تعالي أوريكي حاجة».",
+    "p": "a girl standing near a house gate while a stranger speaks to her"
+   },
+   {
+    "t": "جنّة افتكرت كلام ماما: «محدش غريب ياخدك معاه، حتى لو كان لطيف»",
+    "b": "اسأل ماما الأول",
+    "p": "the girl stepping back toward the house door"
+   },
+   {
+    "t": "دخلت جري للبوابة وقالت للبواب، والباب اتقفل.",
+    "p": "the girl running to the doorman's booth, gate closed"
+   },
+   {
+    "t": "ماما نزلت وحضنتها وقالت: «عملتي صح، إحنا بنسأل الأول»",
+    "b": "عملتي صح",
+    "p": "a mother hugging her daughter at the building entrance"
+   },
+   {
+    "t": "جنّة عرفت إن الرفض مش وحش، ده أمان.",
+    "p": "the girl holding her mother's hand inside the building"
+   }
+  ]
+ },
+ {
+  "id": "cook-together",
+  "title": "مع تيتة في المطبخ",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥘",
+  "color": "#d35400",
+  "moral": "اللي بيتعلم من كبير بيكسب خبرة",
+  "chars": "a seven-year-old Egyptian girl named Farah with braids, and her grandmother in the kitchen",
+  "pages": [
+   {
+    "t": "فرح دخلت المطبخ وهي عايزة تساعد، وخافت تعمل حاجة غلط.",
+    "p": "a girl standing at a kitchen doorway looking at her grandmother cooking"
+   },
+   {
+    "t": "تيتة قالت: «تعالي، العيش بيتعمل بإيدين»، وحطّت إيديها على إيد فرح.",
+    "b": "العيش بإيدين",
+    "p": "a grandmother and granddaughter kneading dough together"
+   },
+   {
+    "t": "فرح عجّنت واتوسخت، وضحكوا مع بعض.",
+    "p": "the girl with flour on her hands and face, laughing with her grandmother"
+   },
+   {
+    "t": "العيش طلع من الفرن، وريحته ملأت البيت.",
+    "b": "أنا عملته!",
+    "p": "the girl holding a tray of freshly baked bread"
+   },
+   {
+    "t": "فرح عرفت إن اللي بيتعلم من كبير بيكسب حاجة أغلى من الوصفة.",
+    "p": "grandmother and granddaughter eating bread together at the table"
+   }
+  ]
+ },
+ {
+  "id": "share-idea",
+  "title": "فكرتي في الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "💡",
+  "color": "#f1c40f",
+  "moral": "فكرتك ممكن تكون اللي تنقذ الشغل",
+  "chars": "a nine-year-old Egyptian girl named Salma in a blue shirt, and her class group",
+  "pages": [
+   {
+    "t": "الفصل كانوا بيعملوا مشروع عن النظافة، ومحدش عارف يبدأ منين.",
+    "p": "children sitting in a group in a classroom looking at a blank board"
+   },
+   {
+    "t": "سلمى كان عندها فكرة، بس خافت تقول لأنها الأصغر في المجموعة.",
+    "b": "هيقولوا عليها وحشة؟",
+    "p": "a girl hesitating to speak in a classroom group"
+   },
+   {
+    "t": "في الآخر قالت: «إيه رأيكم نعمل مسرحية صغيرة؟»",
+    "b": "مسرحية صغيرة",
+    "p": "the girl raising her hand and speaking to her classmates"
+   },
+   {
+    "t": "كلهم وافقوا، والمسرحية كانت أحلى حاجة في اليوم.",
+    "p": "children performing a small play in a classroom"
+   },
+   {
+    "t": "سلمى عرفت إن السكوت بيضيّع أفكار حلوة، والكلام بيفتح الباب.",
+    "p": "the girl smiling with her classmates, teacher clapping"
+   }
+  ]
+ }
+]

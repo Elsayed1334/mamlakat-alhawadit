@@ -5,7 +5,7 @@
   var state = { cat: "الكل", story: null, page: 0, playing: false, auto: true };
   var SITE = "https://elsayed1334.github.io/mamlakat-alhawadit/";
   var BASE = (location.protocol === "file:") ? SITE : "";
-  var ASSET_V = "?v=50";
+  var ASSET_V = "?v=51";
   function asset(p) { return p ? (BASE + p + (p.indexOf("?") < 0 ? ASSET_V : "")) : p; }
   var audio = new Audio();
   audio.preload = "metadata";

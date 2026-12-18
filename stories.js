@@ -7782,5 +7782,306 @@ var STORIES=[
    }
   ],
   "audio": "audio/save-power.mp3"
+ },
+ {
+  "id": "eat-breakfast",
+  "title": "فطار قبل المدرسة",
+  "cat": "تعليمي",
+  "emoji": "🍳",
+  "color": "#e67e22",
+  "moral": "الفطار بيخلي دماغك تصحى",
+  "cover": "img/eat-breakfast/cover.webp",
+  "thumb": "img/eat-breakfast/thumb.webp",
+  "pages": [
+   {
+    "t": "يحيى كان بيقوم متأخر وبيخرج من غير فطار.",
+    "b": null,
+    "img": "img/eat-breakfast/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في الفصل دماغه كانت بتفصل وماكانش بيركز.",
+    "b": "مش قادر أركز",
+    "img": "img/eat-breakfast/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما عملتله فطار بسيط: عيش وجبنة ولبن، وقالت: «كل ده قبل ما تخرج»",
+    "b": "كل قبل ما تخرج",
+    "img": "img/eat-breakfast/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "يحيى بقى يفطر كل يوم، ولقى نفسه فاهم أسرع.",
+    "b": null,
+    "img": "img/eat-breakfast/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الفطار مش رفاهية، ده بنزين المخ.",
+    "b": null,
+    "img": "img/eat-breakfast/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/eat-breakfast.mp3"
+ },
+ {
+  "id": "grandpa-story",
+  "title": "حكاية جدو",
+  "cat": "قصص قبل النوم",
+  "emoji": "👴",
+  "color": "#8d6e63",
+  "moral": "حكايات الكبار كنز",
+  "cover": "img/grandpa-story/cover.webp",
+  "thumb": "img/grandpa-story/thumb.webp",
+  "pages": [
+   {
+    "t": "حبيبة كانت ماسكة الموبايل ومش سامعة حد، وجدو قعد جنبها.",
+    "b": null,
+    "img": "img/grandpa-story/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالها: «تعالي أحكيلك حكاية من زمان، لما كنت في سنك»",
+    "b": "من زمان",
+    "img": "img/grandpa-story/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "حكى عن قطة كانت بتروح معاه المدرسة كل يوم.",
+    "b": null,
+    "img": "img/grandpa-story/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "حبيبة سابت الموبايل وسمعت لحد الآخر.",
+    "b": "وبعدين؟",
+    "img": "img/grandpa-story/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن حكايات جدو أحلى من أي تطبيق.",
+    "b": null,
+    "img": "img/grandpa-story/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/grandpa-story.mp3"
+ },
+ {
+  "id": "pack-bag",
+  "title": "شنطة بكرة",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#1abc9c",
+  "moral": "اللي بيجهز بدري بيصبح مرتاح",
+  "cover": "img/pack-bag/cover.webp",
+  "thumb": "img/pack-bag/thumb.webp",
+  "pages": [
+   {
+    "t": "رنا كانت بتجهز شنطتها الصبح بسرعة، وبتنسى كتب.",
+    "b": null,
+    "img": "img/pack-bag/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «جهزيها بالليل، الصبح للفطار بس»",
+    "b": "جهزيها بالليل",
+    "img": "img/pack-bag/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رنا كتبت قايمة وعلّمت على كل كتاب وهي بتحطهم.",
+    "b": null,
+    "img": "img/pack-bag/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح خرجت هادية من غير جري ولا نسيان.",
+    "b": "كله جاهز",
+    "img": "img/pack-bag/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن التنظيم بالليل بيوفر صباح كامل.",
+    "b": null,
+    "img": "img/pack-bag/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/pack-bag.mp3"
+ },
+ {
+  "id": "no-fight",
+  "title": "أنا وهو مش هنتخانق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c0392b",
+  "moral": "الكلام بيحل اللي الخناق بيخربه",
+  "cover": "img/no-fight/cover.webp",
+  "thumb": "img/no-fight/thumb.webp",
+  "pages": [
+   {
+    "t": "الأخين اتخانقوا على الريموت، وواحد فيهم شد التاني.",
+    "b": null,
+    "img": "img/no-fight/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما فصلتهم وقالت: «الريموت مش أهم من أخوك»",
+    "b": "مش أهم من أخوك",
+    "img": "img/no-fight/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعدوا يتكلموا، واتفقوا كل واحد يختار برنامجه يوم.",
+    "b": null,
+    "img": "img/no-fight/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى كل واحد يستنى يومه من غير خناق.",
+    "b": "اتفقنا",
+    "img": "img/no-fight/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفوا إن الكلام بيحل اللي الخناق بيخربه.",
+    "b": null,
+    "img": "img/no-fight/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-fight.mp3"
+ },
+ {
+  "id": "screen-time",
+  "title": "ساعة وبعدين",
+  "cat": "تعليمي",
+  "emoji": "📱",
+  "color": "#5d6d7e",
+  "moral": "الشاشة حلوة لما تبقى بساعة مش بيوم",
+  "cover": "img/screen-time/cover.webp",
+  "thumb": "img/screen-time/thumb.webp",
+  "pages": [
+   {
+    "t": "معتز كان بيلعب على التابلت ساعات، وعينه بقت توجعه.",
+    "b": null,
+    "img": "img/screen-time/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «ساعة تابلت وبعدين نلعبوا كورة»",
+    "b": "ساعة وبعدين",
+    "img": "img/screen-time/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "معتز لعب ساعته، وبعدين نزل يلعب مع بابا.",
+    "b": null,
+    "img": "img/screen-time/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "نام بدري وعينه مرتاحة، والصبح كان نشيط.",
+    "b": "عينيّ أحسن",
+    "img": "img/screen-time/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الشاشة حلوة لما تبقى جزء صغير من اليوم.",
+    "b": null,
+    "img": "img/screen-time/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/screen-time.mp3"
+ },
+ {
+  "id": "correct-change",
+  "title": "الباقي الصح",
+  "cat": "قيم وأخلاق",
+  "emoji": "💵",
+  "color": "#27ae60",
+  "moral": "الأمانة في القرش الصغير أمانة كبيرة",
+  "cover": "img/correct-change/cover.webp",
+  "thumb": "img/correct-change/thumb.webp",
+  "pages": [
+   {
+    "t": "حسام اشترى عيش وباقي معاه فلوس، والبياع غلط وادّاه زيادة.",
+    "b": null,
+    "img": "img/correct-change/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حسام فرح بالزيادة وفكّر إنه هيشتري بيها حلوى، بس وقف وفكّر تاني.",
+    "b": "دي مش بتاعتي",
+    "img": "img/correct-change/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجع للبياع وقاله: «انت اديتني زيادة، ده الباقي»",
+    "b": "ده الباقي",
+    "img": "img/correct-change/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "البياع ضحك وقال: «انت راجل بجد»، وادّاه حلوى هدية.",
+    "b": null,
+    "img": "img/correct-change/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "حسام عرف إن الأمانة مش في الفلوس الكبيرة بس، الأمانة في القرش اللي محدش شايفه.",
+    "b": null,
+    "img": "img/correct-change/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/correct-change.mp3"
+ },
+ {
+  "id": "help-blind",
+  "title": "عصاية عم فتحي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🦯",
+  "color": "#5d6d7e",
+  "moral": "مساعدة حد مش شايف بتخليه يمشي مرتاح",
+  "cover": "img/help-blind/cover.webp",
+  "thumb": "img/help-blind/thumb.webp",
+  "pages": [
+   {
+    "t": "ياسين شاف عم فتحي جارهم بيمشي بالعصاية على الرصيف، والعربيات بتعدي قريبة.",
+    "b": null,
+    "img": "img/help-blind/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ياسين قرب وقال: «أنا أقدر أعدّيك يا عم فتحي»، ومسك إيده بهدوء.",
+    "b": "أنا أقدر أعدّيك",
+    "img": "img/help-blind/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "عدّوا الشارع مع بعض، وعم فتحي قاله: «انت عيني النهاردة».",
+    "b": null,
+    "img": "img/help-blind/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "من يومها ياسين بيسأله لو محتاج حاجة، وبيمشي معاه لحد الدكان.",
+    "b": "انت عيني النهاردة",
+    "img": "img/help-blind/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ياسين عرف إن المساعدة مش شفقة، هي إنك تخلي حد يمشي مرتاح.",
+    "b": null,
+    "img": "img/help-blind/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-blind.mp3"
  }
 ];

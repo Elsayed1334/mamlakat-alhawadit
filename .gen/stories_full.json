@@ -7822,7 +7822,8 @@
     "img": "img/eat-breakfast/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/eat-breakfast.mp3"
  },
  {
   "id": "grandpa-story",
@@ -7864,7 +7865,8 @@
     "img": "img/grandpa-story/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/grandpa-story.mp3"
  },
  {
   "id": "pack-bag",
@@ -7906,7 +7908,8 @@
     "img": "img/pack-bag/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/pack-bag.mp3"
  },
  {
   "id": "no-fight",
@@ -7948,7 +7951,8 @@
     "img": "img/no-fight/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/no-fight.mp3"
  },
  {
   "id": "screen-time",
@@ -7990,7 +7994,8 @@
     "img": "img/screen-time/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/screen-time.mp3"
  },
  {
   "id": "correct-change",
@@ -8032,7 +8037,8 @@
     "img": "img/correct-change/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/correct-change.mp3"
  },
  {
   "id": "help-blind",
@@ -8074,6 +8080,7 @@
     "img": "img/help-blind/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/help-blind.mp3"
  }
 ]

@@ -1,0 +1,166 @@
+[
+ {
+  "id": "bus-seat",
+  "title": "الكرسي اللي سبتُه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#2c3e50",
+  "moral": "اللي بيسيب مكانه لغيره بيكبر في عين نفسه",
+  "chars": "a nine-year-old Egyptian boy named Adel in a blue shirt, and an old woman with a basket",
+  "pages": [
+   {
+    "t": "عادل ركب الأتوبيس ولقى كرسي فاضي، وقعد جنب الشباك وفرح.",
+    "p": "a boy sitting by the window of a crowded bus, happy"
+   },
+   {
+    "t": "في المحطة الجاية طلعت ست كبيرة شايلة سلة، ووقفت جنبه وهي تعبانة.",
+    "p": "an old woman carrying a basket standing in a crowded bus"
+   },
+   {
+    "t": "عادل فكّر: «أنا تعبان كمان»، بس بعدين قام وقال: «اتفضلي اقعدي»",
+    "b": "اتفضلي اقعدي",
+    "p": "the boy standing up and offering his seat to the old woman"
+   },
+   {
+    "t": "الست قالت: «ربنا يكرمك يا ابني»، واللي حواليهم بصّوا له وابتسموا.",
+    "b": "ربنا يكرمك",
+    "p": "the old woman smiling at the boy inside the bus"
+   },
+   {
+    "t": "عادل وقف لحد آخر المشوار، بس حسّ إنه أكبر من أي حد قاعد.",
+    "p": "the boy standing holding the handrail, smiling out of the bus window"
+   }
+  ]
+ },
+ {
+  "id": "correct-change",
+  "title": "الباقي الصح",
+  "cat": "قيم وأخلاق",
+  "emoji": "💵",
+  "color": "#27ae60",
+  "moral": "الأمانة في القرش الصغير أمانة كبيرة",
+  "chars": "an eight-year-old Egyptian boy named Hossam in a green shirt, and a shopkeeper",
+  "pages": [
+   {
+    "t": "حسام اشترى عيش وباقي معاه فلوس، والبياع غلط وادّاه زيادة.",
+    "p": "a boy at a small bakery counter receiving change from a shopkeeper"
+   },
+   {
+    "t": "حسام فرح بالزيادة وفكّر إنه هيشتري بيها حلوى، بس وقف وفكّر تاني.",
+    "b": "دي مش بتاعتي",
+    "p": "the boy standing outside the shop looking at coins in his hand"
+   },
+   {
+    "t": "رجع للبياع وقاله: «انت اديتني زيادة، ده الباقي»",
+    "b": "ده الباقي",
+    "p": "the boy handing coins back to the shopkeeper at the bakery"
+   },
+   {
+    "t": "البياع ضحك وقال: «انت راجل بجد»، وادّاه حلوى هدية.",
+    "p": "the shopkeeper smiling and giving the boy a small sweet"
+   },
+   {
+    "t": "حسام عرف إن الأمانة مش في الفلوس الكبيرة بس، الأمانة في القرش اللي محدش شايفه.",
+    "p": "the boy walking home eating a sweet, sunny street"
+   }
+  ]
+ },
+ {
+  "id": "plant-tree",
+  "title": "شجرة صغيرة",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#1e8449",
+  "moral": "اللي يزرع النهاردة بياكل بكرة",
+  "chars": "a seven-year-old Egyptian girl named Farida with braids in a yellow dress, and her grandfather",
+  "pages": [
+   {
+    "t": "فريدة سألت جدو: «ليه بنزرع شجرة واحنا مش هنشوفها كبيرة؟»",
+    "p": "a girl and her grandfather in a small garden with a sapling"
+   },
+   {
+    "t": "جدو قال: «اللي بيزرع بيفكر في اللي جاي بعده»",
+    "b": "بيفكر في اللي جاي",
+    "p": "the grandfather watering a young tree with the girl"
+   },
+   {
+    "t": "فريدة زرعت شجرة ليمون صغيرة، وبقت تسقيها كل يوم بعد المدرسة.",
+    "p": "a girl watering a small lemon tree in a garden"
+   },
+   {
+    "t": "بعد سنين، الشجرة كبرت وملأت الحديقة بليمون حلو، وأطفال الحتة بيلمّوا منه.",
+    "p": "a big lemon tree full of fruit in a garden with children around"
+   },
+   {
+    "t": "فريدة عرفت إن أحلى حاجة تعملها إنك تزرع حاجة مش هتشوف نتيجتها كلها.",
+    "p": "the girl, now older, standing under the lemon tree with a basket"
+   }
+  ]
+ },
+ {
+  "id": "phone-manners",
+  "title": "الموبايل على السفرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#7f8c8d",
+  "moral": "اللي معاك على السفرة أولى بالموبايل",
+  "chars": "a nine-year-old Egyptian boy named Zeyad in a white shirt, and his family at dinner",
+  "pages": [
+   {
+    "t": "زياد كان بيلعب على الموبايل على السفرة، ومش سامع حد بيتكلم.",
+    "p": "a boy looking at a phone at a dinner table with family around"
+   },
+   {
+    "t": "بابا قاله: «زياد، إحنا قاعدين مع بعض»، وزياد قال: «ثانية»",
+    "b": "ثانية",
+    "p": "a father talking to his son who is looking at his phone"
+   },
+   {
+    "t": "ماما حكت حاجة مضحكة، وكلهم ضحكوا، وزياد رفع عينه ولقى إنه ضيّع الحكاية.",
+    "p": "family laughing at the dinner table while the boy looks up"
+   },
+   {
+    "t": "زياد حط الموبايل في أوضته ورجع، وقعد يحكي هو كمان.",
+    "b": "خلاص، مش هستخدمه على السفرة",
+    "p": "the boy putting his phone on a bedroom table then returning to the table"
+   },
+   {
+    "t": "عرف إن الموبايل بيرجع تاني، إنما اللي قاعدين معاه دلوقتي مش دايمين.",
+    "p": "family talking and laughing together at dinner"
+   }
+  ]
+ },
+ {
+  "id": "borrow-book",
+  "title": "الكتاب المستعار",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#b9770e",
+  "moral": "اللي يستلف حاجة يرجعها زي ما خدها",
+  "chars": "an eight-year-old Egyptian girl named Nour in a pink dress, and her classmate",
+  "pages": [
+   {
+    "t": "نور خدت كتاب من صاحبتها مريم، وقالت: «هرجعه بكرة»",
+    "p": "a girl handing a book to her classmate in a classroom"
+   },
+   {
+    "t": "عدّت أيام، والكتاب على سرير نور، ومريم بقت تسأل عليه.",
+    "b": "هرجعه امتى؟",
+    "p": "the girl looking at a book on her bed, thinking"
+   },
+   {
+    "t": "نور لقت صفحة اتقطعت من كتر اللعب، وخافت تقول.",
+    "p": "the girl holding a book with a torn page, worried"
+   },
+   {
+    "t": "راحت لمريم وقالت: «أنا آسفة، الكتاب اتقطع، وأنا هصلّحه»، ولزقت الصفحة.",
+    "b": "أنا هصلّحه",
+    "p": "the girl repairing the book page with tape and giving it back"
+   },
+   {
+    "t": "مريم قالت: «معلش، المهم إنك رجعتيه»، ونور عرفت إن الأمانة هي إنك ترجع الحاجة زي ما خدتها.",
+    "p": "two girls smiling, one holding the repaired book"
+   }
+  ]
+ }
+]

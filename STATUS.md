@@ -2,7 +2,7 @@
 
 ## الأرقام
 - لايف: **١٥٣ حدوتة**
-- بصوت كامل: **٩٤** | من غير صوت: **٥٩** (٢٩٥ صفحة) — القائمة في `.gen/audio-needed.csv`
+- بصوت (ملف واحد للحدوتة): **١٢٤** | من غير صوت: **٢٩** — القائمة في `.gen/audio-needed.csv`
 - حدوتات ناقصة صور: **٠**
 - مكتوبة مستنية صور: **٢٧ حدوتة / ١٣٥ صورة** (b21 جزئي ١٣/٢٥، b22، b23، b24، b25 جديدة)
 - حصة الصور: ٢١٠/يوم = ٤٠ حدوتة/يوم (٥ صور للحدوتة — قرار المستخدم، الشكل ثابت)
@@ -12,9 +12,12 @@
 1. ممنوع أي حدوتة أو ملف صوت ناقص على الموقع.
 2. أي فشل في التوليد يتقال سببه في سطر.
 3. الصور لازم يكون فيها: `Modern-day Egyptian characters … CONTEMPORARY modern Egyptian clothes (t-shirts, dresses, jeans) - NOT ancient Egyptian, no pharaoh costume, no hieroglyphs`
-4. الصوت Sadaltager من مين فقط (`speak` مش متاح للتاسك). ممنوع `edge_tts` بصوت Salma القديم.
+4. الصوت: **ملف واحد لكل حدوتة** (`s.audio` = `audio/<id>.mp3`)، بيجي mp3 من مين (Iapetus). القديم Sadaltager اتلزق بـffmpeg في ملف واحد. ممنوع `edge_tts` بصوت Salma.
 5. النشر: `mkbatch.py finish --no-push` → `set_audio.py` → commit → rebase → push → تأكيد `stories.js?v=` لايف.
 6. بعد كل دفعة: سطر واحد لمين = العدد اللايف + عدد الصور المستهلكة النهاردة.
+
+## نص الراوي
+`audio-text/<story_id>.txt` = عنوان الحدوتة + نص الصفحات ١–٥ (٥٩ ملف، أطولهم ٣٨٢ حرف).
 
 ## الواك التالي
 - `wakeschedule-01MA42AK4CHN2CMMERPFHRDNJZ` — ١٩ ديسمبر ٠٠:١٠ (+٠٣): بداية التوليد b21 → b22 → b23 → b24 → b25.

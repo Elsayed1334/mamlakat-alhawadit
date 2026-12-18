@@ -1,0 +1,165 @@
+[
+ {
+  "id": "lost-key",
+  "title": "مفتاح البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔑",
+  "color": "#6c3483",
+  "moral": "المسؤولية إنك تشيل حاجة وتفتكرها",
+  "chars": "an eight-year-old Egyptian boy named Bassem in a blue shirt, and his mother",
+  "pages": [
+   {
+    "t": "ماما ادّت باسم مفتاح البيت وقالت: «خليه معاك، أنا راجعة متأخر».",
+    "p": "a mother handing a key to her son at the door of an apartment"
+   },
+   {
+    "t": "باسم حطّه في جيبه ونسي، ولعب في الشارع لحد ما الشمس غابت.",
+    "p": "a boy playing football in a street at sunset"
+   },
+   {
+    "t": "رجع البيت ومالقاش المفتاح في جيبه، وقلبه وقف.",
+    "b": "المفتاح فين؟!",
+    "p": "a boy searching his pockets in front of a closed apartment door"
+   },
+   {
+    "t": "دوّر في الشارع وطلع تاني وتالت، ولقاه في الرملة جنب الكورة.",
+    "p": "the boy finding a key in the sand near a football at dusk"
+   },
+   {
+    "t": "من يومها بقى يعلّق المفتاح في رقبته، وعرف إن المسؤولية مش كلمة، دي حاجة بتتشال وتتفكّر.",
+    "p": "the boy with a key on a string around his neck, smiling"
+   }
+  ]
+ },
+ {
+  "id": "care-book",
+  "title": "كتابي المدرسي",
+  "cat": "تعليمي",
+  "emoji": "📕",
+  "color": "#1a5276",
+  "moral": "الكتاب اللي بتحافظ عليه بيفضل معاك",
+  "chars": "a seven-year-old Egyptian girl named Menna in a green dress, and her teacher",
+  "pages": [
+   {
+    "t": "منة كانت بتفتح كتابها بقوة، وبتكتب عليه، وبعد شهر بقى مقطّع.",
+    "p": "a girl roughly turning pages of a schoolbook at her desk"
+   },
+   {
+    "t": "المعلمة قالت: «الكتاب ده هيفضل معاك طول السنة، عامليه كأنه صاحبك»",
+    "b": "كأنه صاحبك",
+    "p": "a teacher showing a clean schoolbook to the class"
+   },
+   {
+    "t": "منة غلّفته بورق، وبقت تفتحه بالراحة وبتحط الفواصل بدل ما تطبق الصفحات.",
+    "p": "the girl covering the book with paper and using bookmarks"
+   },
+   {
+    "t": "آخر السنة، كتابها كان أنضف كتاب في الفصل.",
+    "b": "زي الجديد!",
+    "p": "the teacher holding the girl's clean book up in class"
+   },
+   {
+    "t": "منة عرفت إن الحفاظ على الحاجة مش بيتعب زي ما كانت فاكرة.",
+    "p": "the girl putting her book neatly into her school bag"
+   }
+  ]
+ },
+ {
+  "id": "visit-sick",
+  "title": "زيارة صاحب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#af7ac5",
+  "moral": "زيارة صاحبك وهو تعبان بتخفف عنه",
+  "chars": "two Egyptian boys: Sherif in a yellow shirt and Hamza in bed at home",
+  "pages": [
+   {
+    "t": "حمزة غاب عن المدرسة أسبوع، وشريف لاحظ إن مكانه فاضي.",
+    "p": "a boy looking at an empty desk in a classroom"
+   },
+   {
+    "t": "شريف قال لأمه: «عايز أزوره»، وراح معاها البيت ومعاه كتاب حمزة.",
+    "p": "a boy and his mother walking to a friend's house carrying a book"
+   },
+   {
+    "t": "حمزة كان تعبان، بس لما شاف شريف وشّه نور.",
+    "b": "انت جيت!",
+    "p": "a boy in bed smiling as his friend enters the room"
+   },
+   {
+    "t": "قعدوا يحكوا عن المدرسة، وحمزة ضحك أول مرة من أيام.",
+    "p": "two boys laughing together in a bedroom"
+   },
+   {
+    "t": "شريف عرف إن الزيارة مش بتشفي، بس بتخلي التعب أخف.",
+    "p": "the friend waving goodbye from the doorway"
+   }
+  ]
+ },
+ {
+  "id": "time-plan",
+  "title": "قبل ما اللعب",
+  "cat": "تعليمي",
+  "emoji": "⏰",
+  "color": "#d4ac0d",
+  "moral": "اللي بيرتّب وقته بيلعب مرتاح",
+  "chars": "a nine-year-old Egyptian boy named Amr in a red shirt, and his father",
+  "pages": [
+   {
+    "t": "عمرو كان بيرجع من المدرسة ويلعب لحد بالليل، وبعدها يفتكر الواجب.",
+    "p": "a boy playing in the evening with a school bag untouched in the corner"
+   },
+   {
+    "t": "بابا قاله: «جرّب تعمل الواجب الأول، وبعدها العب براحتك»",
+    "b": "الواجب الأول",
+    "p": "a father talking with his son at a desk"
+   },
+   {
+    "t": "عمرو كتب جدول صغير: نص ساعة واجب، وبعدها لعب لحد العشا.",
+    "p": "the boy writing a simple schedule on paper"
+   },
+   {
+    "t": "خلّص الواجب بسرعة، ولعب من غير ما حد ينادي عليه.",
+    "b": "خلصت بدري!",
+    "p": "the boy playing football happily in a courtyard"
+   },
+   {
+    "t": "عرف إن الترتيب مش بيمنع اللعب، الترتيب بيخلي اللعب أحلى.",
+    "p": "the boy sleeping peacefully with his bag ready by the door"
+   }
+  ]
+ },
+ {
+  "id": "calm-breath",
+  "title": "خذ نفس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌬️",
+  "color": "#16a085",
+  "moral": "الغضب بيهدى لما تاخد نفس",
+  "chars": "a seven-year-old Egyptian girl named Rawan with braids in a purple dress, and her mother",
+  "pages": [
+   {
+    "t": "روان كانت بتبني برج بالمكعبات، وأخوها خبطه ووقّعه.",
+    "p": "a girl building a block tower in a living room as a younger brother runs past"
+   },
+   {
+    "t": "زعقت وجمعت إيديها، وحسّت إنها عايزة تكسر كل حاجة.",
+    "b": "أنا زعلانة أوي!",
+    "p": "the girl with clenched fists, tower fallen on the floor"
+   },
+   {
+    "t": "ماما قالت: «خدي نفس كبير كأنك بتنفخي بالونة، وبعدين احكيلي»",
+    "b": "خدي نفس",
+    "p": "a mother kneeling beside her daughter in the living room"
+   },
+   {
+    "t": "روان خدت نفس، وبعدين قالت: «أنا زعلانة لأن برجي وقع».",
+    "p": "the girl talking calmly with her mother"
+   },
+   {
+    "t": "بنوا البرج تاني مع بعض، وروان عرفت إن النفس بياخد الغضب معاه.",
+    "p": "mother and daughter rebuilding the tower together"
+   }
+  ]
+ }
+]

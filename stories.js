@@ -8083,5 +8083,220 @@ var STORIES=[
    }
   ],
   "audio": "audio/help-blind.mp3"
+ },
+ {
+  "id": "lost-sock",
+  "title": "الشراب اللي غاب",
+  "cat": "مغامرات",
+  "emoji": "🧦",
+  "color": "#3f51b5",
+  "moral": "الترتيب بيخلي حاجتك تلاقيها",
+  "cover": "img/lost-sock/cover.webp",
+  "thumb": "img/lost-sock/thumb.webp",
+  "pages": [
+   {
+    "t": "بلال كان دايمًا بيدوّر على شرابه قبل المدرسة، ومش بيلاقيه.",
+    "b": null,
+    "img": "img/lost-sock/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «لو رتّبت درجك هتلاقي كل حاجة في مكانها»",
+    "b": "كل حاجة في مكانها",
+    "img": "img/lost-sock/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بلال رتّب الشرابات كلهم مع بعض في ركن واحد.",
+    "b": null,
+    "img": "img/lost-sock/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم لقى الشراب من أول نظرة، وخرج في وقته.",
+    "b": "لقيته!",
+    "img": "img/lost-sock/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الترتيب مش شغل زيادة، هو اللي بيوفر وقتك.",
+    "b": null,
+    "img": "img/lost-sock/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/lost-sock.mp3"
+ },
+ {
+  "id": "share-water",
+  "title": "قزازة ماية في الشمس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧴",
+  "color": "#00acc1",
+  "moral": "اللي بتقسمه بيرجع لك أكبر",
+  "cover": "img/share-water/cover.webp",
+  "thumb": "img/share-water/thumb.webp",
+  "pages": [
+   {
+    "t": "شريف كان بيلعب كورة في الشارع، ومعاه قزازة ماية واحدة.",
+    "b": null,
+    "img": "img/share-water/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الولد الصغير جنبه كان عطشان وشكله تعبان.",
+    "b": null,
+    "img": "img/share-water/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "شريف فتح القزازة وقاله: «اشرب انت الأول»",
+    "b": "اشرب انت الأول",
+    "img": "img/share-water/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الولد شرب وشكره، ورجعوا يلعبوا مع بعض.",
+    "b": null,
+    "img": "img/share-water/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "شريف حس بحاجة أحلى من إنه يشرب القزازة لوحده.",
+    "b": null,
+    "img": "img/share-water/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-water.mp3"
+ },
+ {
+  "id": "wait-rain",
+  "title": "نستنى المطرة",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌧️",
+  "color": "#546e7a",
+  "moral": "الصبر بيجيب حاجات حلوة",
+  "cover": "img/wait-rain/cover.webp",
+  "thumb": "img/wait-rain/thumb.webp",
+  "pages": [
+   {
+    "t": "ليلى كانت مستنية المطرة عشان تلبس الجاكت الأصفر وتنزل.",
+    "b": null,
+    "img": "img/wait-rain/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل يوم تبص للسما وتقول: «لسه؟»",
+    "b": "لسه؟",
+    "img": "img/wait-rain/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "في يوم حسّت بريحة تراب، وبعدها نقط بدأت تنزل.",
+    "b": null,
+    "img": "img/wait-rain/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لبست جاكِتها ونزلت تجري في المطر وضحك.",
+    "b": "جت المطرة!",
+    "img": "img/wait-rain/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن اللي بتستناه بصبر بييجي أحلى.",
+    "b": null,
+    "img": "img/wait-rain/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wait-rain.mp3"
+ },
+ {
+  "id": "kind-words-2",
+  "title": "كلمة حلوة",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#ec407a",
+  "moral": "كلمة حلوة بتغير يوم حد",
+  "cover": "img/kind-words-2/cover.webp",
+  "thumb": "img/kind-words-2/thumb.webp",
+  "pages": [
+   {
+    "t": "آية شافت زميلتها في الفصل قاعدة لوحدها ومبتتكلمش.",
+    "b": null,
+    "img": "img/kind-words-2/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "آية قعدت جنبها وقالت: «رسمك حلو أوي»",
+    "b": "رسمك حلو أوي",
+    "img": "img/kind-words-2/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميلتها ابتسمت أول مرة من الصبح.",
+    "b": null,
+    "img": "img/kind-words-2/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد كام يوم بقوا صحاب، وبقت بتلعب معاهم.",
+    "b": "بقينا صحاب",
+    "img": "img/kind-words-2/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "آية عرفت إن كلمة حلوة ممكن تفتح باب.",
+    "b": null,
+    "img": "img/kind-words-2/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/kind-words-2.mp3"
+ },
+ {
+  "id": "safe-cross",
+  "title": "الطريق الصح",
+  "cat": "تعليمي",
+  "emoji": "🚦",
+  "color": "#43a047",
+  "moral": "العدّي من المكان الصح بيحميك",
+  "cover": "img/safe-cross/cover.webp",
+  "thumb": "img/safe-cross/thumb.webp",
+  "pages": [
+   {
+    "t": "حمزة كان بيعدي الشارع من أي مكان، ومرة عربية قرّبت منه.",
+    "b": null,
+    "img": "img/safe-cross/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخته شدّته وقالت: «العدّي من الخطوط بس، وبص يمين وشمال»",
+    "b": "من الخطوط بس",
+    "img": "img/safe-cross/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "وقّفوا عند الخطوط، استنوا العربية تعدي، وبعدين عدّوا.",
+    "b": null,
+    "img": "img/safe-cross/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "حمزة بقى كل يوم يعدي من نفس المكان.",
+    "b": "بصّيت الأول",
+    "img": "img/safe-cross/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن دقيقة استنى بتوفر عمر كامل.",
+    "b": null,
+    "img": "img/safe-cross/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/safe-cross.mp3"
  }
 ];

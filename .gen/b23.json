@@ -1,0 +1,167 @@
+[
+ {
+  "id": "brush-teeth",
+  "title": "فرشاة الأسنان",
+  "cat": "تعليمي",
+  "emoji": "🦷",
+  "color": "#48c9b0",
+  "moral": "دقيقتين كل يوم بيحموا سنانك",
+  "chars": "a six-year-old Egyptian boy named Ali in blue pyjamas, and his father in the bathroom",
+  "pages": [
+   {
+    "t": "علي كان بيقول «بكرة» كل ما حد يقوله اغسل سنانك، وسنانة بدأت توجعه.",
+    "p": "a boy in pyjamas waving his hand dismissively near a bathroom door"
+   },
+   {
+    "t": "بابا قاله: «دقيقتين بس، وبعدها تنام»، ووقف معاه جنب الحوض.",
+    "b": "دقيقتين وبس",
+    "p": "a father and son brushing teeth together in front of a bathroom mirror"
+   },
+   {
+    "t": "علي عدّ لحد ١٢٠ وهو بيفرش، ولقى إن الموضوع مش طويل.",
+    "p": "the boy brushing his teeth with a timer, looking at the mirror"
+   },
+   {
+    "t": "بعد أسبوع، الوجع راح، والدكتور قاله: «سنانك نضيفة»",
+    "b": "سنانك نضيفة",
+    "p": "a dentist smiling at the boy in a clinic"
+   },
+   {
+    "t": "علي بقى بيفرش سنانه مرتين كل يوم من غير ما حد يقوله.",
+    "p": "the boy brushing his teeth happily in the morning"
+   }
+  ]
+ },
+ {
+  "id": "eat-veggies",
+  "title": "الطبق الملوّن",
+  "cat": "تعليمي",
+  "emoji": "🥦",
+  "color": "#58d68d",
+  "moral": "الأكل الملوّن بيخلي الجسم قوي",
+  "chars": "a seven-year-old Egyptian girl named Dana with braids in a white shirt, and her grandmother",
+  "pages": [
+   {
+    "t": "دانة كانت بتبعد الخضار من طبقها، وتقول: «مش بحبه»",
+    "p": "a girl pushing green vegetables to the side of her plate"
+   },
+   {
+    "t": "تيتة قالت: «جرّبي حتة صغيرة بس، وخدي بالك من اللون»",
+    "b": "حتة صغيرة بس",
+    "p": "a grandmother in a headscarf putting vegetables on a plate"
+   },
+   {
+    "t": "دانة جرّبت الطماطم والخيار، ولقتهم طعمهم أحلى من اللي كانت فاكرة.",
+    "p": "the girl tasting a tomato and cucumber at a kitchen table"
+   },
+   {
+    "t": "بعد أسابيع، بقت تجري وتلعب من غير ما تتعب بسرعة.",
+    "b": "أنا بقيت أقوى!",
+    "p": "the girl running in a schoolyard with friends"
+   },
+   {
+    "t": "عرفت إن الطبق الملوّن مش حاجة تتعيّب، ده اللي بيخلي الجسم قوي.",
+    "p": "the girl eating a colourful plate of food with her grandmother"
+   }
+  ]
+ },
+ {
+  "id": "fish-tank",
+  "title": "سمكة اسمها بندق",
+  "cat": "حيوانات",
+  "emoji": "🐠",
+  "color": "#3498db",
+  "moral": "الحيوان بيحتاج رعاية كل يوم مش يوم واحد",
+  "chars": "an eight-year-old Egyptian boy named Hany with a small fish tank in his room",
+  "pages": [
+   {
+    "t": "هاني جاب سمكة صغيرة وحطّها في حوض في أوضته، وسمّاها بندق.",
+    "p": "a boy placing a small fish in a bowl on a bedroom desk"
+   },
+   {
+    "t": "أول يوم كان بيتفرج عليها كل شوية، وبعدها نساها يومين.",
+    "p": "the boy looking at the fish bowl, then walking away"
+   },
+   {
+    "t": "لاحظ إن الماية بقت عكرة وبندق بقت ساكنة في مكانها.",
+    "b": "بندق مش كويسة",
+    "p": "a fish bowl with cloudy water, the fish still"
+   },
+   {
+    "t": "بابا ساعده ينضف الحوض ويغيّر الماية، وبندق رجعت تسبح.",
+    "p": "a father and son cleaning the fish bowl together"
+   },
+   {
+    "t": "هاني عمل جدول على الحيطة: أكل كل يوم، وتنضيف كل أسبوع.",
+    "b": "كل يوم مش يوم واحد",
+    "p": "the boy feeding the fish with a chart on the wall"
+   }
+  ]
+ },
+ {
+  "id": "tidy-shoes",
+  "title": "جزمة مكانها",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#af601a",
+  "moral": "اللي بيعتني بحاجته مش بيحتاج يشتري كل شوية",
+  "chars": "a seven-year-old Egyptian boy named Marwan in a green shirt, and his mother",
+  "pages": [
+   {
+    "t": "مرون كان بيرمي جزمته في أي مكان، وبعد شهر بقت مقطوعة ومش نضيفة.",
+    "p": "a boy's muddy shoes kicked off in a hallway corner"
+   },
+   {
+    "t": "ماما قالت: «الجزمة مش بتتعب لوحدها»، وخلّته ينضفها بنفسه.",
+    "b": "الجزمة مش بتتعب لوحدها",
+    "p": "a mother handing a brush to her son at a doorstep"
+   },
+   {
+    "t": "مرون نضفها وحطّها على الرف جنب باب البيت.",
+    "p": "the boy cleaning his shoes and putting them on a rack"
+   },
+   {
+    "t": "بعد شهرين، الجزمه لسه شكلها حلو، وصاحبه سأله: «جبتها منين؟»",
+    "b": "لسه جديدة!",
+    "p": "two boys looking at a pair of clean shoes"
+   },
+   {
+    "t": "مرون عرف إن العناية بالحاجة أرخص وأحلى من إنك تشتري كل شوية.",
+    "p": "the boy putting his shoes neatly on the rack at home"
+   }
+  ]
+ },
+ {
+  "id": "say-hello",
+  "title": "صباح الخير",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#f5b041",
+  "moral": "السلام والابتسامة بيفتحوا القلوب",
+  "chars": "a six-year-old Egyptian girl named Rokia with a ponytail, and the neighbourhood doorman",
+  "pages": [
+   {
+    "t": "روكيا كانت بتمشي في العمارة وساكتة، ومحدش يعرف اسمها.",
+    "p": "a girl walking past a building entrance looking down"
+   },
+   {
+    "t": "ماما قالت: «قولي صباح الخير للبواب، ده جارنا»",
+    "b": "قولي صباح الخير",
+    "p": "a mother encouraging her daughter to greet the doorman"
+   },
+   {
+    "t": "روكيا قالت: «صباح الخير عم سيد»، وعم سيد ابتسم ورد عليها.",
+    "p": "the doorman smiling and greeting the girl at the building door"
+   },
+   {
+    "t": "من يومها بقى يفتح لها الباب ويسألها عن المدرسة، وبقوا أصحاب.",
+    "b": "بقينا أصحاب",
+    "p": "the girl talking with the doorman at the entrance"
+   },
+   {
+    "t": "روكيا عرفت إن كلمة صغيرة زي «صباح الخير» بتخلي المكان أدفى.",
+    "p": "the girl waving goodbye with a smile"
+   }
+  ]
+ }
+]

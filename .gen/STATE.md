@@ -149,3 +149,8 @@
 **قايمة الصوت جاهزة ومحدثة في الريبو** في المسار `.gen/audio-needed.csv` (٢٩٥ صف) — main يقدر يقراها من:
 https://raw.githubusercontent.com/Elsayed1334/mamlakat-alhawadit/main/.gen/audio-needed.csv
 **الحالة:** ١٥٣ لايف، ٩٤ بصوت، ٥٩ بدون صوت. b21 ناقصها ١٢ صورة، b22 مكتوبة وجاهزة للصور. حصة الصور خلصت لحد نص الليل.
+
+## ٤:٥٦ص
+- b22 (slow-eater, lost-glove, kind-teacher, share-news, slow-reader) و b23 (brush-teeth, eat-veggies, fish-tank, tidy-shoes, say-hello) مكتوبين ومرفوعين، مستنيين صور.
+- إجمالي المكتوب: ١٥٣ منشور + ١٥ جاهز للصور (b21 ناقص ١٢ صورة، b22 و b23 كاملين ٥٠ صورة).
+- الحصة بتتجدد نص الليل (٠٠:١٥ wake).

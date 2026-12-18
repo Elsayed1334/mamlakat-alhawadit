@@ -120,9 +120,11 @@
     // الصوت: زرار التشغيل بيختفي لو الصفحة مفيهاش ملف صوت (دفعات لسه مستنية صوت الراوي)
     var pageHasAudio = !!(pg && pg.audio), storyHasAudio = false;
     for (var k = 0; k < n; k++) { if (s.pages[k].audio) { storyHasAudio = true; break; } }
-    if ($("playBtn")) $("playBtn").style.visibility = pageHasAudio ? "" : "hidden";
-    if ($("listenBtn")) $("listenBtn").style.visibility = storyHasAudio ? "" : "hidden";
-    if ($("againBtn")) $("againBtn").style.visibility = storyHasAudio ? "" : "hidden";
+    // ملف صوت واحد للحدوتة كلها (s.audio) — الأولوية له على ملفات الصفحات
+    var oneFile = !!s.audio;
+    if ($("playBtn")) $("playBtn").style.visibility = (pageHasAudio || oneFile) ? "" : "hidden";
+    if ($("listenBtn")) $("listenBtn").style.visibility = (storyHasAudio || oneFile) ? "" : "hidden";
+    if ($("againBtn")) $("againBtn").style.visibility = (storyHasAudio || oneFile) ? "" : "hidden";
 
     if (!onStart && !onEnd) saveProgress(s.id, state.page);
     else if (onEnd) saveProgress(s.id, n);
@@ -135,11 +137,19 @@
     if (target > s.pages.length) target = s.pages.length;
     state.page = target;
     stopAudio(); paintPage();
-    if (state.auto && target >= 1 && target <= s.pages.length) play();
+    if (state.auto && !s.audio && target >= 1 && target <= s.pages.length) play();
   }
 
   function play() {
     var s = state.story; if (!s) return;
+    if (s.audio) {
+      if (state.page < 1) { state.page = 1; paintPage(); }
+      audio.src = asset(s.audio);
+      var one = audio.play();
+      if (one && one.catch) one.catch(function () { state.playing = false; paintPlay(); });
+      state.playing = true; paintPlay();
+      return;
+    }
     if (state.page < 1) { state.page = 1; paintPage(); }
     if (state.page > s.pages.length) return;
     var pg = s.pages[state.page - 1];
@@ -158,6 +168,7 @@
 
   audio.addEventListener("ended", function () {
     state.playing = false;
+    if (state.story && state.story.audio) { paintPlay(); return; }
     if (state.auto && state.story && state.page < state.story.pages.length) go(1);
     else paintPlay();
   });

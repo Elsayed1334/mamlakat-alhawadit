@@ -1,0 +1,166 @@
+[
+ {
+  "id": "lost-sock",
+  "title": "الشراب اللي غاب",
+  "cat": "مغامرات",
+  "emoji": "🧦",
+  "color": "#3f51b5",
+  "moral": "الترتيب بيخلي حاجتك تلاقيها",
+  "chars": "a six-year-old Egyptian boy named Bilal in a red t-shirt, and his mother",
+  "pages": [
+   {
+    "t": "بلال كان دايمًا بيدوّر على شرابه قبل المدرسة، ومش بيلاقيه.",
+    "p": "a boy searching through an untidy drawer full of clothes"
+   },
+   {
+    "t": "ماما قالت: «لو رتّبت درجك هتلاقي كل حاجة في مكانها»",
+    "b": "كل حاجة في مكانها",
+    "p": "a mother showing her son how to tidy a drawer"
+   },
+   {
+    "t": "بلال رتّب الشرابات كلهم مع بعض في ركن واحد.",
+    "p": "a boy folding socks neatly into a drawer compartment"
+   },
+   {
+    "t": "تاني يوم لقى الشراب من أول نظرة، وخرج في وقته.",
+    "b": "لقيته!",
+    "p": "the boy smiling and holding his socks in the morning"
+   },
+   {
+    "t": "عرف إن الترتيب مش شغل زيادة، هو اللي بيوفر وقتك.",
+    "p": "the boy putting on his shoes by the door with his bag ready"
+   }
+  ]
+ },
+ {
+  "id": "share-water",
+  "title": "قزازة ماية في الشمس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧴",
+  "color": "#00acc1",
+  "moral": "اللي بتقسمه بيرجع لك أكبر",
+  "chars": "an eight-year-old Egyptian boy named Sherif in a white t-shirt, and a younger boy in a yellow shirt",
+  "pages": [
+   {
+    "t": "شريف كان بيلعب كورة في الشارع، ومعاه قزازة ماية واحدة.",
+    "p": "two boys playing football on a dusty street, one holding a water bottle"
+   },
+   {
+    "t": "الولد الصغير جنبه كان عطشان وشكله تعبان.",
+    "p": "a small boy looking thirsty under the sun"
+   },
+   {
+    "t": "شريف فتح القزازة وقاله: «اشرب انت الأول»",
+    "b": "اشرب انت الأول",
+    "p": "the older boy handing a water bottle to the younger boy"
+   },
+   {
+    "t": "الولد شرب وشكره، ورجعوا يلعبوا مع بعض.",
+    "p": "the two boys playing together again and laughing"
+   },
+   {
+    "t": "شريف حس بحاجة أحلى من إنه يشرب القزازة لوحده.",
+    "p": "the two boys sitting on a step, smiling side by side"
+   }
+  ]
+ },
+ {
+  "id": "wait-rain",
+  "title": "نستنى المطرة",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌧️",
+  "color": "#546e7a",
+  "moral": "الصبر بيجيب حاجات حلوة",
+  "chars": "a seven-year-old Egyptian girl named Laila in a yellow raincoat",
+  "pages": [
+   {
+    "t": "ليلى كانت مستنية المطرة عشان تلبس الجاكت الأصفر وتنزل.",
+    "p": "a girl looking out of a window at a cloudy grey sky"
+   },
+   {
+    "t": "كل يوم تبص للسما وتقول: «لسه؟»",
+    "b": "لسه؟",
+    "p": "the girl standing by a window with a raincoat on a chair"
+   },
+   {
+    "t": "في يوم حسّت بريحة تراب، وبعدها نقط بدأت تنزل.",
+    "p": "rain drops starting to fall on a window sill"
+   },
+   {
+    "t": "لبست جاكِتها ونزلت تجري في المطر وضحك.",
+    "b": "جت المطرة!",
+    "p": "the girl running in the rain wearing a yellow raincoat"
+   },
+   {
+    "t": "عرفت إن اللي بتستناه بصبر بييجي أحلى.",
+    "p": "the girl smiling under the rain with wet shoes"
+   }
+  ]
+ },
+ {
+  "id": "kind-words-2",
+  "title": "كلمة حلوة",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#ec407a",
+  "moral": "كلمة حلوة بتغير يوم حد",
+  "chars": "a nine-year-old Egyptian girl named Aya in a blue dress, and a shy classmate",
+  "pages": [
+   {
+    "t": "آية شافت زميلتها في الفصل قاعدة لوحدها ومبتتكلمش.",
+    "p": "a girl sitting alone at a desk in a classroom"
+   },
+   {
+    "t": "آية قعدت جنبها وقالت: «رسمك حلو أوي»",
+    "b": "رسمك حلو أوي",
+    "p": "two girls sitting together looking at a drawing"
+   },
+   {
+    "t": "زميلتها ابتسمت أول مرة من الصبح.",
+    "p": "a shy girl smiling beside her classmate"
+   },
+   {
+    "t": "بعد كام يوم بقوا صحاب، وبقت بتلعب معاهم.",
+    "b": "بقينا صحاب",
+    "p": "children playing together in a school yard"
+   },
+   {
+    "t": "آية عرفت إن كلمة حلوة ممكن تفتح باب.",
+    "p": "the two girls walking together holding hands"
+   }
+  ]
+ },
+ {
+  "id": "safe-cross",
+  "title": "الطريق الصح",
+  "cat": "تعليمي",
+  "emoji": "🚦",
+  "color": "#43a047",
+  "moral": "العدّي من المكان الصح بيحميك",
+  "chars": "a seven-year-old Egyptian boy named Hamza in a blue t-shirt, and his older sister",
+  "pages": [
+   {
+    "t": "حمزة كان بيعدي الشارع من أي مكان، ومرة عربية قرّبت منه.",
+    "p": "a boy stepping onto a busy street between parked cars"
+   },
+   {
+    "t": "أخته شدّته وقالت: «العدّي من الخطوط بس، وبص يمين وشمال»",
+    "b": "من الخطوط بس",
+    "p": "an older sister stopping her brother at a crossing"
+   },
+   {
+    "t": "وقّفوا عند الخطوط، استنوا العربية تعدي، وبعدين عدّوا.",
+    "p": "two children waiting at a zebra crossing for a car to pass"
+   },
+   {
+    "t": "حمزة بقى كل يوم يعدي من نفس المكان.",
+    "b": "بصّيت الأول",
+    "p": "the boy crossing the street safely on the stripes"
+   },
+   {
+    "t": "عرف إن دقيقة استنى بتوفر عمر كامل.",
+    "p": "the boy and his sister walking on the pavement together"
+   }
+  ]
+ }
+]

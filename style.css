@@ -196,3 +196,22 @@ html body img,html body video,html body iframe,html body canvas,html body svg{ma
 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .grid > *,.chips > *,.row > *{min-width:0}
+
+/* ===== ١٨ ديسمبر: شاشات الموبايل الضيقة (٣٢٠–٣٩٩) ===== */
+/* عمود واحد تحت ٤٠٠ بكسل بدل عمودين مضغوطين */
+@media (max-width:399px){
+  .grid{grid-template-columns:1fr!important;gap:12px}
+  .grid .card .cover{aspect-ratio:4/3}
+  .grid .card .bar{font-size:14.5px;padding:10px 12px 12px}
+  .grid .card .bar span{white-space:normal;overflow:visible;text-overflow:clip}
+  /* عنوان الحدوتة في شريط القراءة: سطرين بدل قص الاسم */
+  .rtitle{white-space:normal;font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
+/* شريط التصنيفات: سكرول جوّه الحاوية، مفيش أي امتداد للصفحة، وطرف واضح إن فيه باقي */
+.chips{
+  overflow-x:auto!important;overflow-y:hidden;
+  scroll-snap-type:x proximity;overscroll-behavior-x:contain;
+  -webkit-mask-image:linear-gradient(to left,#000 calc(100% - 22px),transparent);
+  mask-image:linear-gradient(to left,#000 calc(100% - 22px),transparent);
+}
+.chips .chip{scroll-snap-align:start}

@@ -1,0 +1,167 @@
+[
+ {
+  "id": "eat-breakfast",
+  "title": "فطار قبل المدرسة",
+  "cat": "تعليمي",
+  "emoji": "🍳",
+  "color": "#e67e22",
+  "moral": "الفطار بيخلي دماغك تصحى",
+  "chars": "a seven-year-old Egyptian boy named Yehia in a blue t-shirt, and his mother",
+  "pages": [
+   {
+    "t": "يحيى كان بيقوم متأخر وبيخرج من غير فطار.",
+    "p": "a boy rushing out of a flat with a school bag, table empty"
+   },
+   {
+    "t": "في الفصل دماغه كانت بتفصل وماكانش بيركز.",
+    "b": "مش قادر أركز",
+    "p": "a boy sitting in class looking sleepy and unfocused"
+   },
+   {
+    "t": "ماما عملتله فطار بسيط: عيش وجبنة ولبن، وقالت: «كل ده قبل ما تخرج»",
+    "b": "كل قبل ما تخرج",
+    "p": "a mother serving a simple breakfast at a kitchen table"
+   },
+   {
+    "t": "يحيى بقى يفطر كل يوم، ولقى نفسه فاهم أسرع.",
+    "p": "the boy eating breakfast with his school bag beside him"
+   },
+   {
+    "t": "عرف إن الفطار مش رفاهية، ده بنزين المخ.",
+    "p": "the boy smiling at a clean breakfast table in the morning light"
+   }
+  ]
+ },
+ {
+  "id": "grandpa-story",
+  "title": "حكاية جدو",
+  "cat": "قصص قبل النوم",
+  "emoji": "👴",
+  "color": "#8d6e63",
+  "moral": "حكايات الكبار كنز",
+  "chars": "a seven-year-old Egyptian girl named Habiba in a pink dress, and her grandfather with a white galabeya",
+  "pages": [
+   {
+    "t": "حبيبة كانت ماسكة الموبايل ومش سامعة حد، وجدو قعد جنبها.",
+    "p": "a girl looking at a phone while her grandfather sits beside her"
+   },
+   {
+    "t": "قالها: «تعالي أحكيلك حكاية من زمان، لما كنت في سنك»",
+    "b": "من زمان",
+    "p": "a grandfather talking to his granddaughter on a sofa"
+   },
+   {
+    "t": "حكى عن قطة كانت بتروح معاه المدرسة كل يوم.",
+    "p": "the grandfather telling a story while the girl listens"
+   },
+   {
+    "t": "حبيبة سابت الموبايل وسمعت لحد الآخر.",
+    "b": "وبعدين؟",
+    "p": "the girl listening eagerly with wide eyes"
+   },
+   {
+    "t": "عرفت إن حكايات جدو أحلى من أي تطبيق.",
+    "p": "the girl hugging her grandfather on the sofa"
+   }
+  ]
+ },
+ {
+  "id": "pack-bag",
+  "title": "شنطة بكرة",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#1abc9c",
+  "moral": "اللي بيجهز بدري بيصبح مرتاح",
+  "chars": "a nine-year-old Egyptian girl named Rana in a green dress, and her mother",
+  "pages": [
+   {
+    "t": "رنا كانت بتجهز شنطتها الصبح بسرعة، وبتنسى كتب.",
+    "p": "a girl stuffing books into a school bag in a hurry"
+   },
+   {
+    "t": "ماما قالت: «جهزيها بالليل، الصبح للفطار بس»",
+    "b": "جهزيها بالليل",
+    "p": "a mother talking with her daughter beside a school bag"
+   },
+   {
+    "t": "رنا كتبت قايمة وعلّمت على كل كتاب وهي بتحطهم.",
+    "p": "the girl checking a list and putting books in a bag"
+   },
+   {
+    "t": "الصبح خرجت هادية من غير جري ولا نسيان.",
+    "b": "كله جاهز",
+    "p": "the girl walking calmly out with her bag ready"
+   },
+   {
+    "t": "عرفت إن التنظيم بالليل بيوفر صباح كامل.",
+    "p": "the girl smiling by the door with her bag on her back"
+   }
+  ]
+ },
+ {
+  "id": "no-fight",
+  "title": "أنا وهو مش هنتخانق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c0392b",
+  "moral": "الكلام بيحل اللي الخناق بيخربه",
+  "chars": "two Egyptian brothers, eight and six, one in a red shirt and one in a grey shirt",
+  "pages": [
+   {
+    "t": "الأخين اتخانقوا على الريموت، وواحد فيهم شد التاني.",
+    "p": "two boys pulling a television remote away from each other"
+   },
+   {
+    "t": "ماما فصلتهم وقالت: «الريموت مش أهم من أخوك»",
+    "b": "مش أهم من أخوك",
+    "p": "a mother separating two arguing boys in a living room"
+   },
+   {
+    "t": "قعدوا يتكلموا، واتفقوا كل واحد يختار برنامجه يوم.",
+    "p": "two brothers sitting and talking calmly on a sofa"
+   },
+   {
+    "t": "بقى كل واحد يستنى يومه من غير خناق.",
+    "b": "اتفقنا",
+    "p": "the two boys watching television together and laughing"
+   },
+   {
+    "t": "عرفوا إن الكلام بيحل اللي الخناق بيخربه.",
+    "p": "the two brothers shaking hands and smiling"
+   }
+  ]
+ },
+ {
+  "id": "screen-time",
+  "title": "ساعة وبعدين",
+  "cat": "تعليمي",
+  "emoji": "📱",
+  "color": "#5d6d7e",
+  "moral": "الشاشة حلوة لما تبقى بساعة مش بيوم",
+  "chars": "an eight-year-old Egyptian boy named Moataz in an orange t-shirt, and his father",
+  "pages": [
+   {
+    "t": "معتز كان بيلعب على التابلت ساعات، وعينه بقت توجعه.",
+    "p": "a boy holding a tablet close to his face, rubbing his eyes"
+   },
+   {
+    "t": "بابا قال: «ساعة تابلت وبعدين نلعبوا كورة»",
+    "b": "ساعة وبعدين",
+    "p": "a father talking to his son who holds a tablet"
+   },
+   {
+    "t": "معتز لعب ساعته، وبعدين نزل يلعب مع بابا.",
+    "p": "the boy playing football outside with his father"
+   },
+   {
+    "t": "نام بدري وعينه مرتاحة، والصبح كان نشيط.",
+    "b": "عينيّ أحسن",
+    "p": "the boy sleeping peacefully in his bed"
+   },
+   {
+    "t": "عرف إن الشاشة حلوة لما تبقى جزء صغير من اليوم.",
+    "p": "the boy putting the tablet away on a shelf"
+   }
+  ]
+ }
+]

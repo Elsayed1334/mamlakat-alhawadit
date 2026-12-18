@@ -1,0 +1,166 @@
+[
+ {
+  "id": "slow-eater",
+  "title": "الأكل بالهدوء",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#a04000",
+  "moral": "الهدوء في الأكل بيخلي الجسم يستفيد",
+  "chars": "a six-year-old Egyptian boy named Rami in a yellow shirt, and his mother",
+  "pages": [
+   {
+    "t": "رامي كان بياكل بسرعة عشان يلحق يلعب، وبطنه وجعته بعد الأكل.",
+    "p": "a boy eating quickly at a kitchen table, plate of food in front of him"
+   },
+   {
+    "t": "ماما قالت: «الأكل محتاج وقت، متاكلش وانت بتجري»",
+    "b": "الأكل محتاج وقت",
+    "p": "a mother in a headscarf sitting beside her son at the table"
+   },
+   {
+    "t": "رامي قعد وقعد يمضغ بهدوء، وحسّ بطعم الأكل أول مرة.",
+    "p": "the boy chewing slowly and calmly at the table"
+   },
+   {
+    "t": "بعد الأكل معدته كانت مرتاحة، وراح يلعب وهو مبسوط.",
+    "b": "بطني مرتاحة!",
+    "p": "the boy playing happily in a courtyard after eating"
+   },
+   {
+    "t": "عرف إن الهدوء في الأكل مش رفاهية، ده اللي بيخلي الجسم يستفيد.",
+    "p": "the boy drinking water calmly at the table, mother smiling"
+   }
+  ]
+ },
+ {
+  "id": "lost-glove",
+  "title": "القفاز اللي رجع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧤",
+  "color": "#5d6d7e",
+  "moral": "حافظ على حاجتك تعيش معاك",
+  "chars": "a seven-year-old Egyptian girl named Hala with a ponytail in a red coat",
+  "pages": [
+   {
+    "t": "هالة رجعت من المدرسة بقفاز واحد، والتاني ضاع في الطريق.",
+    "p": "a girl in a red coat holding one glove, looking at her hand"
+   },
+   {
+    "t": "دوّرت في الشنطة والجاكيت، ومفيش فايدة، وزعلت لأن القفاز كان هدية.",
+    "b": "فين التاني؟",
+    "p": "the girl searching inside her school bag at home"
+   },
+   {
+    "t": "تاني يوم راحت بدري مع ماما، ولقته على سور المدرسة مبلول من المطر.",
+    "p": "a girl and her mother finding a glove on a school wall in the morning"
+   },
+   {
+    "t": "من يومها بقت تحط القفازين في جيب الشنطة أول ما تدخل.",
+    "b": "مكانه الثابت",
+    "p": "the girl putting both gloves into her bag pocket"
+   },
+   {
+    "t": "هالة عرفت إن الحاجة اللي ليها مكان ثابت مش بتضيع.",
+    "p": "the girl walking to school with both gloves on, smiling"
+   }
+  ]
+ },
+ {
+  "id": "kind-teacher",
+  "title": "كلمة تشجيع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌟",
+  "color": "#f39c12",
+  "moral": "كلمة حلوة بتقدر تخلي حد يكمل",
+  "chars": "a nine-year-old Egyptian girl named Yasmin with braids, and her art teacher",
+  "pages": [
+   {
+    "t": "ياسمين رسمت رسمة وحسّت إنها وحشة، وراحت ترميها في الزبالة.",
+    "p": "a girl holding a drawing over a bin in an art classroom"
+   },
+   {
+    "t": "المعلمة شافتها وقالت: «استنى، الألوان دي حلوة أوي»",
+    "b": "الألوان دي حلوة",
+    "p": "a teacher gently taking the drawing and looking at it"
+   },
+   {
+    "t": "المعلمة علّقت الرسمة على حيطة الفصل، وياسمين بقت تبص عليها كل يوم.",
+    "p": "the drawing pinned on a classroom wall, the girl looking at it"
+   },
+   {
+    "t": "بعد شهور، ياسمين رسمت أحلى رسمة في الفصل.",
+    "b": "أنا هكمّل",
+    "p": "the girl painting confidently at an easel"
+   },
+   {
+    "t": "عرفت إن كلمة تشجيع واحدة قدرت تغير حاجة جواها.",
+    "p": "the girl and the teacher smiling together in the art room"
+   }
+  ]
+ },
+ {
+  "id": "share-news",
+  "title": "خبر حلو",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎉",
+  "color": "#e74c3c",
+  "moral": "الفرحة بتكبر لما تتقسم",
+  "chars": "a seven-year-old Egyptian boy named Kareem in a blue t-shirt, and his sister",
+  "pages": [
+   {
+    "t": "كريم نجح في مسابقة الحساب، وجاله خبر وهو لوحده في البيت.",
+    "p": "a boy reading a paper with a happy surprised face in a living room"
+   },
+   {
+    "t": "فكّر إنه يستنى لحد ما حد يرجع، بس بعدين جري على أوضة أخته.",
+    "p": "the boy running to a bedroom door"
+   },
+   {
+    "t": "حكى لأخته، وهي زغرطت وضمّته، والبيت كله بقى ضحك.",
+    "b": "مبروك يا بطل!",
+    "p": "a sister hugging her brother happily in a bedroom"
+   },
+   {
+    "t": "لما ماما وبابا رجعوا، كريم حكى تاني، وفرحته كانت أكبر من الأول.",
+    "p": "the family celebrating together in a living room"
+   },
+   {
+    "t": "عرف إن الخبر الحلو بيبقى أحلى لما تحكيه لحد بيحبك.",
+    "p": "the boy smiling with his family around a table"
+   }
+  ]
+ },
+ {
+  "id": "slow-reader",
+  "title": "أنا بقرا براحتي",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#2471a3",
+  "moral": "القراءة براحتك أحسن من القراءة بسرعة",
+  "chars": "an eight-year-old Egyptian boy named Tamer in a green shirt, and his classmate",
+  "pages": [
+   {
+    "t": "تامر كان بيقرا ببطء، وأصحابه خلّصوا الصفحة وهو لسه في النص.",
+    "p": "a boy reading a book at a classroom desk while classmates read ahead"
+   },
+   {
+    "t": "حسّ إنه أضعف منهم، وسكت وما سألش.",
+    "b": "أنا بطيء؟",
+    "p": "the boy looking down at his book, sad"
+   },
+   {
+    "t": "المعلمة قالت: «القراءة مش مسابقة، كل واحد له سرعته»",
+    "b": "القراءة مش مسابقة",
+    "p": "a teacher kneeling beside the boy's desk talking kindly"
+   },
+   {
+    "t": "تامر قعد يقرا كل يوم عشر دقايق براحته، وفهم القصة كلها.",
+    "p": "the boy reading calmly at home in the evening"
+   },
+   {
+    "t": "بعد شهر، بقى يخلص الصفحة ويفهمها أحسن من أي حد بيقرا بسرعة.",
+    "p": "the boy answering confidently in class, teacher smiling"
+   }
+  ]
+ }
+]

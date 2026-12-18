@@ -131,3 +131,6 @@
 - **١٥١ حدوتة لايف** (٩٤ بصوت، ٥٧ بدون صوت). b20: doctor-visit, tidy-room, dark-room, ask-help منشورين؛ team-help ناقصة صورة (team-help-3). b12 ناقصة pigeon-letter-3.
 - الصور بقت بتفشل بتايم آوت أكتر من الأول (نفس البرومبتات القصيرة اللي كانت بتنجح). جرّب برومبت قصير جدًا للمشهد بس.
 - wake ٣:٣٠ص لمحاولة تانية.
+
+## ٤:٠٢ص — درس مهم في البرومبت
+لما قصّرت البرومبت لوصف المشهد بس، الصور طلعت **بزي فرعوني** (نقوش هيروغليفية وجلابيات قديمة) — مرفوضة. لازم البرومبت القصير يفضل فيه صراحة: `Modern-day Egyptian characters ... CONTEMPORARY modern Egyptian clothes (t-shirts, dresses, jeans) - NOT ancient Egyptian, no pharaoh costume, no hieroglyphs`. بعد إضافتها رجعت صح.

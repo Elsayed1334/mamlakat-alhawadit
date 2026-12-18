@@ -6341,5 +6341,89 @@ var STORIES=[
     "audio": ""
    }
   ]
+ },
+ {
+  "id": "pigeon-letter",
+  "title": "حمامة ورسالة",
+  "cat": "حيوانات",
+  "emoji": "🕊️",
+  "color": "#4a7a8c",
+  "moral": "الرسالة بتربط الناس",
+  "cover": "img/pigeon-letter/cover.webp",
+  "thumb": "img/pigeon-letter/thumb.webp",
+  "pages": [
+   {
+    "t": "جدو كان بيكتب رسالة لحفيدته في القرية، وربطها في رجل الحمامة.",
+    "b": null,
+    "img": "img/pigeon-letter/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الحمامة طارت بعيد، فوق البيوت والزرع، لحد ما وصلت القرية.",
+    "b": null,
+    "img": "img/pigeon-letter/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "نزلت قدام البنت، وهي عرفت الرسالة من الختم.",
+    "b": null,
+    "img": "img/pigeon-letter/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "فتحت الرسالة وقريت: «وحشتيني. جدو.» ففرحت جدًا.",
+    "b": "وحشتيني",
+    "img": "img/pigeon-letter/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ردّت بخط كبير: «وأنا كمان، هزورك الجمعة.» وربطت الرسالة تاني.",
+    "b": null,
+    "img": "img/pigeon-letter/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "team-help",
+  "title": "فصلنا ساعد بعضه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧑‍🤝‍🧑",
+  "color": "#8e44ad",
+  "moral": "لما نساعد بعض، الشغل بيخلص أسرع وأحلى",
+  "cover": "img/team-help/cover.webp",
+  "thumb": "img/team-help/thumb.webp",
+  "pages": [
+   {
+    "t": "المعلمة قالت للفصل: «محتاجين ننضف الفصل ونرتب المكتبة قبل آخر اليوم»",
+    "b": null,
+    "img": "img/team-help/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل واحد قال: «ده شغل كتير»، ومحدش بدأ.",
+    "b": null,
+    "img": "img/team-help/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رانيا قالت: «تعالوا نقسّم الشغل: ناس للكتب وناس للأرض وناس للسبورة»",
+    "b": "تعالوا نقسّم الشغل",
+    "img": "img/team-help/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "في نص ساعة الفصل بقى زي الجديد، وكل واحد كان فخور بحاجة عملها.",
+    "b": null,
+    "img": "img/team-help/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «شكرًا»، ورانيا عرفت إن الفريق بيخلص اللي محدش يقدر يعمله لوحده.",
+    "b": null,
+    "img": "img/team-help/5.webp",
+    "audio": ""
+   }
+  ]
  }
 ];

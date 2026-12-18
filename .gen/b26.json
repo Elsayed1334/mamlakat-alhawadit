@@ -1,0 +1,167 @@
+[
+ {
+  "id": "water-drink",
+  "title": "كوباية ماية",
+  "cat": "تعليمي",
+  "emoji": "💧",
+  "color": "#2980b9",
+  "moral": "شرب الماية بيخلي جسمك شغال",
+  "chars": "a seven-year-old Egyptian boy named Adam in a yellow t-shirt, and his mother",
+  "pages": [
+   {
+    "t": "آدم لعب كتير في الشمس وحس إن دماغه بتوجعه.",
+    "p": "a boy playing outdoors in the sun holding his head"
+   },
+   {
+    "t": "ماما قالت: «انت مش عيان، انت عطشان» وجابتله كوباية ماية.",
+    "b": "انت عطشان",
+    "p": "a mother handing a glass of water to her son"
+   },
+   {
+    "t": "شربها، وبعد شوية حس إنه رجع طبيعي.",
+    "p": "the boy drinking water from a glass in a kitchen"
+   },
+   {
+    "t": "بقى يشرب ماية كل شوية، وياخد قزازة معاه لما يلعب.",
+    "b": "مية كفاية",
+    "p": "the boy holding a water bottle outdoors"
+   },
+   {
+    "t": "آدم عرف إن الماية أرخص دواء في الدنيا.",
+    "p": "the boy smiling and pouring water into a bottle"
+   }
+  ]
+ },
+ {
+  "id": "tie-shoes",
+  "title": "أنا بربط جزمة",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#8e44ad",
+  "moral": "لو اتعلمت حاجة بنفسك مش هتحتاج حد",
+  "chars": "a six-year-old Egyptian girl named Nada in a red dress, and her older brother",
+  "pages": [
+   {
+    "t": "ندى كانت كل صبح تقول لأخوها: «اربطلي الجزمة»",
+    "p": "a girl holding her shoe out to her older brother"
+   },
+   {
+    "t": "أخوها قال: «تعالي أوريكي، هتعمليها بنفسك»",
+    "b": "هتعمليها بنفسك",
+    "p": "an older brother sitting beside his sister showing a shoelace"
+   },
+   {
+    "t": "جرّبت مرة واتنكّشت، وجرّبت تاني وطلعت العقدة.",
+    "p": "a girl practicing tying shoelaces on a shoe"
+   },
+   {
+    "t": "في اليوم التالت ربطتها لوحدها، وضحكت.",
+    "b": "عملتها!",
+    "p": "the girl smiling with her tied shoes"
+   },
+   {
+    "t": "ندى عرفت إن اللي بتتعلمه بإيدك بيفضل معاك.",
+    "p": "the girl walking happily wearing tied shoes"
+   }
+  ]
+ },
+ {
+  "id": "quiet-voice",
+  "title": "صوت هادي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#7d3c98",
+  "moral": "الصوت الهادي بيوصّل الكلام أحسن",
+  "chars": "a seven-year-old Egyptian girl named Malak in a purple dress, and her baby brother",
+  "pages": [
+   {
+    "t": "ملك كانت بتتكلم بصوت عالي في البيت، وأخوها الصغير صحى من النوم وبكى.",
+    "p": "a girl shouting indoors while a baby cries in a crib"
+   },
+   {
+    "t": "ماما قالت: «لو كلمتيني بصوت هادي هسمعك أحسن»",
+    "b": "صوت هادي",
+    "p": "a mother kneeling and speaking calmly to her daughter"
+   },
+   {
+    "t": "ملك جرّبت تتكلم بهدوء، ولقت ماما سامعاها من أول مرة.",
+    "p": "the girl talking quietly to her mother in a living room"
+   },
+   {
+    "t": "وأخوها رجع نام تاني، والبيت بقى هادي.",
+    "b": "البيت هادي",
+    "p": "the baby sleeping peacefully in a quiet room"
+   },
+   {
+    "t": "ملك عرفت إن الصوت الهادي بيوصّل الكلام، والصوت العالي بيزعّق بس.",
+    "p": "the girl whispering to her mother with a finger on her lips"
+   }
+  ]
+ },
+ {
+  "id": "own-mistake",
+  "title": "غلطة واعتراف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙋",
+  "color": "#16a085",
+  "moral": "الاعتراف بالغلط شجاعة مش ضعف",
+  "chars": "an eight-year-old Egyptian boy named Karim in a white shirt, and his teacher",
+  "pages": [
+   {
+    "t": "كريم كسر مسطرة زميله وهو بيلعب في الفصل، وخبّى القطع.",
+    "p": "a boy hiding broken pieces of a ruler under a desk in a classroom"
+   },
+   {
+    "t": "قعد طول الحصة قلقان ومش مركز.",
+    "b": "لو قلت هيعملوا فيّا إيه؟",
+    "p": "the boy looking worried at his desk in a classroom"
+   },
+   {
+    "t": "في الآخر راح للمعلمة وقال: «أنا كسرتها، أنا آسف»",
+    "b": "أنا كسرتها",
+    "p": "the boy standing in front of the teacher speaking honestly"
+   },
+   {
+    "t": "المعلمة قالت: «شكرًا إنك قلت الحقيقة، وهات مسطرة تانية بكرة»",
+    "p": "a teacher talking kindly with the boy at her desk"
+   },
+   {
+    "t": "كريم حس براحة أكبر من أي عقاب، وعرف إن الاعتراف شجاعة.",
+    "p": "the boy smiling and giving a new ruler to his classmate"
+   }
+  ]
+ },
+ {
+  "id": "save-power",
+  "title": "نور بيقفل",
+  "cat": "تعليمي",
+  "emoji": "💡",
+  "color": "#f39c12",
+  "moral": "تقفيل النور والموبايل بيوفّر كهربا",
+  "chars": "a seven-year-old Egyptian girl named Nour with braids, and her father",
+  "pages": [
+   {
+    "t": "نور كانت بتسيب النور مولّع في أوضة فاضية، والتليفزيون شغال لوحده.",
+    "p": "a girl leaving a room with the light and television on"
+   },
+   {
+    "t": "بابا قال: «كل لمبة مولّعة بتحسب في آخر الشهر»",
+    "b": "بتتحسب في آخر الشهر",
+    "p": "a father showing an electricity bill to his daughter"
+   },
+   {
+    "t": "نور بقت تقفل النور لما تخرج، وتفصل الشاحن بعد ما يتشحن.",
+    "p": "the girl switching off a light switch in a hallway"
+   },
+   {
+    "t": "آخر الشهر الفاتورة كانت أقل، وبابا فرح.",
+    "b": "الفاتورة قلت!",
+    "p": "a father and daughter looking happily at a bill"
+   },
+   {
+    "t": "نور عرفت إن الحاجات الصغيرة لما تتعمل كل يوم بتفرق.",
+    "p": "the girl unplugging a charger from the wall socket"
+   }
+  ]
+ }
+]

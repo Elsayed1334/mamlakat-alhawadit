@@ -16,6 +16,9 @@
 7. النشر: finish --no-push → gate.py → commit → rebase → push → تحقق ٢٠٠ + عدد stories.js اللايف.
 8. بعد كل نشر: سطر واحد لمين (العدد اللايف + الصور المستهلكة).
 
+## جاهز لليلة ٢٠ ديسمبر
+b30 (call-grandma, litter-bin, wait-bus, water-animals, extra-change) · b31 (first-swim, sleep-alone, carry-books, invite-alone, no-waste-food) · b32 (knock-door, hold-door, bird-nest, cover-mouth, fruit-snack) · b33 (tap-water, homework-first, read-book, try-again, share-notes) · b34 (thank-driver, body-safety, meal-together, spend-wise, help-mother-shop) = **٢٥ حدوتة / ١٢٥ صورة** جاهزة للصور.
+
 ## الواك
 - `wakeschedule-01MA5HTEGDDB3Q9FHK3ZW9SPZT` ١٢:٥٤ص: كمّل b28 وولّد صوره.
 

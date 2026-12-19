@@ -9545,5 +9545,220 @@ var STORIES=[
    }
   ],
   "audio": "audio/help-mother-shop.mp3"
+ },
+ {
+  "id": "help-lost-child",
+  "title": "الولد التايه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧭",
+  "color": "#1565c0",
+  "moral": "الطفل التايه محتاج حد كبير يساعده",
+  "cover": "img/help-lost-child/cover.webp",
+  "thumb": "img/help-lost-child/thumb.webp",
+  "pages": [
+   {
+    "t": "أحمد شاف ولد صغير بيعيط في السوق ومش لاقي أهله.",
+    "b": null,
+    "img": "img/help-lost-child/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الناس بتعدي، ومحدش واقف.",
+    "b": "حد يساعدني",
+    "img": "img/help-lost-child/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أحمد قرب منه وقال: «تعال معايا، هنستنى عند الباب»",
+    "b": "تعال معايا",
+    "img": "img/help-lost-child/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "وقفوا عند باب السوق، وبعد شوية أمه جت تجري.",
+    "b": null,
+    "img": "img/help-lost-child/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "أحمد عرف إن وقفة صغيرة ممكن تمنع مصيبة كبيرة.",
+    "b": null,
+    "img": "img/help-lost-child/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-lost-child.mp3"
+ },
+ {
+  "id": "no-lie",
+  "title": "أنا اللي كسرته",
+  "cat": "قيم وأخلاق",
+  "emoji": "💔",
+  "color": "#6a1b9a",
+  "moral": "الكذب بيكبر، والصدق بيريّح",
+  "cover": "img/no-lie/cover.webp",
+  "thumb": "img/no-lie/thumb.webp",
+  "pages": [
+   {
+    "t": "وائل كسر كوباية وهو بيلعب، وخاف يقول.",
+    "b": null,
+    "img": "img/no-lie/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا سأل: «مين كسرها؟» ووائل قال: «مش أنا»",
+    "b": "مش أنا",
+    "img": "img/no-lie/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية حس إن قلبه تقيل، ورجع قال الحقيقة.",
+    "b": null,
+    "img": "img/no-lie/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «أنا زعلان على الكوباية، بس مبسوط إنك قلت الحقيقة»",
+    "b": "قلت الحقيقة",
+    "img": "img/no-lie/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "وائل عرف إن الكذب بيكبر، والصدق بيريّح.",
+    "b": null,
+    "img": "img/no-lie/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-lie.mp3"
+ },
+ {
+  "id": "polite-guest",
+  "title": "زيارة أدب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "الضيوف بيسيبوا أثر حلو وراهم",
+  "cover": "img/polite-guest/cover.webp",
+  "thumb": "img/polite-guest/thumb.webp",
+  "pages": [
+   {
+    "t": "طارق راح يزور قرايبه، ودخل يجري من غير سلام.",
+    "b": null,
+    "img": "img/polite-guest/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «سلّم الأول، واستنى لحد ما يردوا»",
+    "b": "سلّم الأول",
+    "img": "img/polite-guest/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق سلّم وقعد، وسمع كلام الكبار من غير ما يقاطع.",
+    "b": null,
+    "img": "img/polite-guest/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما جه يمشي، شكرهم وقال: «كان يوم حلو»",
+    "b": "شكرًا",
+    "img": "img/polite-guest/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الأدب بيخلي الناس تستناك تاني.",
+    "b": null,
+    "img": "img/polite-guest/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/polite-guest.mp3"
+ },
+ {
+  "id": "clean-nails",
+  "title": "أظافري قصيرة",
+  "cat": "تعليمي",
+  "emoji": "✂️",
+  "color": "#f06292",
+  "moral": "الأظافر الطويلة بتخبي وسخ",
+  "cover": "img/clean-nails/cover.webp",
+  "thumb": "img/clean-nails/thumb.webp",
+  "pages": [
+   {
+    "t": "رودينا كانت بتحط إيدها على بُقها وهي بتلعب، وأظافرها طويلة.",
+    "b": null,
+    "img": "img/clean-nails/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «تعالي نقصّهم، الأظافر الطويلة بتخبي وسخ»",
+    "b": "نقصّهم",
+    "img": "img/clean-nails/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رودينا شافت الوسخ اللي كان تحت أظافرها.",
+    "b": null,
+    "img": "img/clean-nails/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقت تقص أظافرها كل أسبوع وتغسل إيديها كويس.",
+    "b": "بقيت نضيفة",
+    "img": "img/clean-nails/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن النضافة بتبدأ من حاجات صغيرة.",
+    "b": null,
+    "img": "img/clean-nails/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clean-nails.mp3"
+ },
+ {
+  "id": "queue-bread",
+  "title": "الطابور في الفرن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥖",
+  "color": "#f9a825",
+  "moral": "اللي يستنى دوره بياخد حقه",
+  "cover": "img/queue-bread/cover.webp",
+  "thumb": "img/queue-bread/thumb.webp",
+  "pages": [
+   {
+    "t": "سيد راح الفرن مع بابا، وكان في طابور طويل.",
+    "b": null,
+    "img": "img/queue-bread/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "سيد حاول يدخل قدام واحد، والراجل قاله: «فيه طابور يا ابني»",
+    "b": "فيه طابور",
+    "img": "img/queue-bread/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سيد وقف في الآخر، واستنى مع بابا.",
+    "b": null,
+    "img": "img/queue-bread/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما جه دوره، أخد العيش وهو مبسوط.",
+    "b": "دوري أنا",
+    "img": "img/queue-bread/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن حقك بييجي لما تستنى دورك.",
+    "b": null,
+    "img": "img/queue-bread/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/queue-bread.mp3"
  }
 ];

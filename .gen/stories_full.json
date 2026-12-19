@@ -8510,7 +8510,8 @@
     "img": "img/call-grandma/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/call-grandma.mp3"
  },
  {
   "id": "litter-bin",
@@ -8552,7 +8553,8 @@
     "img": "img/litter-bin/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/litter-bin.mp3"
  },
  {
   "id": "wait-bus",
@@ -8594,7 +8596,8 @@
     "img": "img/wait-bus/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/wait-bus.mp3"
  },
  {
   "id": "water-animals",
@@ -8636,7 +8639,8 @@
     "img": "img/water-animals/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/water-animals.mp3"
  },
  {
   "id": "extra-change",
@@ -8678,7 +8682,8 @@
     "img": "img/extra-change/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/extra-change.mp3"
  },
  {
   "id": "first-swim",
@@ -8720,7 +8725,8 @@
     "img": "img/first-swim/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/first-swim.mp3"
  },
  {
   "id": "sleep-alone",
@@ -8762,7 +8768,8 @@
     "img": "img/sleep-alone/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/sleep-alone.mp3"
  },
  {
   "id": "carry-books",
@@ -8804,7 +8811,8 @@
     "img": "img/carry-books/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/carry-books.mp3"
  },
  {
   "id": "invite-alone",
@@ -8846,7 +8854,8 @@
     "img": "img/invite-alone/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/invite-alone.mp3"
  },
  {
   "id": "no-waste-food",
@@ -8888,7 +8897,8 @@
     "img": "img/no-waste-food/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/no-waste-food.mp3"
  },
  {
   "id": "knock-door",
@@ -8930,7 +8940,8 @@
     "img": "img/knock-door/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/knock-door.mp3"
  },
  {
   "id": "hold-door",
@@ -8972,7 +8983,8 @@
     "img": "img/hold-door/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/hold-door.mp3"
  },
  {
   "id": "bird-nest",
@@ -9014,7 +9026,8 @@
     "img": "img/bird-nest/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/bird-nest.mp3"
  },
  {
   "id": "cover-mouth",
@@ -9056,7 +9069,8 @@
     "img": "img/cover-mouth/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/cover-mouth.mp3"
  },
  {
   "id": "fruit-snack",
@@ -9098,7 +9112,8 @@
     "img": "img/fruit-snack/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/fruit-snack.mp3"
  },
  {
   "id": "tap-water",
@@ -9140,7 +9155,8 @@
     "img": "img/tap-water/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/tap-water.mp3"
  },
  {
   "id": "homework-first",
@@ -9182,7 +9198,8 @@
     "img": "img/homework-first/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/homework-first.mp3"
  },
  {
   "id": "read-book",
@@ -9224,7 +9241,8 @@
     "img": "img/read-book/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/read-book.mp3"
  },
  {
   "id": "try-again",
@@ -9266,7 +9284,8 @@
     "img": "img/try-again/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/try-again.mp3"
  },
  {
   "id": "share-notes",
@@ -9308,7 +9327,8 @@
     "img": "img/share-notes/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/share-notes.mp3"
  },
  {
   "id": "thank-driver",
@@ -9350,7 +9370,8 @@
     "img": "img/thank-driver/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/thank-driver.mp3"
  },
  {
   "id": "body-safety",
@@ -9392,7 +9413,8 @@
     "img": "img/body-safety/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/body-safety.mp3"
  },
  {
   "id": "meal-together",
@@ -9434,7 +9456,8 @@
     "img": "img/meal-together/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/meal-together.mp3"
  },
  {
   "id": "spend-wise",
@@ -9476,7 +9499,8 @@
     "img": "img/spend-wise/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/spend-wise.mp3"
  },
  {
   "id": "help-mother-shop",
@@ -9516,6 +9540,217 @@
     "t": "عرف إن المساعدة مش طلب، هي إنك تشوف اللي محتاج وتعونه.",
     "b": null,
     "img": "img/help-mother-shop/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-mother-shop.mp3"
+ },
+ {
+  "id": "help-lost-child",
+  "title": "الولد التايه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧭",
+  "color": "#1565c0",
+  "moral": "الطفل التايه محتاج حد كبير يساعده",
+  "cover": "img/help-lost-child/cover.webp",
+  "thumb": "img/help-lost-child/thumb.webp",
+  "pages": [
+   {
+    "t": "أحمد شاف ولد صغير بيعيط في السوق ومش لاقي أهله.",
+    "b": null,
+    "img": "img/help-lost-child/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الناس بتعدي، ومحدش واقف.",
+    "b": "حد يساعدني",
+    "img": "img/help-lost-child/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أحمد قرب منه وقال: «تعال معايا، هنستنى عند الباب»",
+    "b": "تعال معايا",
+    "img": "img/help-lost-child/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "وقفوا عند باب السوق، وبعد شوية أمه جت تجري.",
+    "b": null,
+    "img": "img/help-lost-child/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "أحمد عرف إن وقفة صغيرة ممكن تمنع مصيبة كبيرة.",
+    "b": null,
+    "img": "img/help-lost-child/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "no-lie",
+  "title": "أنا اللي كسرته",
+  "cat": "قيم وأخلاق",
+  "emoji": "💔",
+  "color": "#6a1b9a",
+  "moral": "الكذب بيكبر، والصدق بيريّح",
+  "cover": "img/no-lie/cover.webp",
+  "thumb": "img/no-lie/thumb.webp",
+  "pages": [
+   {
+    "t": "وائل كسر كوباية وهو بيلعب، وخاف يقول.",
+    "b": null,
+    "img": "img/no-lie/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا سأل: «مين كسرها؟» ووائل قال: «مش أنا»",
+    "b": "مش أنا",
+    "img": "img/no-lie/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية حس إن قلبه تقيل، ورجع قال الحقيقة.",
+    "b": null,
+    "img": "img/no-lie/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «أنا زعلان على الكوباية، بس مبسوط إنك قلت الحقيقة»",
+    "b": "قلت الحقيقة",
+    "img": "img/no-lie/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "وائل عرف إن الكذب بيكبر، والصدق بيريّح.",
+    "b": null,
+    "img": "img/no-lie/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "polite-guest",
+  "title": "زيارة أدب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "الضيوف بيسيبوا أثر حلو وراهم",
+  "cover": "img/polite-guest/cover.webp",
+  "thumb": "img/polite-guest/thumb.webp",
+  "pages": [
+   {
+    "t": "طارق راح يزور قرايبه، ودخل يجري من غير سلام.",
+    "b": null,
+    "img": "img/polite-guest/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «سلّم الأول، واستنى لحد ما يردوا»",
+    "b": "سلّم الأول",
+    "img": "img/polite-guest/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق سلّم وقعد، وسمع كلام الكبار من غير ما يقاطع.",
+    "b": null,
+    "img": "img/polite-guest/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما جه يمشي، شكرهم وقال: «كان يوم حلو»",
+    "b": "شكرًا",
+    "img": "img/polite-guest/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الأدب بيخلي الناس تستناك تاني.",
+    "b": null,
+    "img": "img/polite-guest/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "clean-nails",
+  "title": "أظافري قصيرة",
+  "cat": "تعليمي",
+  "emoji": "✂️",
+  "color": "#f06292",
+  "moral": "الأظافر الطويلة بتخبي وسخ",
+  "cover": "img/clean-nails/cover.webp",
+  "thumb": "img/clean-nails/thumb.webp",
+  "pages": [
+   {
+    "t": "رودينا كانت بتحط إيدها على بُقها وهي بتلعب، وأظافرها طويلة.",
+    "b": null,
+    "img": "img/clean-nails/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «تعالي نقصّهم، الأظافر الطويلة بتخبي وسخ»",
+    "b": "نقصّهم",
+    "img": "img/clean-nails/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رودينا شافت الوسخ اللي كان تحت أظافرها.",
+    "b": null,
+    "img": "img/clean-nails/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقت تقص أظافرها كل أسبوع وتغسل إيديها كويس.",
+    "b": "بقيت نضيفة",
+    "img": "img/clean-nails/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن النضافة بتبدأ من حاجات صغيرة.",
+    "b": null,
+    "img": "img/clean-nails/5.webp",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "id": "queue-bread",
+  "title": "الطابور في الفرن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥖",
+  "color": "#f9a825",
+  "moral": "اللي يستنى دوره بياخد حقه",
+  "cover": "img/queue-bread/cover.webp",
+  "thumb": "img/queue-bread/thumb.webp",
+  "pages": [
+   {
+    "t": "سيد راح الفرن مع بابا، وكان في طابور طويل.",
+    "b": null,
+    "img": "img/queue-bread/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "سيد حاول يدخل قدام واحد، والراجل قاله: «فيه طابور يا ابني»",
+    "b": "فيه طابور",
+    "img": "img/queue-bread/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سيد وقف في الآخر، واستنى مع بابا.",
+    "b": null,
+    "img": "img/queue-bread/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما جه دوره، أخد العيش وهو مبسوط.",
+    "b": "دوري أنا",
+    "img": "img/queue-bread/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن حقك بييجي لما تستنى دورك.",
+    "b": null,
+    "img": "img/queue-bread/5.webp",
     "audio": ""
    }
   ]

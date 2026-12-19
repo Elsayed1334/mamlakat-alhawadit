@@ -1,0 +1,167 @@
+[
+ {
+  "id": "knock-door",
+  "title": "خبط قبل ما تدخل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#6d4c41",
+  "moral": "الاستئذان بيحترم خصوصية الناس",
+  "chars": "a seven-year-old Egyptian boy named Hany in a green t-shirt",
+  "pages": [
+   {
+    "t": "هاني كان بيدخل أوضة أخته من غير ما يخبط، ومرة لقاها بتغيّر هدومها.",
+    "p": "a boy opening a bedroom door without knocking"
+   },
+   {
+    "t": "أخته زعقت وقالت: «اخبط الأول واستنى رد»",
+    "b": "اخبط الأول",
+    "p": "a girl standing at her bedroom door talking to her brother"
+   },
+   {
+    "t": "هاني بقى يخبط ويستنى لحد ما حد يقول «اتفضل».",
+    "p": "a boy knocking on a closed bedroom door"
+   },
+   {
+    "t": "أخته بقت تفتحله وهو مبسوط، ومفيش زعل.",
+    "b": "اتفضل",
+    "p": "a sister opening her door and smiling at her brother"
+   },
+   {
+    "t": "عرف إن الباب المقفول مش حاجز، ده احترام.",
+    "p": "the boy sitting with his sister in her room talking"
+   }
+  ]
+ },
+ {
+  "id": "hold-door",
+  "title": "أمسك الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🫱",
+  "color": "#00838f",
+  "moral": "حاجة صغيرة بتعمل فرق",
+  "chars": "an eight-year-old Egyptian girl named Rania in a blue dress, at a building entrance",
+  "pages": [
+   {
+    "t": "رانيا كانت طالعة السلم ورا راجل كبير شايل شنطة تقيلة.",
+    "p": "a girl on stairs behind an older man carrying a heavy bag"
+   },
+   {
+    "t": "وقفت ومسكت الباب وقالت: «اتفضل»",
+    "b": "اتفضل",
+    "p": "a girl holding a door open for an older man"
+   },
+   {
+    "t": "الراجل شكرها ودخل وهو مرتاح.",
+    "p": "the older man thanking the girl at the doorway"
+   },
+   {
+    "t": "رانيا بقت تعمل كده مع كل حد، والناس بقت تبتسم ليها.",
+    "b": "شكرًا يا حبيبتي",
+    "p": "the girl holding a door for a woman with a child"
+   },
+   {
+    "t": "عرفت إن ثانية واحدة من وقتك بتفرق مع حد تاني.",
+    "p": "the girl smiling and walking up the stairs"
+   }
+  ]
+ },
+ {
+  "id": "bird-nest",
+  "title": "عش على الشباك",
+  "cat": "مغامرات",
+  "emoji": "🪺",
+  "color": "#7cb342",
+  "moral": "الرفق بالكائنات الصغيرة بيسعد القلب",
+  "chars": "a seven-year-old Egyptian boy named Fares in a white t-shirt, on a balcony",
+  "pages": [
+   {
+    "t": "فارس لقى عش صغير على شباك البلكونة فيه تلات بيضات.",
+    "p": "a small nest with eggs on a balcony window ledge"
+   },
+   {
+    "t": "كان عايز يلمسهم، فأمه قالت: «سيبهم، أمهم هترجع»",
+    "b": "سيبهم",
+    "p": "a mother talking to her son beside a balcony window"
+   },
+   {
+    "t": "فارس بقى يبص من بعيد كل يوم من غير ما يقرّب.",
+    "p": "a boy watching a nest from a distance on a balcony"
+   },
+   {
+    "t": "في يوم لقى تلات عصافير صغيرة فاتحة بُقهم.",
+    "b": "فقسوا!",
+    "p": "three small chicks in a nest on a window ledge"
+   },
+   {
+    "t": "عرف إن الصبر والرفق أحسن من إنه يلمس كل حاجة.",
+    "p": "the boy smiling at the birds from behind the balcony door"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth",
+  "title": "الكحة في الكوع",
+  "cat": "تعليمي",
+  "emoji": "🤧",
+  "color": "#039be5",
+  "moral": "لما تكح غطي بُقك عشان متعديش حد",
+  "chars": "a seven-year-old Egyptian boy named Ayman in a grey t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "أيمن كان بيكح في الفصل من غير ما يغطي بُقه.",
+    "p": "a boy coughing openly at his desk in a classroom"
+   },
+   {
+    "t": "المعلمة قالت: «كح في كوعك، مش في وش حد»",
+    "b": "في كوعك",
+    "p": "a teacher demonstrating coughing into an elbow"
+   },
+   {
+    "t": "أيمن بقى يكح في كوعه، ويغسل إيده بعدها.",
+    "p": "the boy coughing into his elbow at his desk"
+   },
+   {
+    "t": "زميله اللي جنبه ما مرضش، وأيمن خف بعد يومين.",
+    "b": "محدش مرض",
+    "p": "the boy washing his hands at a school sink"
+   },
+   {
+    "t": "عرف إن الحاجة الصغيرة دي بتحمي اللي حواليه.",
+    "p": "the boy sitting with his classmates smiling"
+   }
+  ]
+ },
+ {
+  "id": "fruit-snack",
+  "title": "فاكهة بدل حلويات",
+  "cat": "تعليمي",
+  "emoji": "🍎",
+  "color": "#e53935",
+  "moral": "السكريات الكتير بتتعب، والفاكهة بتقوّي",
+  "chars": "a six-year-old Egyptian girl named Malak in a yellow dress, and her mother",
+  "pages": [
+   {
+    "t": "ملك كانت بتاكل حلويات كل يوم، وسنانها بقت توجعها.",
+    "p": "a girl eating sweets while holding her cheek in pain"
+   },
+   {
+    "t": "ماما قالت: «خدي تفاحة أو موزة بدالها، وهتحبي الطعم»",
+    "b": "فاكهة بدالها",
+    "p": "a mother offering fruit to her daughter in a kitchen"
+   },
+   {
+    "t": "ملك جرّبت، ولقت التفاحة حلوة وسريعة.",
+    "p": "the girl eating an apple at the kitchen table"
+   },
+   {
+    "t": "سنانها بقت أحسن، وبقت تجري أكتر في اللعب.",
+    "b": "بقيت أقوى",
+    "p": "the girl running and playing outdoors"
+   },
+   {
+    "t": "عرفت إن الحلو حلو، بس مش كل يوم.",
+    "p": "the girl holding a bowl of fruit with a smile"
+   }
+  ]
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "id": "tap-water",
+  "title": "الحنفية المفتوحة",
+  "cat": "تعليمي",
+  "emoji": "🚰",
+  "color": "#29b6f6",
+  "moral": "المية مش بتخلص، بس ممكن تخلص من عندنا",
+  "chars": "a seven-year-old Egyptian boy named Sherif in a blue t-shirt",
+  "pages": [
+   {
+    "t": "شريف كان بيسيب الحنفية مفتوحة وهو بيغسل سنانه.",
+    "p": "a boy brushing his teeth with the tap running"
+   },
+   {
+    "t": "بابا قال: «اقفلها وانت بتفرش، وافتحها للشطف بس»",
+    "b": "اقفلها وانت بتفرش",
+    "p": "a father showing his son how to turn off a tap"
+   },
+   {
+    "t": "شريف جرّب، ولقى إنه مش محتاج الماية طول الوقت.",
+    "p": "the boy turning off the tap while brushing his teeth"
+   },
+   {
+    "t": "بقى يقفل الحنفية كويس بعد كل مرة، ولو شافها بتنقط يصلّحها.",
+    "b": "مفيش نقط",
+    "p": "the boy closing a tap firmly in a bathroom"
+   },
+   {
+    "t": "عرف إن كل قطرة بتتحسب.",
+    "p": "the boy smiling at a dry tap"
+   }
+  ]
+ },
+ {
+  "id": "homework-first",
+  "title": "الواجب قبل اللعب",
+  "cat": "تعليمي",
+  "emoji": "✏️",
+  "color": "#7b1fa2",
+  "moral": "اللي بيخلص شغله الأول بيلعب مرتاح",
+  "chars": "an eight-year-old Egyptian boy named Mahmoud in a red t-shirt, and his mother",
+  "pages": [
+   {
+    "t": "محمود كان بيرجع من المدرسة ويلعب على طول، وبعدين يفتكر الواجب بالليل.",
+    "p": "a boy playing with a ball while a school bag lies unopened"
+   },
+   {
+    "t": "ماما قالت: «ساعة واجب الأول، وبعدها لعب من غير قلق»",
+    "b": "واجب الأول",
+    "p": "a mother pointing at a desk with books"
+   },
+   {
+    "t": "محمود قعد يعمل الواجب وهو مش مبسوط في الأول.",
+    "p": "the boy writing homework at a desk"
+   },
+   {
+    "t": "خلص بدري، ونزل يلعب وهو مرتاح من غير ما يفكر في حاجة.",
+    "b": "خلصت!",
+    "p": "the boy running outside to play happily"
+   },
+   {
+    "t": "عرف إن الترتيب بيخلي اللعب أحلى.",
+    "p": "the boy putting his notebook back in his bag"
+   }
+  ]
+ },
+ {
+  "id": "read-book",
+  "title": "كتاب كل يوم",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#00897b",
+  "moral": "القراءة بتفتح لك أبواب",
+  "chars": "an eight-year-old Egyptian girl named Menna in an orange dress",
+  "pages": [
+   {
+    "t": "منة كانت بتزهق بسرعة ومش بتحب تقرا.",
+    "p": "a girl looking bored with a book closed on a table"
+   },
+   {
+    "t": "بابا جابلها كتاب فيه صور وقصص قصيرة، وقال: «صفحة كل يوم بس»",
+    "b": "صفحة كل يوم",
+    "p": "a father giving a picture book to his daughter"
+   },
+   {
+    "t": "منة قرأت صفحة، وبعدها الصفحة اللي بعدها.",
+    "p": "the girl reading a book in her room"
+   },
+   {
+    "t": "بعد شهر خلصت الكتاب، وطلبت كتاب تاني.",
+    "b": "خلصته!",
+    "p": "the girl holding a finished book and smiling"
+   },
+   {
+    "t": "عرفت إن العادة الصغيرة كل يوم بتبني حاجة كبيرة.",
+    "p": "the girl reading on a sofa with a stack of books"
+   }
+  ]
+ },
+ {
+  "id": "try-again",
+  "title": "حاول تاني",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔁",
+  "color": "#ef6c00",
+  "moral": "الفشل مش النهاية، هو محاولة",
+  "chars": "a nine-year-old Egyptian boy named Youssef in a blue shirt, learning to ride a bicycle",
+  "pages": [
+   {
+    "t": "يوسف وقع من العجلة وقال: «مش هعرف أسوقها أبدًا»",
+    "p": "a boy fallen beside a bicycle in a quiet street"
+   },
+   {
+    "t": "بابا ساعده يقف وقال: «جرّب تاني، وأنا ماسك الكرسي»",
+    "b": "جرّب تاني",
+    "p": "a father holding the bicycle seat for his son"
+   },
+   {
+    "t": "يوسف جرّب، ووقع تاني، وقام لوحده.",
+    "p": "a boy getting back on a bicycle after falling"
+   },
+   {
+    "t": "في المحاولة العاشرة مشي لوحده مسافة كبيرة.",
+    "b": "أنا عملتها!",
+    "p": "the boy riding the bicycle with his father clapping"
+   },
+   {
+    "t": "عرف إن كل وقعة كانت درس، مش خسارة.",
+    "p": "the boy smiling while riding the bicycle"
+   }
+  ]
+ },
+ {
+  "id": "share-notes",
+  "title": "ملاحظاتي لصاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#5c6bc0",
+  "moral": "اللي بتشاركه بيرجع لك مضاعف",
+  "chars": "a nine-year-old Egyptian girl named Heba in a green dress, and her classmate",
+  "pages": [
+   {
+    "t": "هبة كانت غايبة أسبوع عن المدرسة، ورجعت مش فاهمة حاجة.",
+    "p": "a girl sitting at a desk looking confused in a classroom"
+   },
+   {
+    "t": "زميلها في الفصل شافها وقال: «خدي ملاحظاتي»",
+    "b": "خدي ملاحظاتي",
+    "p": "a classmate handing notebooks to a girl at a desk"
+   },
+   {
+    "t": "هبة قرأت الملاحظات ولحقت الفصل.",
+    "p": "the girl reading a notebook carefully at her desk"
+   },
+   {
+    "t": "بعد فترة زميلها غاب، وهي ساعدته بنفس الطريقة.",
+    "b": "دورك",
+    "p": "the girl handing her notebook to a classmate"
+   },
+   {
+    "t": "عرفت إن اللي بتشاركه بيرجع لك في يوم محتاج.",
+    "p": "the two classmates smiling together"
+   }
+  ]
+ }
+]

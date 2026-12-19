@@ -1,0 +1,167 @@
+[
+ {
+  "id": "first-swim",
+  "title": "أول مرة أعوم",
+  "cat": "مغامرات",
+  "emoji": "🏊",
+  "color": "#0288d1",
+  "moral": "الخوف بيقل لما تجرب مع حد بيثق فيك",
+  "chars": "a seven-year-old Egyptian boy named Ali in blue swim shorts, and his swimming teacher",
+  "pages": [
+   {
+    "t": "علي وقف على حرف الحمام وخاف ينزل الماية.",
+    "p": "a boy standing at the edge of a swimming pool looking nervous"
+   },
+   {
+    "t": "المدرب قاله: «مش هسيبك، امسك إيدي»",
+    "b": "امسك إيدي",
+    "p": "a swimming teacher holding out his hand to the boy"
+   },
+   {
+    "t": "علي نزل، ومسك إيد المدرب، وبدأ يحرك رجليه.",
+    "p": "a boy in a pool holding his teacher's hand and kicking"
+   },
+   {
+    "t": "بعد كام يوم عرف يعوم لوحده مسافة صغيرة.",
+    "b": "أنا بعوم!",
+    "p": "the boy swimming a short distance on his own"
+   },
+   {
+    "t": "عرف إن الخوف طبيعي، والمهم مين ماسك إيدك أول مرة.",
+    "p": "the boy smiling in the pool with his teacher clapping"
+   }
+  ]
+ },
+ {
+  "id": "sleep-alone",
+  "title": "أنا بنام في أوضتي",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌙",
+  "color": "#3949ab",
+  "moral": "الاطمنان بيجي شوية شوية",
+  "chars": "a six-year-old Egyptian boy named Hamdy in blue pyjamas, and his mother",
+  "pages": [
+   {
+    "t": "حمدي كان بينام في أوضة ماما كل ليلة.",
+    "p": "a boy in pyjamas going to his mother's room at night"
+   },
+   {
+    "t": "ماما قالت: «تعالى نجرب تنام في أوضتك، والباب هيفضل مفتوح»",
+    "b": "الباب مفتوح",
+    "p": "a mother tucking her son into his own bed"
+   },
+   {
+    "t": "حمدي نام، وبعد شوية صحى وبص على الباب ولقاه مفتوح.",
+    "p": "a boy awake in bed looking at an open bedroom door"
+   },
+   {
+    "t": "نادّى ماما، وجت قعدت جنبه دقيقتين ورجعت.",
+    "b": "أنا هنا",
+    "p": "a mother sitting beside her son's bed at night"
+   },
+   {
+    "t": "بعد أسبوع بقى بينام لوحده من غير ما ينادي.",
+    "p": "the boy sleeping peacefully in his own bed"
+   }
+  ]
+ },
+ {
+  "id": "carry-books",
+  "title": "أشيل كتبي",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#5e35b1",
+  "moral": "اللي يشيل حاجته بنفسه بيبقى مسؤول",
+  "chars": "an eight-year-old Egyptian boy named Mostafa in a white t-shirt, and his mother at school",
+  "pages": [
+   {
+    "t": "مصطفى كان بيطلع من البيت ويسيب شنطته لماما تشيلها.",
+    "p": "a boy walking out while his mother carries his heavy school bag"
+   },
+   {
+    "t": "ماما قالت: «الشنطة دي حاجتك انت، شيلها بنفسك»",
+    "b": "شيلها بنفسك",
+    "p": "a mother handing a school bag to her son"
+   },
+   {
+    "t": "مصطفى شالها، وحس إنها تقيلة في الأول.",
+    "p": "the boy carrying his school bag on his back"
+   },
+   {
+    "t": "بقى يرتّبها كل يوم بالليل عشان تبقى أخف.",
+    "b": "رتّبتها",
+    "p": "the boy sorting books into his school bag"
+   },
+   {
+    "t": "عرف إن المسؤولية بتبدأ من حاجات صغيرة.",
+    "p": "the boy walking into school with his bag on his back"
+   }
+  ]
+ },
+ {
+  "id": "invite-alone",
+  "title": "تعالى تلعب معانا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤗",
+  "color": "#00897b",
+  "moral": "دعوة حد لوحده بتغير يومه",
+  "chars": "a nine-year-old Egyptian boy named Kareem in a red shirt, and a new classmate",
+  "pages": [
+   {
+    "t": "كريم شاف زميل جديد قاعد لوحده في الفسحة.",
+    "p": "a boy sitting alone on a bench in a school yard"
+   },
+   {
+    "t": "محدش كلمه، وكان بيبص على الأرض.",
+    "b": "لوحده",
+    "p": "the new boy looking down while others play"
+   },
+   {
+    "t": "كريم راحله وقال: «تعالى نلعب كورة معانا»",
+    "b": "تعالى نلعب",
+    "p": "a boy inviting a new classmate to play"
+   },
+   {
+    "t": "الزميل ابتسم وقام يجري معاهم.",
+    "p": "children playing football together in the school yard"
+   },
+   {
+    "t": "كريم عرف إن كلمة واحدة ممكن تخلي حد يحس إنه مكانه هنا.",
+    "p": "the two boys walking together laughing"
+   }
+  ]
+ },
+ {
+  "id": "no-waste-food",
+  "title": "متسيبش أكل",
+  "cat": "تعليمي",
+  "emoji": "🍚",
+  "color": "#c0ca33",
+  "moral": "الأكل نعمة، متسيبش منه في الطبق",
+  "chars": "a seven-year-old Egyptian girl named Salma in a pink t-shirt, and her father",
+  "pages": [
+   {
+    "t": "سلمى كانت بتحط أكل كتير في طبقها وبتسيب نصه.",
+    "p": "a girl with a plate full of food she is not eating"
+   },
+   {
+    "t": "بابا قال: «خدي اللي هتاكليه بس، الباقي لغيرك»",
+    "b": "خدي اللي هتاكليه",
+    "p": "a father talking gently to his daughter at the table"
+   },
+   {
+    "t": "سلمى بقت تاخد كمية صغيرة وتزيد لو عايزة.",
+    "p": "the girl serving a small portion of food onto her plate"
+   },
+   {
+    "t": "بقى طبقها بيخلص، ومفيش أكل بيروح في الزبالة.",
+    "b": "طبق فاضي",
+    "p": "a clean empty plate on the table"
+   },
+   {
+    "t": "عرفت إن الأكل نعمة، والزبالة مش مكانه.",
+    "p": "the girl helping carry plates to the kitchen"
+   }
+  ]
+ }
+]

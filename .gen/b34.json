@@ -1,0 +1,167 @@
+[
+ {
+  "id": "thank-driver",
+  "title": "شكرًا يا أسطى",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚕",
+  "color": "#f9a825",
+  "moral": "شكر اللي بيوصلك بيفرق",
+  "chars": "a seven-year-old Egyptian girl named Amira in a pink dress, and a taxi driver",
+  "pages": [
+   {
+    "t": "أميرة وماما ركبوا تاكسي، وأميرة نزلت جري من غير كلمة.",
+    "p": "a girl stepping out of a taxi quickly"
+   },
+   {
+    "t": "ماما قالت: «الراجل وصّلنا بأمان، نقوله شكرًا»",
+    "b": "نقوله شكرًا",
+    "p": "a mother talking to her daughter beside a taxi"
+   },
+   {
+    "t": "أميرة رجعت وقالت: «شكرًا يا أسطى»",
+    "b": "شكرًا يا أسطى",
+    "p": "a girl thanking a taxi driver through the window"
+   },
+   {
+    "t": "السواق ابتسم وقال: «ربنا يخليكي»",
+    "p": "a taxi driver smiling and waving at the girl"
+   },
+   {
+    "t": "أميرة بقت تشكر كل حد بيساعدها، وبقت الناس تحبها.",
+    "p": "the girl smiling and waving at the taxi as it drives away"
+   }
+  ]
+ },
+ {
+  "id": "body-safety",
+  "title": "جسمي ملكي",
+  "cat": "تعليمي",
+  "emoji": "🛡️",
+  "color": "#c62828",
+  "moral": "جسمك ملكك، ومحدش يلمسك بطريقة مش مريحة",
+  "chars": "a seven-year-old Egyptian girl named Jana in a green dress, and her mother",
+  "pages": [
+   {
+    "t": "جنّة كانت واقفة في الشارع، وجاء حد غريب وحاول يمسكها.",
+    "p": "a girl standing on a street while an adult reaches toward her"
+   },
+   {
+    "t": "جنّة بعدت بسرعة وقالت بصوت عالي: «لأ!»",
+    "b": "لأ!",
+    "p": "the girl stepping back and raising her hand"
+   },
+   {
+    "t": "جرت لماما وحكيتلها كل اللي حصل.",
+    "p": "the girl running to her mother on the street"
+   },
+   {
+    "t": "ماما سمعتها وطمنتها وقالت: «عملتي صح، قوليلي دايماً»",
+    "b": "قوليلي دايماً",
+    "p": "a mother hugging her daughter and listening"
+   },
+   {
+    "t": "جنّة عرفت إن جسمها ملكها، وإن «لأ» بصوت عالي حقها.",
+    "p": "the girl holding her mother's hand and looking confident"
+   }
+  ]
+ },
+ {
+  "id": "meal-together",
+  "title": "أكل من غير شاشة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#455a64",
+  "moral": "وقت الأكل للكلام مش للشاشة",
+  "chars": "an eight-year-old Egyptian boy named Fady in a white t-shirt, with his family at dinner",
+  "pages": [
+   {
+    "t": "فادي كان بيقعد على السفرة والموبايل في إيده، ومش بيسمع حد.",
+    "p": "a boy at a dinner table looking at a phone"
+   },
+   {
+    "t": "بابا قال: «السفرة وقتنا كلنا، سيب الموبايل على جنب»",
+    "b": "سيب الموبايل",
+    "p": "a father talking to his son at the dinner table"
+   },
+   {
+    "t": "فادي حط الموبايل بعيد، وسمع حكاية أخته.",
+    "p": "a family eating together and talking at a table"
+   },
+   {
+    "t": "ضحكوا كتير، وفادي حكى عن يومه.",
+    "b": "ضحكنا كتير",
+    "p": "a boy laughing with his family at dinner"
+   },
+   {
+    "t": "عرف إن نص ساعة من غير شاشة أحلى من ساعتين معاها.",
+    "p": "the boy smiling at his family across the table"
+   }
+  ]
+ },
+ {
+  "id": "spend-wise",
+  "title": "أصرف فلوسي",
+  "cat": "تعليمي",
+  "emoji": "💰",
+  "color": "#00897b",
+  "moral": "الفلوس ليها خطة، مش مزاج",
+  "chars": "a nine-year-old Egyptian boy named Nader in a blue t-shirt, and his father",
+  "pages": [
+   {
+    "t": "نادر كان بياخد مصروفه ويصرفه كله في يوم واحد.",
+    "p": "a boy spending coins at a kiosk"
+   },
+   {
+    "t": "بابا قال: «قسّمه: حاجة تحبها، وحاجة تحتاجها، وحاجة توفّرها»",
+    "b": "قسّمه تلات حاجات",
+    "p": "a father talking with his son about money at a table"
+   },
+   {
+    "t": "نادر عمل تلات علب: للعب، وللمدرسة، وللتوفير.",
+    "p": "a boy putting coins into three labelled tins"
+   },
+   {
+    "t": "بعد شهر كان عنده فلوس يجيب حاجة كبيرة كان نفسه فيها.",
+    "b": "جمعت!",
+    "p": "the boy holding a small box of saved coins happily"
+   },
+   {
+    "t": "عرف إن الصرف بذكاء أحلى من الصرف بسرعة.",
+    "p": "the boy smiling while putting a coin in the savings tin"
+   }
+  ]
+ },
+ {
+  "id": "help-mother-shop",
+  "title": "مع ماما في السوق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#8e24aa",
+  "moral": "المساعدة في الشغل بيخفف عن اللي بيتعب",
+  "chars": "a seven-year-old Egyptian boy named Hossam in a yellow t-shirt, and his mother at a market",
+  "pages": [
+   {
+    "t": "حسام كان بيمشي مع ماما في السوق وهي شايلة كل الأكياس.",
+    "p": "a mother carrying heavy shopping bags with her son walking beside her"
+   },
+   {
+    "t": "حسام قال: «هاتي أنا أشيل كيس»",
+    "b": "أنا أشيل كيس",
+    "p": "a boy taking a shopping bag from his mother"
+   },
+   {
+    "t": "شال كيسين، وماما شكرته وارتاحت.",
+    "p": "the boy carrying shopping bags beside his mother"
+   },
+   {
+    "t": "في البيت ساعد يرتّب الأكل في المطبخ.",
+    "b": "خلصنا بسرعة",
+    "p": "the boy helping put groceries in kitchen cupboards"
+   },
+   {
+    "t": "عرف إن المساعدة مش طلب، هي إنك تشوف اللي محتاج وتعونه.",
+    "p": "the boy smiling with his mother in the kitchen"
+   }
+  ]
+ }
+]

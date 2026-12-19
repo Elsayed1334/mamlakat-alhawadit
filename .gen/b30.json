@@ -1,0 +1,167 @@
+[
+ {
+  "id": "call-grandma",
+  "title": "تليفون لتيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#ad1457",
+  "moral": "السؤال عن الكبار بيفرحهم",
+  "chars": "a seven-year-old Egyptian girl named Dalia in a purple t-shirt, and her grandmother on the phone",
+  "pages": [
+   {
+    "t": "داليا كانت بتلعب، وماما قالت: «تيتة وحشانا، كلميها»",
+    "p": "a girl playing on the floor while her mother speaks to her"
+   },
+   {
+    "t": "داليا اتصلت وقالت: «إزيك يا تيتة؟»",
+    "b": "إزيك يا تيتة؟",
+    "p": "a girl holding a phone and talking happily"
+   },
+   {
+    "t": "تيتة ضحكت وحكيتلها عن الزرع اللي في البلكونة.",
+    "p": "an elderly woman smiling while talking on a phone at home"
+   },
+   {
+    "t": "داليا بقت تكلمها كل يومين، وتيتة بقت تستنى المكالمة.",
+    "b": "مستنياكي",
+    "p": "the girl laughing on the phone while sitting on a sofa"
+   },
+   {
+    "t": "عرفت إن مكالمة دقيقتين بتغير يوم كامل.",
+    "p": "the girl waving at the phone before ending the call"
+   }
+  ]
+ },
+ {
+  "id": "litter-bin",
+  "title": "الزبالة في السلة",
+  "cat": "تعليمي",
+  "emoji": "🗑️",
+  "color": "#558b2f",
+  "moral": "الشارع النضيف بيبدأ من إيدك",
+  "chars": "a seven-year-old Egyptian boy named Tamer in a yellow t-shirt",
+  "pages": [
+   {
+    "t": "تامر كان بياكل لب في الشارع ويرمي القشر على الأرض.",
+    "p": "a boy eating seeds outdoors and dropping shells on the ground"
+   },
+   {
+    "t": "البواب شاف وقاله: «الشارع ده بيتك، متوسخهوش»",
+    "b": "الشارع بيتك",
+    "p": "a doorman talking to the boy in front of a building"
+   },
+   {
+    "t": "تامر جمع القشر في كيس وحطه في السلة.",
+    "p": "a boy putting rubbish into a street bin"
+   },
+   {
+    "t": "بقى كل ما ياكل حاجة يحط الزبالة في جيبه لحد السلة.",
+    "b": "في السلة",
+    "p": "the boy putting a wrapper into a bin with a smile"
+   },
+   {
+    "t": "عرف إن الشارع النضيف مش شغل عامل النظافة لوحده.",
+    "p": "the boy walking on a clean street"
+   }
+  ]
+ },
+ {
+  "id": "wait-bus",
+  "title": "استنى في المحطة",
+  "cat": "تعليمي",
+  "emoji": "🚌",
+  "color": "#0277bd",
+  "moral": "الاستنى في المكان الصح بيحميك",
+  "chars": "an eight-year-old Egyptian boy named Rafik in a grey t-shirt, and his father",
+  "pages": [
+   {
+    "t": "رفيق كان بينزل يجري في الشارع عشان يلحق الأتوبيس.",
+    "p": "a boy running into a street toward a bus"
+   },
+   {
+    "t": "بابا مسكه وقال: «مستناه في المحطة، مش في نص الشارع»",
+    "b": "في المحطة",
+    "p": "a father holding his son's hand at a bus stop"
+   },
+   {
+    "t": "وقفوا في المحطة، والأتوبيس جه ووقف ليهم.",
+    "p": "a father and son waiting at a bus stop as a bus arrives"
+   },
+   {
+    "t": "رفيق ركب وهو مطمن، ومفيش عربية قربت منه.",
+    "b": "أمان",
+    "p": "the boy stepping onto a bus with his father"
+   },
+   {
+    "t": "عرف إن الجري في الشارع بيوفر دقيقة وبيخسر حاجات كبيرة.",
+    "p": "the boy sitting by the bus window looking calm"
+   }
+  ]
+ },
+ {
+  "id": "water-animals",
+  "title": "مية للعصافير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🐦",
+  "color": "#00838f",
+  "moral": "الرحمة بالحيوان أجرها كبير",
+  "chars": "a six-year-old Egyptian girl named Hana in a white dress, on a rooftop",
+  "pages": [
+   {
+    "t": "حنا شافت عصافير واقفة على السور في عز الحر.",
+    "p": "small birds on a wall under bright sun"
+   },
+   {
+    "t": "جابت طبق صغير وحطت فيه ماية على السطح.",
+    "b": "مية للعصافير",
+    "p": "a girl placing a shallow dish of water on a rooftop"
+   },
+   {
+    "t": "العصافير نزلت تشرب، وحنا بصّت من بعيد.",
+    "p": "birds drinking water from a dish on a rooftop"
+   },
+   {
+    "t": "بقت تغير الماية كل يوم، والعصافير بقت تيجي كل يوم.",
+    "b": "بقوا يجوا كل يوم",
+    "p": "the girl refilling the water dish on the roof"
+   },
+   {
+    "t": "عرفت إن طبق ماية صغير ممكن ينقذ حياة.",
+    "p": "the girl watching birds fly from the rooftop with a smile"
+   }
+  ]
+ },
+ {
+  "id": "extra-change",
+  "title": "الباقي الزيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪙",
+  "color": "#6a1b9a",
+  "moral": "الفلوس اللي مش من حقك مش بترتاح معاك",
+  "chars": "an eight-year-old Egyptian boy named Sobhy in a blue shirt, at a small shop",
+  "pages": [
+   {
+    "t": "سبحي اشترى حاجة ودفع، والبياع رجّعله باقي أكتر من حقه.",
+    "p": "a boy at a small shop counter receiving coins"
+   },
+   {
+    "t": "سبحي فرح في الأول، وفكّر ياخدهم ويجري.",
+    "b": "فلوس زيادة",
+    "p": "the boy holding coins and looking at them"
+   },
+   {
+    "t": "بس حس إن ده مش من حقه، ورجع للبياع.",
+    "p": "the boy walking back to the shop counter"
+   },
+   {
+    "t": "البياع شكره وقال: «انت أمين، تعال اشترِ من عندي كل يوم»",
+    "b": "انت أمين",
+    "p": "a shopkeeper smiling and thanking the boy"
+   },
+   {
+    "t": "سبحي عرف إن الأمانة بتكسب ثقة أكبر من أي فلوس.",
+    "p": "the boy smiling and putting the coins back on the counter"
+   }
+  ]
+ }
+]

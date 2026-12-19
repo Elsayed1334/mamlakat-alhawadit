@@ -9975,5 +9975,220 @@ var STORIES=[
    }
   ],
   "audio": "audio/wash-face.mp3"
+ },
+ {
+  "id": "class-speech",
+  "title": "أتكلم قدام الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎤",
+  "color": "#7e57c2",
+  "moral": "الكلام قدام الناس بيتعلم بالتدريب",
+  "cover": "img/class-speech/cover.webp",
+  "thumb": "img/class-speech/thumb.webp",
+  "pages": [
+   {
+    "t": "ريم كان لازم تشرح حاجة قدام الفصل، وخافت تنسى الكلام.",
+    "b": null,
+    "img": "img/class-speech/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «اكتبي أفكارك على ورقة، واقري منها»",
+    "b": "اكتبي أفكارك",
+    "img": "img/class-speech/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ريم كتبت تلات جمل، ووقفت قدام زمايلها.",
+    "b": null,
+    "img": "img/class-speech/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قرأت الجمل، وسمعوا كلهم، وصفّقوا ليها.",
+    "b": "عملتها!",
+    "img": "img/class-speech/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن التحضير بيقتل الخوف.",
+    "b": null,
+    "img": "img/class-speech/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/class-speech.mp3"
+ },
+ {
+  "id": "tidy-bed",
+  "title": "سريري مرتّب",
+  "cat": "تعليمي",
+  "emoji": "🛏️",
+  "color": "#5c6bc0",
+  "moral": "أول شغل اليوم بيدي إحساس إنك تقدر",
+  "cover": "img/tidy-bed/cover.webp",
+  "thumb": "img/tidy-bed/thumb.webp",
+  "pages": [
+   {
+    "t": "إسماعيل كان بيقوم من السرير ويسيبه مكرّكب.",
+    "b": null,
+    "img": "img/tidy-bed/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «ابدأ يومك بسرير مرتّب، هتحس إنك عملت حاجة»",
+    "b": "سرير مرتّب",
+    "img": "img/tidy-bed/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "إسماعيل اتعلّم يظبط الملاية والمخدة.",
+    "b": null,
+    "img": "img/tidy-bed/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى يعملها كل صبح، وأوضته بقت أحلى.",
+    "b": "خلصت",
+    "img": "img/tidy-bed/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن البداية الصغيرة بتخلي باقي اليوم أسهل.",
+    "b": null,
+    "img": "img/tidy-bed/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/tidy-bed.mp3"
+ },
+ {
+  "id": "kind-nickname",
+  "title": "بلاش أسماء وحشة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚫",
+  "color": "#d81b60",
+  "moral": "الاسم الوحش بيوجع أكتر من الضرب",
+  "cover": "img/kind-nickname/cover.webp",
+  "thumb": "img/kind-nickname/thumb.webp",
+  "pages": [
+   {
+    "t": "تامر كان بينادي زميله باسم وحش كل يوم.",
+    "b": null,
+    "img": "img/kind-nickname/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميله بقى بيقعد لوحده ومش بيتكلم.",
+    "b": "مش مبسوط",
+    "img": "img/kind-nickname/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة شرحت إن الاسم الوحش بيوجع زي الضربة.",
+    "b": null,
+    "img": "img/kind-nickname/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تامر اعتذر، وبقى يناديه باسمه الحقيقي.",
+    "b": "آسف يا صاحبي",
+    "img": "img/kind-nickname/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجعوا صحاب، وزميله بقى يضحك تاني.",
+    "b": null,
+    "img": "img/kind-nickname/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/kind-nickname.mp3"
+ },
+ {
+  "id": "homework-help-sis",
+  "title": "أساعد أختي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#00838f",
+  "moral": "اللي يعرف حاجة يعلّمها",
+  "cover": "img/homework-help-sis/cover.webp",
+  "thumb": "img/homework-help-sis/thumb.webp",
+  "pages": [
+   {
+    "t": "أخت نسمة كانت بتعيط في الواجب، ومش فاهمة مسألة.",
+    "b": null,
+    "img": "img/homework-help-sis/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "نسمة قعدت جنبها وقالت: «تعالي نحلها مع بعض»",
+    "b": "مع بعض",
+    "img": "img/homework-help-sis/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "شرحتلها خطوة خطوة لحد ما فهمت.",
+    "b": null,
+    "img": "img/homework-help-sis/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أختها كتبت المسألة لوحدها وضحكت.",
+    "b": "فهمتها!",
+    "img": "img/homework-help-sis/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نسمة عرفت إن التعليم بيرجع للي علّم.",
+    "b": null,
+    "img": "img/homework-help-sis/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/homework-help-sis.mp3"
+ },
+ {
+  "id": "quiet-library",
+  "title": "هدوء في المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#455a64",
+  "moral": "مكان الهدوء محتاج صوت واطي",
+  "cover": "img/quiet-library/cover.webp",
+  "thumb": "img/quiet-library/thumb.webp",
+  "pages": [
+   {
+    "t": "نبيل كان بيتكلم بصوت عالي وهو في المكتبة.",
+    "b": null,
+    "img": "img/quiet-library/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمين المكتبة قاله: «في ناس بتقرا، صوتك بيلخبطهم»",
+    "b": "ناس بتقرا",
+    "img": "img/quiet-library/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "نبيل بصّ حواليه، ولقى ناس بتركز في الكتب.",
+    "b": null,
+    "img": "img/quiet-library/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى يكلم صاحبه بصوت واطي، أو يكتبله على ورقة.",
+    "b": "بصوت واطي",
+    "img": "img/quiet-library/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن احترام المكان جزء من إنك تحب القراية.",
+    "b": null,
+    "img": "img/quiet-library/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/quiet-library.mp3"
  }
 ];

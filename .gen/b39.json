@@ -1,0 +1,167 @@
+[
+ {
+  "id": "sleep-early-school",
+  "title": "نوم بدري",
+  "cat": "تعليمي",
+  "emoji": "😴",
+  "color": "#3949ab",
+  "moral": "النوم بدري بيخلي الصبح سهل",
+  "chars": "an eight-year-old Egyptian boy named Sherif in blue pyjamas, and his mother",
+  "pages": [
+   {
+    "t": "شريف كان بيسهر على التابلت، وبعدين يبقى تعبان الصبح.",
+    "p": "a boy using a tablet late at night in bed"
+   },
+   {
+    "t": "ماما قالت: «اقفل التابلت الساعة تسعة، الصبح هيبقى أسهل»",
+    "b": "الساعة تسعة",
+    "p": "a mother talking to her son in his bedroom"
+   },
+   {
+    "t": "شريف جرّب ينام بدري، صحى من نفسه قبل المنبه.",
+    "p": "a boy waking up rested in the morning light"
+   },
+   {
+    "t": "فطر وخرج في وقته، ودخل الفصل صاحي.",
+    "b": "صاحي ونشيط",
+    "p": "the boy walking to school in the morning"
+   },
+   {
+    "t": "عرف إن الليل للراحة، والنهار للشغل واللعب.",
+    "p": "the boy smiling at his desk in class"
+   }
+  ]
+ },
+ {
+  "id": "honest-grade",
+  "title": "درجة مش من حقي",
+  "cat": "قيم وأخلاق",
+  "emoji": "📊",
+  "color": "#6a1b9a",
+  "moral": "الدرجة اللي مش من حقك مش هتفرحك",
+  "chars": "a nine-year-old Egyptian boy named Adel in a blue shirt, and his teacher",
+  "pages": [
+   {
+    "t": "المعلمة غلطت وحسبت لعادل درجة زيادة.",
+    "p": "a teacher writing marks in a notebook at her desk"
+   },
+   {
+    "t": "عادل فرح في الأول، وبعدين حس إنه مش مرتاح.",
+    "b": "مش مرتاح",
+    "p": "a boy looking at a test paper with a worried face"
+   },
+   {
+    "t": "راح للمعلمة وقالها: «الدرجة دي زيادة»",
+    "b": "الدرجة دي زيادة",
+    "p": "a boy standing at the teacher's desk holding a paper"
+   },
+   {
+    "t": "المعلمة صحّحت الدرجة وشكرته قدام الفصل.",
+    "p": "a teacher smiling and thanking the boy in class"
+   },
+   {
+    "t": "عادل حس بفرحة أكبر من الدرجة نفسها.",
+    "p": "the boy smiling while sitting at his desk"
+   }
+  ]
+ },
+ {
+  "id": "help-elder-street",
+  "title": "شنطة تقيلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#8e24aa",
+  "moral": "مساعدة الكبار في الشارع واجب صغير",
+  "chars": "a nine-year-old Egyptian girl named Yasmin in a pink t-shirt, and an elderly woman",
+  "pages": [
+   {
+    "t": "ياسمين شافت ست كبيرة شايلة شنطة تقيلة على السلم.",
+    "p": "an elderly woman carrying a heavy bag on stairs"
+   },
+   {
+    "t": "ياسمين قربت وقالت: «أشيلها معاكي؟»",
+    "b": "أشيلها معاكي؟",
+    "p": "a girl offering to help an elderly woman"
+   },
+   {
+    "t": "شالوا الشنطة سوا لحد باب الشقة.",
+    "p": "a girl and an elderly woman carrying a bag together"
+   },
+   {
+    "t": "الست دعتلها وقالت: «ربنا يخليكي»",
+    "b": "ربنا يخليكي",
+    "p": "an elderly woman thanking the girl at a doorway"
+   },
+   {
+    "t": "ياسمين عرفت إن المساعدة مالهاش سن.",
+    "p": "the girl smiling and walking back down the stairs"
+   }
+  ]
+ },
+ {
+  "id": "keep-secret",
+  "title": "سر صاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤐",
+  "color": "#00897b",
+  "moral": "سر صاحبك أمانة",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a green t-shirt, and his friend",
+  "pages": [
+   {
+    "t": "صاحب طارق حكاه سر، وقاله: «متقولش لحد»",
+    "p": "two boys talking quietly in a school corridor"
+   },
+   {
+    "t": "طارق حس إنه عايز يحكي لصحابه التانيين.",
+    "b": "أقوله؟",
+    "p": "a boy thinking while other children play nearby"
+   },
+   {
+    "t": "افتكر إن صاحبه ائتمنه، وسكت.",
+    "p": "the boy closing his mouth and nodding"
+   },
+   {
+    "t": "صاحبه عرف إنه مبيحكيش، وبقى يثق فيه أكتر.",
+    "b": "بثق فيك",
+    "p": "two friends smiling at each other"
+   },
+   {
+    "t": "طارق عرف إن السر أمانة، مش حكاية تتقال.",
+    "p": "the boy putting a finger to his lips and smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-veg",
+  "title": "غسل الخضار",
+  "cat": "تعليمي",
+  "emoji": "🥕",
+  "color": "#ef6c00",
+  "moral": "الخضار محتاج غسل قبل الأكل",
+  "chars": "a seven-year-old Egyptian girl named Aya in a white t-shirt, and her mother in the kitchen",
+  "pages": [
+   {
+    "t": "آية كانت بتاخد طماطم وتاكلها على طول من غير غسل.",
+    "p": "a girl holding an unwashed tomato in a kitchen"
+   },
+   {
+    "t": "ماما قالت: «عليها تراب وجراثيم، اغسليها الأول»",
+    "b": "اغسليها الأول",
+    "p": "a mother showing her daughter a bowl of vegetables"
+   },
+   {
+    "t": "آية غسلت الطماطم والخيار في الماية.",
+    "p": "a girl washing tomatoes under a tap"
+   },
+   {
+    "t": "بقى الأكل طعمه أحلى وهي مطمنة.",
+    "b": "نضيفة",
+    "p": "the girl eating a washed tomato at the table"
+   },
+   {
+    "t": "عرفت إن الغسل خطوة صغيرة بتحمي صحة كبيرة.",
+    "p": "the girl drying vegetables on a cloth"
+   }
+  ]
+ }
+]

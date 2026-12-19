@@ -1,0 +1,167 @@
+[
+ {
+  "id": "share-toy",
+  "title": "لعبتي لصاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ef6c00",
+  "moral": "اللعبة بتكبر لما تلعبها مع حد",
+  "chars": "a seven-year-old Egyptian boy named Bassem in a blue t-shirt, and his friend",
+  "pages": [
+   {
+    "t": "باسم كان بيلعب بعربيته لوحده، وصاحبه قاعد بيبص.",
+    "p": "a boy playing alone with a toy car while a friend watches"
+   },
+   {
+    "t": "باسم فكّر: لو لعبنا مع بعض هتبقى أحلى.",
+    "b": "تعالى نلعب",
+    "p": "a boy holding out a toy car to his friend"
+   },
+   {
+    "t": "لعبوا مع بعض، وكل واحد كان بيجري بالعربية شوية.",
+    "p": "two boys playing with a toy car on the floor"
+   },
+   {
+    "t": "الوقت عدّي بسرعة، ومفيش خناق.",
+    "b": "دورك",
+    "p": "two boys laughing while playing together"
+   },
+   {
+    "t": "باسم عرف إن اللعبة بتكبر لما تلعبها مع حد.",
+    "p": "the two boys putting the toy away together"
+   }
+  ]
+ },
+ {
+  "id": "noise-neighbor",
+  "title": "صوتنا للجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔇",
+  "color": "#546e7a",
+  "moral": "جيرانك بيسمعوك، فخلي صوتك محترم",
+  "chars": "an eight-year-old Egyptian boy named Hany in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "هاني وأصحابه كانوا بيلعبوا كورة في الصالة بصوت عالي.",
+    "p": "children playing ball loudly inside a flat"
+   },
+   {
+    "t": "ماما قالت: «الجيران تحتنا بيسمعوا، والبيبي بتاعهم بينام»",
+    "b": "الجيران بيسمعوا",
+    "p": "a mother talking to her son in a living room"
+   },
+   {
+    "t": "هاني وأصحابه نزلوا يلعبوا في الشارع.",
+    "p": "children taking a ball down the stairs"
+   },
+   {
+    "t": "الجار قابله وقاله: «شكرًا يا هاني، البيبي نام»",
+    "b": "شكرًا يا هاني",
+    "p": "a neighbour thanking the boy at the building entrance"
+   },
+   {
+    "t": "عرف إن الاحترام مش كلام، ده صوت واطي ووقت مناسب.",
+    "p": "the boy smiling at his neighbour"
+   }
+  ]
+ },
+ {
+  "id": "help-dad",
+  "title": "أساعد بابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛠️",
+  "color": "#6d4c41",
+  "moral": "المساعدة مش مخصوصة على حد",
+  "chars": "a seven-year-old Egyptian girl named Shaimaa in a yellow t-shirt, and her father",
+  "pages": [
+   {
+    "t": "بابا كان بيركّب رف في الحيطة لوحده.",
+    "p": "a father fixing a shelf on a wall with a drill"
+   },
+   {
+    "t": "شيماء وقفت وقالت: «أنا أقدر أمسك المسمار»",
+    "b": "أقدر أساعد",
+    "p": "a girl standing beside her father holding a screw"
+   },
+   {
+    "t": "شيماء مسكت المسمار، وبابا ثبّت الرف.",
+    "p": "a girl holding a screw while her father uses a screwdriver"
+   },
+   {
+    "t": "الرف طلع مستوي، وبابا قال: «عملناها سوا»",
+    "b": "عملناها سوا",
+    "p": "a father and daughter looking at a shelf on the wall"
+   },
+   {
+    "t": "عرفت إن المساعدة مش مخصوصة على حد.",
+    "p": "the girl smiling at her father holding a small toolbox"
+   }
+  ]
+ },
+ {
+  "id": "polite-refuse",
+  "title": "لأ من غير زعل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙅",
+  "color": "#00838f",
+  "moral": "الرفض بأدب بيحفظ الصداقة",
+  "chars": "a nine-year-old Egyptian girl named Dina in a green t-shirt, and a friend",
+  "pages": [
+   {
+    "t": "صحاب دينا عرضوا عليها يلعبوا في وقت الواجب.",
+    "p": "children calling a girl to play while her books are open"
+   },
+   {
+    "t": "دينا كانت عايزة تلعب، بس عندها واجب.",
+    "b": "عندي واجب",
+    "p": "a girl looking at her homework on a desk"
+   },
+   {
+    "t": "قالت: «مش هينفع دلوقتي، بعد نص ساعة أجي»",
+    "b": "بعد نص ساعة",
+    "p": "a girl talking politely to her friends"
+   },
+   {
+    "t": "خلصت واجبها ونزلت، ولعبوا كلهم.",
+    "p": "children playing together in a courtyard"
+   },
+   {
+    "t": "عرفت إن الرفض بأدب بيحفظ الصداقة.",
+    "p": "the girl laughing with her friends"
+   }
+  ]
+ },
+ {
+  "id": "clean-shoes",
+  "title": "جزمة نضيفة",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#7cb342",
+  "moral": "الاهتمام بالتفاصيل بيدل على شخصيتك",
+  "chars": "an eight-year-old Egyptian boy named Magdy in a grey t-shirt",
+  "pages": [
+   {
+    "t": "مجدى كان بيروح المدرسة وجزمته مليانة تراب.",
+    "p": "a boy with dusty shoes at a school gate"
+   },
+   {
+    "t": "صاحبه قاله: «جزمتك وسخة» وخاف يضحكوا عليه.",
+    "b": "جزمتك وسخة",
+    "p": "a boy pointing at his friend's dusty shoes"
+   },
+   {
+    "t": "مجدى بقى ينضّف جزمته كل مسا بفرشاة صغيرة.",
+    "p": "a boy brushing his shoes at home"
+   },
+   {
+    "t": "تاني يوم دخل الفصل وجزمته لامعة.",
+    "b": "شكلها حلو",
+    "p": "the boy walking into a classroom with clean shoes"
+   },
+   {
+    "t": "عرف إن الاهتمام بالتفاصيل بيدل على شخصيتك.",
+    "p": "the boy putting his shoes neatly by the door"
+   }
+  ]
+ }
+]

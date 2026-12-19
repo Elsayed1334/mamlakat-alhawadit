@@ -1,0 +1,167 @@
+[
+ {
+  "id": "class-speech",
+  "title": "أتكلم قدام الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎤",
+  "color": "#7e57c2",
+  "moral": "الكلام قدام الناس بيتعلم بالتدريب",
+  "chars": "a nine-year-old Egyptian girl named Reem in a purple dress, in a classroom",
+  "pages": [
+   {
+    "t": "ريم كان لازم تشرح حاجة قدام الفصل، وخافت تنسى الكلام.",
+    "p": "a girl standing nervously in front of a classroom"
+   },
+   {
+    "t": "المعلمة قالت: «اكتبي أفكارك على ورقة، واقري منها»",
+    "b": "اكتبي أفكارك",
+    "p": "a teacher talking to a girl at her desk"
+   },
+   {
+    "t": "ريم كتبت تلات جمل، ووقفت قدام زمايلها.",
+    "p": "the girl standing with a small paper in her hand"
+   },
+   {
+    "t": "قرأت الجمل، وسمعوا كلهم، وصفّقوا ليها.",
+    "b": "عملتها!",
+    "p": "classmates clapping for a girl in the classroom"
+   },
+   {
+    "t": "عرفت إن التحضير بيقتل الخوف.",
+    "p": "the girl smiling and sitting back at her desk"
+   }
+  ]
+ },
+ {
+  "id": "tidy-bed",
+  "title": "سريري مرتّب",
+  "cat": "تعليمي",
+  "emoji": "🛏️",
+  "color": "#5c6bc0",
+  "moral": "أول شغل اليوم بيدي إحساس إنك تقدر",
+  "chars": "a seven-year-old Egyptian boy named Ismail in a blue t-shirt, and his father",
+  "pages": [
+   {
+    "t": "إسماعيل كان بيقوم من السرير ويسيبه مكرّكب.",
+    "p": "a messy unmade bed in a bedroom"
+   },
+   {
+    "t": "بابا قال: «ابدأ يومك بسرير مرتّب، هتحس إنك عملت حاجة»",
+    "b": "سرير مرتّب",
+    "p": "a father showing his son how to make a bed"
+   },
+   {
+    "t": "إسماعيل اتعلّم يظبط الملاية والمخدة.",
+    "p": "a boy making his bed with a blanket"
+   },
+   {
+    "t": "بقى يعملها كل صبح، وأوضته بقت أحلى.",
+    "b": "خلصت",
+    "p": "the boy smiling at a neatly made bed"
+   },
+   {
+    "t": "عرف إن البداية الصغيرة بتخلي باقي اليوم أسهل.",
+    "p": "the boy standing in his tidy room in the morning"
+   }
+  ]
+ },
+ {
+  "id": "kind-nickname",
+  "title": "بلاش أسماء وحشة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚫",
+  "color": "#d81b60",
+  "moral": "الاسم الوحش بيوجع أكتر من الضرب",
+  "chars": "an eight-year-old Egyptian boy named Tamer in a green t-shirt, and a classmate",
+  "pages": [
+   {
+    "t": "تامر كان بينادي زميله باسم وحش كل يوم.",
+    "p": "a boy calling out to a classmate in a school yard"
+   },
+   {
+    "t": "زميله بقى بيقعد لوحده ومش بيتكلم.",
+    "b": "مش مبسوط",
+    "p": "a boy sitting alone looking sad"
+   },
+   {
+    "t": "المعلمة شرحت إن الاسم الوحش بيوجع زي الضربة.",
+    "p": "a teacher talking to the class about kind words"
+   },
+   {
+    "t": "تامر اعتذر، وبقى يناديه باسمه الحقيقي.",
+    "b": "آسف يا صاحبي",
+    "p": "a boy apologising to his classmate"
+   },
+   {
+    "t": "رجعوا صحاب، وزميله بقى يضحك تاني.",
+    "p": "the two boys laughing together in the school yard"
+   }
+  ]
+ },
+ {
+  "id": "homework-help-sis",
+  "title": "أساعد أختي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#00838f",
+  "moral": "اللي يعرف حاجة يعلّمها",
+  "chars": "a nine-year-old Egyptian girl named Nesma in a blue dress, and her younger sister",
+  "pages": [
+   {
+    "t": "أخت نسمة كانت بتعيط في الواجب، ومش فاهمة مسألة.",
+    "p": "a small girl crying over homework at a table"
+   },
+   {
+    "t": "نسمة قعدت جنبها وقالت: «تعالي نحلها مع بعض»",
+    "b": "مع بعض",
+    "p": "an older sister sitting beside her younger sister at a desk"
+   },
+   {
+    "t": "شرحتلها خطوة خطوة لحد ما فهمت.",
+    "p": "two sisters working on homework together"
+   },
+   {
+    "t": "أختها كتبت المسألة لوحدها وضحكت.",
+    "b": "فهمتها!",
+    "p": "the younger girl writing happily at the desk"
+   },
+   {
+    "t": "نسمة عرفت إن التعليم بيرجع للي علّم.",
+    "p": "the two sisters smiling at each other"
+   }
+  ]
+ },
+ {
+  "id": "quiet-library",
+  "title": "هدوء في المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#455a64",
+  "moral": "مكان الهدوء محتاج صوت واطي",
+  "chars": "a seven-year-old Egyptian boy named Nabil in a white t-shirt, in a library",
+  "pages": [
+   {
+    "t": "نبيل كان بيتكلم بصوت عالي وهو في المكتبة.",
+    "p": "a boy talking loudly in a library"
+   },
+   {
+    "t": "أمين المكتبة قاله: «في ناس بتقرا، صوتك بيلخبطهم»",
+    "b": "ناس بتقرا",
+    "p": "a librarian asking a boy to lower his voice"
+   },
+   {
+    "t": "نبيل بصّ حواليه، ولقى ناس بتركز في الكتب.",
+    "p": "people reading quietly at tables in a library"
+   },
+   {
+    "t": "بقى يكلم صاحبه بصوت واطي، أو يكتبله على ورقة.",
+    "b": "بصوت واطي",
+    "p": "two boys whispering at a library table"
+   },
+   {
+    "t": "عرف إن احترام المكان جزء من إنك تحب القراية.",
+    "p": "the boy reading quietly at a table"
+   }
+  ]
+ }
+]

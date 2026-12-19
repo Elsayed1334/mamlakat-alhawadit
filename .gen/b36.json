@@ -1,0 +1,166 @@
+[
+ {
+  "id": "no-spit",
+  "title": "متبصقش في الشارع",
+  "cat": "تعليمي",
+  "emoji": "🚯",
+  "color": "#546e7a",
+  "moral": "الشارع النضيف بيحترم اللي فيه",
+  "chars": "a seven-year-old Egyptian boy named Ashraf in a blue t-shirt",
+  "pages": [
+   {
+    "t": "أشرف كان بيبصق على الأرض وهو ماشي في الشارع.",
+    "p": "a boy walking on a street and spitting on the pavement"
+   },
+   {
+    "t": "بابا قاله: «ده بيتنا كلنا، ومحدش يحب يمشي على أرض وسخة»",
+    "b": "ده بيتنا كلنا",
+    "p": "a father talking to his son on the street"
+   },
+   {
+    "t": "أشرف بقى يستخدم منديل، ويرمي في السلة.",
+    "p": "a boy using a tissue and putting it in a bin"
+   },
+   {
+    "t": "أصحابه شافوه وعملوا زيه.",
+    "b": "خد منديل",
+    "p": "a boy offering a tissue to his friend"
+   },
+   {
+    "t": "عرف إن النضافة عادة بتنتشر زي الكحة.",
+    "p": "the boy walking on a clean pavement"
+   }
+  ]
+ },
+ {
+  "id": "clean-ears",
+  "title": "وداني نضيفة",
+  "cat": "تعليمي",
+  "emoji": "👂",
+  "color": "#8d6e63",
+  "moral": "النضافة بتحميك من الوجع",
+  "chars": "a six-year-old Egyptian girl named Aseel in a yellow dress, and her mother",
+  "pages": [
+   {
+    "t": "أصيل كانت بتسمع بصعوبة في المدرسة، وأذنها كانت بتوجعها.",
+    "p": "a girl holding her ear in a classroom"
+   },
+   {
+    "t": "الدكتور قال: «ودانك محتاجة نضافة بس، من غير أعواد»",
+    "b": "من غير أعواد",
+    "p": "a doctor examining a girl's ear in a clinic"
+   },
+   {
+    "t": "ماما علّمتها تغسل ودانها بالماية والصابون في الحمام.",
+    "p": "a mother washing her daughter's ear with a cloth"
+   },
+   {
+    "t": "أصيل بقت تسمع كويس، والوجع راح.",
+    "b": "بسمع كويس",
+    "p": "the girl smiling in a classroom"
+   },
+   {
+    "t": "عرفت إن النضافة بتحمي من الوجع، مش بس بتحسّن الشكل.",
+    "p": "the girl drying her face with a towel"
+   }
+  ]
+ },
+ {
+  "id": "help-librarian",
+  "title": "كتب المكتبة",
+  "cat": "تعليمي",
+  "emoji": "📕",
+  "color": "#6d4c41",
+  "moral": "ترتيب الحاجة بيرجّعها لأصحابها",
+  "chars": "a nine-year-old Egyptian boy named Fady in a grey t-shirt, in a school library",
+  "pages": [
+   {
+    "t": "فادي شاف كتب مرمية على أرض المكتبة.",
+    "p": "books scattered on the floor of a school library"
+   },
+   {
+    "t": "أمين المكتبة كان بيرتّبهم لوحده.",
+    "p": "a librarian sorting books alone on shelves"
+   },
+   {
+    "t": "فادي قال: «أقدر أساعدك؟»",
+    "b": "أقدر أساعدك؟",
+    "p": "a boy asking a librarian to help"
+   },
+   {
+    "t": "رتّبوا الكتب مع بعض على الرفوف.",
+    "p": "a boy and a librarian putting books on shelves"
+   },
+   {
+    "t": "عرف إن الترتيب بيرجّع الحاجة لأصحابها.",
+    "p": "the boy smiling while holding a book in the library"
+   }
+  ]
+ },
+ {
+  "id": "share-pencil",
+  "title": "قلم لصاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#ff7043",
+  "moral": "حاجة صغيرة ممكن تنقذ حصة كاملة",
+  "chars": "an eight-year-old Egyptian girl named Basma in a green t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "بسمة شافت زميلها بيدوّر على قلم ومش لاقي.",
+    "p": "a boy searching his desk for a pencil in a classroom"
+   },
+   {
+    "t": "كان هيقعد من غير ما يكتب، والحصة بدأت.",
+    "b": "مفيش قلم",
+    "p": "a boy looking worried at his empty desk"
+   },
+   {
+    "t": "بسمة طلعت قلم زيادة وقالت: «خد ده»",
+    "b": "خد ده",
+    "p": "a girl handing a pencil to her classmate"
+   },
+   {
+    "t": "زميلها كتب الحصة كلها وشكرها.",
+    "p": "the boy writing with the pencil and smiling"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة ممكن تنقذ حصة كاملة.",
+    "p": "the two classmates working together at their desks"
+   }
+  ]
+ },
+ {
+  "id": "wash-face",
+  "title": "وش نضيف",
+  "cat": "تعليمي",
+  "emoji": "🧼",
+  "color": "#26a69a",
+  "moral": "الوش النضيف بيصحّي",
+  "chars": "a seven-year-old Egyptian boy named Gamal in a red t-shirt, and his mother",
+  "pages": [
+   {
+    "t": "جمال كان بيصحى من النوم ويطلع المدرسة على طول.",
+    "p": "a boy waking up with messy hair and sleepy eyes"
+   },
+   {
+    "t": "ماما قالت: «اغسل وشك الأول، الماية بتصحّي»",
+    "b": "اغسل وشك",
+    "p": "a mother guiding her son to a bathroom sink"
+   },
+   {
+    "t": "جمال غسل وشه، وحس إنه فتح عينه.",
+    "p": "a boy washing his face at a bathroom sink"
+   },
+   {
+    "t": "بقى يغسل وشه كل صبح، وبقى يوصل المدرسة صاحي.",
+    "b": "بقيت صاحي",
+    "p": "the boy smiling in the mirror with a clean face"
+   },
+   {
+    "t": "عرف إن دقيقتين في الحمام بتغير الصبح كله.",
+    "p": "the boy walking out of the bathroom with a towel"
+   }
+  ]
+ }
+]

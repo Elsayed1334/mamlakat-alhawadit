@@ -1,0 +1,167 @@
+[
+ {
+  "id": "help-lost-child",
+  "title": "الولد التايه",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧭",
+  "color": "#1565c0",
+  "moral": "الطفل التايه محتاج حد كبير يساعده",
+  "chars": "a nine-year-old Egyptian boy named Ahmed in a green t-shirt, in a busy market",
+  "pages": [
+   {
+    "t": "أحمد شاف ولد صغير بيعيط في السوق ومش لاقي أهله.",
+    "p": "a small child crying in a busy market crowd"
+   },
+   {
+    "t": "الناس بتعدي، ومحدش واقف.",
+    "b": "حد يساعدني",
+    "p": "people walking past a crying child in a market"
+   },
+   {
+    "t": "أحمد قرب منه وقال: «تعال معايا، هنستنى عند الباب»",
+    "b": "تعال معايا",
+    "p": "a boy leading a smaller child by the hand in a market"
+   },
+   {
+    "t": "وقفوا عند باب السوق، وبعد شوية أمه جت تجري.",
+    "p": "a mother running toward her child at a market entrance"
+   },
+   {
+    "t": "أحمد عرف إن وقفة صغيرة ممكن تمنع مصيبة كبيرة.",
+    "p": "the boy smiling as the mother hugs her child"
+   }
+  ]
+ },
+ {
+  "id": "no-lie",
+  "title": "أنا اللي كسرته",
+  "cat": "قيم وأخلاق",
+  "emoji": "💔",
+  "color": "#6a1b9a",
+  "moral": "الكذب بيكبر، والصدق بيريّح",
+  "chars": "a seven-year-old Egyptian boy named Wael in a yellow t-shirt, and his father",
+  "pages": [
+   {
+    "t": "وائل كسر كوباية وهو بيلعب، وخاف يقول.",
+    "p": "a boy standing beside broken glass on a kitchen floor"
+   },
+   {
+    "t": "بابا سأل: «مين كسرها؟» ووائل قال: «مش أنا»",
+    "b": "مش أنا",
+    "p": "a father asking his son about a broken glass"
+   },
+   {
+    "t": "بعد شوية حس إن قلبه تقيل، ورجع قال الحقيقة.",
+    "p": "the boy sitting alone looking sad"
+   },
+   {
+    "t": "بابا قال: «أنا زعلان على الكوباية، بس مبسوط إنك قلت الحقيقة»",
+    "b": "قلت الحقيقة",
+    "p": "a father sitting with his son talking calmly"
+   },
+   {
+    "t": "وائل عرف إن الكذب بيكبر، والصدق بيريّح.",
+    "p": "the boy helping sweep the glass with his father"
+   }
+  ]
+ },
+ {
+  "id": "polite-guest",
+  "title": "زيارة أدب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "الضيوف بيسيبوا أثر حلو وراهم",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a white shirt, visiting relatives",
+  "pages": [
+   {
+    "t": "طارق راح يزور قرايبه، ودخل يجري من غير سلام.",
+    "p": "a boy entering a relative's home quickly without greeting"
+   },
+   {
+    "t": "ماما قالت: «سلّم الأول، واستنى لحد ما يردوا»",
+    "b": "سلّم الأول",
+    "p": "a mother guiding her son at a doorway"
+   },
+   {
+    "t": "طارق سلّم وقعد، وسمع كلام الكبار من غير ما يقاطع.",
+    "p": "a boy greeting relatives and sitting politely"
+   },
+   {
+    "t": "لما جه يمشي، شكرهم وقال: «كان يوم حلو»",
+    "b": "شكرًا",
+    "p": "the boy thanking his relatives at the door"
+   },
+   {
+    "t": "عرف إن الأدب بيخلي الناس تستناك تاني.",
+    "p": "the boy waving goodbye at the door"
+   }
+  ]
+ },
+ {
+  "id": "clean-nails",
+  "title": "أظافري قصيرة",
+  "cat": "تعليمي",
+  "emoji": "✂️",
+  "color": "#f06292",
+  "moral": "الأظافر الطويلة بتخبي وسخ",
+  "chars": "a six-year-old Egyptian girl named Rodaina in a purple dress, and her mother",
+  "pages": [
+   {
+    "t": "رودينا كانت بتحط إيدها على بُقها وهي بتلعب، وأظافرها طويلة.",
+    "p": "a girl with long fingernails holding her hand near her face"
+   },
+   {
+    "t": "ماما قالت: «تعالي نقصّهم، الأظافر الطويلة بتخبي وسخ»",
+    "b": "نقصّهم",
+    "p": "a mother trimming her daughter's nails at a table"
+   },
+   {
+    "t": "رودينا شافت الوسخ اللي كان تحت أظافرها.",
+    "p": "a girl looking at her hands after trimming nails"
+   },
+   {
+    "t": "بقت تقص أظافرها كل أسبوع وتغسل إيديها كويس.",
+    "b": "بقيت نضيفة",
+    "p": "the girl washing her hands at a bathroom sink"
+   },
+   {
+    "t": "عرفت إن النضافة بتبدأ من حاجات صغيرة.",
+    "p": "the girl smiling at her clean hands"
+   }
+  ]
+ },
+ {
+  "id": "queue-bread",
+  "title": "الطابور في الفرن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥖",
+  "color": "#f9a825",
+  "moral": "اللي يستنى دوره بياخد حقه",
+  "chars": "a nine-year-old Egyptian boy named Sayed in a blue t-shirt, at a bakery",
+  "pages": [
+   {
+    "t": "سيد راح الفرن مع بابا، وكان في طابور طويل.",
+    "p": "a long queue of people outside a bakery"
+   },
+   {
+    "t": "سيد حاول يدخل قدام واحد، والراجل قاله: «فيه طابور يا ابني»",
+    "b": "فيه طابور",
+    "p": "a man pointing to a queue at a bakery"
+   },
+   {
+    "t": "سيد وقف في الآخر، واستنى مع بابا.",
+    "p": "a boy standing in a queue with his father"
+   },
+   {
+    "t": "لما جه دوره، أخد العيش وهو مبسوط.",
+    "b": "دوري أنا",
+    "p": "the boy receiving bread at the bakery counter"
+   },
+   {
+    "t": "عرف إن حقك بييجي لما تستنى دورك.",
+    "p": "the boy walking home with bread in a paper bag"
+   }
+  ]
+ }
+]

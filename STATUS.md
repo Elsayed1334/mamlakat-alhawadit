@@ -23,5 +23,8 @@
 - الموقع اللايف بيتأخر ١–٤ دقايق بعد الـpush؛ اتأكد من GitHub raw قبل ما تقلق.
 - سطر واحد لمين بعد كل نشر: العدد اللايف + الصور المستهلكة النهاردة.
 
+## مكتوب ومستني صور
+b38 (share-toy, noise-neighbor, help-dad, polite-refuse, clean-shoes) · b39 (sleep-early-school, honest-grade, help-elder-street, keep-secret, wash-veg) — **١٠ حدوتات / ٥٠ صورة**، نصوصهم اتبعتت لمين والصوت جاي.
+
 ## الواك
 - `wakeschedule-01MA5JKFW5NV2SBDDJCJ3GXBY6` قديم — بيتجدد كل يوم ١٢:١٠ص.

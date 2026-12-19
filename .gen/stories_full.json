@@ -9800,7 +9800,8 @@
     "img": "img/no-spit/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/no-spit.mp3"
  },
  {
   "id": "clean-ears",
@@ -9842,7 +9843,8 @@
     "img": "img/clean-ears/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/clean-ears.mp3"
  },
  {
   "id": "help-librarian",
@@ -9884,7 +9886,8 @@
     "img": "img/help-librarian/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/help-librarian.mp3"
  },
  {
   "id": "share-pencil",
@@ -9926,7 +9929,8 @@
     "img": "img/share-pencil/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/share-pencil.mp3"
  },
  {
   "id": "wash-face",
@@ -9968,7 +9972,8 @@
     "img": "img/wash-face/5.webp",
     "audio": ""
    }
-  ]
+  ],
+  "audio": "audio/wash-face.mp3"
  },
  {
   "id": "class-speech",

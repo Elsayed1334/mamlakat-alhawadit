@@ -9760,5 +9760,220 @@ var STORIES=[
    }
   ],
   "audio": "audio/queue-bread.mp3"
+ },
+ {
+  "id": "no-spit",
+  "title": "متبصقش في الشارع",
+  "cat": "تعليمي",
+  "emoji": "🚯",
+  "color": "#546e7a",
+  "moral": "الشارع النضيف بيحترم اللي فيه",
+  "cover": "img/no-spit/cover.webp",
+  "thumb": "img/no-spit/thumb.webp",
+  "pages": [
+   {
+    "t": "أشرف كان بيبصق على الأرض وهو ماشي في الشارع.",
+    "b": null,
+    "img": "img/no-spit/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قاله: «ده بيتنا كلنا، ومحدش يحب يمشي على أرض وسخة»",
+    "b": "ده بيتنا كلنا",
+    "img": "img/no-spit/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أشرف بقى يستخدم منديل، ويرمي في السلة.",
+    "b": null,
+    "img": "img/no-spit/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أصحابه شافوه وعملوا زيه.",
+    "b": "خد منديل",
+    "img": "img/no-spit/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن النضافة عادة بتنتشر زي الكحة.",
+    "b": null,
+    "img": "img/no-spit/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-spit.mp3"
+ },
+ {
+  "id": "clean-ears",
+  "title": "وداني نضيفة",
+  "cat": "تعليمي",
+  "emoji": "👂",
+  "color": "#8d6e63",
+  "moral": "النضافة بتحميك من الوجع",
+  "cover": "img/clean-ears/cover.webp",
+  "thumb": "img/clean-ears/thumb.webp",
+  "pages": [
+   {
+    "t": "أصيل كانت بتسمع بصعوبة في المدرسة، وأذنها كانت بتوجعها.",
+    "b": null,
+    "img": "img/clean-ears/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الدكتور قال: «ودانك محتاجة نضافة بس، من غير أعواد»",
+    "b": "من غير أعواد",
+    "img": "img/clean-ears/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما علّمتها تغسل ودانها بالماية والصابون في الحمام.",
+    "b": null,
+    "img": "img/clean-ears/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أصيل بقت تسمع كويس، والوجع راح.",
+    "b": "بسمع كويس",
+    "img": "img/clean-ears/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن النضافة بتحمي من الوجع، مش بس بتحسّن الشكل.",
+    "b": null,
+    "img": "img/clean-ears/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clean-ears.mp3"
+ },
+ {
+  "id": "help-librarian",
+  "title": "كتب المكتبة",
+  "cat": "تعليمي",
+  "emoji": "📕",
+  "color": "#6d4c41",
+  "moral": "ترتيب الحاجة بيرجّعها لأصحابها",
+  "cover": "img/help-librarian/cover.webp",
+  "thumb": "img/help-librarian/thumb.webp",
+  "pages": [
+   {
+    "t": "فادي شاف كتب مرمية على أرض المكتبة.",
+    "b": null,
+    "img": "img/help-librarian/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمين المكتبة كان بيرتّبهم لوحده.",
+    "b": null,
+    "img": "img/help-librarian/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فادي قال: «أقدر أساعدك؟»",
+    "b": "أقدر أساعدك؟",
+    "img": "img/help-librarian/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "رتّبوا الكتب مع بعض على الرفوف.",
+    "b": null,
+    "img": "img/help-librarian/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الترتيب بيرجّع الحاجة لأصحابها.",
+    "b": null,
+    "img": "img/help-librarian/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-librarian.mp3"
+ },
+ {
+  "id": "share-pencil",
+  "title": "قلم لصاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#ff7043",
+  "moral": "حاجة صغيرة ممكن تنقذ حصة كاملة",
+  "cover": "img/share-pencil/cover.webp",
+  "thumb": "img/share-pencil/thumb.webp",
+  "pages": [
+   {
+    "t": "بسمة شافت زميلها بيدوّر على قلم ومش لاقي.",
+    "b": null,
+    "img": "img/share-pencil/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كان هيقعد من غير ما يكتب، والحصة بدأت.",
+    "b": "مفيش قلم",
+    "img": "img/share-pencil/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بسمة طلعت قلم زيادة وقالت: «خد ده»",
+    "b": "خد ده",
+    "img": "img/share-pencil/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميلها كتب الحصة كلها وشكرها.",
+    "b": null,
+    "img": "img/share-pencil/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة ممكن تنقذ حصة كاملة.",
+    "b": null,
+    "img": "img/share-pencil/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-pencil.mp3"
+ },
+ {
+  "id": "wash-face",
+  "title": "وش نضيف",
+  "cat": "تعليمي",
+  "emoji": "🧼",
+  "color": "#26a69a",
+  "moral": "الوش النضيف بيصحّي",
+  "cover": "img/wash-face/cover.webp",
+  "thumb": "img/wash-face/thumb.webp",
+  "pages": [
+   {
+    "t": "جمال كان بيصحى من النوم ويطلع المدرسة على طول.",
+    "b": null,
+    "img": "img/wash-face/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اغسل وشك الأول، الماية بتصحّي»",
+    "b": "اغسل وشك",
+    "img": "img/wash-face/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "جمال غسل وشه، وحس إنه فتح عينه.",
+    "b": null,
+    "img": "img/wash-face/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى يغسل وشه كل صبح، وبقى يوصل المدرسة صاحي.",
+    "b": "بقيت صاحي",
+    "img": "img/wash-face/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن دقيقتين في الحمام بتغير الصبح كله.",
+    "b": null,
+    "img": "img/wash-face/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wash-face.mp3"
  }
 ];

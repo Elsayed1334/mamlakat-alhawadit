@@ -1,0 +1,162 @@
+[
+ {
+  "id": "shoes-at-door",
+  "title": "الجزمة عند الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#558b2f",
+  "moral": "بيتك نضيف لما الجزمة تقف عند الباب",
+  "chars": "a seven-year-old Egyptian girl named Nada in a green dress, at home",
+  "pages": [
+   {
+    "t": "ندى كانت بتدخل البيت بجزمتها وترمي الشنطة في الصالة.",
+    "p": "a girl walking into a house with shoes on"
+   },
+   {
+    "t": "ماما كانت بتنضف وراها كل يوم وهي زهقانة.",
+    "p": "a mother sweeping a floor with a tired face"
+   },
+   {
+    "t": "ماما قالت: «الجزمة عند الباب، والشنطة في مكانها»",
+    "b": "عند الباب",
+    "p": "a mother pointing at a shoe rack"
+   },
+   {
+    "t": "ندى بقت تقلع جزمتها أول ما تدخل وتحطها في الرف.",
+    "p": "a girl placing her shoes on a rack by a door"
+   },
+   {
+    "t": "البيت بقى أنضف، وعرفت إن حاجة صغيرة بتوفر على ماما تعب كبير.",
+    "p": "a tidy entrance with shoes on a rack"
+   }
+  ]
+ },
+ {
+  "id": "check-homework",
+  "title": "راجع شغلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#0277bd",
+  "moral": "دقيقة مراجعة بتوفر زعل كبير",
+  "chars": "a nine-year-old Egyptian boy named Taha in a grey t-shirt, at home and at school",
+  "pages": [
+   {
+    "t": "طه خلّص الواجب بسرعة وقفل الكراسة على طول.",
+    "p": "a boy closing a notebook quickly"
+   },
+   {
+    "t": "تاني يوم المعلمة لقت غلطتين سهلين.",
+    "p": "a teacher pointing at a notebook page"
+   },
+   {
+    "t": "بابا قال: «دقيقة واحدة تراجع فيها أحسن من ساعة تصلح»",
+    "b": "دقيقة مراجعة",
+    "p": "a father sitting beside a boy at a desk"
+   },
+   {
+    "t": "طه بقى يراجع صفحته قبل ما يقفل الكراسة.",
+    "p": "a boy reading his notebook carefully"
+   },
+   {
+    "t": "الدرجات اتحسنت، وعرف إن المراجعة جزء من الشغل مش زيادة عليه.",
+    "p": "a boy smiling with his notebook at school"
+   }
+  ]
+ },
+ {
+  "id": "throw-tissue",
+  "title": "المنديل في السلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗑️",
+  "color": "#00838f",
+  "moral": "اللي في إيدك ارميه في مكانه",
+  "chars": "a six-year-old Egyptian boy named Badr in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "بدر كان بيرمي المناديل على الأرض جنب السرير.",
+    "p": "tissues on the floor beside a bed"
+   },
+   {
+    "t": "ماما دخلت الأوضة ولقت الأرض مليانة.",
+    "p": "a mother standing in a messy bedroom"
+   },
+   {
+    "t": "ماما قالت: «السلة جنبك، المنديل مكانه جواها»",
+    "b": "في السلة",
+    "p": "a mother pointing at a small bin"
+   },
+   {
+    "t": "بدر بقى يرمي المنديل في السلة على طول.",
+    "p": "a boy throwing a tissue into a bin"
+   },
+   {
+    "t": "أوضته بقت نضيفة، وعرف إن رمي حاجة في مكانها أسهل من إنه ينضف بعدين.",
+    "p": "a clean bedroom with a small bin"
+   }
+  ]
+ },
+ {
+  "id": "wait-bus-stop",
+  "title": "استنى في المكان",
+  "cat": "أمان",
+  "emoji": "🚌",
+  "color": "#f9a825",
+  "moral": "الاستعجال على الطريق بيجيب خطر",
+  "chars": "an eight-year-old Egyptian girl named Mai in a purple dress, at a bus stop",
+  "pages": [
+   {
+    "t": "مي كانت بتنزل من البيت وتجري على الشارع عشان تلحق الأتوبيس.",
+    "p": "a girl running toward a street to catch a bus"
+   },
+   {
+    "t": "مرة عربية قربت تخبطها وهي بتعدي.",
+    "p": "a car passing close to a girl at a street edge"
+   },
+   {
+    "t": "السواق قال: «استني عند العمود، الأتوبيس هيقف لك»",
+    "b": "عند العمود",
+    "p": "a bus driver talking to a girl at a stop"
+   },
+   {
+    "t": "مي بقت تستنى عند العمود وتطلع بعد ما الأتوبيس يقف خالص.",
+    "p": "a girl waiting at a bus stop sign"
+   },
+   {
+    "t": "عرفت إن دقيقة استنى أحسن من خطر كبير.",
+    "p": "a girl boarding a stopped bus calmly"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-pet",
+  "title": "اسأل قبل ما تلمس",
+  "cat": "أمان",
+  "emoji": "🐕",
+  "color": "#6d4c41",
+  "moral": "الحيوان ليه صاحبه، واسأله الأول",
+  "chars": "a seven-year-old Egyptian boy named Amgad in an orange t-shirt, on a street with a dog and its owner",
+  "pages": [
+   {
+    "t": "أمجد شاف كلب حلو في الشارع ومد إيده يلمسه.",
+    "p": "a boy reaching toward a dog on a street"
+   },
+   {
+    "t": "الكلب خاف وشد نفسه ورا صاحبه.",
+    "p": "a dog stepping back beside its owner"
+   },
+   {
+    "t": "صاحب الكلب قال: «اسألني الأول، هو مش متعود على حد»",
+    "b": "اسأل الأول",
+    "p": "a man talking with a boy beside a dog"
+   },
+   {
+    "t": "أمجد بقى يسأل صاحب الحيوان قبل ما يلمس.",
+    "p": "a boy asking a dog owner on a street"
+   },
+   {
+    "t": "عرف إن السؤال الأول بيحمي هو والحيوان.",
+    "p": "a boy standing calmly beside a dog and its owner"
+   }
+  ]
+ }
+]

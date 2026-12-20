@@ -1,0 +1,161 @@
+[
+ {
+  "id": "hot-kettle",
+  "title": "متقربش من البراد",
+  "cat": "أمان",
+  "emoji": "☕",
+  "color": "#c62828",
+  "moral": "البخار السخن بيوجع من غير ما تحس",
+  "chars": "a seven-year-old Egyptian girl named Basma in a pink dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "بسمة كانت عايزة تصبّ لنفسها شاي من البراد.",
+    "p": "a girl reaching toward a hot kettle in a kitchen"
+   },
+   {
+    "t": "البراد اتحرك والبخار طلع على إيدها.",
+    "p": "steam rising from a kettle in a kitchen"
+   },
+   {
+    "t": "ماما جرت وحطت إيدها تحت المية الباردة.",
+    "p": "a mother holding her daughter's hand under cold water"
+   },
+   {
+    "t": "ماما قالت: «السخن بيتعب، لو عايزة حاجة ناديني»",
+    "b": "ناديني",
+    "p": "a mother talking with her daughter in a kitchen"
+   },
+   {
+    "t": "بسمة بقت تنادي ماما، وعرفت إن طلب المساعدة أأمن من إنها تجرب لوحدها.",
+    "p": "a girl sitting calmly with her mother at a kitchen table"
+   }
+  ]
+ },
+ {
+  "id": "barefoot-glass",
+  "title": "الجزمة بتحميك",
+  "cat": "أمان",
+  "emoji": "👟",
+  "color": "#ef6c00",
+  "moral": "الجزمة مش عادة، دي حماية لرجلك",
+  "chars": "an eight-year-old Egyptian boy named Mina in a blue t-shirt, at home and in the street",
+  "pages": [
+   {
+    "t": "مينا كان بيجري في الشارع حافي، وقال الجو حر.",
+    "p": "a barefoot boy running on a street"
+   },
+   {
+    "t": "حط رجله على حاجة مكسورة ووجعته.",
+    "p": "a boy sitting on the ground holding his foot"
+   },
+   {
+    "t": "بابا نضّف الجرح وقال: «الجزمة كانت هتمنع ده كله»",
+    "b": "الجزمة بتحميك",
+    "p": "a father cleaning a boy's foot at home"
+   },
+   {
+    "t": "مينا بقى يلبس جزمته قبل ما ينزل، حتى لو رايح تحت البيت.",
+    "p": "a boy putting on his shoes at a doorway"
+   },
+   {
+    "t": "عرف إن الحاجات اللي بنلبسها عشان تريحنا هي كمان بتحمينا.",
+    "p": "a boy walking safely in shoes on a street"
+   }
+  ]
+ },
+ {
+  "id": "balcony-safety",
+  "title": "البلكونة مش ملعب",
+  "cat": "أمان",
+  "emoji": "🏠",
+  "color": "#1565c0",
+  "moral": "الشباك والبلكونة مكان للبص، مش للعب",
+  "chars": "a seven-year-old Egyptian boy named Seif in a green t-shirt, on an apartment balcony",
+  "pages": [
+   {
+    "t": "سيف كان بيركب على سور البلكونة وهو بيلعب بالكرة.",
+    "p": "a boy climbing on a balcony railing with a ball"
+   },
+   {
+    "t": "ماما شافته ونادت عليه بصوت عالي.",
+    "p": "a mother calling out from a balcony door"
+   },
+   {
+    "t": "ماما قالت: «البلكونة للبص بس، الكورة في الصالة»",
+    "b": "الكورة جوه",
+    "p": "a mother talking with her son on a balcony"
+   },
+   {
+    "t": "سيف بقى يلعب جوه، والبلكونة بقت مكان يقعد فيه مع بابا.",
+    "p": "a boy and his father sitting on a safe balcony"
+   },
+   {
+    "t": "عرف إن في أماكن للعب وأماكن للقعد، والخلط بينهم خطر.",
+    "p": "a boy playing with a ball inside a living room"
+   }
+  ]
+ },
+ {
+  "id": "emergency-number",
+  "title": "رقم الطوارئ",
+  "cat": "أمان",
+  "emoji": "🚑",
+  "color": "#c62828",
+  "moral": "تعرف رقم الطوارئ وتحكي المكان بوضوح",
+  "chars": "a nine-year-old Egyptian girl named Rawan in a yellow dress, at home with her mother",
+  "pages": [
+   {
+    "t": "في يوم، جدة روان تعبت فجأة وهي في البيت.",
+    "p": "an elderly woman sitting unwell in a living room"
+   },
+   {
+    "t": "روان خافت ومش عارفة تعمل إيه.",
+    "p": "a worried girl standing in a living room"
+   },
+   {
+    "t": "ماما قالت لها: «الرقم على ورقة على التلاجة، وإحنا نقول العنوان»",
+    "b": "على التلاجة",
+    "p": "a mother pointing at a paper on a fridge"
+   },
+   {
+    "t": "روان حفظت الرقم وبقت تعرف تقول اسم الشارع والبيت.",
+    "p": "a girl reading a paper on a fridge"
+   },
+   {
+    "t": "عرفت إن معرفة رقم واحد صغير ممكن تنقذ حد كبير.",
+    "p": "a girl and her grandmother sitting together at home"
+   }
+  ]
+ },
+ {
+  "id": "tell-teacher",
+  "title": "قول للمعلمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙋",
+  "color": "#6a1b9a",
+  "moral": "السكوت على اللي بيضايقك بيخليه يكبر",
+  "chars": "an eight-year-old Egyptian girl named Habiba in a white dress, in a classroom",
+  "pages": [
+   {
+    "t": "حبيبة كان زميل بياخد قلمها كل يوم ويضحك.",
+    "p": "a girl at her desk looking worried"
+   },
+   {
+    "t": "هي كانت ساكتة وخايفة تقول لحد.",
+    "p": "a quiet girl sitting alone in a classroom"
+   },
+   {
+    "t": "في يوم قررت تقول للمعلمة وهي بتحكي اللي بيحصل.",
+    "p": "a girl talking to a teacher at her desk"
+   },
+   {
+    "t": "المعلمة اتكلمت مع الزميل، والموضوع وقف.",
+    "p": "a teacher speaking with two children in a classroom"
+   },
+   {
+    "t": "عرفت إن الكلام مع الكبير مش شكوى، ده حماية لنفسها.",
+    "p": "a girl smiling at her desk with her pencil"
+   }
+  ]
+ }
+]

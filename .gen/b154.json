@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-chair",
+  "title": "شيل الكرسي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "ساعد اللي مش قادر يشيل",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "تيتة عايزة تقعد في البلكونة والكرسي تقيل عليها.",
+    "p": "a grandmother and a chair"
+   },
+   {
+    "t": "الكرسي كان تقيل ومحتاج حد يشيله.",
+    "p": "a heavy chair on a balcony"
+   },
+   {
+    "t": "أمير قال: «أنا أشيله يا تيتة»",
+    "p": "a boy carrying a chair"
+   },
+   {
+    "t": "قعدت تيتة في الشمس وهي مبسوطة.",
+    "p": "a grandmother sitting on a balcony"
+   },
+   {
+    "t": "عرف إن قوته الصغيرة تنفع حد كبير.",
+    "p": "a boy smiling with his grandmother"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-yawn",
+  "title": "غطّي التثاؤب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥱",
+  "color": "#455a64",
+  "moral": "التثاؤب في إيدك أدب",
+  "chars": "an eight-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا كانت بتتثاوب في الفصل من غير ما تغطي بقهها.",
+    "p": "a girl yawning in class"
+   },
+   {
+    "t": "المعلمة كانت بتشرح والناس مركزة.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "المعلمة قالت: «غطّي بقهك بإيدك»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "هنا بقت تغطي بقهها لما تتثاوب.",
+    "p": "a girl covering a yawn"
+   },
+   {
+    "t": "عرفت إن الأدب في التفاصيل الصغيرة.",
+    "p": "a girl smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "keep-secret-friend",
+  "title": "سر صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤐",
+  "color": "#6a1b9a",
+  "moral": "السر أمانة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب طارق قاله سر وخليه يحلف ميقولش لحد.",
+    "p": "two boys whispering"
+   },
+   {
+    "t": "طارق حس إنه عايز يحكي لصحابه التانيين.",
+    "p": "a boy with friends"
+   },
+   {
+    "t": "افتكر إن صاحبه اتمن فيه وسكت.",
+    "p": "a boy keeping quiet"
+   },
+   {
+    "t": "صاحبه عرف إنه بيحفظ السر وبقى يحكيله أكتر.",
+    "p": "two boys talking"
+   },
+   {
+    "t": "عرف إن السر أمانة مش معلومة.",
+    "p": "a boy smiling with a friend"
+   }
+  ]
+ },
+ {
+  "id": "share-food-neighbor",
+  "title": "أكل للجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "الأكل بيطيب لما يتقسم",
+  "chars": "a ten-year-old Egyptian girl named Salma in a red dress, at home",
+  "pages": [
+   {
+    "t": "ماما طبخت حاجة حلوة وريحتها وصلت للجار.",
+    "p": "a pot of food at home"
+   },
+   {
+    "t": "سلمى قالت: «نودي طبق للجار؟»",
+    "p": "a girl with a plate"
+   },
+   {
+    "t": "ودّوا طبق للجار، والجار فرح.",
+    "p": "a neighbor receiving a plate"
+   },
+   {
+    "t": "الجار ردّ الطبق بحاجة تانية.",
+    "p": "two plates exchanged"
+   },
+   {
+    "t": "عرفت إن الطبق بيرجع بأكتر من طعمه.",
+    "p": "a girl smiling at a door"
+   }
+  ]
+ },
+ {
+  "id": "close-tap-brushing",
+  "title": "سكّر المية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚿",
+  "color": "#0288d1",
+  "moral": "المية نعمة متسيبهاش تجري",
+  "chars": "an eight-year-old Egyptian boy named Fady in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيسيب الحنفية مفتوحة وهو بيغسل سنانه.",
+    "p": "a running tap"
+   },
+   {
+    "t": "المية كانت بتجري على الفاضي دقيقتين.",
+    "p": "water running down a sink"
+   },
+   {
+    "t": "ماما قالت: «سكّر المية وانت بتغسل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "فادي بقى يسكّرها ويفتحها وقت الحاجة.",
+    "p": "a boy closing a tap"
+   },
+   {
+    "t": "عرف إن كل نقطة مية ليها قيمة.",
+    "p": "a boy smiling at a sink"
+   }
+  ]
+ }
+]

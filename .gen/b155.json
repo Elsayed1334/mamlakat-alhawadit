@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sound-vibrate-throat",
+  "title": "صوتك من رقبتك",
+  "cat": "علم",
+  "emoji": "🗣️",
+  "color": "#5e35b1",
+  "moral": "الصوت اهتزاز",
+  "chars": "a ten-year-old Egyptian girl named Nour in a green dress, at home",
+  "pages": [
+   {
+    "t": "نور حطّت إيدها على رقبتها وهي بتتكلم.",
+    "p": "a girl touching her throat"
+   },
+   {
+    "t": "حسّت باهتزاز تحت إيدها.",
+    "p": "a vibrating throat"
+   },
+   {
+    "t": "سألت: «ده إيه؟»",
+    "p": "a girl looking surprised"
+   },
+   {
+    "t": "بابا قال: «ده اهتزاز الحبال الصوتية، وهو اللي بيعمل الصوت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن صوتها جاي من حركة مش من الهوا بس.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "air-inflate-bag",
+  "title": "الكيس والهوا",
+  "cat": "علم",
+  "emoji": "🛍️",
+  "color": "#00897b",
+  "moral": "الهوا بياخد مساحة",
+  "chars": "a nine-year-old Egyptian boy named Rami in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي فتح كيس بلاستيك وحبسه في الهوا.",
+    "p": "a plastic bag catching air"
+   },
+   {
+    "t": "الكيس انتفخ وبقى كبير.",
+    "p": "an inflated bag"
+   },
+   {
+    "t": "سأل: «الكيس انتفخ من إيه؟»",
+    "p": "a boy holding a bag"
+   },
+   {
+    "t": "بابا قال: «الهوا دخل وخد مساحة جوه الكيس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا ليه حجم حتى لو مش بنشوفه.",
+    "p": "a boy smiling with a bag"
+   }
+  ]
+ },
+ {
+  "id": "salt-crystal-grow",
+  "title": "بلورات الملح",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "الملح بيرجع بلورات لما ينشف",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط ملح في مية وسابه يومين في الشمس.",
+    "p": "salt water drying in the sun"
+   },
+   {
+    "t": "لما المية نشفت، لقى بلورات ملح صغيرة.",
+    "p": "salt crystals on a plate"
+   },
+   {
+    "t": "سأل: «البلورات دي جت منين؟»",
+    "p": "a boy looking at salt"
+   },
+   {
+    "t": "ماما قالت: «الملح رجع يتجمع لما المية طارت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المادة بترجع لشكلها لما تخرج من المية.",
+    "p": "a boy smiling at salt"
+   }
+  ]
+ },
+ {
+  "id": "light-two-torches",
+  "title": "كشافين",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#f9a825",
+  "moral": "النور بيتجمع ويبقى أقوى",
+  "chars": "a nine-year-old Egyptian girl named Aya in a purple dress, at home",
+  "pages": [
+   {
+    "t": "آية ولّعت كشاف واحد على الحيطة.",
+    "p": "one torch on a wall"
+   },
+   {
+    "t": "ولّعت كشاف تاني في نفس المكان، والنور بقى أقوى.",
+    "p": "two torches on a wall"
+   },
+   {
+    "t": "سألت: «النور زاد ليه؟»",
+    "p": "a girl looking at a wall"
+   },
+   {
+    "t": "بابا قال: «كل كشاف بيضيف نوره على التاني»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الأنوار بتتجمع.",
+    "p": "a girl smiling with a torch"
+   }
+  ]
+ },
+ {
+  "id": "cold-metal-touch",
+  "title": "المعدن البارد",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#455a64",
+  "moral": "المعدن بيسحب الحرارة أسرع",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر لمس معلقة معدن وكرسي خشب في نفس الوقت.",
+    "p": "a hand touching metal and wood"
+   },
+   {
+    "t": "حس إن المعدن أبرد من الخشب.",
+    "p": "a metal spoon and a wooden chair"
+   },
+   {
+    "t": "سأل: «الاتنين في نفس الأوضة، المعدن أبرد ليه؟»",
+    "p": "a boy looking at his hand"
+   },
+   {
+    "t": "بابا قال: «المعدن بيسحب حرارة إيدك أسرع، فبيبان أبرد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الإحساس مش دايمًا بيقول الحقيقة.",
+    "p": "a boy smiling with a spoon"
+   }
+  ]
+ }
+]

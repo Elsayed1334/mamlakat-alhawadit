@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-stove",
+  "title": "البوتاجاز",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "البوتاجاز مش لعبة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رنا حبّت تحرّك الحلة على البوتاجاز.",
+    "p": "a girl reaching for a pot"
+   },
+   {
+    "t": "البوتاجاز كان لسه سخن.",
+    "p": "a hot stove"
+   },
+   {
+    "t": "ماما مسكت إيدها وقالت: «البوتاجاز مش لمس»",
+    "p": "a mother stopping her"
+   },
+   {
+    "t": "رنا بقت تطلب من حد كبير لو محتاجة حاجة سخنة.",
+    "p": "a girl calling her mother"
+   },
+   {
+    "t": "عرفت إن السخونة خطر مش بتشوفها العين.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "find-lost-toy",
+  "title": "لعبة ضايعة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ad1457",
+  "moral": "ساعد اللي زعلان",
+  "chars": "an eight-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخو أمير الصغير كان بيعيط على لعبته الضايعة.",
+    "p": "a crying child"
+   },
+   {
+    "t": "اللعبة كانت تحت الكنبة ومحدش شايفها.",
+    "p": "a toy under a sofa"
+   },
+   {
+    "t": "أمير قال: «أنا هدوّر معاك»",
+    "p": "a boy searching"
+   },
+   {
+    "t": "لقى اللعبة وخدها لأخوه.",
+    "p": "a boy handing a toy"
+   },
+   {
+    "t": "عرف إن البحث دقيقة بس بيمنع دموع.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-bread-friend",
+  "title": "نص الرغيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥖",
+  "color": "#6d4c41",
+  "moral": "القسمة بتخلي القليل يكفي",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان معاه نص رغيف وصاحبه مفيش معاه أكل.",
+    "p": "two boys with bread"
+   },
+   {
+    "t": "طارق قسم النص نصين.",
+    "p": "a boy splitting bread"
+   },
+   {
+    "t": "أكلوا سوا في الفسحة.",
+    "p": "two boys eating"
+   },
+   {
+    "t": "صاحبه قال: «انت صاحبي بجد»",
+    "p": "two boys smiling"
+   },
+   {
+    "t": "عرف إن القسمة بتخلي القليل يكفي.",
+    "p": "two boys in a yard"
+   }
+  ]
+ },
+ {
+  "id": "wash-apple-fruit",
+  "title": "اغسل الفاكهة",
+  "cat": "صحة",
+  "emoji": "🍎",
+  "color": "#2e7d32",
+  "moral": "الفاكهة بتتغسل قبل الأكل",
+  "chars": "an eight-year-old Egyptian girl named Hala in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "هالة حبّت تأكل تفاحة على طول.",
+    "p": "an apple on a table"
+   },
+   {
+    "t": "ماما قالت: «اغسليها الأول»",
+    "p": "a mother at a sink"
+   },
+   {
+    "t": "هالة غسلت التفاحة وشالت التراب.",
+    "p": "a girl washing fruit"
+   },
+   {
+    "t": "أكلتها وهي مطمنة.",
+    "p": "a girl eating an apple"
+   },
+   {
+    "t": "عرفت إن الغسل خطوة صغيرة بتحميها.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "quiet-in-class",
+  "title": "سكوت الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#3949ab",
+  "moral": "السكوت في الفصل حق الكل",
+  "chars": "a ten-year-old Egyptian boy named Youssef in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "يوسف كان بيتكلم مع اللي جنبه والمعلمة بتشرح.",
+    "p": "a boy talking in class"
+   },
+   {
+    "t": "اللي جنبه مش سامع الدرس.",
+    "p": "a classmate trying to listen"
+   },
+   {
+    "t": "المعلمة قالت: «الكلام بيضيّع الدرس على الكل»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "يوسف بقت يكتب أسئلته وياسأل بعد الدرس.",
+    "p": "a boy writing questions"
+   },
+   {
+    "t": "عرف إن سكوته حق لكل اللي بيسمعوا.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ }
+]

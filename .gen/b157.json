@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-absorb-sponge",
+  "title": "السفنجة والمية",
+  "cat": "علم",
+  "emoji": "🧽",
+  "color": "#00838f",
+  "moral": "السفنجة بتمتص المية",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور حطّت سفنجة ناشفة في طبق مية.",
+    "p": "a dry sponge in water"
+   },
+   {
+    "t": "السفنجة امتلت مية وبقت تقيلة.",
+    "p": "a wet sponge"
+   },
+   {
+    "t": "سألت: «السفنجة شربت المية إزاي؟»",
+    "p": "a girl holding a sponge"
+   },
+   {
+    "t": "ماما قالت: «السفنجة فيها فراغات كتير بتمتص المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل الداخلي بيحدد الامتصاص.",
+    "p": "a girl smiling with a sponge"
+   }
+  ]
+ },
+ {
+  "id": "balloon-pin-hole",
+  "title": "البالون والخرم",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الخرم الصغير بيفضّي الهوا",
+  "chars": "a ten-year-old Egyptian boy named Sherif in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف عمل خرم صغير في بالون منفوخ بشوكة.",
+    "p": "a tiny hole in a balloon"
+   },
+   {
+    "t": "الهوا طلع من الخرم ببطء والبالون صغر.",
+    "p": "air leaking from a balloon"
+   },
+   {
+    "t": "سأل: «البالون ما فرقعش ليه؟»",
+    "p": "a boy holding a balloon"
+   },
+   {
+    "t": "بابا قال: «الخرم الصغير بيسيب الهوا يطلع بهدوء»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن اللي بيخرج ببطء مش بيعمل صوت.",
+    "p": "a boy smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "sound-bell-vibration",
+  "title": "الجرس",
+  "cat": "علم",
+  "emoji": "🔔",
+  "color": "#f9a825",
+  "moral": "الاهتزاز بيعمل الصوت",
+  "chars": "a nine-year-old Egyptian girl named Menna in a green dress, at school",
+  "pages": [
+   {
+    "t": "منة سمعت جرس المدرسة وهو بيرن.",
+    "p": "a school bell ringing"
+   },
+   {
+    "t": "لمست الجرس بعد ما رن، لقيته بيهتز شوية.",
+    "p": "a vibrating bell"
+   },
+   {
+    "t": "سألت: «الجرس بيهتز ليه؟»",
+    "p": "a girl touching a bell"
+   },
+   {
+    "t": "المعلمة قالت: «الصوت جاي من اهتزاز المعدن»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرفت إن كل صوت وراه حركة.",
+    "p": "a girl smiling at school"
+   }
+  ]
+ },
+ {
+  "id": "sun-warm-water-bottle",
+  "title": "زجاجة في الشمس",
+  "cat": "علم",
+  "emoji": "☀️",
+  "color": "#ef6c00",
+  "moral": "الشمس بتسخن المية",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a blue t-shirt, on a roof",
+  "pages": [
+   {
+    "t": "طارق حط زجاجة مية في الشمس وحاجة في الضل.",
+    "p": "two bottles, sun and shade"
+   },
+   {
+    "t": "بعد ساعة، مية الشمس بقت دافية.",
+    "p": "warm water in the sun"
+   },
+   {
+    "t": "سأل: «الشمس سخّنت المية إزاي؟»",
+    "p": "a boy touching a bottle"
+   },
+   {
+    "t": "بابا قال: «الشمس بتبعت حرارة، والمية بتمتصها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشمس مصدر حرارة.",
+    "p": "a boy smiling on a roof"
+   }
+  ]
+ },
+ {
+  "id": "paper-color-sun-fade",
+  "title": "الورق والشمس",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#455a64",
+  "moral": "الشمس بتغيّر لون الورق",
+  "chars": "a nine-year-old Egyptian girl named Rana in a red dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطّت ورقة ملونة في الشباك أسبوع.",
+    "p": "colored paper in a window"
+   },
+   {
+    "t": "لما شالتها، لقت جزء منها لونه باهت.",
+    "p": "faded paper"
+   },
+   {
+    "t": "سألت: «اللون راح فين؟»",
+    "p": "a girl looking at paper"
+   },
+   {
+    "t": "ماما قالت: «الشمس بتضعّف اللون مع الوقت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشمس بتغير حاجات كتير بشويش.",
+    "p": "a girl smiling at paper"
+   }
+  ]
+ }
+]

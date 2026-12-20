@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-melt-weight",
+  "title": "التلج والوزن",
+  "cat": "علم",
+  "emoji": "⚖️",
+  "color": "#0097a7",
+  "moral": "السيحان مش بيغيّر الوزن",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية وزنت كوباية فيها تلج.",
+    "p": "a glass of ice on a scale"
+   },
+   {
+    "t": "بعد ما التلج ساح، وزنتها تاني.",
+    "p": "a glass of water on a scale"
+   },
+   {
+    "t": "سألت: «الوزن زي ما هو ليه؟»",
+    "p": "a girl looking at a scale"
+   },
+   {
+    "t": "ماما قالت: «التلج بقى مية، ونفس الكمية فضلت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيتغير والكمية بتفضل.",
+    "p": "a girl smiling at a scale"
+   }
+  ]
+ },
+ {
+  "id": "paper-tear-strength",
+  "title": "الورق المبلول",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "المية بتضعّف الورق",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر مسك ورقة ناشفة ومزّقها بصعوبة.",
+    "p": "a dry paper being torn"
+   },
+   {
+    "t": "بلّ ورقة تانية ومزّقها بسهولة.",
+    "p": "a wet paper tearing"
+   },
+   {
+    "t": "سأل: «الورق المبلول بيتمزق أسهل ليه؟»",
+    "p": "a boy looking at paper"
+   },
+   {
+    "t": "بابا قال: «المية بتفكك ألياف الورق، فبيبقى ضعيف»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغير قوة المواد.",
+    "p": "a boy smiling with paper"
+   }
+  ]
+ },
+ {
+  "id": "plant-leaf-light",
+  "title": "ورقة النبتة",
+  "cat": "تعليمي",
+  "emoji": "🍃",
+  "color": "#2e7d32",
+  "moral": "الورقة بتشتغل في النور",
+  "chars": "a ten-year-old Egyptian girl named Nour in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نور غطّت ورقة نبتة بكيس أسود.",
+    "p": "a leaf covered with a bag"
+   },
+   {
+    "t": "بعد أيام، الورقة بقت باهتة.",
+    "p": "a pale leaf"
+   },
+   {
+    "t": "سألت: «الورقة بقت باهتة ليه؟»",
+    "p": "a girl looking at a leaf"
+   },
+   {
+    "t": "ماما قالت: «الورقة بتحتاج نور عشان تعمل غذاه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور شغل الورقة الأساسي.",
+    "p": "a girl smiling at a plant"
+   }
+  ]
+ },
+ {
+  "id": "magnet-compass",
+  "title": "المغناطيس والاتجاه",
+  "cat": "علم",
+  "emoji": "🧭",
+  "color": "#c62828",
+  "moral": "المغناطيس بيلاقي الشمال",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق حط إبرة على فلينة في مية، وقرّب مغناطيس.",
+    "p": "a needle floating on a cork"
+   },
+   {
+    "t": "شال المغناطيس، والإبرة فضلت بتشاور ناحية واحدة.",
+    "p": "a needle pointing one way"
+   },
+   {
+    "t": "سأل: «الإبرة بتشاور ناحية واحدة ليه؟»",
+    "p": "a boy looking at a needle"
+   },
+   {
+    "t": "بابا قال: «الأرض ليها مجال مغناطيسي، والإبرة بتتبعه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الأرض نفسها مغناطيس كبير.",
+    "p": "a boy smiling with a needle"
+   }
+  ]
+ },
+ {
+  "id": "cold-air-breath",
+  "title": "نفسك في البرد",
+  "cat": "علم",
+  "emoji": "💨",
+  "color": "#0277bd",
+  "moral": "البخار بيبان في البرد",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "شريف نفخ في الهوا في يوم بارد، وشاف بخار.",
+    "p": "breath visible in cold air"
+   },
+   {
+    "t": "في يوم حر، مفيش بخار.",
+    "p": "no breath visible in warm air"
+   },
+   {
+    "t": "سأل: «البخار بيبان في البرد ليه؟»",
+    "p": "a boy looking at his breath"
+   },
+   {
+    "t": "بابا قال: «بخار نفسك بيتكثف في الهوا البارد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن البرد بيوري اللي في الهوا.",
+    "p": "a boy smiling in a yard"
+   }
+  ]
+ }
+]

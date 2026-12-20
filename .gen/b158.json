@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-elder-phone",
+  "title": "تليفون تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#3949ab",
+  "moral": "ساعد الكبير في اللي مش فاهمه",
+  "chars": "a ten-year-old Egyptian girl named Salma in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "تيتة كانت مش عارفة تفتح الفيديو اللي بعتوه لها.",
+    "p": "a grandmother with a phone"
+   },
+   {
+    "t": "كانت بتضغط غلط وتزعل.",
+    "p": "a confused grandmother"
+   },
+   {
+    "t": "سلمى قعدت جنبها وقالت: «أنا أوريكي»",
+    "p": "a girl helping with a phone"
+   },
+   {
+    "t": "تيتة عرفت تفتح الفيديو لوحدها وشكرتها.",
+    "p": "a grandmother smiling at a phone"
+   },
+   {
+    "t": "عرفت إن الصبر مع الكبير بيفرحه.",
+    "p": "a girl smiling with her grandmother"
+   }
+  ]
+ },
+ {
+  "id": "dont-lie-mistake",
+  "title": "قول الحقيقة",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#c62828",
+  "moral": "الصدق بيريّح حتى لو غلطت",
+  "chars": "a nine-year-old Egyptian boy named Fady in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كسر كوباية وخاف يقول.",
+    "p": "a broken glass on the floor"
+   },
+   {
+    "t": "قال إن القطة كسرتها.",
+    "p": "a boy pointing at a cat"
+   },
+   {
+    "t": "ماما سألت بهدوء، وفادي قال الحقيقة في الآخر.",
+    "p": "a boy telling the truth"
+   },
+   {
+    "t": "ماما قالت: «أنا زعلانة على الكوباية، بس مبسوطة إنك قلت الحقيقة»",
+    "p": "a mother talking"
+   },
+   {
+    "t": "عرف إن الصدق بيريّح القلب.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "give-seat-pregnant",
+  "title": "اقعدي مكاني",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤰",
+  "color": "#6a1b9a",
+  "moral": "سيب مكانك للي محتاج",
+  "chars": "a ten-year-old Egyptian boy named Amir in an orange t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "أمير قعد على كرسي في الباص.",
+    "p": "a boy sitting on a bus"
+   },
+   {
+    "t": "دخلت ست حامل وواقفة.",
+    "p": "a pregnant woman standing"
+   },
+   {
+    "t": "أمير قام وقال: «اقعدي مكاني»",
+    "p": "a boy standing up"
+   },
+   {
+    "t": "الست قعدت وشكرته.",
+    "p": "a woman sitting on a bus"
+   },
+   {
+    "t": "عرف إن مكانه بيفرق لحاجة حد.",
+    "p": "a boy smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "return-lost-money",
+  "title": "فلوس في الشارع",
+  "cat": "قيم وأخلاق",
+  "emoji": "💰",
+  "color": "#f9a825",
+  "moral": "اللي مش بتاعك رجّعه",
+  "chars": "a nine-year-old Egyptian girl named Nour in a blue dress, in a street",
+  "pages": [
+   {
+    "t": "نور لقيت فلوس على الأرض في الشارع.",
+    "p": "money on the ground"
+   },
+   {
+    "t": "محدش كان حواليهم.",
+    "p": "an empty street"
+   },
+   {
+    "t": "نور قالت: «أنا هديهم للبواب يمكن صاحبهم يسأل»",
+    "p": "a girl with money"
+   },
+   {
+    "t": "راجل جه بعد شوية وسأل، وخد فلوسه وشكرها.",
+    "p": "a man thanking a girl"
+   },
+   {
+    "t": "عرفت إن الأمانة بترجّع حق حد.",
+    "p": "a girl smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-borrow",
+  "title": "استأذن قبل ما تستلف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#00897b",
+  "moral": "الاستئذان قبل الاستلاف",
+  "chars": "an eight-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد مقص من شنطة زميله من غير ما يسأل.",
+    "p": "a boy taking scissors"
+   },
+   {
+    "t": "الزميل دوّر على مقصه ومش لاقيه.",
+    "p": "a boy searching his bag"
+   },
+   {
+    "t": "رامي رجّعه وقال: «آسف، خدته من غير ما أستأذن»",
+    "p": "a boy returning scissors"
+   },
+   {
+    "t": "الزميل قال: «لو سألت كنت هديه لك»",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاستئذان أبسط من الاعتذار.",
+    "p": "two boys smiling"
+   }
+  ]
+ }
+]

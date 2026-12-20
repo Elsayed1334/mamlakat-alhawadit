@@ -1,0 +1,162 @@
+[
+ {
+  "id": "wind-wet-finger",
+  "title": "الصباع المبلول",
+  "cat": "علم",
+  "emoji": "🌬️",
+  "color": "#0277bd",
+  "moral": "التبريد بيقولك منين الهوا",
+  "chars": "an eight-year-old Egyptian boy named Badran in a blue t-shirt, on a rooftop",
+  "pages": [
+   {
+    "t": "بدران كان عايز يعرف الهوا جاي منين.",
+    "p": "a boy standing on a rooftop"
+   },
+   {
+    "t": "بابا قال: «بل صباعك وارفعها في الهوا»",
+    "b": "بل صباعك",
+    "p": "a father showing a wet finger in the air"
+   },
+   {
+    "t": "بدران حس ناحية أبرد من ناحية.",
+    "p": "a boy feeling wind on a wet finger"
+   },
+   {
+    "t": "بابا قال: «الناحية اللي بتحس فيها بالبرودة هي اللي الهوا جاي منها»",
+    "p": "a father explaining wind direction"
+   },
+   {
+    "t": "عرف إن حاسة واحدة بتقوله حقيقة عن الجو.",
+    "p": "a boy smiling on a rooftop"
+   }
+  ]
+ },
+ {
+  "id": "feather-vs-stone",
+  "title": "الريشة والحجر",
+  "cat": "علم",
+  "emoji": "🪶",
+  "color": "#6d4c41",
+  "moral": "الهوا بيعطّل الحاجات الخفيفة",
+  "chars": "a nine-year-old Egyptian girl named Dania in a purple dress, at home",
+  "pages": [
+   {
+    "t": "دانية وقفت على كرسي ووقّعت ريشة وحجر من نفس الارتفاع.",
+    "p": "a girl dropping a feather and a stone"
+   },
+   {
+    "t": "الحجر نزل على طول، والريشة طارت شوية.",
+    "p": "a feather floating and a stone falling"
+   },
+   {
+    "t": "سألت: «ليه؟ الاتنين وقعوا من نفس المكان»",
+    "b": "ليه؟",
+    "p": "a girl looking at a feather and a stone"
+   },
+   {
+    "t": "بابا قال: «الريشة خفيفة، فالهوا بيمسكها ويعطّلها»",
+    "p": "a father explaining a falling feather"
+   },
+   {
+    "t": "عرفت إن الشكل والوزن بيغيّروا طريقة النزول.",
+    "p": "a girl smiling at a feather and a stone"
+   }
+  ]
+ },
+ {
+  "id": "rain-gauge",
+  "title": "مقياس المطر",
+  "cat": "علم",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "القياس بيحوّل الفضول لعلم",
+  "chars": "a nine-year-old Egyptian boy named Soliman in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "سليمان كان عايز يعرف المطر نزل قد إيه.",
+    "p": "a boy looking at rain outside a window"
+   },
+   {
+    "t": "حط زجاجة مقطوعة على السطح عشان تجمع المية.",
+    "p": "a cut bottle collecting rain on a roof"
+   },
+   {
+    "t": "بعد المطر، لقى في الزجاجة سنتيمترين مية.",
+    "b": "٢ سم",
+    "p": "water measured in a bottle"
+   },
+   {
+    "t": "بابا قال: «ده مقياس مطر، بنقيس بيه كل مرة»",
+    "p": "a father explaining a rain gauge"
+   },
+   {
+    "t": "سليمان بقى يسجل كل مطر، وعرف إن القياس بيحوّل الفضول لعلم.",
+    "p": "a boy writing numbers in a notebook"
+   }
+  ]
+ },
+ {
+  "id": "sponge-vs-plastic",
+  "title": "الإسفنجة والبلاستيك",
+  "cat": "علم",
+  "emoji": "🧽",
+  "color": "#00838f",
+  "moral": "كل حاجة ليها خاصية مختلفة",
+  "chars": "a seven-year-old Egyptian girl named Rima in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ريما حطت إسفنجة وقطعة بلاستيك في كباية مية.",
+    "p": "a sponge and plastic in a glass of water"
+   },
+   {
+    "t": "الإسفنجة غرقت بعد شوية، والبلاستيك فضل عايم.",
+    "p": "a sponge sinking and plastic floating"
+   },
+   {
+    "t": "سألت: «ليه الاتنين مش زي بعض؟»",
+    "b": "ليه؟",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "بابا قال: «الإسفنجة بتشرب مية، والبلاستيك مابيشربش»",
+    "p": "a father explaining a sponge"
+   },
+   {
+    "t": "عرفت إن كل مادة ليها خاصية بتخليها تتصرف غير التانية.",
+    "p": "a girl smiling at her experiment"
+   }
+  ]
+ },
+ {
+  "id": "sound-loud-soft",
+  "title": "الصوت العالي والواطي",
+  "cat": "علم",
+  "emoji": "🔔",
+  "color": "#c2185b",
+  "moral": "الاهتزاز الكبير بيطلع صوت كبير",
+  "chars": "an eight-year-old Egyptian boy named Mohsen in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "محسن حط مسطرة على طرف الترابيزة وضربها.",
+    "p": "a ruler vibrating on a table edge"
+   },
+   {
+    "t": "لما ساب جزء كبير منها بره، الصوت كان عالي.",
+    "p": "a ruler making a loud sound"
+   },
+   {
+    "t": "لما قرّبها، الصوت بقى واطي وسريع.",
+    "b": "واطي",
+    "p": "a ruler vibrating with a soft sound"
+   },
+   {
+    "t": "بابا قال: «الجزء اللي بيهتز بيفرق في الصوت»",
+    "p": "a father explaining a vibrating ruler"
+   },
+   {
+    "t": "عرف إن الصوت ده اهتزاز، والاهتزاز الكبير صوت عالي.",
+    "p": "a boy smiling with a ruler"
+   }
+  ]
+ }
+]

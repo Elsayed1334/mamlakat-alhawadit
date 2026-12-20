@@ -1,0 +1,162 @@
+[
+ {
+  "id": "say-sorry-mother",
+  "title": "آسف يا ماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "💗",
+  "color": "#c2185b",
+  "moral": "الاعتذار لأمك مش كسر، ده قوة",
+  "chars": "an eight-year-old Egyptian boy named Waseem in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "وسيم زعق لماما لما مش لاقي جزمة المدرسة.",
+    "p": "a boy shouting at his mother at home"
+   },
+   {
+    "t": "ماما سكتت ودخلت المطبخ، ووسيم حس إنه غلط.",
+    "p": "a mother walking into a kitchen quietly"
+   },
+   {
+    "t": "وقف جنبها وقال: «أنا آسف يا ماما، أنا كنت متعصب»",
+    "b": "أنا آسف",
+    "p": "a boy apologising to his mother in a kitchen"
+   },
+   {
+    "t": "ماما حضنته وقالت: «خلاص، بس متزعقش تاني»",
+    "p": "a mother hugging her son in a kitchen"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الود بسرعة.",
+    "p": "a boy smiling with his mother at home"
+   }
+  ]
+ },
+ {
+  "id": "no-phone-at-table",
+  "title": "الموبايل على السفرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📵",
+  "color": "#5e35b1",
+  "moral": "السفرة وقت الكلام مش وقت الشاشة",
+  "chars": "a nine-year-old Egyptian boy named Waleed in a grey t-shirt, at a family table",
+  "pages": [
+   {
+    "t": "وليد كان بياكل وموبايله جنبه وبيرد على الرسايل.",
+    "p": "a boy eating while using a phone at a table"
+   },
+   {
+    "t": "ماما كانت بتحكي حاجة وهو مش سامع.",
+    "p": "a mother talking to her son at a table"
+   },
+   {
+    "t": "بابا قال: «الموبايل بعيد عن السفرة، إحنا بنتكلم هنا»",
+    "b": "بعيد عن السفرة",
+    "p": "a father talking at a family table"
+   },
+   {
+    "t": "وليد حط الموبايل بعيد وسمع كلام ماما.",
+    "p": "a boy talking with his family at a table"
+   },
+   {
+    "t": "اللمة بقت أحلى، وعرف إن السفرة مكان للكلام.",
+    "p": "a family talking at a dinner table"
+   }
+  ]
+ },
+ {
+  "id": "share-crayons",
+  "title": "شارك ألوانك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#ef6c00",
+  "moral": "علبة الألوان بتكفي لما تتشارك",
+  "chars": "a seven-year-old Egyptian girl named Lujain in a yellow dress, in a classroom",
+  "pages": [
+   {
+    "t": "لجين جابت علبة ألوان جديدة ومحبش حد يلمسها.",
+    "p": "a girl holding a new box of crayons"
+   },
+   {
+    "t": "زميلها كان عنده لونين بس ومحتاج أحمر.",
+    "p": "a boy with two crayons at a desk"
+   },
+   {
+    "t": "لجين قالت: «خد الأحمر، رجّعه لما تخلص»",
+    "b": "خد الأحمر",
+    "p": "a girl lending a crayon to a classmate"
+   },
+   {
+    "t": "زميلها رجّعه في الآخر وشكرها.",
+    "p": "two children drawing with crayons"
+   },
+   {
+    "t": "عرفت إن المشاركة مش بتقلل حاجتها.",
+    "p": "a girl smiling with her box of crayons"
+   }
+  ]
+ },
+ {
+  "id": "tidy-toys-shelf",
+  "title": "رتب ألعابك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#00838f",
+  "moral": "اللعبة المرتبة بتبان جديدة",
+  "chars": "a seven-year-old Egyptian boy named Motaz in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ألعاب معتز كانت مكبوبة على الأرض في كل حتة.",
+    "p": "toys scattered on a bedroom floor"
+   },
+   {
+    "t": "خطوة على لعبة صغيرة كسرتها.",
+    "p": "a broken toy on a bedroom floor"
+   },
+   {
+    "t": "ماما قالت: «كل لعبة ليها رف، واللي مكسور يتصلح»",
+    "b": "كل لعبة رفها",
+    "p": "a mother pointing at a toy shelf"
+   },
+   {
+    "t": "معتز رتب ألعابه وحط كل نوع في مكان.",
+    "p": "a boy arranging toys on a shelf"
+   },
+   {
+    "t": "أوضته بقت أحلى، وعرف إن الترتيب بيحمي حاجته.",
+    "p": "a tidy bedroom with toys on shelves"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-take-book",
+  "title": "استأذن قبل الكتاب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#2e7d32",
+  "moral": "الكتاب المستعار بإذن بيرجع سالم",
+  "chars": "an eight-year-old Egyptian girl named Amira in a pink dress, at school",
+  "pages": [
+   {
+    "t": "أميرة أخدت كتاب زميلها من الدرج من غير ما تسأله.",
+    "p": "a girl taking a book from a classmate's desk"
+   },
+   {
+    "t": "الزميل دوّر عليه ولقيته في شنطتها، فزعل.",
+    "p": "a boy finding his book in a bag"
+   },
+   {
+    "t": "المعلمة قالت: «الكتاب بيستأذن عليه قبل ما تاخده»",
+    "b": "استأذني",
+    "p": "a teacher talking to a girl in a classroom"
+   },
+   {
+    "t": "أميرة رجعت الكتاب وقالت: «معلش، كنت عايزة أقرأه»",
+    "p": "a girl returning a book to a classmate"
+   },
+   {
+    "t": "الزميل عارها الكتاب، وعرفت إن السؤال بيفتح الأبواب.",
+    "p": "two children sharing a book in class"
+   }
+  ]
+ }
+]

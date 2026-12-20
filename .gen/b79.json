@@ -1,0 +1,162 @@
+[
+ {
+  "id": "balloon-air-rocket",
+  "title": "البالون الطاير",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#c2185b",
+  "moral": "الهوا لما يخرج بيدفع الحاجة",
+  "chars": "an eight-year-old Egyptian boy named Abdo in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "عبدو نفخ بالونة وربطها بخيط على شفاطة.",
+    "p": "a balloon attached to a straw on a string"
+   },
+   {
+    "t": "فكّ طرف البالون، والهوا خرج.",
+    "p": "air leaving a balloon"
+   },
+   {
+    "t": "البالون جري على الخيط بسرعة.",
+    "b": "جري!",
+    "p": "a balloon moving fast along a string"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي بيخرج بيدفع البالون في العكس»",
+    "p": "a father explaining a balloon rocket"
+   },
+   {
+    "t": "عرف إن الدفع بيخلي الحاجة تتحرك.",
+    "p": "a boy smiling at his balloon rocket"
+   }
+  ]
+ },
+ {
+  "id": "water-pressure-bottle",
+  "title": "المية من الخرم",
+  "cat": "علم",
+  "emoji": "💦",
+  "color": "#0277bd",
+  "moral": "العمق بيزود قوة المية",
+  "chars": "a nine-year-old Egyptian girl named Najoud in a green dress, at home",
+  "pages": [
+   {
+    "t": "نجود عملت خرمين في زجاجة مية، واحد فوق وواحد تحت.",
+    "p": "two holes in a bottle of water"
+   },
+   {
+    "t": "المية من الخرم اللي تحت نزلت أبعد.",
+    "p": "water spraying farther from a lower hole"
+   },
+   {
+    "t": "سألت بابا: «ليه اللي تحت أقوى؟»",
+    "b": "ليه؟",
+    "p": "a girl looking at water streams"
+   },
+   {
+    "t": "بابا قال: «المية اللي تحت عليها مية أكتر فوقها، فضغطها أكبر»",
+    "p": "a father explaining water pressure"
+   },
+   {
+    "t": "عرفت إن العمق بيزود القوة.",
+    "p": "a girl smiling at her bottle experiment"
+   }
+  ]
+ },
+ {
+  "id": "hot-cold-metal",
+  "title": "المعدن والخشب",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "الإحساس مش دايمًا الحقيقة",
+  "chars": "an eight-year-old Egyptian boy named Samer in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "سامر لمس معلقة معدن وملعقة خشب في نفس المكان.",
+    "p": "a metal spoon and a wooden spoon on a table"
+   },
+   {
+    "t": "حس إن المعدن أبرد من الخشب.",
+    "p": "a boy touching two spoons"
+   },
+   {
+    "t": "سأل: «الاتنين في نفس الأوضة!»",
+    "b": "ليه؟",
+    "p": "a boy looking at two spoons"
+   },
+   {
+    "t": "بابا قال: «المعدن بيسحب الحرارة من إيدك أسرع، فبتحس بالبرد»",
+    "p": "a father explaining metal and heat"
+   },
+   {
+    "t": "عرف إن الإحساس مش دايمًا بيقول الحقيقة كاملة.",
+    "p": "a boy smiling at two spoons"
+   }
+  ]
+ },
+ {
+  "id": "plant-light-direction",
+  "title": "النبات بيلف",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "النبات بيدوّر على النور",
+  "chars": "an eight-year-old Egyptian girl named Celine in a purple dress, at home",
+  "pages": [
+   {
+    "t": "سيلين حطت نبتة صغيرة في الأوضة بعيد عن الشباك.",
+    "p": "a small plant away from a window"
+   },
+   {
+    "t": "بعد أسبوع، لقت أوراقها مايلة ناحية الشباك.",
+    "p": "a plant leaning toward a window"
+   },
+   {
+    "t": "لفّت الأصيص، وبعد أيام رجعت مايلة ناحية النور.",
+    "b": "بيلف!",
+    "p": "a plant turning toward light"
+   },
+   {
+    "t": "بابا قال: «النبات بيلف ناحية النور عشان يعمل أكله»",
+    "p": "a father explaining plant growth"
+   },
+   {
+    "t": "عرفت إن النبات بيتحرك بشويش ناحية اللي محتاجه.",
+    "p": "a girl smiling at a leaning plant"
+   }
+  ]
+ },
+ {
+  "id": "sand-vs-clay-absorb",
+  "title": "الرمل والطين",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#8d6e63",
+  "moral": "كل تراب ليه طبع مختلف",
+  "chars": "a nine-year-old Egyptian boy named Thamer in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "ثامر حط رمل في كباية وطين في كباية تانية.",
+    "p": "two cups, one with sand and one with clay"
+   },
+   {
+    "t": "صب نفس كمية المية في الاتنين.",
+    "p": "water poured into two cups"
+   },
+   {
+    "t": "المية نزلت من الرمل بسرعة، ووقفت فوق الطين.",
+    "b": "فرق كبير",
+    "p": "water draining through sand and pooling on clay"
+   },
+   {
+    "t": "بابا قال: «الرمل بيشرب بسرعة، والطين بيحتفظ بالميّة»",
+    "p": "a father explaining sand and clay"
+   },
+   {
+    "t": "عرف إن نوع التراب بيغيّر اللي بيزرع فيه.",
+    "p": "a boy smiling at two cups"
+   }
+  ]
+ }
+]

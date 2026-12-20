@@ -1,0 +1,162 @@
+[
+ {
+  "id": "say-bless-you",
+  "title": "يرحمك الله",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤧",
+  "color": "#00838f",
+  "moral": "كلمة صغيرة في العطسة بتخلي الجو حلو",
+  "chars": "a seven-year-old Egyptian boy named Adi in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "زميل عطس جنب عدي، وعدي كمل شغله من غير ما يقول حاجة.",
+    "p": "a boy sneezing beside a classmate"
+   },
+   {
+    "t": "الزميل حس إنه مش واخد باله منه.",
+    "p": "a boy looking down at his desk"
+   },
+   {
+    "t": "المعلمة قالت: «لما حد يعطس، قول له يرحمك الله»",
+    "b": "يرحمك الله",
+    "p": "a teacher talking to children in class"
+   },
+   {
+    "t": "عدي بقى يقولها كل مرة حد يعطس جنبه.",
+    "p": "a boy saying a kind word in a classroom"
+   },
+   {
+    "t": "الجو في الفصل بقى أحلى، وعرف إن كلمة صغيرة بتفرق.",
+    "p": "children smiling in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "zip-bag-school",
+  "title": "اقفل شنطتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#1565c0",
+  "moral": "السحاب المفتوح بيوقّع حاجتك",
+  "chars": "a seven-year-old Egyptian boy named Hosny in a green t-shirt, at home and on the street",
+  "pages": [
+   {
+    "t": "حسني كان بيمشي وشنطته مفتوحة.",
+    "p": "a boy walking with an open school bag"
+   },
+   {
+    "t": "الكراسة وقعت في الشارع وهو مش واخد باله.",
+    "p": "a notebook falling on a street"
+   },
+   {
+    "t": "بابا قال: «اقفل السحاب قبل ما تخرج»",
+    "b": "اقفل السحاب",
+    "p": "a father pointing at a school bag zip"
+   },
+   {
+    "t": "حسني بقى يقفل شنطته قبل ما يطلع من البيت.",
+    "p": "a boy zipping his school bag"
+   },
+   {
+    "t": "مبقى بيفقد حاجة، وعرف إن القفل دقيقة بتحمي الشغل كله.",
+    "p": "a boy with a closed bag walking to school"
+   }
+  ]
+ },
+ {
+  "id": "write-name-on-books",
+  "title": "اكتب اسمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "اسمك على كتابك بيرجّعه لك",
+  "chars": "an eight-year-old Egyptian girl named Nahal in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نهال سابت كتبها من غير اسم، وكتير من زمايلها عندهم نفس الكتاب.",
+    "p": "school books without names on a desk"
+   },
+   {
+    "t": "مرة كتابها اختفى، ولقته عند زميل بالغلط.",
+    "p": "a girl looking at an identical book"
+   },
+   {
+    "t": "المعلمة قالت: «اكتبي اسمك على الغلاف من أول يوم»",
+    "b": "اكتبي اسمك",
+    "p": "a teacher showing a book cover"
+   },
+   {
+    "t": "نهال كتبت اسمها على كل كتاب وكراسة.",
+    "p": "a girl writing her name on school books"
+   },
+   {
+    "t": "مبقى حاجة بتضيع، وعرفت إن علامة صغيرة بتحمي حاجتها.",
+    "p": "named school books on a desk"
+   }
+  ]
+ },
+ {
+  "id": "check-bag-before-leaving",
+  "title": "بص في شنطتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📋",
+  "color": "#6a1b9a",
+  "moral": "دقيقة قبل الخروج بتوفر يوم كامل",
+  "chars": "a nine-year-old Egyptian boy named Mounir in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "منير كان بيخرج ويسيب الكراسة والمسطرة على السرير.",
+    "p": "school items left on a bed"
+   },
+   {
+    "t": "في الفصل كان بيدور على حاجته ومش لاقيها.",
+    "p": "a boy searching his bag in a classroom"
+   },
+   {
+    "t": "بابا قال: «بص في شنطتك قبل ما تخرج، كل حاجة موجودة؟»",
+    "b": "بص في الشنطة",
+    "p": "a father checking a bag with his son"
+   },
+   {
+    "t": "منير بقى يراجع شنطته كل صباح قبل ما ينزل.",
+    "p": "a boy checking his school bag"
+   },
+   {
+    "t": "مبقى بيتأخر، وعرف إن دقيقة ترتيب بتوفر يوم كامل.",
+    "p": "a boy leaving home with a ready bag"
+   }
+  ]
+ },
+ {
+  "id": "carry-tray-careful",
+  "title": "شيل الصينية بالراحة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍵",
+  "color": "#00838f",
+  "moral": "الشيل بالراحة بيوصل من غير كبس",
+  "chars": "an eight-year-old Egyptian girl named Aya in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "آية كانت بتشيل صينية الشاي بسرعة وتوقع الكبايات.",
+    "p": "a girl carrying a tray quickly"
+   },
+   {
+    "t": "الكباية وقعت والمية اتنثرت على الأرض.",
+    "p": "a spilled glass on the floor"
+   },
+   {
+    "t": "ماما قالت: «امشي بالراحة وإيديك تحت الصينية»",
+    "b": "بالراحة",
+    "p": "a mother showing how to hold a tray"
+   },
+   {
+    "t": "آية بقت تشيل الصينية بهدوء وتوصل بيها للسفرة.",
+    "p": "a girl carrying a tray carefully"
+   },
+   {
+    "t": "مبقى فيه كبس، وعرفت إن الراحة في الشيل بتوصل الحاجة.",
+    "p": "a tray arriving safely on a table"
+   }
+  ]
+ }
+]

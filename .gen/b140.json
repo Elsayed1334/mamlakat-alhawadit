@@ -1,0 +1,157 @@
+[
+ {
+  "id": "share-charger",
+  "title": "الشاحن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔌",
+  "color": "#3949ab",
+  "moral": "اللي معاك زيادة ينفع حد محتاج",
+  "chars": "a nine-year-old Egyptian boy named Sherif in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "شريف كان معاه شاحن وزميله تليفونه وقف.",
+    "p": "a boy with a charger"
+   },
+   {
+    "t": "الزميل كان محتاج يكلم مامته.",
+    "p": "a boy with a dead phone"
+   },
+   {
+    "t": "شريف قال: «خد الشاحن واتصل»",
+    "p": "a boy sharing a charger"
+   },
+   {
+    "t": "الزميل اتصل وماما اطمنت عليه.",
+    "p": "a boy smiling on the phone"
+   },
+   {
+    "t": "عرف إن حاجة صغيرة بتعمل فرق كبير.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-spoil-game",
+  "title": "متفسدش اللعبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎮",
+  "color": "#5e35b1",
+  "moral": "اللي بيغير القواعد بيخرب اللعب",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيغير قواعد اللعبة عشان يكسب.",
+    "p": "a boy changing game rules"
+   },
+   {
+    "t": "أصحابه زهقوا ومبقوش عايزين يلعبوا.",
+    "p": "children putting away a game"
+   },
+   {
+    "t": "فادي قال: «خلاص، نلعب بالقواعد زي ما هي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اللعبة رجعت حلوة والضحك رجع.",
+    "p": "children playing together"
+   },
+   {
+    "t": "عرف إن القواعد هي اللي بتخلي اللعب عادل.",
+    "p": "a boy smiling at a game"
+   }
+  ]
+ },
+ {
+  "id": "help-teacher-carry",
+  "title": "ساعد المعلمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📦",
+  "color": "#00897b",
+  "moral": "المساعدة بتوفر وقت",
+  "chars": "a nine-year-old Egyptian girl named Farida in a pink dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتشيل كراتين للمكتبة.",
+    "p": "a teacher carrying boxes"
+   },
+   {
+    "t": "الكراتين كانت تقيلة والسلم بعيد.",
+    "p": "boxes in a corridor"
+   },
+   {
+    "t": "فرحان قالت: «أشيل معاكي كرتونة؟»",
+    "p": "a girl carrying a box"
+   },
+   {
+    "t": "وصلوا الكتب بسرعة.",
+    "p": "books on a shelf"
+   },
+   {
+    "t": "عرفت إن إيد زيادة بتوفر مجهود كبير.",
+    "p": "a girl smiling in a library"
+   }
+  ]
+ },
+ {
+  "id": "keep-promise-visit",
+  "title": "زيارة الجدة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#f9a825",
+  "moral": "الوعد للكبير مش كلام",
+  "chars": "an eight-year-old Egyptian boy named Rami in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي وعد تيتة إنه يزورها الجمعة.",
+    "p": "a boy promising his grandmother"
+   },
+   {
+    "t": "الجمعة صحابه عزموه يلعب كورة.",
+    "p": "children playing football"
+   },
+   {
+    "t": "رامي افتكر الوعد وراح لتيتة.",
+    "p": "a boy visiting his grandmother"
+   },
+   {
+    "t": "تيتة فرحت وحكت له حكاية.",
+    "p": "a grandmother smiling"
+   },
+   {
+    "t": "عرف إن الزيارة بتفرح الكبير أكتر من أي حاجة.",
+    "p": "a boy smiling with his grandmother"
+   }
+  ]
+ },
+ {
+  "id": "thank-doctor",
+  "title": "شكراً يا دكتور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🩺",
+  "color": "#0277bd",
+  "moral": "الشكر بيفرح اللي بيعالجك",
+  "chars": "a nine-year-old Egyptian girl named Nour in a blue dress, at a clinic",
+  "pages": [
+   {
+    "t": "نور كانت خايفة من الدكتور وخدت دوا.",
+    "p": "a girl at a clinic"
+   },
+   {
+    "t": "الدكتور طمّنها وقالها هتبقى أحسن.",
+    "p": "a doctor smiling"
+   },
+   {
+    "t": "نور قالت: «شكراً يا دكتور، أنا بقيت أحسن»",
+    "p": "a girl thanking a doctor"
+   },
+   {
+    "t": "الدكتور ابتسم وقال: «ده شغلي، وفرحان إنك كويسة»",
+    "p": "a doctor nodding"
+   },
+   {
+    "t": "عرفت إن الشكر بيفرح اللي بيعالج.",
+    "p": "a girl smiling at a clinic"
+   }
+  ]
+ }
+]

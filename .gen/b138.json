@@ -1,0 +1,157 @@
+[
+ {
+  "id": "hold-hand-little",
+  "title": "إيد أخوك",
+  "cat": "أمان",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "إيد الصغير في إيدك",
+  "chars": "a nine-year-old Egyptian boy named Youssef in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "يوسف كان ماشي مع أخوه الصغير في الشارع.",
+    "p": "two brothers walking"
+   },
+   {
+    "t": "أخوه جري ناحية الشارع من غير ما يبص.",
+    "p": "a small boy running toward a road"
+   },
+   {
+    "t": "يوسف مسك إيده في الوقت المناسب.",
+    "p": "a boy holding a small hand"
+   },
+   {
+    "t": "عدّوا الشارع سوا بأمان.",
+    "p": "two brothers crossing"
+   },
+   {
+    "t": "عرف إن إيده في إيد أخوه أمان.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-mall",
+  "title": "متركضش في المول",
+  "cat": "أمان",
+  "emoji": "🏬",
+  "color": "#455a64",
+  "moral": "الجري في الأماكن المزدحمة خطر",
+  "chars": "an eight-year-old Egyptian girl named Nada in a yellow dress, in a mall",
+  "pages": [
+   {
+    "t": "ندى كانت بتجري في المول بين الناس.",
+    "p": "a girl running in a mall"
+   },
+   {
+    "t": "خبطت راجل شايل قهوة واتكبّت.",
+    "p": "a man spilling coffee"
+   },
+   {
+    "t": "ماما قالت: «المكان مزدحم، امشي بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "ندى بقت تمشي جنب ماما ومش بتجري.",
+    "p": "a girl walking quietly"
+   },
+   {
+    "t": "عرفت إن الجري في الزحمة بيأذي غيرها.",
+    "p": "a girl smiling in a mall"
+   }
+  ]
+ },
+ {
+  "id": "say-hello-neighbor",
+  "title": "سلام على الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "الجار اللي بتسلم عليه بيبقى أهل",
+  "chars": "a nine-year-old Egyptian girl named Salma in a purple dress, in a building",
+  "pages": [
+   {
+    "t": "سلمى عمرها ما سلمت على جارها في الدور.",
+    "p": "a girl passing a neighbor"
+   },
+   {
+    "t": "الجار كان بيوقف في الباب كل يوم لوحده.",
+    "p": "a neighbor at his door"
+   },
+   {
+    "t": "سلمى قالت: «السلام عليكم يا عم»",
+    "p": "a girl greeting a neighbor"
+   },
+   {
+    "t": "الجار رد وابتسم وسأل عن المدرسة.",
+    "p": "a smiling neighbor"
+   },
+   {
+    "t": "عرفت إن سلام واحد بيحول الجار لأهل.",
+    "p": "a girl smiling at a doorway"
+   }
+  ]
+ },
+ {
+  "id": "help-pack-bag",
+  "title": "رتّب الشنطة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#3949ab",
+  "moral": "الترتيب بيوفر وقت الصبح",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كل صبح بيدوّر على كتبه ويتأخر.",
+    "p": "a boy searching for books"
+   },
+   {
+    "t": "ماما قالت: «رتّب شنطتك قبل ما تنام»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق رتب الشنطة بالليل وحط كل كتاب مكانه.",
+    "p": "a boy packing a bag"
+   },
+   {
+    "t": "الصبح خد الشنطة ونزل على طول.",
+    "p": "a boy leaving with a bag"
+   },
+   {
+    "t": "عرف إن الترتيب بالليل بيريّح الصبح.",
+    "p": "a boy smiling at school"
+   }
+  ]
+ },
+ {
+  "id": "turn-off-tv",
+  "title": "اقفل التليفزيون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📺",
+  "color": "#5e35b1",
+  "moral": "اللي خلص منه اقفله",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا سابت التليفزيون شغال وهي خرجت تلعب.",
+    "p": "a television on in an empty room"
+   },
+   {
+    "t": "ماما دخلت لقت الأوضة فاضية والشاشة شغالة.",
+    "p": "a mother turning off a screen"
+   },
+   {
+    "t": "هنا اعتذرت وبقت تقفله لما تخرج.",
+    "p": "a girl switching off a screen"
+   },
+   {
+    "t": "البيت بقى أهدى والكهربا اتوفرت.",
+    "p": "a quiet living room"
+   },
+   {
+    "t": "عرفت إن قفل حاجة مش محتاجها عادة كويسة.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ }
+]

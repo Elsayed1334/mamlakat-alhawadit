@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-melt-salt-clock",
+  "title": "التلج والملح",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "الملح بيخلي التلج يسيح أسرع",
+  "chars": "a ten-year-old Egyptian girl named Rana in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رنا حطّت مكعبين تلج، على واحد ملح.",
+    "p": "two ice cubes, one with salt"
+   },
+   {
+    "t": "اللي عليه ملح ساح أسرع بوضوح.",
+    "p": "melting ice with salt"
+   },
+   {
+    "t": "سألت: «الملح بيسرّع السيحان ليه؟»",
+    "p": "a girl looking at ice"
+   },
+   {
+    "t": "ماما قالت: «الملح بينزل درجة التجميد، فالتلج يسيح أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة بتغير سرعة التغيير.",
+    "p": "a girl smiling at ice"
+   }
+  ]
+ },
+ {
+  "id": "balloon-sound-squeak",
+  "title": "البالون بيصوّت",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#f9a825",
+  "moral": "الهوا الطالع بيعمل صوت",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر فك بالون منفوخ من فوهته.",
+    "p": "air leaving a balloon"
+   },
+   {
+    "t": "البالون طار وعمل صوت صفير.",
+    "p": "a balloon flying and squeaking"
+   },
+   {
+    "t": "سأل: «الصوت جاي منين؟»",
+    "p": "a boy holding a balloon"
+   },
+   {
+    "t": "بابا قال: «الهوا الطالع بيهز فتحة البالون، فالاهتزاز بيعمل صوت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت جاي من الهوا اللي بيعدي.",
+    "p": "a boy smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "mirror-door-reflect",
+  "title": "المراية والباب",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#1565c0",
+  "moral": "المراية بتعكس اللي قدامها",
+  "chars": "a ten-year-old Egyptian girl named Nour in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نور فتحت الباب وشافت المراية بتعكس الأوضة.",
+    "p": "a mirror reflecting a room"
+   },
+   {
+    "t": "لما حرّكت الباب، اللي في المراية اتحرك.",
+    "p": "a moving reflection"
+   },
+   {
+    "t": "سألت: «المراية بتحرك اللي فيها ليه؟»",
+    "p": "a girl looking in a mirror"
+   },
+   {
+    "t": "ماما قالت: «المراية بتعكس اللي قدامها، فلما يتحرك يتحرك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المراية مش شاشة، هي بتعكس.",
+    "p": "a girl smiling at a mirror"
+   }
+  ]
+ },
+ {
+  "id": "water-sugar-stir",
+  "title": "السكر والتقليب",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "التقليب بيسرّع الذوبان",
+  "chars": "a nine-year-old Egyptian boy named Amir in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "أمير حط سكر في كوباية وسابها من غير تقليب.",
+    "p": "sugar sitting in water"
+   },
+   {
+    "t": "بعد دقيقة السكر لسه في القاع.",
+    "p": "sugar at the bottom"
+   },
+   {
+    "t": "قلّب بالمعلقة، والسكر اختفى بسرعة.",
+    "p": "a spoon stirring sugar"
+   },
+   {
+    "t": "بابا قال: «التقليب بيخلي المية تلمس السكر كله»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحركة بتسرّع اللي بيحصل لوحده ببطء.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "sun-heat-sand",
+  "title": "الرمل في الشمس",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#ef6c00",
+  "moral": "الرمل بيسخن أسرع من المية",
+  "chars": "a ten-year-old Egyptian girl named Lamia in a red dress, at a beach",
+  "pages": [
+   {
+    "t": "لمياء مشيت على رمل سخن ومية باردة جنبه.",
+    "p": "hot sand next to cool water"
+   },
+   {
+    "t": "سألت: «الرمل سخن والمية باردة ليه؟»",
+    "p": "a girl at a beach"
+   },
+   {
+    "t": "بابا قال: «الرمل بيسخن أسرع من المية بنفس الشمس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "لمياء جرّبت تحط إيديها في الاتنين.",
+    "p": "hands touching sand and water"
+   },
+   {
+    "t": "عرفت إن المواد بتسخن بسرعات مختلفة.",
+    "p": "a girl smiling at the sea"
+   }
+  ]
+ }
+]

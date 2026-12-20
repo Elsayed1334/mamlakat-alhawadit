@@ -1,0 +1,157 @@
+[
+ {
+  "id": "paper-towel-wick",
+  "title": "المنشفة بتمتص",
+  "cat": "تعليمي",
+  "emoji": "🧻",
+  "color": "#00838f",
+  "moral": "الورق بيمتص المية",
+  "chars": "a nine-year-old Egyptian girl named Hala in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "هالة حطّت طرف منشفة ورق في كوباية مية.",
+    "p": "a paper towel in water"
+   },
+   {
+    "t": "المية طلعت في المنشفة لفوق.",
+    "p": "water climbing a paper towel"
+   },
+   {
+    "t": "سألت: «المية طلعت لفوق إزاي؟»",
+    "p": "a girl looking at a towel"
+   },
+   {
+    "t": "ماما قالت: «الورق فيه فراغات صغيرة بتشد المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الورق بيمتص وبيوصل المية لمكان تاني.",
+    "p": "a girl smiling at a towel"
+   }
+  ]
+ },
+ {
+  "id": "oil-lamp-air",
+  "title": "الفتيلة والهوا",
+  "cat": "علم",
+  "emoji": "🕯️",
+  "color": "#7b1fa2",
+  "moral": "النار محتاجة هوا",
+  "chars": "a ten-year-old Egyptian boy named Magdy in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماجدي شاف لمبة جاز مطفية.",
+    "p": "an unlit oil lamp"
+   },
+   {
+    "t": "بابا فتح الزجاجة شوية وولّعها.",
+    "p": "a lamp being lit"
+   },
+   {
+    "t": "سأل: «الزجاجة مفتوحة ليه؟»",
+    "p": "a boy looking at a lamp"
+   },
+   {
+    "t": "بابا قال: «النار محتاجة هوا، والفتحة بتوصلها الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النار بتاخد هوا زي ما إحنا بناخده.",
+    "p": "a boy smiling at a lamp"
+   }
+  ]
+ },
+ {
+  "id": "spoon-tap-sugar",
+  "title": "المعلقة والسكر",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "السكر بيمتص الصوت",
+  "chars": "a nine-year-old Egyptian girl named Nada in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ندى ضربت معلقة في كوباية مية وسمعت الصوت.",
+    "p": "a spoon tapping a glass"
+   },
+   {
+    "t": "حطّت سكر في كوباية تانية وضربت، الصوت بقى أهدى.",
+    "p": "a spoon tapping with sugar"
+   },
+   {
+    "t": "سألت: «الصوت بقى واطي ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "ماما قالت: «السكر بيمتص اهتزاز المية، فالصوت بيخف»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن في مواد بتمتص الصوت.",
+    "p": "a girl smiling with a spoon"
+   }
+  ]
+ },
+ {
+  "id": "wet-sand-castle",
+  "title": "قلعة الرمل",
+  "cat": "تعليمي",
+  "emoji": "🏰",
+  "color": "#f9a825",
+  "moral": "المية بتمسك الرمل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a blue t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "طارق عمل قلعة بالرمل الناشف، وقعت على طول.",
+    "p": "a dry sand castle falling"
+   },
+   {
+    "t": "بلّ الرمل وعمل قلعة تانية، وقفت.",
+    "p": "a wet sand castle"
+   },
+   {
+    "t": "سأل: «الرمل المبلول بيقف ليه؟»",
+    "p": "a boy looking at sand"
+   },
+   {
+    "t": "بابا قال: «المية بتمسك حبيبات الرمل ببعضها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن حاجة بسيطة بتغيّر خواص الحاجة.",
+    "p": "a boy smiling at his castle"
+   }
+  ]
+ },
+ {
+  "id": "air-bubble-rise",
+  "title": "الفقاعة بتطلع",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#0277bd",
+  "moral": "الهوا جوه المية بيطلع لفوق",
+  "chars": "a nine-year-old Egyptian girl named Mona in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منى غطّست كوباية فاضية في مية مقلوبة.",
+    "p": "an upside-down cup in water"
+   },
+   {
+    "t": "طلعت فقاعات من الكوباية لفوق.",
+    "p": "bubbles rising in water"
+   },
+   {
+    "t": "سألت: «الفقاعات طلعت لفوق ليه؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «الهوا أخف من المية، فبيطلع لفوق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الأخف بيطلع فوق الأتقل.",
+    "p": "a girl smiling at a cup"
+   }
+  ]
+ }
+]

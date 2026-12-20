@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sun-dry-raisins",
+  "title": "العنب والزبيب",
+  "cat": "تعليمي",
+  "emoji": "🍇",
+  "color": "#6d4c41",
+  "moral": "الشمس بتنشف الفاكهة",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, on a roof",
+  "pages": [
+   {
+    "t": "أية حطّت عنب في الشمس على سطح البيت.",
+    "p": "grapes drying in the sun"
+   },
+   {
+    "t": "بعد أيام العنب نشف وصغر وبقى زي الزبيب.",
+    "p": "raisins on a tray"
+   },
+   {
+    "t": "سألت: «العنب صغر ليه؟»",
+    "p": "a girl looking at raisins"
+   },
+   {
+    "t": "ماما قالت: «المية اللي فيه طارت، ففضل السكر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النشف بيشيل المية ويسيب الباقي.",
+    "p": "a girl smiling with raisins"
+   }
+  ]
+ },
+ {
+  "id": "cold-glass-drop",
+  "title": "الكوباية الساقعة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#1565c0",
+  "moral": "الساقع بيشد البخار",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "طارق طلّع كوباية من التلاجة وحطها على الترابيزة.",
+    "p": "a cold glass on a table"
+   },
+   {
+    "t": "بعد شوية لقى نقط مية تحتها.",
+    "p": "drops under a cold glass"
+   },
+   {
+    "t": "سأل: «النقط دي جاية منين؟»",
+    "p": "a boy looking at a table"
+   },
+   {
+    "t": "بابا قال: «بخار الهوا بيتكثف على الكوباية الساقعة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية في الهوا بتظهر لما تلمس حاجة ساقعة.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "spoon-shadow-grow",
+  "title": "ظل المعلقة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#455a64",
+  "moral": "قرب الحاجة من النور بيكبّر الظل",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطّت معلقة قدام لمبة وشافات ظلها.",
+    "p": "a spoon shadow on a table"
+   },
+   {
+    "t": "قرّبت المعلقة من اللمبة، والظل كبر.",
+    "p": "a bigger spoon shadow"
+   },
+   {
+    "t": "سألت: «الظل كبر ليه؟»",
+    "p": "a girl looking at a shadow"
+   },
+   {
+    "t": "ماما قالت: «قرب الحاجة من النور بيكبّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بين النور والحاجة بتغير الظل.",
+    "p": "a girl smiling with a spoon"
+   }
+  ]
+ },
+ {
+  "id": "water-color-diffuse",
+  "title": "اللون بينتشر",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "اللون بيمشي في المية لوحده",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط نقطة لون في كوباية مية وسابها.",
+    "p": "a drop of color in water"
+   },
+   {
+    "t": "اللون انتشر في المية لوحده من غير تقليب.",
+    "p": "color spreading in water"
+   },
+   {
+    "t": "سأل: «اللون مشي لوحده إزاي؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "بابا قال: «جزيئات المية بتتحرك واللون بيمشي معاها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتتحرك حتى لو شكلها ساكنة.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "straw-bend-air",
+  "title": "الشاليموة المكسورة",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#0097a7",
+  "moral": "الهوا بيملا الفراغ",
+  "chars": "a nine-year-old Egyptian boy named Fady in an orange t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط شاليموة في كوباية مية ولقى المية طلعت جواه.",
+    "p": "water rising in a straw"
+   },
+   {
+    "t": "قفل فوق الشاليموة وشاله، والمية فضلت جواه.",
+    "p": "water held in a straw"
+   },
+   {
+    "t": "سأل: «المية ما نزلتش ليه؟»",
+    "p": "a boy looking at a straw"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي فوق بيمنعها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيملا أي فراغ.",
+    "p": "a boy smiling with a straw"
+   }
+  ]
+ }
+]

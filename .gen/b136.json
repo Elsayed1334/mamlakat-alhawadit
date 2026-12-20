@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-tie-apron",
+  "title": "اربط المريلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥼",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة بتفرح حد",
+  "chars": "a nine-year-old Egyptian girl named Nour in a blue dress, at school",
+  "pages": [
+   {
+    "t": "زميل نور الصغير كان مش عارف يربط مريلة المدرسة.",
+    "p": "a small boy holding an apron"
+   },
+   {
+    "t": "كان واقف في الطابور والمريلة مفتوحة.",
+    "p": "children standing in a line"
+   },
+   {
+    "t": "نور قالت: «أنا أركبهالك» وربطت له المريلة.",
+    "p": "a girl tying an apron"
+   },
+   {
+    "t": "الزميل شكرها وراح حصته مبسوط.",
+    "p": "a boy smiling at school"
+   },
+   {
+    "t": "عرفت إن المساعدة الصغيرة بتفرح حد.",
+    "p": "a girl smiling in a corridor"
+   }
+  ]
+ },
+ {
+  "id": "share-color-box",
+  "title": "الألوان",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#ef6c00",
+  "moral": "الألوان بتكفي الكل لو قسموها",
+  "chars": "an eight-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان عنده علبة ألوان كاملة وزميله مفيش عنده.",
+    "p": "a boy with a box of crayons"
+   },
+   {
+    "t": "الزميل كان بيرسم بقلم رصاص بس.",
+    "p": "a boy drawing with a pencil"
+   },
+   {
+    "t": "أمير قال: «خد الألوان دي وارسم»",
+    "p": "a boy sharing crayons"
+   },
+   {
+    "t": "الزميل رسم وردة وفرح.",
+    "p": "a boy smiling at a drawing"
+   },
+   {
+    "t": "عرف إن الألوان بتكفي الكل لو اتقسمت.",
+    "p": "two boys drawing together"
+   }
+  ]
+ },
+ {
+  "id": "dont-mock-friend",
+  "title": "متضحكش على حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "😢",
+  "color": "#c62828",
+  "moral": "الضحك على حد بيجرح أكتر من الكلام",
+  "chars": "a ten-year-old Egyptian girl named Rana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "رنا ضحكت على زميلها لأنه غلط في القراية.",
+    "p": "a girl laughing at a classmate"
+   },
+   {
+    "t": "الزميل سكت ومبقاش يشارك تاني.",
+    "p": "a boy looking down"
+   },
+   {
+    "t": "المعلمة قالت: «الضحك على حد بيسكته»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "رنا اعتذرت وساعدته يقرا صح.",
+    "p": "two children reading together"
+   },
+   {
+    "t": "عرفت إن الضحك على حد بيجرح أكتر من الكلام.",
+    "p": "a girl smiling at a friend"
+   }
+  ]
+ },
+ {
+  "id": "keep-clean-yard",
+  "title": "فناء المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#2e7d32",
+  "moral": "الفناء بيتنضف لما الكل يساعد",
+  "chars": "a nine-year-old Egyptian boy named Rami in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "فناء المدرسة كان مليان أكياس وورق.",
+    "p": "a messy school yard"
+   },
+   {
+    "t": "رامي شاف عامل النضافة بينضف لوحده.",
+    "p": "a cleaner sweeping a yard"
+   },
+   {
+    "t": "رامي نادى أصحابه ولمّوا الورق مع بعض.",
+    "p": "children collecting litter"
+   },
+   {
+    "t": "الفناء رجع نضيف والكل لعب فيه.",
+    "p": "a clean school yard"
+   },
+   {
+    "t": "عرف إن النضافة شغل الكل مش شغل واحد.",
+    "p": "children smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "wait-turn-water",
+  "title": "الدور على المية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#0288d1",
+  "moral": "الدور بيمنع الزحمة",
+  "chars": "an eight-year-old Egyptian girl named Hala in a pink dress, at home",
+  "pages": [
+   {
+    "t": "هالة وحياتها كانتا عايزين يشربوا في نفس الوقت.",
+    "p": "two children at a sink"
+   },
+   {
+    "t": "الاتنين زقوا بعض عند الحنفية.",
+    "p": "children pushing at a tap"
+   },
+   {
+    "t": "ماما قالت: «واحد يشرب والتاني يستنى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هالة شربت الأول وبعدها سابت الدور لأختها.",
+    "p": "a girl stepping aside"
+   },
+   {
+    "t": "عرفت إن الدور بيمنع الزحمة والزعل.",
+    "p": "two girls smiling"
+   }
+  ]
+ }
+]

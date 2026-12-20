@@ -1,0 +1,162 @@
+[
+ {
+  "id": "dentist-check",
+  "title": "دكتور الأسنان",
+  "cat": "صحة",
+  "emoji": "🦷",
+  "color": "#0277bd",
+  "moral": "المعاينة الصغيرة بتوفر وجع كبير",
+  "chars": "a seven-year-old Egyptian girl named Jana in a pink dress, at a dental clinic",
+  "pages": [
+   {
+    "t": "جنى كان عندها وجع صغير في سنها وفضلت ساكتة.",
+    "p": "a girl holding her cheek at home"
+   },
+   {
+    "t": "لما الوجع زاد، قالت لماما، وماما ودّتها للدكتور.",
+    "p": "a mother and girl walking into a dental clinic"
+   },
+   {
+    "t": "الدكتور قال: «لو جيتي بدري كان أسهل، بس دلوقتي تمام»",
+    "b": "تمام",
+    "p": "a dentist talking to a girl in a dental chair"
+   },
+   {
+    "t": "جنى فتحت بقها بهدوء وخلّصت في شوية دقايق.",
+    "p": "a girl sitting calmly in a dental chair"
+   },
+   {
+    "t": "عرفت إن قول الوجع بدري بيخليه حاجة صغيرة.",
+    "p": "a girl smiling outside the clinic with her mother"
+   }
+  ]
+ },
+ {
+  "id": "grocery-list",
+  "title": "قائمة السوق",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#558b2f",
+  "moral": "القائمة بتخلي الشغل يتخلص بسرعة",
+  "chars": "an eight-year-old Egyptian boy named Mahmoud in a blue t-shirt, at a small grocery shop",
+  "pages": [
+   {
+    "t": "محمود راح السوق مع بابا من غير قائمة.",
+    "p": "a boy and his father walking into a small grocery shop"
+   },
+   {
+    "t": "نسيوا الحاجات اللي جايين عشانها ورجعوا تاني.",
+    "p": "a father and boy looking confused in a shop"
+   },
+   {
+    "t": "بابا قال: «نكتب اللي محتاجينه قبل ما ننزل»",
+    "b": "نكتب الأول",
+    "p": "a father writing a list on paper at home"
+   },
+   {
+    "t": "المرة اللي بعدها، محمود مسك القائمة وهو بيشتري.",
+    "p": "a boy holding a shopping list in a grocery shop"
+   },
+   {
+    "t": "خلّصوا بسرعة من غير ما ينسوا حاجة، وعرف إن التنظيم بيوفر وقت.",
+    "p": "a boy and father leaving the shop with full bags"
+   }
+  ]
+ },
+ {
+  "id": "clothes-tomorrow",
+  "title": "هدوم بكرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#5e35b1",
+  "moral": "لو جهزت بكرة بالليل، صباحك يبقى هادي",
+  "chars": "a seven-year-old Egyptian girl named Nour in pyjamas, in her bedroom at night",
+  "pages": [
+   {
+    "t": "كل صباح، نور كانت بتدور على هدومها وهي مستعجلة.",
+    "p": "a girl searching a messy wardrobe in the morning"
+   },
+   {
+    "t": "مرة اتأخرت على الأتوبيس ومامتها زعقت.",
+    "p": "a girl hurrying out of the house with a school bag"
+   },
+   {
+    "t": "ماما قالت: «جهزي هدومك بالليل قبل ما تنامي»",
+    "b": "بالليل",
+    "p": "a mother talking with her daughter in a bedroom"
+   },
+   {
+    "t": "نور بقت تحط الهدوم والشنطة جنب السرير كل ليلة.",
+    "p": "a girl placing folded clothes beside her bed"
+   },
+   {
+    "t": "الصبح بقى هادي، وعرفت إن التحضير بدري بيوفر عجلة.",
+    "p": "a girl dressed and ready leaving her room calmly"
+   }
+  ]
+ },
+ {
+  "id": "kite-wind",
+  "title": "طيارة ورق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪁",
+  "color": "#f9a825",
+  "moral": "اللي بيحاول تاني بيلاقي الهوا في الآخر",
+  "chars": "a nine-year-old Egyptian boy named Rami in an orange t-shirt, in a public garden",
+  "pages": [
+   {
+    "t": "رامي عمل طيارة ورق وحاول يطيّرها، فنزلت على الأرض.",
+    "p": "a paper kite falling on grass"
+   },
+   {
+    "t": "حاول تاني ووقعت تاني، وقعد زعلان على الأرض.",
+    "p": "a boy sitting on grass beside a paper kite"
+   },
+   {
+    "t": "بابا قال: «جرّب تمسك الخيط وتجري مع الهوا»",
+    "b": "مع الهوا",
+    "p": "a father showing a boy how to hold a kite string"
+   },
+   {
+    "t": "رامي جري مع الهوا، والطيارة طلعت فوق الشجر.",
+    "p": "a paper kite flying high over a garden"
+   },
+   {
+    "t": "عرف إن المحاولة التالتة هي اللي بتطلع النتيجة.",
+    "p": "a boy looking up at his flying kite"
+   }
+  ]
+ },
+ {
+  "id": "neat-handwriting",
+  "title": "خطي أحسن",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#c2185b",
+  "moral": "الصبر في الكتابة بيخلي الكلام يتقرأ",
+  "chars": "an eight-year-old Egyptian girl named Salma in a green dress, in a classroom",
+  "pages": [
+   {
+    "t": "سلمى كانت بتكتب بسرعة، وخطها كان صعب يتقرأ.",
+    "p": "a girl writing quickly in a notebook"
+   },
+   {
+    "t": "المعلمة قالت: «أنا مش فاهمة الكلام ده»",
+    "b": "مش فاهمة",
+    "p": "a teacher looking at a notebook page"
+   },
+   {
+    "t": "سلمى زعلت، وبعدين قررت تكتب أهدى شوية.",
+    "p": "a girl writing slowly and carefully in her notebook"
+   },
+   {
+    "t": "كل يوم كتبت صفحة واحدة بهدوء لحد ما خطها اتظبط.",
+    "p": "a neat page of handwriting in a school notebook"
+   },
+   {
+    "t": "المعلمة علّقت الورقة على الحيط، وعرفت إن الهدوء في الشغل ببان.",
+    "p": "a teacher pinning a paper on a classroom wall"
+   }
+  ]
+ }
+]

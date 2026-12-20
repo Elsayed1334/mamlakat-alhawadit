@@ -1,0 +1,163 @@
+[
+ {
+  "id": "plant-thirsty",
+  "title": "الزرع العطشان",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "الزرع محتاج حد يفتكرُه كل يوم",
+  "chars": "a seven-year-old Egyptian girl named Mariam in a blue dress, on an apartment balcony",
+  "pages": [
+   {
+    "t": "مريم كان عندها شوية زرع صغير في البلكونة.",
+    "p": "small potted plants on a sunny balcony"
+   },
+   {
+    "t": "يومين عدّوا وهي نسيت تسقيهم، والورق بقى أصفر.",
+    "p": "a girl looking sadly at drooping yellow leaves"
+   },
+   {
+    "t": "ماما قالت: «الزرع زي الكائن الصغير، محتاج مية كل يوم»",
+    "b": "مية كل يوم",
+    "p": "a mother and girl watering a plant together"
+   },
+   {
+    "t": "مريم حطت منبّه على الموبايل وبقت تسقي الزرع كل صباح.",
+    "p": "a girl watering green plants in the morning"
+   },
+   {
+    "t": "الورق رجع أخضر، عرفت إن اللي بيفتكر حاجة كل يوم بيكبر حلو.",
+    "p": "healthy green plants on a bright balcony"
+   }
+  ]
+ },
+ {
+  "id": "seat-belt",
+  "title": "اربط الحزام",
+  "cat": "أمان",
+  "emoji": "🚗",
+  "color": "#1565c0",
+  "moral": "الحزام الصغير بيحمي حاجة كبيرة",
+  "chars": "an eight-year-old Egyptian boy named Youssef in a green t-shirt, inside a family car",
+  "pages": [
+   {
+    "t": "يوسف كان بيركب العربية ورا ومبيقفلش الحزام.",
+    "p": "a boy sitting in the back seat of a car without a seatbelt"
+   },
+   {
+    "t": "بابا وقف العربية قبل ما يتحرك وقال: «الحزام الأول»",
+    "b": "الحزام الأول",
+    "p": "a father turning to the back seat of a car"
+   },
+   {
+    "t": "يوسف شد الحزام وقفله لحد ما سمع «تك».",
+    "p": "a boy clicking his seatbelt in the back seat"
+   },
+   {
+    "t": "في الطريق العربية فرملت فجأة، ويوسف فضل ثابت في مكانه.",
+    "p": "a car braking on a street with a calm boy in the back"
+   },
+   {
+    "t": "عرف إن الحزام مش حاجة مزعجة، دي الحاجة اللي بتحميه.",
+    "p": "a smiling boy buckled in the back seat"
+   }
+  ]
+ },
+ {
+  "id": "first-haircut",
+  "title": "أول قصة شعر",
+  "cat": "قيم وأخلاق",
+  "emoji": "✂️",
+  "color": "#6a1b9a",
+  "moral": "الخوف بيروح لما نعرف إيه اللي جاي",
+  "chars": "a six-year-old Egyptian boy named Adam in a red t-shirt, at a small barbershop",
+  "pages": [
+   {
+    "t": "آدم كان خايف من الحلاق ومش عايز يقعد على الكرسي.",
+    "p": "a nervous boy standing at the door of a barbershop"
+   },
+   {
+    "t": "الحلاق قال له: «هقص شوية صغيرة وبعدين نبص في المراية»",
+    "b": "شوية صغيرة",
+    "p": "a friendly barber smiling at a boy"
+   },
+   {
+    "t": "آدم قعد، وسمع صوت المقص بس، ومحصلش أي حاجة وحشة.",
+    "p": "a boy sitting in a barber chair with a cape"
+   },
+   {
+    "t": "لما شاف نفسه في المراية ضحك وقال: «أنا شكلي حلو»",
+    "b": "شكلي حلو",
+    "p": "a boy looking at himself in a barbershop mirror"
+   },
+   {
+    "t": "عرف إن الخوف بيكبر وهو في دماغنا، وبيروح لما نشوف الحاجة بعنينا.",
+    "p": "a happy boy leaving the barbershop with his father"
+   }
+  ]
+ },
+ {
+  "id": "spill-clean",
+  "title": "كباية وقعت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#00838f",
+  "moral": "اللي يوقع حاجة ينضّفها بنفسه",
+  "chars": "an eight-year-old Egyptian girl named Laila in a yellow dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "ليلى كبّت كباية اللبن على الأرض في المطبخ.",
+    "p": "a spilled glass of milk on a kitchen floor"
+   },
+   {
+    "t": "أول حاجة فكرت فيها إنها تجري وتقول مش أنا.",
+    "p": "a girl standing beside a spill looking worried"
+   },
+   {
+    "t": "بعدين رجعت، جابت فوطة ونضّفت الأرض لوحدها.",
+    "p": "a girl wiping a kitchen floor with a cloth"
+   },
+   {
+    "t": "ماما دخلت لقت الأرض نضيفة، فسألتها: «إيه اللي حصل؟»",
+    "b": "إيه اللي حصل؟",
+    "p": "a mother entering a clean kitchen"
+   },
+   {
+    "t": "ليلى حكت الحقيقة، وعرفت إن تنظيف الغلط أسهل من إخفائه.",
+    "p": "a mother hugging a girl in the kitchen"
+   }
+  ]
+ },
+ {
+  "id": "donate-toys",
+  "title": "ألعابي القديمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ef6c00",
+  "moral": "لعبة مش بيلعب بيها حد، بتفرّح حد تاني",
+  "chars": "a nine-year-old Egyptian boy named Hamza in a grey t-shirt, in his bedroom",
+  "pages": [
+   {
+    "t": "حمزة كان عنده صندوق ألعاب مليان حاجات مبيلعبهاش.",
+    "p": "a boy sitting beside a box full of old toys"
+   },
+   {
+    "t": "ماما قالت: «في أطفال مفيش عندهم ألعاب، تحب ناخد دول؟»",
+    "b": "ناخد دول؟",
+    "p": "a mother kneeling beside a toy box"
+   },
+   {
+    "t": "حمزة بص على كل لعبة، وقعد يفكر شوية، وبعدين وافق.",
+    "p": "a boy sorting toys into a bag"
+   },
+   {
+    "t": "ودّوا الصندوق، وشافوا طفل بيضحك وهو شايل اللعبة.",
+    "p": "a child smiling while holding a toy in a community room"
+   },
+   {
+    "t": "حمزة عرف إن الفرح مش في إنك تحتفظ بكل حاجة، لكن في إنك تشارك.",
+    "p": "a boy smiling beside his mother in a community room"
+   }
+  ]
+ }
+]

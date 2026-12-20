@@ -1,0 +1,162 @@
+[
+ {
+  "id": "lemon-fizz",
+  "title": "الليمون والصودا",
+  "cat": "علم",
+  "emoji": "🍋",
+  "color": "#f9a825",
+  "moral": "الحمض والصودا بيعملوا غاز",
+  "chars": "a nine-year-old Egyptian girl named Tawhida in a purple dress, at home",
+  "pages": [
+   {
+    "t": "توحيدة حطت صودا خبز على عصير ليمون.",
+    "p": "baking soda on lemon juice"
+   },
+   {
+    "t": "الخليط بقى فيه فقاقيع كتير.",
+    "b": "فقاقيع!",
+    "p": "bubbles in a glass"
+   },
+   {
+    "t": "سألت: «الفقاقيع دي إيه؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "بابا قال: «الحمض والصودا بيتفاعلوا ويطلعوا غاز»",
+    "p": "a father explaining a fizz reaction"
+   },
+   {
+    "t": "عرفت إن خلط حاجتين ممكن يطلع حاجة جديدة.",
+    "p": "a girl smiling at her glass"
+   }
+  ]
+ },
+ {
+  "id": "ice-cream-salt",
+  "title": "التلج والملح",
+  "cat": "علم",
+  "emoji": "🍦",
+  "color": "#0277bd",
+  "moral": "الملح بيخفض درجة حرارة التلج",
+  "chars": "an eight-year-old Egyptian boy named Montaser in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "منتصر حط تلج وملح في كيس، وحط جواه كيس صغير فيه عصير.",
+    "p": "ice and salt around a small juice bag"
+   },
+   {
+    "t": "بعد شوية، العصير بقى متجمد شوية.",
+    "b": "بيتجمد!",
+    "p": "juice freezing in a bag"
+   },
+   {
+    "t": "سأل: «إزاي التلج جمد حاجة تانية؟»",
+    "p": "a boy holding a cold bag"
+   },
+   {
+    "t": "بابا قال: «الملح بيخلي التلج يسيح ويسحب حرارة أكتر»",
+    "p": "a father explaining ice and salt"
+   },
+   {
+    "t": "عرف إن الخلط بين حاجتين بيغيّر حرارتهم.",
+    "p": "a boy smiling at his experiment"
+   }
+  ]
+ },
+ {
+  "id": "vinegar-egg",
+  "title": "الخل والبيضة",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#00838f",
+  "moral": "الحمض بيغيّر القشرة بشويش",
+  "chars": "a nine-year-old Egyptian girl named Nagwa in a green dress, at home",
+  "pages": [
+   {
+    "t": "نجوى حطت بيضة في خل وسابتها يومين.",
+    "p": "an egg in a glass of vinegar"
+   },
+   {
+    "t": "القشرة بقت طرية والبيضة كبيرة شوية.",
+    "b": "بقت طرية!",
+    "p": "a soft eggshell after vinegar"
+   },
+   {
+    "t": "سألت: «القشرة راحت فين؟»",
+    "p": "a girl holding an egg"
+   },
+   {
+    "t": "بابا قال: «الحمض حل الكالسيوم اللي في القشرة»",
+    "p": "a father explaining vinegar and eggshell"
+   },
+   {
+    "t": "عرفت إن الحمض بيغيّر الحاجات بشويش من غير صوت.",
+    "p": "a girl smiling at her experiment"
+   }
+  ]
+ },
+ {
+  "id": "mirror-writing",
+  "title": "الكتابة المعكوسة",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#6a1b9a",
+  "moral": "المراية بتقلب الصورة",
+  "chars": "an eight-year-old Egyptian boy named Shaaban in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شعبان كتب اسمه على ورقة وحطها قدام المراية.",
+    "p": "a name written on paper facing a mirror"
+   },
+   {
+    "t": "في المراية الاسم بان مقلوب.",
+    "b": "مقلوب!",
+    "p": "reversed writing in a mirror"
+   },
+   {
+    "t": "جرّب يكتب مقلوب، وبقى يبان صح في المراية.",
+    "p": "a boy writing reversed letters"
+   },
+   {
+    "t": "بابا قال: «المراية بتعكس يمين وشمال»",
+    "p": "a father explaining a mirror"
+   },
+   {
+    "t": "عرف إن المراية مش بتقلب فوق وتحت، بس يمين وشمال.",
+    "p": "a boy smiling at his paper"
+   }
+  ]
+ },
+ {
+  "id": "shadow-size",
+  "title": "حجم الظل",
+  "cat": "علم",
+  "emoji": "🌤️",
+  "color": "#ef6c00",
+  "moral": "قرب الحاجة من النور بيكبّر ظلها",
+  "chars": "a nine-year-old Egyptian girl named Nadia in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نادية حطت لعبة قدام لمبة وقربتها وبعدتها.",
+    "p": "a toy in front of a lamp"
+   },
+   {
+    "t": "لما قرّبتها من اللمبة، ظلها كبر.",
+    "b": "كبر!",
+    "p": "a large shadow on a wall"
+   },
+   {
+    "t": "لما بعدتها، ظلها صغر.",
+    "p": "a small shadow on a wall"
+   },
+   {
+    "t": "بابا قال: «المسافة بين الحاجة والنور بتغيّر حجم الظل»",
+    "p": "a father explaining shadow size"
+   },
+   {
+    "t": "عرفت إن الظل بيتحكم فيه مكان النور.",
+    "p": "a girl smiling at shadows"
+   }
+  ]
+ }
+]

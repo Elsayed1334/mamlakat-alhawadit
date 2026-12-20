@@ -1,0 +1,162 @@
+[
+ {
+  "id": "quiet-sibling-study",
+  "title": "أخوك بيذاكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#5e35b1",
+  "moral": "الهدوء اللي بتديه بيرجع لك",
+  "chars": "an eight-year-old Egyptian girl named Hager in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هاجر كانت بتتفرج على فيديو بصوت عالي وأخوها بيذاكر.",
+    "p": "a girl watching a video loudly at home"
+   },
+   {
+    "t": "أخوها كان مش قادر يركز وزعل.",
+    "p": "a boy studying with a frustrated face"
+   },
+   {
+    "t": "ماما قالت: «لما حد بيذاكر، خلي الصوت واطي»",
+    "b": "صوت واطي",
+    "p": "a mother talking at home"
+   },
+   {
+    "t": "هاجر بقت تسمع بالسماعات أو تروح أوضة تانية.",
+    "p": "a girl watching a video quietly"
+   },
+   {
+    "t": "أخوها خلّص مذاكرته وشرح لها درس، وعرفت إن الهدوء بيرجع لها.",
+    "p": "a brother and sister studying together"
+   }
+  ]
+ },
+ {
+  "id": "wipe-feet-mat",
+  "title": "امسح رجلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#00838f",
+  "moral": "السجادة عند الباب بتحمي البيت كله",
+  "chars": "a seven-year-old Egyptian boy named Saber in a blue t-shirt, at the door of his home",
+  "pages": [
+   {
+    "t": "صابر كان بيدخل البيت وجزمته مليانة تراب.",
+    "p": "a boy entering a home with muddy shoes"
+   },
+   {
+    "t": "الممر بقى فيه تراب والأرض بقت متوسخة.",
+    "p": "a dirty hallway floor"
+   },
+   {
+    "t": "ماما قالت: «امسح رجلك على السجادة قبل ما تدخل»",
+    "b": "امسح رجلك",
+    "p": "a mother pointing at a doormat"
+   },
+   {
+    "t": "صابر بقى يمسح جزمته كل مرة.",
+    "p": "a boy wiping his shoes on a doormat"
+   },
+   {
+    "t": "البيت فضل نضيف، وعرف إن السجادة بتوقف التراب عند الباب.",
+    "p": "a clean entrance with a doormat"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-sit",
+  "title": "استأذن قبل ما تقعد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان اللي جانبك ممكن يكون محجوز",
+  "chars": "an eight-year-old Egyptian girl named Shorouk in a green dress, at school",
+  "pages": [
+   {
+    "t": "شروق قعدت على كرسي جانبها شنطة زميلتها من غير ما تسأل.",
+    "p": "a girl sitting on a chair with a bag"
+   },
+   {
+    "t": "الزميلة رجعت ولقت الشنطة على الأرض وحاجاتها اتبعترت.",
+    "p": "a girl looking at her bag on the floor"
+   },
+   {
+    "t": "المعلمة قالت: «لو الكرسي جنبه شنطة، اسألي الأول»",
+    "b": "اسألي الأول",
+    "p": "a teacher talking to a girl"
+   },
+   {
+    "t": "شروق بقت تسأل قبل ما تقعد في مكان محجوز.",
+    "p": "a girl asking a classmate in class"
+   },
+   {
+    "t": "مبقى فيه مشاكل، وعرفت إن السؤال بيمنع سوء الفهم.",
+    "p": "two girls smiling in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "help-collect-papers",
+  "title": "جمع الورق",
+  "cat": "قيم وأخلاق",
+  "emoji": "📄",
+  "color": "#ef6c00",
+  "moral": "مساعدة صغيرة بتخلص شغل كبير",
+  "chars": "a nine-year-old Egyptian boy named Botros in a white t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتجمع أوراق الامتحان من تلاتين طفل لوحدها.",
+    "p": "a teacher collecting papers in a classroom"
+   },
+   {
+    "t": "الوقت كان بيعدي والفسحة قرّبت.",
+    "p": "children waiting in a classroom"
+   },
+   {
+    "t": "بطرس قام وقال: «أنا أساعدك أجمع النص»",
+    "b": "أنا أساعد",
+    "p": "a boy helping a teacher"
+   },
+   {
+    "t": "الورق اتجمع بسرعة والفسحة بدأت في وقتها.",
+    "p": "children handing in papers"
+   },
+   {
+    "t": "عرف إن مساعدة صغيرة بتخلص شغل كبير.",
+    "p": "a boy smiling at his teacher"
+   }
+  ]
+ },
+ {
+  "id": "apologize-for-noise",
+  "title": "آسف على الصوت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔊",
+  "color": "#c62828",
+  "moral": "الاعتذار عن الإزعاج بيمنع الزعل",
+  "chars": "an eight-year-old Egyptian girl named Mira in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ميرا كانت بتلعب مع صحابها بصوت عالي في الشارع.",
+    "p": "children playing loudly on a street"
+   },
+   {
+    "t": "الجار طلع وقال إنه صاحي من الصوت.",
+    "p": "a neighbour coming out of his door"
+   },
+   {
+    "t": "ميرا قالت: «آسفين على الصوت، هنهدى»",
+    "b": "آسفين",
+    "p": "a girl apologising to a neighbour"
+   },
+   {
+    "t": "هما هدوا شوية وكمّلوا بعيد عن البيت.",
+    "p": "children playing quietly further away"
+   },
+   {
+    "t": "الجار سلم عليهم تاني يوم، وعرفت إن الاعتذار بيمنع الزعل.",
+    "p": "a girl greeting a neighbour"
+   }
+  ]
+ }
+]

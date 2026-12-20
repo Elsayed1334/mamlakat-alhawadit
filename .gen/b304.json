@@ -1,0 +1,157 @@
+[
+ {
+  "id": "bring-water-grandpa",
+  "title": "هات مية لجدك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة بتفرح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "جده كان قاعد في البلكونة وعطشان.",
+    "p": "a grandfather on a balcony"
+   },
+   {
+    "t": "كان مش قادر يقوم.",
+    "p": "a grandfather sitting"
+   },
+   {
+    "t": "أمير قال: «أنا أجيب لك مية»",
+    "p": "a boy bringing water"
+   },
+   {
+    "t": "جده شرب وشكره.",
+    "p": "a grandfather smiling"
+   },
+   {
+    "t": "عرف إن خدمة صغيرة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-pencil",
+  "title": "متاخدش قلم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن صاحبها",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت قلم صاحبتها من غير ما تسأل.",
+    "p": "a girl taking a pencil"
+   },
+   {
+    "t": "صاحبتها دوّرت عليه.",
+    "p": "a friend searching"
+   },
+   {
+    "t": "سلمى رجّعته وقالت: «آسف»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "two girls smiling"
+   },
+   {
+    "t": "عرفت إن الحاجة بإذن صاحبها.",
+    "p": "two girls together"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-game",
+  "title": "اعتذر لو اتأخرت في اللعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#c62828",
+  "moral": "الموعد بيتحترم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "طارق اتأخر على أصحابه في اللعب.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "الأصحاب استنوه.",
+    "p": "friends waiting"
+   },
+   {
+    "t": "طارق قال: «آسف، كان لازم أقولكم»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا سوا بعدها.",
+    "p": "children playing"
+   },
+   {
+    "t": "عرف إن الموعد بيتحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-water-bottle-sister",
+  "title": "شارك ميتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#ef6c00",
+  "moral": "المية بتكفي لو اتقسمت",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان معاه زجاجة مية.",
+    "p": "a water bottle"
+   },
+   {
+    "t": "أخته كانت عطشانة.",
+    "p": "a thirsty sister"
+   },
+   {
+    "t": "رامي قال: «خدي شربة»",
+    "p": "a boy sharing water"
+   },
+   {
+    "t": "شربوا الاتنين.",
+    "p": "two siblings drinking"
+   },
+   {
+    "t": "عرف إن المية بتكفي لو اتقسمت.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-teacher-morning2",
+  "title": "صبّح على معلمتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#00897b",
+  "moral": "السلام بيفتح اليوم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة دخلت الفصل.",
+    "p": "a teacher entering"
+   },
+   {
+    "t": "هنا كانت بتتكلم مع صاحبتها.",
+    "p": "a girl talking"
+   },
+   {
+    "t": "هنا قالت: «صباح الخير يا أبلة»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "المعلمة ابتسمت وبدأت الحصة.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرفت إن السلام بيفتح اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

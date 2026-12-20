@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-brother",
+  "title": "شيل الطبق مع أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أسهل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخو أمير كان شايل طبق تقيل.",
+    "p": "a brother with a heavy plate"
+   },
+   {
+    "t": "كان بيمشي ببطء.",
+    "p": "a slow walk"
+   },
+   {
+    "t": "أمير قال: «أشيل الطرف التاني»",
+    "p": "a boy helping"
+   },
+   {
+    "t": "وصل الطبق للترابيزة سليم.",
+    "p": "a plate on a table"
+   },
+   {
+    "t": "عرف إن الشيل سوا أسهل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-toy2",
+  "title": "متاخدش لعبة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "اللعبة بتتاخد بالإذن",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت لعبة صاحبها من غير ما تسأل.",
+    "p": "a girl taking a toy"
+   },
+   {
+    "t": "صاحبها دوّر عليها.",
+    "p": "a friend searching"
+   },
+   {
+    "t": "سلمى رجّعتها وقالت: «آسف»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبها قال: «خديها بس قوللي»",
+    "p": "two children agreeing"
+   },
+   {
+    "t": "عرفت إن اللعبة بتتاخد بالإذن.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-cup2",
+  "title": "اعتذر لو كسرت حاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كسر كوباية في المطبخ.",
+    "p": "a broken glass"
+   },
+   {
+    "t": "ماما كانت بتحب الكوباية.",
+    "p": "a mother's cup"
+   },
+   {
+    "t": "طارق قال: «آسف، هجمع القزاز»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "جمع القزاز بحذر وماما سامحته.",
+    "p": "a cleaned floor"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-cake-brother",
+  "title": "شارك الكيكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#ef6c00",
+  "moral": "القسمة بتفرح",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كان معاها حتة كيكة.",
+    "p": "a piece of cake"
+   },
+   {
+    "t": "أخوها كان عايز منها.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "هنا قالت: «نقسمها نصين»",
+    "p": "two siblings sharing"
+   },
+   {
+    "t": "أكلوا سوا.",
+    "p": "two siblings eating"
+   },
+   {
+    "t": "عرفت إن القسمة بتفرح.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-driver-neighbor",
+  "title": "سلّم على جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚗",
+  "color": "#00897b",
+  "moral": "السلام بيعمل جيرة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارهم كان بيغسل عربيته.",
+    "p": "a neighbor washing a car"
+   },
+   {
+    "t": "رامي عدى من جنبه من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي قال: «صباح الخير يا عم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد وسأل عنه.",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيعمل جيرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

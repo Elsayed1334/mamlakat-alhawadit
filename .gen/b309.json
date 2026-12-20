@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-days",
+  "title": "عد الأيام",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#5e35b1",
+  "moral": "العد بيرتب الوقت",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور عايزة تعرف فاضل كام يوم على العيد.",
+    "p": "a girl counting days"
+   },
+   {
+    "t": "ماما ساعدتها تعد الأيام.",
+    "p": "counting days"
+   },
+   {
+    "t": "نور بقت تعد لوحدها.",
+    "p": "a girl counting"
+   },
+   {
+    "t": "عرفت فاضل كام يوم.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن العد بيرتب الوقت.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-school",
+  "title": "اقرا لافتة المدرسة",
+  "cat": "تعليمي",
+  "emoji": "🏫",
+  "color": "#1565c0",
+  "moral": "القراية بتوصل مكانك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على المدرسة.",
+    "p": "looking for a school"
+   },
+   {
+    "t": "قرأ اللافتة على الباب.",
+    "p": "a school sign"
+   },
+   {
+    "t": "عرف إنه وصل.",
+    "p": "a boy at a school"
+   },
+   {
+    "t": "دخل في الوقت.",
+    "p": "a boy entering"
+   },
+   {
+    "t": "عرف إن القراية بتوصل مكانه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-bag",
+  "title": "اكتب اسمك على شنطتك",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#00897b",
+  "moral": "الاسم بيحفظ الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "شنطة منة اتلخبطت مع شنطة زميلتها.",
+    "p": "mixed up bags"
+   },
+   {
+    "t": "مكانش مكتوب عليها اسم.",
+    "p": "a blank bag"
+   },
+   {
+    "t": "منة كتبت اسمها على الشنطة.",
+    "p": "a girl writing her name"
+   },
+   {
+    "t": "بقت تلاقي شنطتها بسرعة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيحفظ الحاجة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-friend-help",
+  "title": "اطلب مساعدة صاحبك",
+  "cat": "تعليمي",
+  "emoji": "🤝",
+  "color": "#ef6c00",
+  "moral": "السؤال بيسهّل الشغل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان شايل كتب كتير.",
+    "p": "a boy with books"
+   },
+   {
+    "t": "كان مش قادر يمشي بسرعة.",
+    "p": "a slow walk"
+   },
+   {
+    "t": "طارق قال: «ممكن تساعدني؟»",
+    "p": "a boy asking"
+   },
+   {
+    "t": "صاحبه شال معاه.",
+    "p": "two boys carrying books"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل الشغل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-match",
+  "title": "طابق الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#6d4c41",
+  "moral": "التطابق بيرتب النظر",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا حط أشكال على ورقة.",
+    "p": "shapes on paper"
+   },
+   {
+    "t": "فادي طابق كل شكل بمثيله.",
+    "p": "matching shapes"
+   },
+   {
+    "t": "خلص الورقة بسرعة.",
+    "p": "a finished sheet"
+   },
+   {
+    "t": "بقى يعرف الأشكال من أول نظرة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن التطابق بيرتب النظر.",
+    "p": "a boy at home"
+   }
+  ]
+ }
+]

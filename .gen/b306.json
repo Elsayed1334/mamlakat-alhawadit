@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-knife-edge2",
+  "title": "متلمسش حد السكينة",
+  "cat": "أمان",
+  "emoji": "🔪",
+  "color": "#c62828",
+  "moral": "الحد بيقطع",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "أمير حط صباعه على حد السكينة.",
+    "p": "a finger on a blade"
+   },
+   {
+    "t": "كاد يجرح نفسه.",
+    "p": "a near cut"
+   },
+   {
+    "t": "ماما قالت: «الحد بيقطع من غير ما تحس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرفت إن الحد بيقطع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-soap-eyes",
+  "title": "الصابون والعين",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#6a1b9a",
+  "moral": "الصابون بيحرق العين",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتلعب برغوة الصابون.",
+    "p": "soap foam"
+   },
+   {
+    "t": "دخل صابون في عينها.",
+    "p": "soap in an eye"
+   },
+   {
+    "t": "ماما غسلت عينها بمية كتير.",
+    "p": "rinsing an eye"
+   },
+   {
+    "t": "سلمى بقت تغسل إيديها بهدوء.",
+    "p": "a girl washing calmly"
+   },
+   {
+    "t": "عرفت إن الصابون بيحرق العين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-stairs2",
+  "title": "متجريش على السلالم",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#455a64",
+  "moral": "السلالم محتاجة هدوء",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيجري على السلالم.",
+    "p": "a boy running on stairs"
+   },
+   {
+    "t": "اتزحلق وكاد يقع.",
+    "p": "a boy slipping"
+   },
+   {
+    "t": "ماما قالت: «السلالم بتمشي عليها بشويش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق بقى ينزل درجة درجة.",
+    "p": "a boy walking down"
+   },
+   {
+    "t": "عرفت إن السلالم محتاجة هدوء.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-money2",
+  "title": "اغسل إيدك بعد الفلوس",
+  "cat": "صحة",
+  "emoji": "💵",
+  "color": "#0097a7",
+  "moral": "الفلوس بتتنقل بين إيدين",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at a shop",
+  "pages": [
+   {
+    "t": "نور خدت الباقي من البياع.",
+    "p": "change from a vendor"
+   },
+   {
+    "t": "راحت تاكل على طول.",
+    "p": "a girl going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها وبعدين أكلت.",
+    "p": "a girl with clean hands"
+   },
+   {
+    "t": "عرفت إن الفلوس بتتنقل بين إيدين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-jump-bed2",
+  "title": "متنتطش على السرير",
+  "cat": "أمان",
+  "emoji": "🛏️",
+  "color": "#0277bd",
+  "moral": "السرير مش ملعب",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتنتط على السرير.",
+    "p": "a girl jumping on a bed"
+   },
+   {
+    "t": "كادت تخبط في الحيطة.",
+    "p": "a near bump"
+   },
+   {
+    "t": "ماما قالت: «السرير مش ملعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة نزلت وقعدت على الأرض.",
+    "p": "a girl on the floor"
+   },
+   {
+    "t": "عرفت إن السرير مش ملعب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

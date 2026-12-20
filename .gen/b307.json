@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-warm-air",
+  "title": "الكوباية والهوا",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الهوا بيتحرك بالحرارة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية سخنة في كوباية.",
+    "p": "hot water in a cup"
+   },
+   {
+    "t": "حط ورقة خفيفة فوق الكوباية، اتحركت.",
+    "p": "paper moving"
+   },
+   {
+    "t": "سأل: «الورقة اتحركت ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الهوا السخن طلع فوق وحرك الورقة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا السخن بيطلع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-attract-far",
+  "title": "المغناطيس من بعيد",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتضعف بالمسافة",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مشبك، اتجذب.",
+    "p": "a magnet pulling a clip"
+   },
+   {
+    "t": "بعّدت المغناطيس، المشبك ماجاش.",
+    "p": "a clip not moving"
+   },
+   {
+    "t": "سألت: «المشبك ماجاش ليه؟»",
+    "p": "a girl trying"
+   },
+   {
+    "t": "ماما قالت: «القوة بتضعف بالمسافة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل قوة ليها مسافة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-two-shadows",
+  "title": "لمبتين وظلين",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#7b1fa2",
+  "moral": "كل نور بيعمل ظله",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت لمبتين.",
+    "p": "two lamps"
+   },
+   {
+    "t": "حطت كوباية في النص، شافت ظلين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "سألت: «ظلين ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «كل لمبة بتمنع نورها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن عدد الأنوار بيغير الظلال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-water-blow2",
+  "title": "الزجاجة والمية والنغمة",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "المية بتغير النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي نفخ في زجاجة فاضية وسمع صوت.",
+    "p": "blowing an empty bottle"
+   },
+   {
+    "t": "حط مية ونفخ تاني، الصوت اتغير.",
+    "p": "a bottle with water"
+   },
+   {
+    "t": "سأل: «الصوت اتغير ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتغير حجم الهوا اللي بيرن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المستوى بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cup-move2",
+  "title": "الكوباية والظل",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#f9a825",
+  "moral": "الظل بيتبع الحركة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حرّكت كوباية قدام اللمبة.",
+    "p": "a glass moving"
+   },
+   {
+    "t": "الظل اتحرك معاها.",
+    "p": "a moving shadow"
+   },
+   {
+    "t": "سألت: «الظل بيتحرك معاها ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتبع الجسم اللي بيمنع النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

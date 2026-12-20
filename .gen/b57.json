@@ -1,0 +1,162 @@
+[
+ {
+  "id": "greet-guard",
+  "title": "سلام على البواب",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#00838f",
+  "moral": "كل واحد بيساعد في العمارة يستاهل سلام",
+  "chars": "an eight-year-old Egyptian boy named Mostafa in a blue t-shirt, at the entrance of his apartment building",
+  "pages": [
+   {
+    "t": "مصطفى كان بيعدي على البواب كل يوم من غير ما يبصله.",
+    "p": "a boy walking past a building guard"
+   },
+   {
+    "t": "في يوم البواب شاله شنطته لما كانت تقيلة.",
+    "p": "a guard carrying a heavy bag for a boy"
+   },
+   {
+    "t": "مصطفى قال: «شكرًا» وبعدها بقى يقول «السلام عليكم» كل يوم",
+    "b": "السلام عليكم",
+    "p": "a boy greeting a guard at a building entrance"
+   },
+   {
+    "t": "البواب بقى يسأل عليه ويساعده في أي حاجة.",
+    "p": "a guard and a boy talking at a building entrance"
+   },
+   {
+    "t": "عرف إن السلام بيكلف حاجة صغيرة ويرجّع كتير.",
+    "p": "a boy waving to a guard while leaving home"
+   }
+  ]
+ },
+ {
+  "id": "sew-button",
+  "title": "زرار وقع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧵",
+  "color": "#6a1b9a",
+  "moral": "إصلاح حاجة صغيرة أسهل من رميها",
+  "chars": "an eight-year-old Egyptian girl named Lamia in a pink dress, at home",
+  "pages": [
+   {
+    "t": "الزرار وقع من قميص لمياء وهي رايحة المدرسة.",
+    "p": "a girl holding a shirt with a missing button"
+   },
+   {
+    "t": "قالت: «خلاص القميص بايظ» وراحت تجيب واحد جديد.",
+    "p": "a girl putting a shirt aside"
+   },
+   {
+    "t": "ماما قالت: «تعالي أوريكي، الزرار بيتخيط في دقيقة»",
+    "b": "دقيقة واحدة",
+    "p": "a mother holding a needle and thread"
+   },
+   {
+    "t": "لمياء جرّبت لوحدها وخيطت الزرار التاني بنفسها.",
+    "p": "a girl sewing a button on a shirt"
+   },
+   {
+    "t": "القميص رجع زي الأول، وعرفت إن الإصلاح أرخص من الرمي.",
+    "p": "a girl wearing her mended shirt"
+   }
+  ]
+ },
+ {
+  "id": "close-fridge",
+  "title": "اقفل التلاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الباب المفتوح بياخد كهربا على الفاضي",
+  "chars": "a seven-year-old Egyptian boy named Mazen in a red t-shirt, in a home kitchen",
+  "pages": [
+   {
+    "t": "مازن كان بيفتح التلاجة ويقف يتفرج ويقفلها بعد شوية.",
+    "p": "a boy standing with an open fridge door"
+   },
+   {
+    "t": "بابا قال إن الكهربا غالية وإن الباب المفتوح بيخلي التلاجة تشتغل أكتر.",
+    "p": "a father talking to his son in a kitchen"
+   },
+   {
+    "t": "مازن سأل: «يعني الباب بياكل فلوس؟»",
+    "b": "بياكل فلوس؟",
+    "p": "a boy looking at a fridge"
+   },
+   {
+    "t": "بابا قال: «بيسحب كهربا، والكهربا بتتحسب»",
+    "p": "a father pointing at a fridge door"
+   },
+   {
+    "t": "مازن بقى يفتح ويقفل على طول، وعرف إن العادة الصغيرة بتوفر فلوس.",
+    "p": "a boy closing a fridge door quickly"
+   }
+  ]
+ },
+ {
+  "id": "ask-directions",
+  "title": "اسأل عن الطريق",
+  "cat": "أمان",
+  "emoji": "🗺️",
+  "color": "#f9a825",
+  "moral": "السؤال أحسن من إنك تلف تايه",
+  "chars": "an eight-year-old Egyptian girl named Noura in a green dress, on a street",
+  "pages": [
+   {
+    "t": "نورا كانت رايحة مكتبة جديدة ومش عارفة الطريق.",
+    "p": "a girl standing at a street corner looking around"
+   },
+   {
+    "t": "فضلت تمشي في اتجاهات مختلفة لحد ما تعبت.",
+    "p": "a girl walking in different directions on streets"
+   },
+   {
+    "t": "ماما قالت في التليفون: «اسألي حد كبير، ده مش عيب»",
+    "b": "اسألي حد كبير",
+    "p": "a girl talking on a phone on a street"
+   },
+   {
+    "t": "نورا سألت راجل واقف في دكان، ودلها على الشارع الصح.",
+    "p": "a girl asking a shopkeeper for directions"
+   },
+   {
+    "t": "وصلت بسرعة، وعرفت إن السؤال بيوفر وقت وتعب.",
+    "p": "a girl arriving at a library door"
+   }
+  ]
+ },
+ {
+  "id": "hold-hand-crowd",
+  "title": "امسك إيدي",
+  "cat": "أمان",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "في الزحمة، إيدك في إيد اللي معاك",
+  "chars": "a six-year-old Egyptian girl named Sama in a yellow dress, at a busy market with her mother",
+  "pages": [
+   {
+    "t": "سما كانت بتسيب إيد ماما وتجري في السوق.",
+    "p": "a girl letting go of her mother's hand in a market"
+   },
+   {
+    "t": "في لحظة، لفّت ومامتها مش في مكانها.",
+    "p": "a girl standing alone in a crowded market"
+   },
+   {
+    "t": "سما خافت ووقفت مكانها زي ما ماما علّمتها، ونادت عليها.",
+    "p": "a girl standing still and calling in a market"
+   },
+   {
+    "t": "ماما لقيتها بسرعة وقالت: «إيدك في إيدي لحد ما نخرج»",
+    "b": "إيدك في إيدي",
+    "p": "a mother holding her daughter's hand in a market"
+   },
+   {
+    "t": "سما بقت تمسك إيد ماما في أي مكان زحمة، وعرفت إن ده بيحميها.",
+    "p": "a girl walking with her mother hand in hand"
+   }
+  ]
+ }
+]

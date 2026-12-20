@@ -1,0 +1,162 @@
+[
+ {
+  "id": "seed-cotton",
+  "title": "نبتة في القطن",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "البذرة محتاجة مية وشمس ووقت",
+  "chars": "a seven-year-old Egyptian girl named Tala in a blue dress, in a classroom and at home",
+  "pages": [
+   {
+    "t": "المعلمة ادت كل طفل حبة فول وقطنة وكباية.",
+    "p": "children holding beans and cotton in a classroom"
+   },
+   {
+    "t": "تالا حطت القطنة المبلولة وحبة الفول في الكباية.",
+    "p": "a girl placing a bean on wet cotton in a cup"
+   },
+   {
+    "t": "كل يوم كانت تبص وتقول: «مفيش حاجة»",
+    "b": "مفيش حاجة",
+    "p": "a girl looking at a cup on a windowsill"
+   },
+   {
+    "t": "بعد خمس أيام طلع خيط أخضر صغير من الحبة.",
+    "p": "a small green sprout coming out of a bean"
+   },
+   {
+    "t": "عرفت إن البذرة شغالة وهي ساكتة، بس محتاجة وقت.",
+    "p": "a girl smiling at a sprouting bean in a cup"
+   }
+  ]
+ },
+ {
+  "id": "bread-rises",
+  "title": "العجين بينتفخ",
+  "cat": "علم",
+  "emoji": "🍞",
+  "color": "#ef6c00",
+  "moral": "في حاجات بتكبر وإحنا مش شايفين",
+  "chars": "an eight-year-old Egyptian boy named Ahmed in a white t-shirt, in a home kitchen",
+  "pages": [
+   {
+    "t": "أحمد شاف ماما بتعجن الدقيق والمية والخميرة.",
+    "p": "a mother kneading dough in a kitchen"
+   },
+   {
+    "t": "حطت العجين في طبق وغطته وقالت: «استنى ساعة»",
+    "b": "استنى ساعة",
+    "p": "a bowl of dough covered with a cloth"
+   },
+   {
+    "t": "أحمد قعد يبص كل شوية ومفيش حاجة بتحصل.",
+    "p": "a boy watching a covered bowl of dough"
+   },
+   {
+    "t": "لما شال الغطا، العجين بقى ضعف حجمه.",
+    "p": "a boy looking at risen dough in a bowl"
+   },
+   {
+    "t": "عرف إن الخميرة بتعمل شغل كبير من غير صوت.",
+    "p": "a boy smiling at fresh bread on a table"
+   }
+  ]
+ },
+ {
+  "id": "ice-melts",
+  "title": "التلج بيحل",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الحرارة بتغيّر شكل الحاجة مش كميتها",
+  "chars": "a seven-year-old Egyptian girl named Hadir in a yellow dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "هدير حطت مكعب تلج في كباية على السفرة.",
+    "p": "an ice cube in a glass on a table"
+   },
+   {
+    "t": "بعد شوية لقت الكباية فيها مية بس.",
+    "p": "a glass with water where ice used to be"
+   },
+   {
+    "t": "سألت ماما: «التلج راح فين؟»",
+    "b": "راح فين؟",
+    "p": "a girl asking her mother in a kitchen"
+   },
+   {
+    "t": "ماما قالت: «اتحوّل مية، والحرارة هي اللي عملت كده»",
+    "p": "a mother pointing at a glass of water"
+   },
+   {
+    "t": "عرفت إن المية مش بتختفي، هي بس بتغيّر شكلها.",
+    "p": "a girl putting an ice cube in a glass and watching"
+   }
+  ]
+ },
+ {
+  "id": "static-balloon",
+  "title": "البالون والورق",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#c2185b",
+  "moral": "في قوة مش بنشوفها بس بنحسها",
+  "chars": "an eight-year-old Egyptian boy named Ayman in a green t-shirt, in a living room",
+  "pages": [
+   {
+    "t": "أيمن دلك بالون في شعره وحطه جنب ورق صغير.",
+    "p": "a boy rubbing a balloon on his hair"
+   },
+   {
+    "t": "الورق طار ولزق في البالون.",
+    "p": "small paper pieces sticking to a balloon"
+   },
+   {
+    "t": "أيمن قال: «إيه ده؟ أنا مش حاطط صمغ»",
+    "b": "مفيش صمغ",
+    "p": "a surprised boy holding a balloon"
+   },
+   {
+    "t": "بابا قال: «دي كهربا ساكنة، بتتولد من الدلك»",
+    "p": "a father explaining to his son in a living room"
+   },
+   {
+    "t": "عرف إن في حاجات بتحصل حوالينا وإحنا مش شايفينها.",
+    "p": "a boy repeating the balloon trick with paper"
+   }
+  ]
+ },
+ {
+  "id": "compass-north",
+  "title": "البوصلة",
+  "cat": "علم",
+  "emoji": "🧭",
+  "color": "#558b2f",
+  "moral": "الأداة الصح بتوفر حيرة كبيرة",
+  "chars": "a nine-year-old Egyptian girl named Hala in a purple dress, on a family trip outdoors",
+  "pages": [
+   {
+    "t": "في رحلة، العيلة مش عارفة ترجع منين.",
+    "p": "a family standing on a desert path looking around"
+   },
+   {
+    "t": "بابا طلّع بوصلة صغيرة من الشنطة.",
+    "p": "a man holding a small compass outdoors"
+   },
+   {
+    "t": "هالة سألت: «الإبرة بتتحرك لوحدها ليه؟»",
+    "b": "بتتحرك ليه؟",
+    "p": "a girl looking at a compass needle"
+   },
+   {
+    "t": "بابا قال: «الإبرة بتبص على الشمال دايمًا، فإحنا نعرف الاتجاه»",
+    "p": "a father showing a compass to his daughter"
+   },
+   {
+    "t": "رجعوا بسرعة، وعرفت إن الأداة الصح بتوفر حيرة كبيرة.",
+    "p": "a family walking back on a path with a compass"
+   }
+  ]
+ }
+]

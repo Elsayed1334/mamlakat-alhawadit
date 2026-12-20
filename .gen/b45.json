@@ -1,0 +1,167 @@
+[
+ {
+  "id": "help-lost-toy",
+  "title": "لعبة الضياع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#8e24aa",
+  "moral": "اللي بيرجّع الحاجة بيبني ثقة",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a white t-shirt, in a school yard",
+  "pages": [
+   {
+    "t": "شريف لقى لعبة صغيرة على الأرض في الفسحة.",
+    "p": "a boy picking up a small toy in a school yard"
+   },
+   {
+    "t": "كان عاجبه شكلها، بس افتكر إن حد بيدور عليها.",
+    "b": "حد بيدور عليها",
+    "p": "the boy holding a toy and thinking"
+   },
+   {
+    "t": "لف على الفصول وسأل لحد ما لقى صاحبها.",
+    "p": "a boy asking classmates about a lost toy"
+   },
+   {
+    "t": "الولد فرح وقال: «دي بتاعتي، شكرًا!»",
+    "b": "شكرًا!",
+    "p": "a child happily receiving a toy from a classmate"
+   },
+   {
+    "t": "شريف عرف إن اللي بيرجّع الحاجة بيبني ثقة.",
+    "p": "the boy smiling as his classmate plays with the toy"
+   }
+  ]
+ },
+ {
+  "id": "wait-my-turn-game",
+  "title": "دوري في اللعبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎮",
+  "color": "#3949ab",
+  "moral": "اللي يستنى دوره بيلعب أحلى",
+  "chars": "an eight-year-old Egyptian boy named Fady in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بياخد اللعبة من إيد أخوه الصغير كل مرة.",
+    "p": "a boy taking a toy controller from his little brother"
+   },
+   {
+    "t": "أخوه عيّط وقال: «أنا مش بلعب خالص»",
+    "b": "أنا مش بلعب",
+    "p": "a small boy crying while his brother plays"
+   },
+   {
+    "t": "فادي قال: «خلاص، كل واحد خمس دقايق»",
+    "b": "خمس دقايق لكل واحد",
+    "p": "two brothers agreeing while playing a game"
+   },
+   {
+    "t": "بقوا يلعبوا بالدور من غير خناق.",
+    "p": "two brothers laughing while playing together"
+   },
+   {
+    "t": "فادي عرف إن اللي يستنى دوره بيلعب أحلى.",
+    "p": "the boys playing happily at home"
+   }
+  ]
+ },
+ {
+  "id": "clean-table",
+  "title": "سفرة نضيفة",
+  "cat": "تعليمي",
+  "emoji": "🧽",
+  "color": "#00897b",
+  "moral": "تنضيف مكانك جزء من الأكل",
+  "chars": "a seven-year-old Egyptian girl named Nada in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ندى كانت بتقوم من السفرة وتسيب فتافيت ومواعين.",
+    "p": "crumbs and dishes left on a dinner table"
+   },
+   {
+    "t": "ماما قالت: «شيل طبقك وامسح مكانك»",
+    "b": "امسح مكانك",
+    "p": "a mother showing her daughter a cloth"
+   },
+   {
+    "t": "ندى شالت طبقها ومسحت السفرة.",
+    "p": "a girl wiping a table with a cloth"
+   },
+   {
+    "t": "بقى الأكل أسرع ترتيبًا، وماما ارتاحت.",
+    "b": "خلصنا",
+    "p": "a clean dinner table with a girl smiling"
+   },
+   {
+    "t": "عرفت إن تنضيف مكانك جزء من الأكل.",
+    "p": "the girl carrying a plate to the kitchen"
+   }
+  ]
+ },
+ {
+  "id": "no-scared-alone",
+  "title": "مش هخاف لوحدي",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌛",
+  "color": "#283593",
+  "moral": "الحكاية بتطمّن",
+  "chars": "a six-year-old Egyptian boy named Yehia in blue pyjamas, at night",
+  "pages": [
+   {
+    "t": "يحيى خاف من الصوت اللي في الأوضة بالليل.",
+    "p": "a boy in bed looking scared in a dark room"
+   },
+   {
+    "t": "بابا دخل وقال: «ده صوت الشجرة على الشباك»",
+    "b": "ده صوت الشجرة",
+    "p": "a father sitting on his son's bed at night"
+   },
+   {
+    "t": "قعد يحكيله حكاية قصيرة لحد ما نام.",
+    "p": "a father telling a bedtime story"
+   },
+   {
+    "t": "يحيى بقى يعرف إن الأصوات ليها أسباب.",
+    "b": "مفيش حاجة تخوّف",
+    "p": "the boy smiling in bed with a night light"
+   },
+   {
+    "t": "عرف إن الحكاية بتمسك إيده في الضلمة.",
+    "p": "the boy sleeping peacefully"
+   }
+  ]
+ },
+ {
+  "id": "help-guest-water",
+  "title": "مايه للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥤",
+  "color": "#00acc1",
+  "moral": "أول حاجة بتقدمها للضيف ماية",
+  "chars": "a seven-year-old Egyptian girl named Salma in a pink t-shirt, at home",
+  "pages": [
+   {
+    "t": "الضيوف جم البيت، وسلمى قعدت مكانها.",
+    "p": "guests arriving at a home while a girl sits"
+   },
+   {
+    "t": "ماما قالت: «قدمي للضيوف ماية»",
+    "b": "قدمي ماية",
+    "p": "a mother handing a tray to her daughter"
+   },
+   {
+    "t": "سلمى جابت كوبايات ماية وحطتها قدامهم.",
+    "p": "a girl serving water to guests on a tray"
+   },
+   {
+    "t": "الضيوف شكروها، وماما كانت فخورة.",
+    "b": "شكرًا يا حبيبتي",
+    "p": "guests smiling at a girl serving water"
+   },
+   {
+    "t": "عرفت إن أول حاجة بتقدمها للضيف ماية ووش بشوش.",
+    "p": "the girl smiling while holding an empty tray"
+   }
+  ]
+ }
+]

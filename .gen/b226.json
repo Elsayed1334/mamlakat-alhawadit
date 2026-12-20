@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-teacher-door",
+  "title": "افتح الباب للمعلمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة بتفرق",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "المعلمة كانت شايلة كتب ومش قادرة تفتح الباب.",
+    "p": "a teacher with books"
+   },
+   {
+    "t": "أمير كان واقف جنب الباب.",
+    "p": "a boy near a door"
+   },
+   {
+    "t": "أمير فتح الباب ومسكه لها.",
+    "p": "a boy holding a door"
+   },
+   {
+    "t": "المعلمة دخلت وشكرته.",
+    "p": "a teacher thanking"
+   },
+   {
+    "t": "عرف إن مساعدة صغيرة بتفرق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-accuse-friend",
+  "title": "متتهمش صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤨",
+  "color": "#c62828",
+  "moral": "الاتهام من غير دليل ظلم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "قلم طارق ضاع وقال إن زميله خده.",
+    "p": "a missing pen"
+   },
+   {
+    "t": "الزميل زعل وقال إنه ما خدش حاجة.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "طارق دوّر تاني ولقى القلم في شنطته.",
+    "p": "a pen found in a bag"
+   },
+   {
+    "t": "طارق قال: «آسف، أنا اللي غلطت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "عرف إن الاتهام من غير دليل ظلم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-took-place-queue",
+  "title": "اعتذر لو خدت دور حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧍",
+  "color": "#ef6c00",
+  "moral": "الدور حق الكل",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at a shop",
+  "pages": [
+   {
+    "t": "سلمى وقفت قدام حد في الطابور بالغلط.",
+    "p": "a girl cutting a line"
+   },
+   {
+    "t": "الراجل قال: «أنا كنت هنا»",
+    "p": "a man explaining"
+   },
+   {
+    "t": "سلمى قالت: «آسف، خد مكانك»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "رجعت مكانها واستنت دورها.",
+    "p": "a girl in line"
+   },
+   {
+    "t": "عرفت إن الدور حق الكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "lend-jacket-class",
+  "title": "اعير الجاكيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧥",
+  "color": "#0277bd",
+  "moral": "الدفا بيتقسم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "الجو كان بارد في الفصل.",
+    "p": "a cold classroom"
+   },
+   {
+    "t": "صاحبة هنا كانت بترتجف من غير جاكيت.",
+    "p": "a shivering friend"
+   },
+   {
+    "t": "هنا قالت: «خدي الجاكيت شوية»",
+    "p": "a girl sharing a jacket"
+   },
+   {
+    "t": "اتدفوا بالتبادل.",
+    "p": "two girls warm"
+   },
+   {
+    "t": "عرفت إن الدفا بيتقسم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-teacher-morning",
+  "title": "صبّح على معلمتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#00897b",
+  "moral": "السلام بيفتح اليوم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي بيدخل الفصل كل يوم من غير كلمة.",
+    "p": "a boy entering class"
+   },
+   {
+    "t": "المعلمة كانت بتسلم الأول.",
+    "p": "a teacher greeting"
+   },
+   {
+    "t": "رامي قال: «صباح الخير يا أبلة»",
+    "p": "a boy greeting a teacher"
+   },
+   {
+    "t": "المعلمة ابتسمت وردت عليه.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرف إن السلام بيفتح اليوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

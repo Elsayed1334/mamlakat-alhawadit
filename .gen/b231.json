@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-left-right",
+  "title": "يمين وشمال",
+  "cat": "تعليمي",
+  "emoji": "↔️",
+  "color": "#1565c0",
+  "moral": "الاتجاه بيمنع اللخبطة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت بتلخبط بين يمين وشمال.",
+    "p": "a girl confused about direction"
+   },
+   {
+    "t": "بابا علمها ترفع إيدها اليمين.",
+    "p": "a father teaching"
+   },
+   {
+    "t": "نور بقت تعرف اتجاهها.",
+    "p": "a girl pointing"
+   },
+   {
+    "t": "مشيت مع بابا من غير لخبطة.",
+    "p": "a girl walking"
+   },
+   {
+    "t": "عرفت إن الاتجاه بيمنع اللخبطة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-big-small",
+  "title": "كبير وصغير",
+  "cat": "تعليمي",
+  "emoji": "🔍",
+  "color": "#5e35b1",
+  "moral": "المقارنة بتوضح الفرق",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما حطت كوبايتين قدام أمير.",
+    "p": "two cups"
+   },
+   {
+    "t": "أمير قال: «دي أكبر من دي»",
+    "p": "a boy comparing"
+   },
+   {
+    "t": "ماما سألته: «عرفت منين؟»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "أمير قال: «لأنها أعلى وأوسع»",
+    "p": "a boy explaining"
+   },
+   {
+    "t": "عرف إن المقارنة بتوضح الفرق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-clock-half",
+  "title": "الساعة والنص",
+  "cat": "تعليمي",
+  "emoji": "🕜",
+  "color": "#00897b",
+  "moral": "الوقت بيتقرأ بالتدريب",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت تعرف الساعة الكاملة بس.",
+    "p": "a girl reading time"
+   },
+   {
+    "t": "ماما علمتها النص والربع.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تقرا ٢ و٤٠ و٣ و١٥.",
+    "p": "a girl reading a clock"
+   },
+   {
+    "t": "بقت تعرف الوقت بنفسها.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الوقت بيتقرأ بالتدريب.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "count-toys-group",
+  "title": "عد ألعابك",
+  "cat": "تعليمي",
+  "emoji": "🧮",
+  "color": "#ef6c00",
+  "moral": "التجميع بيسهل العد",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "ألعاب طارق كانت مبعترة.",
+    "p": "toys scattered"
+   },
+   {
+    "t": "عايز يعرف عددها.",
+    "p": "a boy counting"
+   },
+   {
+    "t": "جمعهم في مجموعات كل واحدة ٥.",
+    "p": "toys in groups"
+   },
+   {
+    "t": "عد المجموعات وعرف العدد.",
+    "p": "a boy counting groups"
+   },
+   {
+    "t": "عرف إن التجميع بيسهل العد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-words-copy",
+  "title": "انسخ الكلمات",
+  "cat": "تعليمي",
+  "emoji": "✍️",
+  "color": "#6d4c41",
+  "moral": "النسخ بيحسّن الكتابة",
+  "chars": "a ten-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "هنا كان خطها مش مرتب.",
+    "p": "messy handwriting"
+   },
+   {
+    "t": "المعلمة قالت: «انسخي سطر كل يوم»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "هنا نسخت سطرين كل يوم.",
+    "p": "a girl copying words"
+   },
+   {
+    "t": "خطها بقى مرتب وواضح.",
+    "p": "neat handwriting"
+   },
+   {
+    "t": "عرفت إن النسخ بيحسّن الكتابة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

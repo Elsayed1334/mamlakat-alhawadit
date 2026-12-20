@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-father-tools",
+  "title": "هات العدة لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔧",
+  "color": "#455a64",
+  "moral": "المساعدة بتخلص الشغل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان بيصلّح كرسي ومحتاج مفك.",
+    "p": "a father fixing a chair"
+   },
+   {
+    "t": "المفك كان في الأوضة التانية.",
+    "p": "a screwdriver in another room"
+   },
+   {
+    "t": "أمير قال: «أنا أجيبه»",
+    "p": "a boy bringing a screwdriver"
+   },
+   {
+    "t": "الكرسي اتصلح بسرعة.",
+    "p": "a fixed chair"
+   },
+   {
+    "t": "عرف إن المساعدة بتخلص الشغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-last-piece",
+  "title": "متاخدش آخر حتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#c62828",
+  "moral": "الآخر للي محتاجه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "كان في الترابيزة حتة كيك واحدة.",
+    "p": "one piece of cake"
+   },
+   {
+    "t": "سلمى خدتها قبل أخوها.",
+    "p": "a girl taking the last piece"
+   },
+   {
+    "t": "أخوها زعل وقال إنه كان مستنيها.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "سلمى قسمتها نصين وقالت: «خد نص»",
+    "p": "a girl sharing cake"
+   },
+   {
+    "t": "عرفت إن الآخر للي محتاجه.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-lost-toy",
+  "title": "اعتذر لو ضيّعت لعبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خد لعبة أخته وضيّعها في الشارع.",
+    "p": "a lost toy"
+   },
+   {
+    "t": "أخته عيّطت لأنها كانت بتحبها.",
+    "p": "a crying sister"
+   },
+   {
+    "t": "طارق قال: «آسف، هدوّر عليها وأجيبها»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "دوّر عليها لحد ما لقيها ورجّعها.",
+    "p": "a toy found"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-puzzle-cousin",
+  "title": "شارك البازل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#ef6c00",
+  "moral": "الشغل سوا بيكمّل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتركب بازل لوحدها.",
+    "p": "a girl with a puzzle"
+   },
+   {
+    "t": "ابن عمها كان بيتفرج وعايز يساعد.",
+    "p": "a cousin watching"
+   },
+   {
+    "t": "هنا قالت: «تعالى نكمّله سوا»",
+    "p": "two children with a puzzle"
+   },
+   {
+    "t": "خلّصوا البازل بسرعة.",
+    "p": "a finished puzzle"
+   },
+   {
+    "t": "عرفت إن الشغل سوا بيكمّل.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-vendor-market",
+  "title": "سلّم على البياع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥕",
+  "color": "#2e7d32",
+  "moral": "السلام بيفتح الكلام",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a market",
+  "pages": [
+   {
+    "t": "رامي بيروح لنفس البياع كل أسبوع.",
+    "p": "a market vendor"
+   },
+   {
+    "t": "عمره ما سلّم عليه.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي قال: «صباح الخير يا عم»",
+    "p": "a boy greeting a vendor"
+   },
+   {
+    "t": "البياع رد وضحك وحط له حاجة زيادة.",
+    "p": "a vendor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيفتح الكلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

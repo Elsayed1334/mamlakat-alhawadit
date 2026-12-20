@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-ice-frost-plate",
+  "title": "الملح والصقيع",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "الملح بيسحب الحرارة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط طبق مية في الفريزر وحواليه ملح وتلج.",
+    "p": "salt and ice around a plate"
+   },
+   {
+    "t": "المية جمدت أسرع من العادي.",
+    "p": "frozen water"
+   },
+   {
+    "t": "سأل: «جمدت أسرع ليه؟»",
+    "p": "a boy looking at a plate"
+   },
+   {
+    "t": "بابا قال: «الملح مع التلج بيسحب حرارة أكتر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السحب السريع للحرارة بيجمّد أسرع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "balloon-static-wall",
+  "title": "البالون والحيطة",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الدلك بيعمل شحنة",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية دلكت بالون في شعرها ولزقتها في الحيطة.",
+    "p": "a balloon on a wall"
+   },
+   {
+    "t": "البالون فضل لازق شوية.",
+    "p": "a stuck balloon"
+   },
+   {
+    "t": "سألت: «البالون لزق ليه؟»",
+    "p": "a girl looking at a balloon"
+   },
+   {
+    "t": "ماما قالت: «الدلك عمل كهربا ساكنة شدّت البالون»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشحنة بتشد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "mirror-flash-friend",
+  "title": "المراية والوميض",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#1565c0",
+  "moral": "المراية بتنقل النور بعيد",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "شريف عكس نور الشمس بمراية على حيطة بعيدة.",
+    "p": "a mirror flashing light"
+   },
+   {
+    "t": "صاحبه شاف الوميض من بعيد.",
+    "p": "a friend seeing a flash"
+   },
+   {
+    "t": "سأل: «النور وصل بعيد إزاي؟»",
+    "p": "a boy with a mirror"
+   },
+   {
+    "t": "بابا قال: «المراية بتبعت النور في خط مستقيم»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن النور بيمشي في خطوط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "newspaper-roll-tube",
+  "title": "الجرنال والأنبوبة",
+  "cat": "علم",
+  "emoji": "📰",
+  "color": "#6d4c41",
+  "moral": "اللف بيدّي قوة",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة لفت ورقة جرنال مفرودة، كانت ضعيفة.",
+    "p": "a flat newspaper"
+   },
+   {
+    "t": "لفتها على شكل أنبوبة، بقت أقوى.",
+    "p": "a rolled newspaper tube"
+   },
+   {
+    "t": "سألت: «الأنبوبة أقوى ليه؟»",
+    "p": "a girl holding a tube"
+   },
+   {
+    "t": "ماما قالت: «اللف بيديها شكل يقاوم الثني»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيدّي قوة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-fork-table",
+  "title": "الشوكة والطق",
+  "cat": "علم",
+  "emoji": "🍴",
+  "color": "#c62828",
+  "moral": "المعدن بيرن",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق شوكة على الترابيزة وسمع رنة.",
+    "p": "tapping a fork"
+   },
+   {
+    "t": "قرّب ودنُه للترابيزة وسمع أطول.",
+    "p": "listening to a table"
+   },
+   {
+    "t": "سأل: «الصوت بيطول ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الخشب بينقل الاهتزاز للودن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتنقل الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

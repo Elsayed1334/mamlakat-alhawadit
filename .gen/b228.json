@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-with-glass",
+  "title": "متلعبش بالكوبايات",
+  "cat": "أمان",
+  "emoji": "🥛",
+  "color": "#c62828",
+  "moral": "الزجاج بيتكسر",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب بكوباية زجاج على الترابيزة.",
+    "p": "a glass on a table"
+   },
+   {
+    "t": "الكوباية كادت تقع.",
+    "p": "a falling glass"
+   },
+   {
+    "t": "ماما قالت: «الكوباية للشرب مش للعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير سابها وراح يلعب بحاجة تانية.",
+    "p": "a boy playing with a toy"
+   },
+   {
+    "t": "عرف إن الزجاج بيتكسر بسرعة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-hot-pan",
+  "title": "متلمسش الحلة",
+  "cat": "أمان",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "الحلة سخنة بعد الطبخ",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "الحلة كانت على البوتاجاز لسه سخنة.",
+    "p": "a hot pot"
+   },
+   {
+    "t": "سلمى مدت إيدها عشان تشوف.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "ماما قالت: «الحلة سخنة، استخدمي فوطة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى استنت لحد ما بردت.",
+    "p": "a cooled pot"
+   },
+   {
+    "t": "عرفت إن السخن محتاج فوطة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-dust",
+  "title": "غطي مناخيرك في التراب",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التراب بيوصل للرئة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "في يوم ترابي طار تراب كتير.",
+    "p": "a dusty day"
+   },
+   {
+    "t": "طارق كان بيتنفس التراب.",
+    "p": "a boy in dust"
+   },
+   {
+    "t": "بابا قال: «غطي مناخيرك بقماشة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق غطى مناخيره لحد ما وصلوا.",
+    "p": "a boy covering his face"
+   },
+   {
+    "t": "عرفت إن التراب بيوصل للرئة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-near-pool",
+  "title": "متجريش جنب حمام السباحة",
+  "cat": "أمان",
+  "emoji": "🏊",
+  "color": "#0277bd",
+  "moral": "المية العميقة محتاجة حذر",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a pool",
+  "pages": [
+   {
+    "t": "رامي كان بيجري على حرف حمام السباحة.",
+    "p": "a boy running by a pool"
+   },
+   {
+    "t": "الأرض كانت مبلولة وزحلقت.",
+    "p": "a wet poolside"
+   },
+   {
+    "t": "بابا قال: «متجريش هنا، الأرض بتزحلق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي مشي بشويش وقعد على الكرسي.",
+    "p": "a boy sitting safely"
+   },
+   {
+    "t": "عرفت إن المية العميقة محتاجة حذر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "eat-slowly-chew",
+  "title": "كل بهدوء",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#00897b",
+  "moral": "المضغ بيساعد الهضم",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتاكل بسرعة وتشرق.",
+    "p": "a girl eating fast"
+   },
+   {
+    "t": "بطنها وجعتها بعد الأكل.",
+    "p": "a stomach ache"
+   },
+   {
+    "t": "ماما قالت: «امضغي بهدوء، الأكل محتاج وقت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تاكل بهدوء وترتاح.",
+    "p": "a girl eating calmly"
+   },
+   {
+    "t": "عرفت إن المضغ بيساعد الهضم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

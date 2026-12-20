@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sugar-dissolve-stir",
+  "title": "السكر والتحريك",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#f9a825",
+  "moral": "التحريك بيسرّع الذوبان",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت سكر في كوباية وسابتها.",
+    "p": "sugar in still water"
+   },
+   {
+    "t": "السكر فضل تحت فترة طويلة.",
+    "p": "sugar at the bottom"
+   },
+   {
+    "t": "حرّكت بالمعلقة، داب بسرعة. سألت: «التحريك فرق ليه؟»",
+    "p": "a girl with a spoon"
+   },
+   {
+    "t": "ماما قالت: «التحريك بيجيب مية جديدة حوالين السكر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التحريك بيسرّع الذوبان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-glass-lid",
+  "title": "الكوباية والغطا",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الغطا بيمنع التبخر",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط كوبايتين مية، واحدة بغطا وواحدة من غير.",
+    "p": "two cups, one covered"
+   },
+   {
+    "t": "بعد يوم، اللي من غير غطا نقصت.",
+    "p": "lower water level"
+   },
+   {
+    "t": "سأل: «مية الكوباية نقصت ليه؟»",
+    "p": "a boy looking at cups"
+   },
+   {
+    "t": "بابا قال: «المية بتتبخر في الهوا، والغطا بيمنعها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن التبخر بياخد المية للهوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-fridge-door",
+  "title": "المغناطيس والتلاجة",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "المغناطيس بيلزق في الحديد",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق مغناطيس على باب التلاجة، لزق.",
+    "p": "a magnet on a fridge"
+   },
+   {
+    "t": "جربه على باب خشب، ملزقش.",
+    "p": "a magnet on wood"
+   },
+   {
+    "t": "سأل: «باب التلاجة لزق ليه؟»",
+    "p": "a boy with a magnet"
+   },
+   {
+    "t": "بابا قال: «باب التلاجة معدن، والمغناطيس بيمسك الحديد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس بيفرق بين المواد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-hand-wall",
+  "title": "الإيد والظل",
+  "cat": "علم",
+  "emoji": "✋",
+  "color": "#7b1fa2",
+  "moral": "الظل بياخد شكل الإيد",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على الحيطة.",
+    "p": "a torch on a wall"
+   },
+   {
+    "t": "حرّكت إيدها، الظل اتحرك.",
+    "p": "a moving hand shadow"
+   },
+   {
+    "t": "عملت شكل أرنب بإيدها. سألت: «الظل بياخد شكل إيدي ليه؟»",
+    "p": "a girl watching a shadow"
+   },
+   {
+    "t": "ماما قالت: «الإيد بتمنع النور فبتعمل ظلها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل صورة للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-paper-crumple",
+  "title": "الورق المكرمش",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#6d4c41",
+  "moral": "التكرميش بيعمل صوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كرمش ورقة بهدوء، الصوت كان خفيف.",
+    "p": "paper crumpled slowly"
+   },
+   {
+    "t": "كرمشها بسرعة، الصوت بقى أعلى.",
+    "p": "paper crumpled fast"
+   },
+   {
+    "t": "سأل: «الصوت بيعلى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «التكرميش السريع بيعمل اهتزاز أكبر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السرعة بتغير الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

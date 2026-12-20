@@ -11695,5 +11695,306 @@ var STORIES=[
    }
   ],
   "audio": "audio/polite-phone-call.mp3"
+ },
+ {
+  "id": "help-lost-toy",
+  "title": "لعبة الضياع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#8e24aa",
+  "moral": "اللي بيرجّع الحاجة بيبني ثقة",
+  "cover": "img/help-lost-toy/cover.webp",
+  "thumb": "img/help-lost-toy/thumb.webp",
+  "pages": [
+   {
+    "t": "شريف لقى لعبة صغيرة على الأرض في الفسحة.",
+    "b": null,
+    "img": "img/help-lost-toy/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كان عاجبه شكلها، بس افتكر إن حد بيدور عليها.",
+    "b": "حد بيدور عليها",
+    "img": "img/help-lost-toy/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لف على الفصول وسأل لحد ما لقى صاحبها.",
+    "b": null,
+    "img": "img/help-lost-toy/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الولد فرح وقال: «دي بتاعتي، شكرًا!»",
+    "b": "شكرًا!",
+    "img": "img/help-lost-toy/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "شريف عرف إن اللي بيرجّع الحاجة بيبني ثقة.",
+    "b": null,
+    "img": "img/help-lost-toy/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-lost-toy.mp3"
+ },
+ {
+  "id": "wait-my-turn-game",
+  "title": "دوري في اللعبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎮",
+  "color": "#3949ab",
+  "moral": "اللي يستنى دوره بيلعب أحلى",
+  "cover": "img/wait-my-turn-game/cover.webp",
+  "thumb": "img/wait-my-turn-game/thumb.webp",
+  "pages": [
+   {
+    "t": "فادي كان بياخد اللعبة من إيد أخوه الصغير كل مرة.",
+    "b": null,
+    "img": "img/wait-my-turn-game/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخوه عيّط وقال: «أنا مش بلعب خالص»",
+    "b": "أنا مش بلعب",
+    "img": "img/wait-my-turn-game/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فادي قال: «خلاص، كل واحد خمس دقايق»",
+    "b": "خمس دقايق لكل واحد",
+    "img": "img/wait-my-turn-game/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقوا يلعبوا بالدور من غير خناق.",
+    "b": null,
+    "img": "img/wait-my-turn-game/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "فادي عرف إن اللي يستنى دوره بيلعب أحلى.",
+    "b": null,
+    "img": "img/wait-my-turn-game/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wait-my-turn-game.mp3"
+ },
+ {
+  "id": "clean-table",
+  "title": "سفرة نضيفة",
+  "cat": "تعليمي",
+  "emoji": "🧽",
+  "color": "#00897b",
+  "moral": "تنضيف مكانك جزء من الأكل",
+  "cover": "img/clean-table/cover.webp",
+  "thumb": "img/clean-table/thumb.webp",
+  "pages": [
+   {
+    "t": "ندى كانت بتقوم من السفرة وتسيب فتافيت ومواعين.",
+    "b": null,
+    "img": "img/clean-table/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «شيل طبقك وامسح مكانك»",
+    "b": "امسح مكانك",
+    "img": "img/clean-table/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ندى شالت طبقها ومسحت السفرة.",
+    "b": null,
+    "img": "img/clean-table/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى الأكل أسرع ترتيبًا، وماما ارتاحت.",
+    "b": "خلصنا",
+    "img": "img/clean-table/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن تنضيف مكانك جزء من الأكل.",
+    "b": null,
+    "img": "img/clean-table/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clean-table.mp3"
+ },
+ {
+  "id": "no-scared-alone",
+  "title": "مش هخاف لوحدي",
+  "cat": "قصص قبل النوم",
+  "emoji": "🌛",
+  "color": "#283593",
+  "moral": "الحكاية بتطمّن",
+  "cover": "img/no-scared-alone/cover.webp",
+  "thumb": "img/no-scared-alone/thumb.webp",
+  "pages": [
+   {
+    "t": "يحيى خاف من الصوت اللي في الأوضة بالليل.",
+    "b": null,
+    "img": "img/no-scared-alone/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا دخل وقال: «ده صوت الشجرة على الشباك»",
+    "b": "ده صوت الشجرة",
+    "img": "img/no-scared-alone/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعد يحكيله حكاية قصيرة لحد ما نام.",
+    "b": null,
+    "img": "img/no-scared-alone/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "يحيى بقى يعرف إن الأصوات ليها أسباب.",
+    "b": "مفيش حاجة تخوّف",
+    "img": "img/no-scared-alone/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الحكاية بتمسك إيده في الضلمة.",
+    "b": null,
+    "img": "img/no-scared-alone/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-scared-alone.mp3"
+ },
+ {
+  "id": "help-guest-water",
+  "title": "مايه للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥤",
+  "color": "#00acc1",
+  "moral": "أول حاجة بتقدمها للضيف ماية",
+  "cover": "img/help-guest-water/cover.webp",
+  "thumb": "img/help-guest-water/thumb.webp",
+  "pages": [
+   {
+    "t": "الضيوف جم البيت، وسلمى قعدت مكانها.",
+    "b": null,
+    "img": "img/help-guest-water/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «قدمي للضيوف ماية»",
+    "b": "قدمي ماية",
+    "img": "img/help-guest-water/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سلمى جابت كوبايات ماية وحطتها قدامهم.",
+    "b": null,
+    "img": "img/help-guest-water/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الضيوف شكروها، وماما كانت فخورة.",
+    "b": "شكرًا يا حبيبتي",
+    "img": "img/help-guest-water/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن أول حاجة بتقدمها للضيف ماية ووش بشوش.",
+    "b": null,
+    "img": "img/help-guest-water/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-guest-water.mp3"
+ },
+ {
+  "id": "no-phone-walk",
+  "title": "موبايل وانت ماشي",
+  "cat": "تعليمي",
+  "emoji": "🚶",
+  "color": "#455a64",
+  "moral": "عينك على الطريق تحميك",
+  "cover": "img/no-phone-walk/cover.webp",
+  "thumb": "img/no-phone-walk/thumb.webp",
+  "pages": [
+   {
+    "t": "فارس كان بيمشي وهو بيبص على الموبايل، ومرة قرب يخبط في عمود.",
+    "b": null,
+    "img": "img/no-phone-walk/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قاله: «الموبايل في جيبك لحد ما تقف»",
+    "b": "لحد ما تقف",
+    "img": "img/no-phone-walk/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فارس بقى يمشي وعينه على الطريق، ويبص على الموبايل وهو واقف.",
+    "b": null,
+    "img": "img/no-phone-walk/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "مبقاش يخبط في حد، وعدّى الشارع بأمان.",
+    "b": "أمان",
+    "img": "img/no-phone-walk/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن عينك على الطريق بتحميك من حاجات مش متوقعة.",
+    "b": null,
+    "img": "img/no-phone-walk/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-phone-walk.mp3"
+ },
+ {
+  "id": "share-book-school",
+  "title": "كتاب مشترك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#6a1b9a",
+  "moral": "الحاجة المشتركة بتحتاج اتفاق",
+  "cover": "img/share-book-school/cover.webp",
+  "thumb": "img/share-book-school/thumb.webp",
+  "pages": [
+   {
+    "t": "آية وزميلتها كانوا بيتشاركوا كتاب واحد في الحصة.",
+    "b": null,
+    "img": "img/share-book-school/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل واحدة كانت بتشد الكتاب ناحيتها.",
+    "b": "أنا بقرا",
+    "img": "img/share-book-school/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "آية قالت: «كل واحدة صفحة، وبعدين نبدّل»",
+    "b": "صفحة لكل واحدة",
+    "img": "img/share-book-school/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقوا يقرأوا مع بعض من غير شد.",
+    "b": null,
+    "img": "img/share-book-school/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الحاجة المشتركة بتحتاج اتفاق.",
+    "b": null,
+    "img": "img/share-book-school/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-book-school.mp3"
  }
 ];

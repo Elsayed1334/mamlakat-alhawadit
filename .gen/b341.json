@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-soap-bubbles2",
+  "title": "الصابون والفقاعات",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#0277bd",
+  "moral": "الهوا جوّه المية",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط صابون في مية وحرّك.",
+    "p": "soapy water"
+   },
+   {
+    "t": "طلعت فقاعات.",
+    "p": "bubbles"
+   },
+   {
+    "t": "سأل: «الفقاعات دي إيه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «هوا محبوس في مية وصابون»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الفقاعة هوا محبوس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-two-magnets2",
+  "title": "مغناطيسين",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "المتشابه بيتجذب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيسين.",
+    "p": "two magnets"
+   },
+   {
+    "t": "التصقوا.",
+    "p": "they stick"
+   },
+   {
+    "t": "لفّت واحد، اتباعدوا.",
+    "p": "they push apart"
+   },
+   {
+    "t": "ماما قالت: «فيه وش بيتجذب ووش بيطرد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس ليه وشين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-plastic-colour2",
+  "title": "البلاستيك الملوّن",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#7b1fa2",
+  "moral": "الملوّن بيفلتر",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت بلاستيك أخضر قدام الكشاف.",
+    "p": "green plastic"
+   },
+   {
+    "t": "النور بقى أخضر.",
+    "p": "green light"
+   },
+   {
+    "t": "جرّبت أزرق، النور بقى أزرق.",
+    "p": "blue light"
+   },
+   {
+    "t": "ماما قالت: «البلاستيك بيفلتر النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن اللون بيفلتر الضوء.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-whistle-bottle2",
+  "title": "الصفارة والزجاجة",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "الهوا بيرن",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي نفخ في زجاجة فاضية.",
+    "p": "blowing in a bottle"
+   },
+   {
+    "t": "طلع صوت واطي.",
+    "p": "a low sound"
+   },
+   {
+    "t": "حط مية، الصوت بقى أعلى.",
+    "p": "a higher sound"
+   },
+   {
+    "t": "بابا قال: «حجم الهوا بيحدد النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا بيرن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-ball-wall2",
+  "title": "الكورة والظل",
+  "cat": "علم",
+  "emoji": "⚽",
+  "color": "#f9a825",
+  "moral": "الظل بيتبع الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا ولّعت كشاف على كورة.",
+    "p": "a ball in light"
+   },
+   {
+    "t": "الظل كان دايرة.",
+    "p": "a round shadow"
+   },
+   {
+    "t": "حرّكت الكورة، الظل اتحرك.",
+    "p": "a moving shadow"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتبع الحاجة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

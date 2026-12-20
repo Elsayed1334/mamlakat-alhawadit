@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-bring-chair-guest2",
+  "title": "هات كرسي للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "الضيافة بتبدأ بكرسي",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ضيف دخل البيت.",
+    "p": "a guest arriving"
+   },
+   {
+    "t": "مكانش فيه كرسي فاضي.",
+    "p": "no free chair"
+   },
+   {
+    "t": "أمير جاب كرسي.",
+    "p": "a boy bringing a chair"
+   },
+   {
+    "t": "الضيف قعد وارتاح.",
+    "p": "a guest sitting"
+   },
+   {
+    "t": "عرف إن الضيافة بتبدأ بكرسي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-grab-toy-friend2",
+  "title": "متخطفش لعبة من صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "الطلب أحسن من الخطف",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خطفت لعبة أخوها.",
+    "p": "a toy grabbed"
+   },
+   {
+    "t": "أخوها زعل.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "سلمى رجّعتها وقالت: «ممكن ألعب؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أخوها وافق.",
+    "p": "a brother agreeing"
+   },
+   {
+    "t": "عرفت إن الطلب أحسن من الخطف.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-loud-voice2",
+  "title": "اعتذر لو علّيت صوتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📢",
+  "color": "#c62828",
+  "moral": "الصوت الواطي بيهدّي",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق علّى صوته على أخته.",
+    "p": "a boy shouting"
+   },
+   {
+    "t": "أخته زعلت.",
+    "p": "an upset sister"
+   },
+   {
+    "t": "طارق قال: «آسف، صوتي كان عالي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اتكلموا بهدوء.",
+    "p": "calm talking"
+   },
+   {
+    "t": "عرف إن الصوت الواطي بيهدّي.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-notebook-friend2",
+  "title": "شارك الكشكول",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتنفع اتنين",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت كشكول جديد.",
+    "p": "a new notebook"
+   },
+   {
+    "t": "زميلها نسي كشكوله.",
+    "p": "a classmate without one"
+   },
+   {
+    "t": "هنا قالت: «اكتب في ورقتي»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "كتب واجبه.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "عرفت إن الحاجة بتنفع اتنين.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-elder2",
+  "title": "سلّم على كبير الجيران",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#00897b",
+  "moral": "الاحترام بيبدأ بالسلام",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كبير الجيران كان قاعد على الباب.",
+    "p": "an elderly neighbor"
+   },
+   {
+    "t": "رامي سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الكبير حكى له حكاية.",
+    "p": "an old man telling a story"
+   },
+   {
+    "t": "رامي سمع باهتمام.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "عرف إن الاحترام بيبدأ بالسلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

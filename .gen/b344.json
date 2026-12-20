@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wash-hands-after-play2",
+  "title": "اغسل إيدك بعد اللعب",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0277bd",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير رجع من اللعب برّه.",
+    "p": "a boy coming from play"
+   },
+   {
+    "t": "إيده كانت مليانة تراب.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "غسل إيده بالصابون.",
+    "p": "washing hands"
+   },
+   {
+    "t": "قعد ياكل وهو نضيف.",
+    "p": "a clean boy eating"
+   },
+   {
+    "t": "عرف إن الغسل بيشيل التراب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-early-test2",
+  "title": "نام بدري قبل الامتحان",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#5e35b1",
+  "moral": "النوم بيجهّز الذهن",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كان عندها امتحان.",
+    "p": "an exam"
+   },
+   {
+    "t": "سهّرت تراجع.",
+    "p": "studying late"
+   },
+   {
+    "t": "الصبح كانت تعبانة.",
+    "p": "a tired morning"
+   },
+   {
+    "t": "نامت بدري المرة الجاية.",
+    "p": "sleeping early"
+   },
+   {
+    "t": "عرفت إن النوم بيجهّز الذهن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-drink-cold-hot2",
+  "title": "متشربش ساقع وأنت سخن",
+  "cat": "صحة",
+  "emoji": "🥤",
+  "color": "#c62828",
+  "moral": "الجسم محتاج تدرّج",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان لسه جاي من اللعب.",
+    "p": "a hot boy"
+   },
+   {
+    "t": "شرب مية ساقعة بسرعة.",
+    "p": "cold water fast"
+   },
+   {
+    "t": "زوره وجعه.",
+    "p": "a sore throat"
+   },
+   {
+    "t": "ماما قالت: «اشرب على مهلك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن الجسم محتاج تدرّج.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-skip-lunch2",
+  "title": "متسيبش الغدا",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#f9a825",
+  "moral": "الغدا بيقوّي النص التاني",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور مأكلتش غدا.",
+    "p": "no lunch"
+   },
+   {
+    "t": "بعد الظهر كانت تعبانة.",
+    "p": "a tired afternoon"
+   },
+   {
+    "t": "ماما قالت: «الغدا مهم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "تانى يوم غدّت.",
+    "p": "a girl eating lunch"
+   },
+   {
+    "t": "عرفت إن الغدا بيقوّي النص التاني.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-fire2",
+  "title": "متلعبش بالولاعة",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#455a64",
+  "moral": "النار مش لعبة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي لقى ولاعة.",
+    "p": "a lighter"
+   },
+   {
+    "t": "حاول يولّعها.",
+    "p": "a boy trying"
+   },
+   {
+    "t": "بابا شاف وخدها.",
+    "p": "a father taking it"
+   },
+   {
+    "t": "بابا شرحله الخطر.",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النار مش لعبة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

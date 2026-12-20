@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-cups2",
+  "title": "عد الكوبايات",
+  "cat": "تعليمي",
+  "emoji": "🥛",
+  "color": "#1565c0",
+  "moral": "العد قبل الصب",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت هتصب عصير.",
+    "p": "a mother pouring"
+   },
+   {
+    "t": "نور عدّت اللي هيشربوا.",
+    "p": "counting people"
+   },
+   {
+    "t": "صبّت نفس العدد كوبايات.",
+    "p": "cups on a table"
+   },
+   {
+    "t": "محدش فضل من غير كوباية.",
+    "p": "everyone with a cup"
+   },
+   {
+    "t": "عرفت إن العد قبل الصب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-bus-number2",
+  "title": "اقرا رقم الأتوبيس",
+  "cat": "تعليمي",
+  "emoji": "🚌",
+  "color": "#00897b",
+  "moral": "القراية بتمنع الغلط",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان مستني أتوبيس.",
+    "p": "waiting for a bus"
+   },
+   {
+    "t": "قرأ الرقم على الأتوبيس.",
+    "p": "a bus number"
+   },
+   {
+    "t": "ركب الصح.",
+    "p": "boarding the right bus"
+   },
+   {
+    "t": "وصل بيته.",
+    "p": "a boy home"
+   },
+   {
+    "t": "عرف إن القراية بتمنع الغلط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-lunchbox2",
+  "title": "اكتب اسمك على علبة الأكل",
+  "cat": "تعليمي",
+  "emoji": "🍱",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "علب الأكل اتلخبطت.",
+    "p": "mixed lunchboxes"
+   },
+   {
+    "t": "مكانش فيه اسم.",
+    "p": "blank lids"
+   },
+   {
+    "t": "طارق كتب اسمه على علبته.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف علبته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيمنع اللخبطة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-repeat2",
+  "title": "اطلب من معلمك يعيد",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "الإعادة بتوضّح",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "منة مسمعتش الشرح كويس.",
+    "p": "a girl not following"
+   },
+   {
+    "t": "قالت للمعلم: «ممكن تعيد؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "المعلم أعاد الشرح.",
+    "p": "a teacher repeating"
+   },
+   {
+    "t": "منة فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن الإعادة بتوضّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-name2",
+  "title": "أسماء الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الاسم بيسهّل التمييز",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رسم مربع ومثلث.",
+    "p": "a square and a triangle"
+   },
+   {
+    "t": "فادي قال: «ده مربع وده مثلث»",
+    "p": "a boy naming shapes"
+   },
+   {
+    "t": "رسم هو كمان.",
+    "p": "a boy drawing"
+   },
+   {
+    "t": "عرف يسمّي الأشكال.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيسهّل التمييز.",
+    "p": "a boy at home"
+   }
+  ]
+ }
+]

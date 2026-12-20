@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-hold-bag-mom2",
+  "title": "شيل شنطة ماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "👜",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "ماما كانت شايلة شنطة تقيلة.",
+    "p": "a heavy bag"
+   },
+   {
+    "t": "رامي قال: «أنا أشيلها»",
+    "p": "a boy offering"
+   },
+   {
+    "t": "مشوا وهم مرتاحين.",
+    "p": "walking comfortably"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-mock-friend2",
+  "title": "متسخرش من صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "😔",
+  "color": "#6a1b9a",
+  "moral": "الكلمة بتجرح",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى ضحكت على شكل زميلها.",
+    "p": "a girl laughing at a classmate"
+   },
+   {
+    "t": "زميلها زعل وسكت.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "سلمى اعتذرت.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "رجعوا يتكلموا.",
+    "p": "two classmates talking"
+   },
+   {
+    "t": "عرفت إن الكلمة بتجرح.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-pencil2",
+  "title": "اعتذر لو كسرت قلم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كسر قلم صاحبه.",
+    "p": "a broken pencil"
+   },
+   {
+    "t": "صاحبه زعل.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "طارق قال: «آسف، هجيبلك واحد»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "جابله قلم جديد.",
+    "p": "a new pencil"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-juice-sister2",
+  "title": "شارك العصير مع أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا جابت عصير واحد.",
+    "p": "one juice"
+   },
+   {
+    "t": "أختها كانت عطشانة.",
+    "p": "a thirsty sister"
+   },
+   {
+    "t": "هنا قالت: «خدي نصه»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "شربوا الاتنين.",
+    "p": "two girls drinking"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-father2",
+  "title": "سلّم على والد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "والد صاحبه كان قاعد.",
+    "p": "a father sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الوالد رحب بيه.",
+    "p": "a father welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-brother-homework",
+  "title": "ساعد أخوك في الواجب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#3949ab",
+  "moral": "الشرح بيثبت الفهم",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "أخو سلمى كان واقف في مسألة.",
+    "p": "a stuck brother"
+   },
+   {
+    "t": "كان زعلان ومش عارف يبدأ.",
+    "p": "a frustrated boy"
+   },
+   {
+    "t": "سلمى قالت: «تعالى نشرحها سوا»",
+    "p": "two siblings with homework"
+   },
+   {
+    "t": "فهم المسألة وحلها لوحده.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "عرفت إن الشرح بيثبت الفهم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-ignore-mother-call",
+  "title": "متتجاهلش نداء ماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "📣",
+  "color": "#c62828",
+  "moral": "الرد بيوري إنك سامع",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما نادت طارق وهو بيلعب.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "طارق سمع وسكت.",
+    "p": "a boy ignoring"
+   },
+   {
+    "t": "ماما نادت تاني وقالت: «رد عليا»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق رد وراح لها.",
+    "p": "a boy answering"
+   },
+   {
+    "t": "عرف إن الرد بيوري إنه سامع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-missed-homework",
+  "title": "اعتذر لو نسيت واجبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيمنع التكرار",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي نسي واجب العربي.",
+    "p": "a missed homework"
+   },
+   {
+    "t": "المعلمة سألت عن الواجب.",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "رامي قال: «آسف نسيت، هعمله النهاردة»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "عمله وادي في اليوم التاني.",
+    "p": "homework delivered"
+   },
+   {
+    "t": "عرف إن الاعتذار بيمنع التكرار.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-story-friend",
+  "title": "شارك حكايتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#00897b",
+  "moral": "الحكاية بتحلى مع حد",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا قرأت حكاية حلوة.",
+    "p": "a girl reading a story"
+   },
+   {
+    "t": "صاحبتها كانت زهقانة في البيت.",
+    "p": "a bored friend"
+   },
+   {
+    "t": "هنا قالت: «تعالي أحكيلك الحكاية»",
+    "p": "two friends talking"
+   },
+   {
+    "t": "ضحكوا على الحكاية سوا.",
+    "p": "two girls laughing"
+   },
+   {
+    "t": "عرفت إن الحكاية بتحلى مع حد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-uncle-phone",
+  "title": "سلّم على عمك في التليفون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#455a64",
+  "moral": "الصوت بيكمّل السلام",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتتكلم مع عمه في التليفون.",
+    "p": "a phone call"
+   },
+   {
+    "t": "ماما قالت: «عمك عايز يسلم عليك»",
+    "p": "a mother handing a phone"
+   },
+   {
+    "t": "فادي خد التليفون وقال: «إزيك يا عمي»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "عمه فرح وسأل عنه.",
+    "p": "an uncle happy"
+   },
+   {
+    "t": "عرف إن الصوت بيكمّل السلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

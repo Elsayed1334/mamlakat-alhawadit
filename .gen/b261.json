@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-months-name",
+  "title": "أسماء الشهور",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#5e35b1",
+  "moral": "الأسماء بترتب السنة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت تعرف شهر واحد بس.",
+    "p": "a girl knowing one month"
+   },
+   {
+    "t": "ماما رتبت الشهور على ورقة.",
+    "p": "months on paper"
+   },
+   {
+    "t": "نور حفظتهم بالترتيب.",
+    "p": "a girl naming months"
+   },
+   {
+    "t": "بقت تعرف الشهر الجاي.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الأسماء بترتب السنة.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-count",
+  "title": "عد الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#1565c0",
+  "moral": "العد بيرتب النظر",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رسم أشكال على ورقة.",
+    "p": "shapes on paper"
+   },
+   {
+    "t": "أمير عد الدواير والمربعات.",
+    "p": "counting shapes"
+   },
+   {
+    "t": "لقى ٤ دواير و٣ مربعات.",
+    "p": "four circles and three squares"
+   },
+   {
+    "t": "بقى يعد الأشكال بسرعة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن العد بيرتب النظر.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-price-tag",
+  "title": "اقرا السعر",
+  "cat": "تعليمي",
+  "emoji": "🏷️",
+  "color": "#ef6c00",
+  "moral": "القراية بتوفر فلوس",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at a shop",
+  "pages": [
+   {
+    "t": "منة عايزة تشتري حاجة.",
+    "p": "a girl shopping"
+   },
+   {
+    "t": "قرأت السعر على اللافتة.",
+    "p": "a price tag"
+   },
+   {
+    "t": "عرفت إن معاها كفاية.",
+    "p": "a girl counting money"
+   },
+   {
+    "t": "اشترت من غير ما تتلخبط.",
+    "p": "a girl with a purchase"
+   },
+   {
+    "t": "عرفت إن القراية بتوفر فلوس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-list",
+  "title": "اكتب ليستة أسماء",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#6d4c41",
+  "moral": "اللي مكتوب مش بيتنسي",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بينسى أسماء أصحابه اللي هيعزمهم.",
+    "p": "a boy forgetting names"
+   },
+   {
+    "t": "كتب ليستة بالأسماء.",
+    "p": "a list of names"
+   },
+   {
+    "t": "عزم كل واحد فيهم.",
+    "p": "a boy inviting friends"
+   },
+   {
+    "t": "مفيش حد اتنسي.",
+    "p": "friends together"
+   },
+   {
+    "t": "عرف إن اللي مكتوب مش بيتنسي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-help-teacher",
+  "title": "اطلب مساعدة معلمتك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#00897b",
+  "moral": "المساعدة بتبني الفهم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي كان واقف في مسألة في الفصل.",
+    "p": "a stuck boy"
+   },
+   {
+    "t": "خاف يطلب مساعدة.",
+    "p": "a shy boy"
+   },
+   {
+    "t": "راح للمعلمة وقال: «مش فاهم الجزء ده»",
+    "p": "a boy asking a teacher"
+   },
+   {
+    "t": "المعلمة شرحت له وفهم.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن المساعدة بتبني الفهم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-fan",
+  "title": "متلمسش المروحة",
+  "cat": "أمان",
+  "emoji": "🌀",
+  "color": "#c62828",
+  "moral": "المروحة بتلف بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير قرّب إيده من المروحة وهي شغالة.",
+    "p": "a hand near a fan"
+   },
+   {
+    "t": "الشفرات كانت بتلف بسرعة.",
+    "p": "spinning fan blades"
+   },
+   {
+    "t": "ماما قالت: «ابعد إيدك عن المروحة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد إيده ووقف بعيد.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرفت إن المروحة بتلف بسرعة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-slide-stairs-rail",
+  "title": "متتزحلقش على سور السلالم",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#455a64",
+  "moral": "السور مش زحليقة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق حاول يتزحلق على سور السلالم.",
+    "p": "a boy on a railing"
+   },
+   {
+    "t": "السور اتحرك وكاد يقع.",
+    "p": "a shaking railing"
+   },
+   {
+    "t": "المشرف قال: «السور مش زحليقة»",
+    "p": "a supervisor explaining"
+   },
+   {
+    "t": "طارق نزل على السلالم بشويش.",
+    "p": "a boy walking down"
+   },
+   {
+    "t": "عرف إن السور مش زحليقة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-fruit-water",
+  "title": "اغسل الفاكهة",
+  "cat": "صحة",
+  "emoji": "🍎",
+  "color": "#2e7d32",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى كانت هتاكل تفاحة من غير غسل.",
+    "p": "an unwashed apple"
+   },
+   {
+    "t": "ماما قالت: «الفاكهة بتتغسل الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى غسلت التفاحة بمية.",
+    "p": "washing an apple"
+   },
+   {
+    "t": "أكلتها وهي مطمنة.",
+    "p": "a girl eating an apple"
+   },
+   {
+    "t": "عرفت إن الغسل بيشيل التراب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-sleep-face-down",
+  "title": "متنامش على وشك",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#0277bd",
+  "moral": "النوم على الجنب أريح",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بينام على وشه كل يوم.",
+    "p": "a boy sleeping face down"
+   },
+   {
+    "t": "كان بيصحى وحلقه ناشف وراسه تقيل.",
+    "p": "a boy waking uncomfortable"
+   },
+   {
+    "t": "ماما قالت: «نام على جنبك أحسن للتنفس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي جرب ونام مرتاح.",
+    "p": "a boy sleeping comfortably"
+   },
+   {
+    "t": "عرف إن النوم على الجنب أريح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-with-pen",
+  "title": "متجريش بالقلم",
+  "cat": "أمان",
+  "emoji": "🖊️",
+  "color": "#6a1b9a",
+  "moral": "القلم ممكن يجرح",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "فادي كان بيجري والقلم في إيده.",
+    "p": "a boy running with a pen"
+   },
+   {
+    "t": "كاد يخبط في زميله بالقلم.",
+    "p": "a near miss"
+   },
+   {
+    "t": "المعلمة قالت: «القلم يتشال بهدوء»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "فادي حط القلم في شنطته.",
+    "p": "a boy putting a pen away"
+   },
+   {
+    "t": "عرف إن القلم ممكن يجرح.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

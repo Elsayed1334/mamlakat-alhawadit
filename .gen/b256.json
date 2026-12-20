@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-friend-find-book",
+  "title": "ساعد صاحبك يلاقي كتابه",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "البحث سوا أسرع",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب أمير ضيّع كتابه.",
+    "p": "a lost book"
+   },
+   {
+    "t": "كان بيدور في الشنطة والدرج.",
+    "p": "a boy searching"
+   },
+   {
+    "t": "أمير قال: «أنا أدوّر في الرف وأنت في الشنطة»",
+    "p": "two boys searching"
+   },
+   {
+    "t": "لقوا الكتاب بسرعة.",
+    "p": "a book found"
+   },
+   {
+    "t": "عرف إن البحث سوا أسرع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-seat",
+  "title": "متاخدش مكان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى قعدت في مكان صاحبتها.",
+    "p": "a girl on a friend's seat"
+   },
+   {
+    "t": "صاحبتها رجعت ومكانش لها مكان.",
+    "p": "a friend without a seat"
+   },
+   {
+    "t": "سلمى قامت وقالت: «آسفة، خدي مكانك»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها قعدت وضحكوا.",
+    "p": "two girls sitting"
+   },
+   {
+    "t": "عرفت إن المكان لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-line",
+  "title": "اعتذر لو كسرت الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧍",
+  "color": "#c62828",
+  "moral": "الطابور نظام",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق دخل في وسط الطابور.",
+    "p": "a boy cutting a line"
+   },
+   {
+    "t": "التلامذة زعلوا.",
+    "p": "children complaining"
+   },
+   {
+    "t": "طارق قال: «آسف، هقف في الآخر»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "وقف في الآخر واستنى.",
+    "p": "a boy at the end"
+   },
+   {
+    "t": "عرف إن الطابور نظام.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-tissue-class",
+  "title": "شارك المنديل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧻",
+  "color": "#ef6c00",
+  "moral": "حاجة صغيرة بتفرق",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "زميل هنا كان عنده رشح ومش لاقي منديل.",
+    "p": "a classmate with a cold"
+   },
+   {
+    "t": "هنا كان معاها مناديل.",
+    "p": "tissues"
+   },
+   {
+    "t": "هنا قالت: «خد منديل»",
+    "p": "a girl sharing tissues"
+   },
+   {
+    "t": "الزميل شكره واستخدمه.",
+    "p": "a classmate thanking"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة بتفرق.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-elder",
+  "title": "سلّم على جارك الكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#00897b",
+  "moral": "السلام بيكرّم الكبير",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارهم الكبير قاعد على الكرسي في الشارع.",
+    "p": "an old neighbor sitting"
+   },
+   {
+    "t": "رامي عدى من جنبه من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي رجع وقال: «إزيك يا عم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار ابتسم وحكاه حكاية.",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sugar-water-freeze",
+  "title": "السكر والمية والتجمد",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#f9a825",
+  "moral": "السكر بيغيّر التجمد",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت طبق مية وطبق مية سكرية في الفريزر.",
+    "p": "two plates in a freezer"
+   },
+   {
+    "t": "مية عادية جمدت الأول.",
+    "p": "frozen water"
+   },
+   {
+    "t": "سألت: «السكرية جمدت بعد ليه؟»",
+    "p": "a girl looking at plates"
+   },
+   {
+    "t": "ماما قالت: «السكر بيصعّب التجمد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الذايب بيغير درجة التجمد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-coin-stack",
+  "title": "المغناطيس والعملات",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#c62828",
+  "moral": "القوة بتعدي بين العملات",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق عملة في مغناطيس.",
+    "p": "a coin on a magnet"
+   },
+   {
+    "t": "لزق عملة تانية في الأولى، والتانية مسكت تالتة.",
+    "p": "coins stacking"
+   },
+   {
+    "t": "سأل: «العملات بتمسك بعض ليه؟»",
+    "p": "a boy watching coins"
+   },
+   {
+    "t": "بابا قال: «القوة بتنتقل بين المعدن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتنتقل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-spoon-wall",
+  "title": "ظل المعلقة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#1565c0",
+  "moral": "البعد عن الحيطة بيكبّر الظل",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت معلقة قريب من الحيطة، الظل كان صغير.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "بعّدتها، الظل كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "سألت: «الظل كبر ليه؟»",
+    "p": "a girl watching a shadow"
+   },
+   {
+    "t": "ماما قالت: «البعد عن الحيطة بيكبّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-plastic-bag",
+  "title": "الكيس والصوت",
+  "cat": "علم",
+  "emoji": "🛍️",
+  "color": "#6d4c41",
+  "moral": "الكيس بيعمل صوت مختلف",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كرمش كيس بلاستيك.",
+    "p": "a crinkled plastic bag"
+   },
+   {
+    "t": "الصوت كان حاد وعالي.",
+    "p": "a sharp sound"
+   },
+   {
+    "t": "سأل: «الصوت عالي ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «البلاستيك بيتهز بسرعة فالصوت حاد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المادة بتحدد الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-cloth-red",
+  "title": "القماشة الحمرا",
+  "cat": "علم",
+  "emoji": "🔴",
+  "color": "#f9a825",
+  "moral": "اللون بيمرر لونه",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا ولّعت كشاف على حيطة، النور أبيض.",
+    "p": "white light"
+   },
+   {
+    "t": "حطت قماشة حمرا قدامه، النور بقى أحمر.",
+    "p": "red light"
+   },
+   {
+    "t": "سألت: «النور بقى أحمر ليه؟»",
+    "p": "a girl with a torch"
+   },
+   {
+    "t": "ماما قالت: «القماشة بتمرر اللون الأحمر بس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن اللون بيفلتر النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

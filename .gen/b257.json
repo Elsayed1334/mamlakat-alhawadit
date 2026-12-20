@@ -1,0 +1,157 @@
+[
+ {
+  "id": "paper-cup-hold-hot",
+  "title": "كوباية الورق والسخن",
+  "cat": "علم",
+  "emoji": "☕",
+  "color": "#ef6c00",
+  "moral": "الورق بينقل الحرارة ببطء",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية سخنة في كوباية ورق.",
+    "p": "hot water in a paper cup"
+   },
+   {
+    "t": "الكوباية سخنت شوية بس مش زي الزجاج.",
+    "p": "a warm paper cup"
+   },
+   {
+    "t": "سأل: «الكوباية مش سخنة أوي ليه؟»",
+    "p": "a boy holding a cup"
+   },
+   {
+    "t": "بابا قال: «الورق بينقل الحرارة ببطء»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتختلف في نقل الحرارة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "spoon-shadow-morning",
+  "title": "المعلقة والظل",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#f9a825",
+  "moral": "الظل بيكبر مع القرب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت معلقة قدام لمبة وشافت ظلها.",
+    "p": "a spoon shadow"
+   },
+   {
+    "t": "قرّبت المعلقة، الظل كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "سألت: «الظل كبر ليه؟»",
+    "p": "a girl watching a shadow"
+   },
+   {
+    "t": "ماما قالت: «القرب من النور بيكبّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-cup-paper-cover",
+  "title": "الورقة والكوباية المقلوبة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الهوا بيسند الورقة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط ورقة على كوباية مية وقلبها.",
+    "p": "a cup covered with paper"
+   },
+   {
+    "t": "المية فضلت جوه والورقة مسكتها.",
+    "p": "water held by paper"
+   },
+   {
+    "t": "سأل: «الورقة مسكت المية ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «ضغط الهوا من برا بيسند الورقة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا ليه ضغط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-balloon-vibrate",
+  "title": "البالون والاهتزاز",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الغلاف المشدود بيرن",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة نفخت بالون وطقت عليه.",
+    "p": "tapping a balloon"
+   },
+   {
+    "t": "سمعت صوت طقة غليظة.",
+    "p": "a dull sound"
+   },
+   {
+    "t": "سألت: «الصوت ده جاي منين؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "ماما قالت: «الغلاف المشدود بيهتز ويعمل صوت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الاهتزاز بيعمل صوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-fabric",
+  "title": "القماشة والنور",
+  "cat": "علم",
+  "emoji": "🧵",
+  "color": "#6d4c41",
+  "moral": "النسيج بيمرر نور مختلف",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي ولّع كشاف على قماشة رقيقة، النور عدى.",
+    "p": "light through thin cloth"
+   },
+   {
+    "t": "حط قماشة تقيلة، النور اتمنع.",
+    "p": "light blocked"
+   },
+   {
+    "t": "سأل: «الاتنين قماش، الفرق إيه؟»",
+    "p": "a boy comparing cloth"
+   },
+   {
+    "t": "بابا قال: «النسيج الخفيف بيمرر نور، والتقيل بيمنعه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن النسيج بيحدد النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

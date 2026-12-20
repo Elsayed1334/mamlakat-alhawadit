@@ -1,0 +1,163 @@
+[
+ {
+  "id": "salt-water-egg",
+  "title": "البيضة والملح",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#0277bd",
+  "moral": "الملح بيخلي المية تشيل أكتر",
+  "chars": "an eight-year-old Egyptian girl named Malak in a green dress, at home",
+  "pages": [
+   {
+    "t": "ملاك حطت بيضة في كباية مية، فالبيضة غرقت.",
+    "p": "an egg sinking in a glass of water"
+   },
+   {
+    "t": "بابا قال: «حطي ملح وحرّكي وحاولي تاني»",
+    "b": "ملح",
+    "p": "salt being poured into a glass"
+   },
+   {
+    "t": "البيضة طلعت عايمة على السطح.",
+    "p": "an egg floating in salty water"
+   },
+   {
+    "t": "بابا قال: «الملح بيخلي المية تقيل، فبتشيل الحاجة»",
+    "p": "a father explaining salt water"
+   },
+   {
+    "t": "عرفت إن نفس المية بتشيل أكتر لما يتحل فيها حاجة.",
+    "p": "a girl smiling at a floating egg"
+   }
+  ]
+ },
+ {
+  "id": "straw-pressure",
+  "title": "المية في الشفاطة",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#00838f",
+  "moral": "الضغط هو اللي بيرفع المية",
+  "chars": "an eight-year-old Egyptian boy named Hamd in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "حمد حط شفاطة في كباية مية وشرب.",
+    "p": "a boy drinking with a straw"
+   },
+   {
+    "t": "سأل: «المية بتطلع في الشفاطة إزاي؟»",
+    "b": "إزاي؟",
+    "p": "a boy holding a straw in a glass"
+   },
+   {
+    "t": "بابا قال: «إنت بتشيل الهوا من الشفاطة، فالضغط يدفع المية لفوق»",
+    "p": "a father explaining a straw"
+   },
+   {
+    "t": "حمد جرّب يسد الشفاطة بإيده فالمية وقفت.",
+    "p": "a boy holding a straw with his finger on top"
+   },
+   {
+    "t": "عرف إن الهوا نفسه بيزق المية جوه الشفاطة.",
+    "p": "a boy smiling with a straw and glass"
+   }
+  ]
+ },
+ {
+  "id": "color-walk",
+  "title": "الألوان بتمشي",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#c2185b",
+  "moral": "المية بتشيل اللون معاها في الورق",
+  "chars": "a seven-year-old Egyptian girl named Nouris in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نورس حطت نقط ألوان في كوبايات مية.",
+    "p": "coloured drops in glasses of water"
+   },
+   {
+    "t": "حطت طرف ورقة في كل كوباية.",
+    "p": "paper strips dipped in glasses"
+   },
+   {
+    "t": "اللون طلع في الورقة لفوق لوحده.",
+    "b": "بيطلع!",
+    "p": "colour rising up a paper strip"
+   },
+   {
+    "t": "بابا قال: «المية بتطلع في الورق وتشيل اللون معاها»",
+    "p": "a father explaining colour on paper"
+   },
+   {
+    "t": "عرفت إن المية بتتحرك في الورق زي ما بتتحرك في النبات.",
+    "p": "a girl smiling at coloured paper strips"
+   }
+  ]
+ },
+ {
+  "id": "ice-fishing-string",
+  "title": "صيد التلج",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الملح بيغيّر درجة حرارة التلج",
+  "chars": "a nine-year-old Egyptian boy named Adnan in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عدنان حط مكعب تلج في كباية مية وحاول يمسكه بخيط.",
+    "p": "a boy trying to lift ice with a string"
+   },
+   {
+    "t": "الخيط مسكش فيه.",
+    "p": "a string slipping off ice"
+   },
+   {
+    "t": "حط ملح على التلج والخيط وساب شوية.",
+    "b": "ملح وخيط",
+    "p": "salt sprinkled on ice with a string"
+   },
+   {
+    "t": "شد الخيط والمكعب طلع معاه، وبابا قال: «الملح بيخلي التلج يحل شوية ويتجمد تاني ماسك الخيط»",
+    "b": "طلع!",
+    "p": "an ice cube lifted by a string"
+   },
+   {
+    "t": "عرف إن الملح بيغيّر سرعة حاجات كتير.",
+    "p": "a boy smiling at an ice cube on a string"
+   }
+  ]
+ },
+ {
+  "id": "soil-layers",
+  "title": "طبقات التراب",
+  "cat": "علم",
+  "emoji": "🪴",
+  "color": "#6d4c41",
+  "moral": "التراب مش حاجة واحدة، ده طبقات",
+  "chars": "an eight-year-old Egyptian girl named Bushra in a green dress, in a garden",
+  "pages": [
+   {
+    "t": "بشرى جابت تراب من الحديقة وحطته في زجاجة مية.",
+    "p": "soil and water in a bottle"
+   },
+   {
+    "t": "رجّت الزجاجة وسابتها شوية.",
+    "p": "a shaken bottle of muddy water"
+   },
+   {
+    "t": "التراب اتقسم طبقات: رمل تحت وتراب فوق.",
+    "b": "طبقات!",
+    "p": "layers of soil settling in a bottle"
+   },
+   {
+    "t": "بابا قال: «كل طبقة نوع تراب مختلف، والتقيل بينزل الأول»",
+    "p": "a father explaining soil layers"
+   },
+   {
+    "t": "عرفت إن الأرض اللي بنمشي عليها ليها طبقات مختلفة.",
+    "p": "a girl looking at layers in a bottle"
+   }
+  ]
+ }
+]

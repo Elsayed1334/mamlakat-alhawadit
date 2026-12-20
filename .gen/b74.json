@@ -1,0 +1,162 @@
+[
+ {
+  "id": "bring-pen-spare",
+  "title": "قلم زيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#1565c0",
+  "moral": "الاستعداد الصغير بيساعدك تساعد غيرك",
+  "chars": "an eight-year-old Egyptian girl named Shahd in a yellow dress, in a classroom",
+  "pages": [
+   {
+    "t": "شهد كانت بتحط قلم واحد بس في مقلمتها.",
+    "p": "a girl with a single pen in her pencil case"
+   },
+   {
+    "t": "في يوم القلم خلص حبر، ومفيش حاجة تكتب بيها.",
+    "p": "a girl holding a pen with no ink"
+   },
+   {
+    "t": "المعلمة قالت: «خدي قلم زيادة دايمًا، ممكن حد يحتاجه»",
+    "b": "قلم زيادة",
+    "p": "a teacher giving a pen to a girl"
+   },
+   {
+    "t": "شهد بقت تحط قلمين، وواحد منهم عارته لزميلها.",
+    "p": "a girl lending a pen to a classmate"
+   },
+   {
+    "t": "عرفت إن الاستعداد الصغير بيساعدها تساعد غيرها.",
+    "p": "two children writing with pens in class"
+   }
+  ]
+ },
+ {
+  "id": "help-carrier-bags",
+  "title": "ساعد اللي شايل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛍️",
+  "color": "#ef6c00",
+  "moral": "مساعدة كبيرة ممكن تبدأ من إيد واحدة",
+  "chars": "a nine-year-old Egyptian boy named Talal in a blue t-shirt, in a market street",
+  "pages": [
+   {
+    "t": "طلال شاف ست كبيرة شايلة شنط تقيلة وماشية بشقاوة.",
+    "p": "an elderly woman carrying heavy bags on a street"
+   },
+   {
+    "t": "الناس بتعدي ومحدش بيساعد.",
+    "p": "people walking past an elderly woman with bags"
+   },
+   {
+    "t": "طلال راح قال: «ممكن أشيل واحدة معاك؟»",
+    "b": "ممكن أساعد؟",
+    "p": "a boy offering help to an elderly woman"
+   },
+   {
+    "t": "شال شنطة لحد باب البيت.",
+    "p": "a boy carrying a bag beside an elderly woman"
+   },
+   {
+    "t": "الست دعت له، وعرف إن مساعدة كبيرة بتبدأ من إيد واحدة.",
+    "p": "a boy smiling at an elderly woman at a door"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-channel",
+  "title": "استأذن قبل ما تغيّر",
+  "cat": "قيم وأخلاق",
+  "emoji": "📺",
+  "color": "#5e35b1",
+  "moral": "الريموت في إيدك مش معناه إن القرار ليك",
+  "chars": "a seven-year-old Egyptian boy named Basem in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسم كان بياخد الريموت ويغير القناة وأخته بتتفرج.",
+    "p": "a boy changing channels with a remote"
+   },
+   {
+    "t": "أخته زعلت وقامت من قدام التلفزيون.",
+    "p": "a girl leaving the living room upset"
+   },
+   {
+    "t": "ماما قالت: «قبل ما تغيّر، اسأل اللي بيتفرج معاك»",
+    "b": "اسأل الأول",
+    "p": "a mother talking to her son in a living room"
+   },
+   {
+    "t": "باسم بقى يقول: «ممكن أغيّر بعد ما تخلصي؟»",
+    "p": "a boy talking with his sister in a living room"
+   },
+   {
+    "t": "اتفقوا على وقت لكل واحد، وعرف إن الريموت مسؤولية.",
+    "p": "a brother and sister watching television together"
+   }
+  ]
+ },
+ {
+  "id": "tidy-school-desk",
+  "title": "ترابيزتك في الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#00838f",
+  "moral": "المكتب المرتب بيخلي الحصة أسهل",
+  "chars": "an eight-year-old Egyptian girl named Noran in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "ترابيزة نوران كانت مليانة ورق وأقلام وممحاة.",
+    "p": "a messy school desk with papers and pens"
+   },
+   {
+    "t": "وقت الشرح كانت بتدور على الكراسة ومش لاقياها.",
+    "p": "a girl searching her messy desk"
+   },
+   {
+    "t": "المعلمة قالت: «كل حاجة في مكانها في آخر الحصة»",
+    "b": "في آخر الحصة",
+    "p": "a teacher talking to children in a classroom"
+   },
+   {
+    "t": "نوران بقت ترتب ترابيزتها قبل ما تخرج.",
+    "p": "a girl tidying her school desk"
+   },
+   {
+    "t": "بقت تلاقي حاجتها بسرعة، وعرفت إن الترتيب بيوفر وقت الحصة.",
+    "p": "a tidy school desk in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "wait-at-home-alone",
+  "title": "لوحدي في البيت",
+  "cat": "أمان",
+  "emoji": "🏠",
+  "color": "#c62828",
+  "moral": "البيت الهادي أأمن من أي حد يفتح الباب",
+  "chars": "a seven-year-old Egyptian boy named Kenan in a red t-shirt, at home alone",
+  "pages": [
+   {
+    "t": "كنان قعد لوحده في البيت نص ساعة وماما كانت بره.",
+    "p": "a boy sitting alone in a living room"
+   },
+   {
+    "t": "حد خبط الباب وقال إنه من الشركة، وكنان فتح.",
+    "p": "a boy opening an apartment door"
+   },
+   {
+    "t": "ماما رجعت وقالت: «لوحدك متفتحش، ولا تقول لحد إنك لوحدك»",
+    "b": "متفتحش",
+    "p": "a mother talking seriously to her son"
+   },
+   {
+    "t": "كنان بقى يقفل الباب ويتصل بماما لو حد خبط.",
+    "p": "a boy locking a door and using a phone"
+   },
+   {
+    "t": "عرف إن الباب المقفول هو اللي بيحمي البيت.",
+    "p": "a boy sitting calmly inside a locked home"
+   }
+  ]
+ }
+]

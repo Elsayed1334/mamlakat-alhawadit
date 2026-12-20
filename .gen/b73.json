@@ -1,0 +1,162 @@
+[
+ {
+  "id": "mirror-two",
+  "title": "مرايتين",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#5e35b1",
+  "moral": "المراية بتوريك نفسك مكررة",
+  "chars": "an eight-year-old Egyptian girl named Kenzy in a purple dress, at home",
+  "pages": [
+   {
+    "t": "كنزي حطت مرايتين قدام بعض.",
+    "p": "two mirrors facing each other"
+   },
+   {
+    "t": "شافت نفسها متكررة كتير لجوه.",
+    "p": "many reflections between two mirrors"
+   },
+   {
+    "t": "سألت بابا: «إيه ده كله؟»",
+    "b": "كل ده أنا؟",
+    "p": "a girl looking into two mirrors"
+   },
+   {
+    "t": "بابا قال: «الضوء بينعكس بينهم، وكل انعكاس بيصغّر»",
+    "p": "a father explaining mirror reflections"
+   },
+   {
+    "t": "عرفت إن الضوء بيلف بين الحاجات ويبان منه أشكال جديدة.",
+    "p": "a girl smiling at two mirrors"
+   }
+  ]
+ },
+ {
+  "id": "water-travel-cup",
+  "title": "المية بتنط للكوباية",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "المية بتتحرك في الخيط لوحدها",
+  "chars": "a nine-year-old Egyptian boy named Baraa in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "براء حط كوبايتين واحدة فيها مية وأرضية فاضية.",
+    "p": "two glasses, one with water, on a table"
+   },
+   {
+    "t": "حط خيط قطن من الكوباية المليانة للفاضية.",
+    "p": "a cotton thread between two glasses"
+   },
+   {
+    "t": "بعد شوية المية بدأت تنزل في الخيط وتتجمع في التانية.",
+    "b": "بينقط!",
+    "p": "water travelling along a thread"
+   },
+   {
+    "t": "بابا قال: «الخيط بيسحب المية بخاصية اسمها الشد السطحي»",
+    "p": "a father explaining water on a thread"
+   },
+   {
+    "t": "عرف إن المية بتتحرك في حاجات رفيعة من غير ما حد يزقها.",
+    "p": "a boy smiling at two glasses"
+   }
+  ]
+ },
+ {
+  "id": "bubble-recipe",
+  "title": "فقاعات الصابون",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#c2185b",
+  "moral": "الخليط الصح بيخلي الفقاعة تعيش",
+  "chars": "a seven-year-old Egyptian girl named Lily in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ليلي عملت فقاعات بصابون ومية بس، وكلها فرقعت على طول.",
+    "p": "soap bubbles popping quickly"
+   },
+   {
+    "t": "ماما قالت: «ضيفي شوية سكر أو جلسرين، الفقاعة هتعيش»",
+    "b": "ضيفي سكر",
+    "p": "a mother mixing soap and water"
+   },
+   {
+    "t": "ليلي جرّبت تاني، والفقاعات كبرت وطارت.",
+    "p": "big soap bubbles floating"
+   },
+   {
+    "t": "بابا قال: «الخليط بيمسك الفقاعة مدة أطول»",
+    "p": "a father explaining bubble mixture"
+   },
+   {
+    "t": "عرفت إن الخلط الصح بيفرق في النتيجة.",
+    "p": "a girl laughing at soap bubbles"
+   }
+  ]
+ },
+ {
+  "id": "leaf-veins",
+  "title": "عروق الورقة",
+  "cat": "علم",
+  "emoji": "🍃",
+  "color": "#2e7d32",
+  "moral": "الورقة فيها شبكة بتحمل المية",
+  "chars": "an eight-year-old Egyptian boy named Sanad in a green t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "سند قطف ورقة وشال الجزء الأخضر بشويش.",
+    "p": "a leaf being peeled on a table"
+   },
+   {
+    "t": "فضل شكل شبكة خطوط واضحة.",
+    "p": "leaf veins left on a leaf skeleton"
+   },
+   {
+    "t": "سأل: «الخطوط دي بتعمل إيه؟»",
+    "b": "دي إيه؟",
+    "p": "a boy holding a leaf skeleton"
+   },
+   {
+    "t": "بابا قال: «دي عروق بتحمل المية والأكل لكل الورقة»",
+    "p": "a father explaining leaf veins"
+   },
+   {
+    "t": "عرف إن كل ورقة فيها شبكة شغالة من غير صوت.",
+    "p": "a boy smiling at a leaf skeleton"
+   }
+  ]
+ },
+ {
+  "id": "paper-tower",
+  "title": "الورق بيشيل وزن",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#ef6c00",
+  "moral": "الشكل بيدي الورق قوة",
+  "chars": "a nine-year-old Egyptian boy named Emad in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "عماد حط ورقة على كوبايتين وحط عليها قلم، فالورقة اتهبدلت.",
+    "p": "a sheet of paper bending under a pencil"
+   },
+   {
+    "t": "بابا قال: «اطوي الورقة زي المراوح وحاول تاني»",
+    "b": "اطويها",
+    "p": "a father folding paper"
+   },
+   {
+    "t": "عماد طوى الورقة، وحط عليها كتب كتير وما وقعتش.",
+    "p": "books stacked on folded paper"
+   },
+   {
+    "t": "بابا قال: «الطوي بيوزّع الوزن على خطوط أقوى»",
+    "p": "a father explaining folded paper strength"
+   },
+   {
+    "t": "عرف إن الشكل بيدي قوة للحاجة الضعيفة.",
+    "p": "a boy smiling at folded paper holding books"
+   }
+  ]
+ }
+]

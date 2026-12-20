@@ -1,0 +1,162 @@
+[
+ {
+  "id": "knock-bathroom",
+  "title": "اخبط الأول",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚿",
+  "color": "#00838f",
+  "moral": "الخبط قبل الدخول بيحمي خصوصية الكل",
+  "chars": "a seven-year-old Egyptian boy named Nabil in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "نبيل كان بيفتح باب الحمام على طول من غير ما يخبط.",
+    "p": "a boy opening a bathroom door"
+   },
+   {
+    "t": "مرة دخل وأخته كانت جوه، فاتكسفوا الاتنين.",
+    "p": "a girl surprised at a bathroom door"
+   },
+   {
+    "t": "ماما قالت: «اخبط واستنى الجواب قبل ما تفتح»",
+    "b": "اخبط الأول",
+    "p": "a mother talking to her son at home"
+   },
+   {
+    "t": "نبيل بقى يخبط ويستنى «لحظة» أو «مشغول».",
+    "p": "a boy knocking on a bathroom door"
+   },
+   {
+    "t": "مبقى فيه مواقف محرجة، وعرف إن الخبط احترام.",
+    "p": "a calm hallway with a closed bathroom door"
+   }
+  ]
+ },
+ {
+  "id": "listen-to-teacher",
+  "title": "ركّز مع المعلمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩‍🏫",
+  "color": "#6a1b9a",
+  "moral": "اللي بيسمع في الحصة بيوفر على نفسه مذاكرة",
+  "chars": "an eight-year-old Egyptian girl named Rita in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "ريتا كانت بترسم في الكراسة وهي المعلمة بتشرح.",
+    "p": "a girl drawing in her notebook during a lesson"
+   },
+   {
+    "t": "في البيت مش فاهمة الواجب خالص.",
+    "p": "a girl looking at homework at home"
+   },
+   {
+    "t": "ماما قالت: «لو سمعتي في الحصة، الواجب بيبقى سهل»",
+    "b": "اسمعي في الحصة",
+    "p": "a mother talking with her daughter"
+   },
+   {
+    "t": "ريتا بقت تقفل الكراسة وتسمع لما المعلمة تتكلم.",
+    "p": "a girl listening to a teacher in class"
+   },
+   {
+    "t": "الواجب بقى أسهل، وعرفت إن التركيز في الحصة بيوفر وقت في البيت.",
+    "p": "a girl doing homework easily at home"
+   }
+  ]
+ },
+ {
+  "id": "put-books-back",
+  "title": "رجّع الكتاب مكانه",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "الكتاب اللي بيرجع مكانه بيلاقيه اللي بعده",
+  "chars": "an eight-year-old Egyptian girl named Julia in a green dress, at home",
+  "pages": [
+   {
+    "t": "جوليا كانت بتاخد الكتب من الرف وتسيبها على السرير.",
+    "p": "books left on a bed"
+   },
+   {
+    "t": "لما تدور على كتاب تاني، متلاقيهوش.",
+    "p": "a girl searching for a book at home"
+   },
+   {
+    "t": "بابا قال: «الكتاب بيرجع رفه بعد ما تخلصي»",
+    "b": "رجّعيه",
+    "p": "a father pointing at a bookshelf"
+   },
+   {
+    "t": "جوليا بقت ترجّع كل كتاب بعد ما تقرأ.",
+    "p": "a girl putting a book back on a shelf"
+   },
+   {
+    "t": "الرف بقى مرتب والكتب بتتلاقى، وعرفت إن الرجوع جزء من الاستعارة.",
+    "p": "a tidy bookshelf at home"
+   }
+  ]
+ },
+ {
+  "id": "help-little-kid",
+  "title": "ساعد الطفل الصغير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛝",
+  "color": "#2e7d32",
+  "moral": "الكبير بيسند الصغير في اللعب",
+  "chars": "a nine-year-old Egyptian boy named Mohannad in a red t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "مهند كان على المرجيحة وطفل أصغر واقف مستني.",
+    "p": "a boy on a swing and a small child waiting"
+   },
+   {
+    "t": "الطفل خاف يطلع لوحده ومحدش ساعده.",
+    "p": "a small child standing near a swing"
+   },
+   {
+    "t": "مهند نزل وقال: «تعالى أمسكك، أنا واقف جنبك»",
+    "b": "أنا معاك",
+    "p": "a boy helping a small child on a swing"
+   },
+   {
+    "t": "الطفل لعب وضحك، وبعدها لعب مهند.",
+    "p": "children playing on a swing"
+   },
+   {
+    "t": "عرف إن الكبير لما يسند الصغير الملعب بيبقى أحلى.",
+    "p": "two children laughing in a playground"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late",
+  "title": "أنا اتأخرت",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#c62828",
+  "moral": "الاعتذار عن التأخير بيحافظ على وقت اللي مستني",
+  "chars": "an eight-year-old Egyptian girl named Rinad in a yellow dress, at a friend's home",
+  "pages": [
+   {
+    "t": "ريناد وعدت صاحبتها تيجي الساعة خمسة، ووصلت ستة.",
+    "p": "a girl arriving late at a friend's door"
+   },
+   {
+    "t": "صاحبتها كانت مستنياها ساعة كاملة.",
+    "p": "a girl waiting at home by a window"
+   },
+   {
+    "t": "ريناد قالت: «أنا آسفة، اتأخرت ومش هحصل تاني»",
+    "b": "أنا آسفة",
+    "p": "two girls talking at a doorway"
+   },
+   {
+    "t": "صاحبتها قالت: «معلش، بس قوليلي لو هتتأخري»",
+    "p": "two girls sitting together at home"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيمنع الزعل، والكلام بدري بيريح اللي مستني.",
+    "p": "two girls playing together at home"
+   }
+  ]
+ }
+]

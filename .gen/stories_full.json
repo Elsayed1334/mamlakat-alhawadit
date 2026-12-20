@@ -10619,5 +10619,435 @@
    }
   ],
   "audio": "audio/wash-veg.mp3"
+ },
+ {
+  "id": "help-clean-yard",
+  "title": "فناء المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#689f38",
+  "moral": "المكان اللي بتنضفه بتحبه",
+  "cover": "img/help-clean-yard/cover.webp",
+  "thumb": "img/help-clean-yard/thumb.webp",
+  "pages": [
+   {
+    "t": "فناء المدرسة كان مليان ورق وأكياس بعد الفسحة.",
+    "b": null,
+    "img": "img/help-clean-yard/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلم طلب من الفصل ينضفوه، والناس زهقت.",
+    "b": "شغل كتير",
+    "img": "img/help-clean-yard/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رمضان بدأ يجمع لوحده، وبعد شوية ناس ساعدته.",
+    "b": null,
+    "img": "img/help-clean-yard/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفناء بقى نضيف، والفسحة التانية كانت أحلى.",
+    "b": "بقى أحلى",
+    "img": "img/help-clean-yard/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن المكان اللي بتنضفه بتحبه أكتر.",
+    "b": null,
+    "img": "img/help-clean-yard/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-clean-yard.mp3"
+ },
+ {
+  "id": "share-umbrella-2",
+  "title": "مطرة في الطريق",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#039be5",
+  "moral": "شمسية واحدة تكفي اتنين",
+  "cover": "img/share-umbrella-2/cover.webp",
+  "thumb": "img/share-umbrella-2/thumb.webp",
+  "pages": [
+   {
+    "t": "الدنيا أمطرت ودنيا كانت معاها شمسية، وزميلتها لاء.",
+    "b": null,
+    "img": "img/share-umbrella-2/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميلتها كانت هتتبل كلها وهي راجعة.",
+    "b": "مفيش شمسية",
+    "img": "img/share-umbrella-2/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "دنيا قالت: «تعالي تحت الشمسية»",
+    "b": "تعالي تحت",
+    "img": "img/share-umbrella-2/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "وصلوا البيت وهما ضحكوا، ومحدش اتبل.",
+    "b": null,
+    "img": "img/share-umbrella-2/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن حاجة واحدة تكفي اتنين لو اتقسمت.",
+    "b": null,
+    "img": "img/share-umbrella-2/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-umbrella-2.mp3"
+ },
+ {
+  "id": "ask-teacher",
+  "title": "مش فاهم",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#5e35b1",
+  "moral": "السؤال مش عيب، العيب تسكت ومتفهمش",
+  "cover": "img/ask-teacher/cover.webp",
+  "thumb": "img/ask-teacher/thumb.webp",
+  "pages": [
+   {
+    "t": "أيمن مش فاهم مسألة في الحصة، وخاف يسأل.",
+    "b": null,
+    "img": "img/ask-teacher/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "فضل ساكت، والمسألة بتكبر في دماغه.",
+    "b": "مش فاهم",
+    "img": "img/ask-teacher/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "في الآخر رفع إيده وسأل.",
+    "b": null,
+    "img": "img/ask-teacher/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة شرحتله تاني، وفهم من أول مرة.",
+    "b": "فهمت!",
+    "img": "img/ask-teacher/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن السؤال مش عيب، العيب إنه يسكت.",
+    "b": null,
+    "img": "img/ask-teacher/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/ask-teacher.mp3"
+ },
+ {
+  "id": "save-money-toy",
+  "title": "أجمع للعبة",
+  "cat": "تعليمي",
+  "emoji": "🐷",
+  "color": "#f9a825",
+  "moral": "الاستنى والصبر بيخلوا الحاجة أحلى",
+  "cover": "img/save-money-toy/cover.webp",
+  "thumb": "img/save-money-toy/thumb.webp",
+  "pages": [
+   {
+    "t": "ندى كانت عايزة لعبة غالية، وماما قالت: «مش دلوقتي»",
+    "b": null,
+    "img": "img/save-money-toy/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ندى زعلت، وبعدين قالت: «هجمع من مصروفي»",
+    "b": "هجمع من مصروفي",
+    "img": "img/save-money-toy/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل أسبوع تحط جزء من مصروفها في الحصالة.",
+    "b": null,
+    "img": "img/save-money-toy/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شهرين جمعت تمن اللعبة واشترتها بنفسها.",
+    "b": "جمعتها!",
+    "img": "img/save-money-toy/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن اللي جمعته بتعبك بيبقى أحلى من اللي اتجاب على طول.",
+    "b": null,
+    "img": "img/save-money-toy/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/save-money-toy.mp3"
+ },
+ {
+  "id": "help-dishes",
+  "title": "أغسل الأطباق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#00838f",
+  "moral": "شغل البيت مش على حد واحد",
+  "cover": "img/help-dishes/cover.webp",
+  "thumb": "img/help-dishes/thumb.webp",
+  "pages": [
+   {
+    "t": "بعد الغدا، الأطباق كانت كتير وماما تعبانة.",
+    "b": null,
+    "img": "img/help-dishes/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ياسر قال: «أنا أغسل النهاردة»",
+    "b": "أنا أغسل",
+    "img": "img/help-dishes/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "غسل الأطباق وحطها في مكانها، واتوسخ شوية.",
+    "b": null,
+    "img": "img/help-dishes/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما دخلت ولقت المطبخ نضيف وارتاحت.",
+    "b": "شكرًا يا حبيبي",
+    "img": "img/help-dishes/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن شغل البيت مش على حد واحد.",
+    "b": null,
+    "img": "img/help-dishes/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-dishes.mp3"
+ },
+ {
+  "id": "lost-money",
+  "title": "فلوس في الشارع",
+  "cat": "قيم وأخلاق",
+  "emoji": "💵",
+  "color": "#2e7d32",
+  "moral": "الفلوس اللي مش بتاعتك مش بتاعتك",
+  "cover": "img/lost-money/cover.webp",
+  "thumb": "img/lost-money/thumb.webp",
+  "pages": [
+   {
+    "t": "سامح لقى فلوس على الأرض في الشارع.",
+    "b": null,
+    "img": "img/lost-money/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بص حواليه، محدش شايفه، وفكّر ياخدهم.",
+    "b": "محدش شافني",
+    "img": "img/lost-money/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بس افتكر إن حد أكيد بيدور عليهم دلوقتي.",
+    "b": null,
+    "img": "img/lost-money/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "وقف مكانه واستنى، وبعد شوية جه راجل بيدور.",
+    "b": "هما دول؟",
+    "img": "img/lost-money/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "سامح رجّعلوه، والراجل شكره.",
+    "b": null,
+    "img": "img/lost-money/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/lost-money.mp3"
+ },
+ {
+  "id": "no-phone-night",
+  "title": "موبايل بالليل",
+  "cat": "تعليمي",
+  "emoji": "🌜",
+  "color": "#283593",
+  "moral": "الموبايل بالليل بيسرق نومك",
+  "cover": "img/no-phone-night/cover.webp",
+  "thumb": "img/no-phone-night/thumb.webp",
+  "pages": [
+   {
+    "t": "فارس كان بينام والموبايل جنبه، ويصحى نص الليل يبص عليه.",
+    "b": null,
+    "img": "img/no-phone-night/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا لاحظ إنه بقى تعبان الصبح.",
+    "b": "انت مش نايم كفاية",
+    "img": "img/no-phone-night/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "اتفقوا إن الموبايل يبات بره الأوضة.",
+    "b": null,
+    "img": "img/no-phone-night/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "فارس نام بدري، وصحى نشيط.",
+    "b": "نمت كويس",
+    "img": "img/no-phone-night/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن النوم الحلو محتاج مكان هادي من غير شاشة.",
+    "b": null,
+    "img": "img/no-phone-night/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-phone-night.mp3"
+ },
+ {
+  "id": "help-sick-friend",
+  "title": "صاحبي عيان",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤒",
+  "color": "#ef5350",
+  "moral": "السؤال في المرض بيداوي شوية",
+  "cover": "img/help-sick-friend/cover.webp",
+  "thumb": "img/help-sick-friend/thumb.webp",
+  "pages": [
+   {
+    "t": "صاحبة هبة غابت من المدرسة أسبوع لأنها عيانة.",
+    "b": null,
+    "img": "img/help-sick-friend/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "هبة قالت لماما: «عايزة أزورها»",
+    "b": "عايزة أزورها",
+    "img": "img/help-sick-friend/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "راحوا زاروها وجابوا معاهم عصير وواجب اليوم.",
+    "b": null,
+    "img": "img/help-sick-friend/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبتها فرحت وقالت: «كنتوا وحشيني»",
+    "b": "وحشتوني",
+    "img": "img/help-sick-friend/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "هبة عرفت إن السؤال في المرض بيداوي شوية.",
+    "b": null,
+    "img": "img/help-sick-friend/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-sick-friend.mp3"
+ },
+ {
+  "id": "clean-bag",
+  "title": "شنطة نضيفة",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#8d6e63",
+  "moral": "الشنطة المرتّبة بتوفر وقتك",
+  "cover": "img/clean-bag/cover.webp",
+  "thumb": "img/clean-bag/thumb.webp",
+  "pages": [
+   {
+    "t": "تامر كان بيدوّر على الكراسة كل صبح والشنطة مليانة ورق.",
+    "b": null,
+    "img": "img/clean-bag/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «فضّي الشنطة كل جمعة، ورمي اللي مش محتاجه»",
+    "b": "فضّيها كل جمعة",
+    "img": "img/clean-bag/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "تامر طلع ورق قديم وأقلام مكسورة ورتّب الكتب.",
+    "b": null,
+    "img": "img/clean-bag/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى يلاقي كل حاجة بسرعة، والشنطة بقت أخف.",
+    "b": "خفّت!",
+    "img": "img/clean-bag/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الترتيب بيوفر وقت كل يوم.",
+    "b": null,
+    "img": "img/clean-bag/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clean-bag.mp3"
+ },
+ {
+  "id": "help-neighbor-key",
+  "title": "مفتاح الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔑",
+  "color": "#6a1b9a",
+  "moral": "الجار القريب أولى بالمساعدة",
+  "cover": "img/help-neighbor-key/cover.webp",
+  "thumb": "img/help-neighbor-key/thumb.webp",
+  "pages": [
+   {
+    "t": "جارهم الكبير نسي مفتاحه ووقف على الباب.",
+    "b": null,
+    "img": "img/help-neighbor-key/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عماد شافه وقاله: «تعال اقعد عندنا لحد ما حد يجيب المفتاح»",
+    "b": "تعال اقعد عندنا",
+    "img": "img/help-neighbor-key/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعدوا مع بعض، وعماد جابله ماية.",
+    "b": null,
+    "img": "img/help-neighbor-key/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما ابنه وصل، شكرهم وقال: «جيران تمام»",
+    "b": "جيران تمام",
+    "img": "img/help-neighbor-key/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عماد عرف إن الجار القريب أولى بالمساعدة.",
+    "b": null,
+    "img": "img/help-neighbor-key/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-neighbor-key.mp3"
  }
 ]

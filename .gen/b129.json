@@ -1,0 +1,157 @@
+[
+ {
+  "id": "share-juice-friend",
+  "title": "كوباية عصير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#ef6c00",
+  "moral": "القسمة بتخلي الحاجة أحلى",
+  "chars": "an eight-year-old Egyptian boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف عمل عصير وكان عايز يشرب لوحده.",
+    "p": "a boy with a jug of juice"
+   },
+   {
+    "t": "أخته كانت عطشانة وجاية من اللعب.",
+    "p": "a girl coming home tired"
+   },
+   {
+    "t": "شريف قال: «خدي كوباية»",
+    "p": "a boy pouring juice for his sister"
+   },
+   {
+    "t": "شربوا سوا وقعدوا يتكلموا.",
+    "p": "two children with juice"
+   },
+   {
+    "t": "عرف إن القسمة بتخلي الحاجة أحلى.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-push-stairs",
+  "title": "السلم مش ملعب",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#c62828",
+  "moral": "السلم مش مكان للجري",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, on a stairway",
+  "pages": [
+   {
+    "t": "أمير كان بيجري على السلم وهو بيلعب.",
+    "p": "a boy running on stairs"
+   },
+   {
+    "t": "اتزحلق وكاد يقع على درج.",
+    "p": "a boy slipping on stairs"
+   },
+   {
+    "t": "بابا قال: «السلم مش ملعب، امشي على راحتك»",
+    "p": "a father talking on stairs"
+   },
+   {
+    "t": "أمير بقى يمشي على السلم ويجري في الشارع.",
+    "p": "a boy walking carefully"
+   },
+   {
+    "t": "عرف إن لكل مكان أصوله.",
+    "p": "a boy smiling on stairs"
+   }
+  ]
+ },
+ {
+  "id": "keep-promise-call",
+  "title": "اتصل في الميعاد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#6a1b9a",
+  "moral": "الوعد في ميعاده ثقة",
+  "chars": "a ten-year-old Egyptian girl named Shaimaa in a green dress, at home",
+  "pages": [
+   {
+    "t": "شيماء وعدت صاحبتها إنها تتصل الساعة ٥.",
+    "p": "a girl with a phone"
+   },
+   {
+    "t": "جت ٥ وكانت بتلعب ومطنشة.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "افتكرت الوعد واتصلت على طول.",
+    "p": "a girl calling"
+   },
+   {
+    "t": "صاحبتها قالت: «كنت متأكدة إنك هتتصلي»",
+    "p": "a girl smiling on the phone"
+   },
+   {
+    "t": "عرفت إن الالتزام بالمواعيد بيعمل ثقة.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "save-water-wudu",
+  "title": "مية الوضوء",
+  "cat": "قيم وأخلاق",
+  "emoji": "💧",
+  "color": "#0288d1",
+  "moral": "المية نعمة متسيبهاش تجري",
+  "chars": "a nine-year-old Egyptian boy named Fathy in a white shirt, at a mosque",
+  "pages": [
+   {
+    "t": "فتحي فتح الحنفية على الآخر وهو بيتوضى.",
+    "p": "a running tap at a mosque"
+   },
+   {
+    "t": "المية كانت بتجري على الأرض.",
+    "p": "water on the floor"
+   },
+   {
+    "t": "راجل كبير قال: «افتح على قد حاجتك»",
+    "p": "an older man talking"
+   },
+   {
+    "t": "فتحي بقى يفتح الحنفية شوية شوية.",
+    "p": "a boy using little water"
+   },
+   {
+    "t": "عرف إن القليل بيكفي لو استخدمته صح.",
+    "p": "a boy smiling at a tap"
+   }
+  ]
+ },
+ {
+  "id": "thank-cleaner",
+  "title": "شكراً يا عم",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#455a64",
+  "moral": "اللي بينضف مكانك يستاهل شكرك",
+  "chars": "an eight-year-old Egyptian girl named Dina in a purple dress, at school",
+  "pages": [
+   {
+    "t": "دينا شافت عامل النضافة بيمسح الأرض بعد اليوم.",
+    "p": "a cleaner mopping a floor"
+   },
+   {
+    "t": "كان تعبان ومحدش بيقوله حاجة.",
+    "p": "a tired cleaner"
+   },
+   {
+    "t": "دينا قالت: «شكراً يا عم، تعبت معانا النهاردة»",
+    "p": "a girl thanking a cleaner"
+   },
+   {
+    "t": "الراجل ابتسم وقال: «ربنا يكرمك»",
+    "p": "a cleaner smiling"
+   },
+   {
+    "t": "عرفت إن كل شغل محترم يستاهل كلمة شكر.",
+    "p": "a girl smiling in a corridor"
+   }
+  ]
+ }
+]

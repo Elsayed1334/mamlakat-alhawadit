@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cup-water-ice-cold",
+  "title": "الكوباية الباردة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#1565c0",
+  "moral": "البرودة بتحسسك بالسخونة",
+  "chars": "a nine-year-old Egyptian girl named Mona in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منى حطّت كوباية في التلاجة شوية وسكبت فيها مية عادية.",
+    "p": "a cold glass of water"
+   },
+   {
+    "t": "المية بانت لها دافية وهي عادية.",
+    "p": "a girl holding a glass"
+   },
+   {
+    "t": "سألت: «المية بانت دافية ليه؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «إيدك كانت برد، فالمية العادية بانت أدفأ»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الإحساس بيتقارن باللي قبله.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "light-shadow-distance",
+  "title": "الظل والنور",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "النور من مكانين بيعمل ظلين",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر ولّع لمبتين ووقف في النص.",
+    "p": "a boy between two lamps"
+   },
+   {
+    "t": "طلع له ظلين على الحيطة.",
+    "p": "two shadows on a wall"
+   },
+   {
+    "t": "سأل: «ظلين ليه؟»",
+    "p": "a boy looking at shadows"
+   },
+   {
+    "t": "بابا قال: «كل لمبة بتعمل ظل لوحدها»",
+    "p": "a father explaining shadows"
+   },
+   {
+    "t": "عرف إن عدد الظلال بيتبع عدد الأضواء.",
+    "p": "a boy smiling at a wall"
+   }
+  ]
+ },
+ {
+  "id": "air-hot-balloon-rise",
+  "title": "البالون بيطلع",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الهوا السخن بيرفع",
+  "chars": "a nine-year-old Egyptian girl named Hanan in a red dress, at home",
+  "pages": [
+   {
+    "t": "حنان نفخت بالون وحطّته جنب اللمبة السخنة.",
+    "p": "a balloon near a warm lamp"
+   },
+   {
+    "t": "البالون اتحرك لفوق لوحده.",
+    "p": "a balloon rising"
+   },
+   {
+    "t": "سألت: «البالون طلع ليه؟»",
+    "p": "a girl looking at a balloon"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي جوه سخن، والسخن أخف فبيطلع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا السخن بيطلع لفوق زي الفقاعة.",
+    "p": "a girl smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "sand-filter-water",
+  "title": "الرمل بينضف",
+  "cat": "تعليمي",
+  "emoji": "🪣",
+  "color": "#6d4c41",
+  "moral": "الرمل بيمسك الشوائب",
+  "chars": "a ten-year-old Egyptian boy named Magdy in an orange t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "ماجدي جاب مية فيها تراب وحب ينضفها.",
+    "p": "muddy water in a bottle"
+   },
+   {
+    "t": "حط طبقة رمل وحصى في قمع وسكب المية.",
+    "p": "sand and gravel in a funnel"
+   },
+   {
+    "t": "المية طلعت من تحت أنضف بكتير.",
+    "p": "clear water dripping"
+   },
+   {
+    "t": "بابا قال: «الرمل بيمسك التراب وهو بيمر»",
+    "p": "a father explaining filtering"
+   },
+   {
+    "t": "عرف إن التنضيف محتاج طبقات مش سرعة.",
+    "p": "a boy smiling with a funnel"
+   }
+  ]
+ },
+ {
+  "id": "bubble-blow-size",
+  "title": "الفقاعة وحجمها",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#00838f",
+  "moral": "النفخ الهادي بيعمل فقاعة أكبر",
+  "chars": "a nine-year-old Egyptian girl named Yara in a blue dress, in a yard",
+  "pages": [
+   {
+    "t": "يارا نفخت فقاعة صابون بقوة، فرقعت على طول.",
+    "p": "a big soap bubble popping"
+   },
+   {
+    "t": "نفخت تاني بالراحة، والفقاعة كبرت وطارت.",
+    "p": "a bubble floating slowly"
+   },
+   {
+    "t": "سألت: «الفقاعة بتفرقع بسرعة لما أنفخ بقوة ليه؟»",
+    "p": "a girl holding a wand"
+   },
+   {
+    "t": "بابا قال: «النفخ الهادي بيخلي الغلاف يتشكل، والقوي بيقطعه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهدوء بيطلع نتيجة أحسن.",
+    "p": "a girl smiling at a bubble"
+   }
+  ]
+ }
+]

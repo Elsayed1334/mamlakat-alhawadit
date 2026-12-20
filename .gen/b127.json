@@ -1,0 +1,157 @@
+[
+ {
+  "id": "hold-door-people",
+  "title": "امسك الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#3949ab",
+  "moral": "امسك الباب لحد ما اللي وراك يعدي",
+  "chars": "a nine-year-old Egyptian boy named Kareem in a blue t-shirt, in a building",
+  "pages": [
+   {
+    "t": "كريم دخل العمارة وساب الباب يقفل في وش اللي وراه.",
+    "p": "a door closing on someone"
+   },
+   {
+    "t": "اللي وراه كان شايل حاجات.",
+    "p": "a person carrying bags"
+   },
+   {
+    "t": "كريم رجع فتح الباب وقال: «اتفضل»",
+    "p": "a boy holding a door open"
+   },
+   {
+    "t": "الراجل عدّى وشكره.",
+    "p": "a man nodding at a boy"
+   },
+   {
+    "t": "عرف إن إمساك الباب ثانية بيفرق كتير.",
+    "p": "a boy smiling at a door"
+   }
+  ]
+ },
+ {
+  "id": "quiet-prayer-time",
+  "title": "وقت الصلاة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🕌",
+  "color": "#283593",
+  "moral": "وقت الصلاة سكوت واحترام",
+  "chars": "an eight-year-old Egyptian boy named Ammar in a white shirt, at a mosque",
+  "pages": [
+   {
+    "t": "عمار كان بيلعب مع صاحبه في ساحة الجامع وقت الصلاة.",
+    "p": "children playing near a mosque"
+   },
+   {
+    "t": "الأذان أذّن والناس دخلت.",
+    "p": "people entering a mosque"
+   },
+   {
+    "t": "عمار وقف وقال لصاحبه: «خلينا نسكت لحد ما يخلصوا»",
+    "p": "a boy whispering to a friend"
+   },
+   {
+    "t": "قعدوا هادي في الساحة لحد ما الصلاة خلصت.",
+    "p": "children sitting quietly"
+   },
+   {
+    "t": "عرف إن احترام وقت الصلاة أدب كبير.",
+    "p": "a boy smiling near a mosque"
+   }
+  ]
+ },
+ {
+  "id": "check-before-cross",
+  "title": "بص قبل ما تعدّي",
+  "cat": "أمان",
+  "emoji": "👀",
+  "color": "#c62828",
+  "moral": "بص يمين وشمال قبل الشارع",
+  "chars": "a nine-year-old Egyptian girl named Nada in a green dress, at a street",
+  "pages": [
+   {
+    "t": "ندى وقفت على الرصيف وحبت تعدّي الشارع على طول.",
+    "p": "a girl at a curb"
+   },
+   {
+    "t": "ماما مسكت إيدها وقالت: «بصي يمين وشمال الأول»",
+    "p": "a mother holding a child's hand"
+   },
+   {
+    "t": "ندى بصت ولقت عجلة جاية بسرعة.",
+    "p": "a bicycle coming fast"
+   },
+   {
+    "t": "استنت لحد ما الطريق فضى وبعدها عدّت.",
+    "p": "a girl crossing safely"
+   },
+   {
+    "t": "عرفت إن البصة الصغيرة بتحميها.",
+    "p": "a girl smiling at a crossing"
+   }
+  ]
+ },
+ {
+  "id": "help-find-pen",
+  "title": "قلم ضايع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#00897b",
+  "moral": "ساعد اللي بيدوّر",
+  "chars": "a ten-year-old Egyptian girl named Farida in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "زميل فرحان كان بيدوّر على قلمه ومش لاقيه.",
+    "p": "a boy searching under desks"
+   },
+   {
+    "t": "كان لازم يكتب الواجب.",
+    "p": "a boy with an empty desk"
+   },
+   {
+    "t": "فرحان قالت: «أنا هدوّر معاك»",
+    "p": "two children searching"
+   },
+   {
+    "t": "لقوه تحت الكرسي وضحكوا.",
+    "p": "two children with a pen"
+   },
+   {
+    "t": "عرفت إن المساعدة بتبدأ بدقيقة انتباه.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-early-night",
+  "title": "نام بدري",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#5e35b1",
+  "moral": "النوم بدري بيخليك صاحي",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق سهر على التليفزيون لحد متأخر.",
+    "p": "a boy watching television at night"
+   },
+   {
+    "t": "الصبح صح متأخر وراح المدرسة تعبان.",
+    "p": "a tired boy in class"
+   },
+   {
+    "t": "ماما قالت: «نام بدري عشان تصحى فايق»",
+    "p": "a mother talking at bedtime"
+   },
+   {
+    "t": "طارق نام بدري، وفي المدرسة كان مركز.",
+    "p": "a boy sleeping early"
+   },
+   {
+    "t": "عرف إن النوم مش رفاهية، هو اللي بيخليه يشتغل صح.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ }
+]

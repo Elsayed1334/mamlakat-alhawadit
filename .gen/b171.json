@@ -1,0 +1,157 @@
+[
+ {
+  "id": "plant-sun-leaf",
+  "title": "النبتة والشمس",
+  "cat": "تعليمي",
+  "emoji": "🌻",
+  "color": "#2e7d32",
+  "moral": "النبتة بتحب النور",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا حطّت نبتتين: واحدة على الشباك وواحدة في الركن الضلمة.",
+    "p": "two plants in different light"
+   },
+   {
+    "t": "بعد أسبوع، اللي على الشباك كانت أكبر وأخضر.",
+    "p": "a strong green plant"
+   },
+   {
+    "t": "سألت: «اللي في الضلمة صغيرة ليه؟»",
+    "p": "a girl looking at plants"
+   },
+   {
+    "t": "ماما قالت: «النبتة بتحتاج نور عشان تنمو»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور جزء من نمو النبتة.",
+    "p": "a girl smiling at a plant"
+   }
+  ]
+ },
+ {
+  "id": "sand-warm-shade",
+  "title": "الرمل في الضل",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#f9a825",
+  "moral": "الضل أبرد من الشمس",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "شريف حط إيده على رمل في الشمس وعلى رمل في الضل.",
+    "p": "sand in sun and shade"
+   },
+   {
+    "t": "رمل الشمس كان سخن أكتر.",
+    "p": "hot sand in the sun"
+   },
+   {
+    "t": "سأل: «الاتنين نفس الرمل، واحد سخن ليه؟»",
+    "p": "a boy touching sand"
+   },
+   {
+    "t": "بابا قال: «الشمس بتضيف حرارة، والضل بيمنعها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الضل بيحمي من السخونة.",
+    "p": "a boy smiling at a beach"
+   }
+  ]
+ },
+ {
+  "id": "paper-absorb-oil",
+  "title": "الورق والزيت",
+  "cat": "علم",
+  "emoji": "🫒",
+  "color": "#6d4c41",
+  "moral": "الورق بيمتص الزيت كمان",
+  "chars": "a nine-year-old Egyptian girl named Rana in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رنا حطّت نقطة زيت على ورق.",
+    "p": "a drop of oil on paper"
+   },
+   {
+    "t": "بعد شوية، الورق بقى شفاف في المكان ده.",
+    "p": "a translucent spot on paper"
+   },
+   {
+    "t": "سألت: «الورق اتغير ليه؟»",
+    "p": "a girl looking at paper"
+   },
+   {
+    "t": "ماما قالت: «الورق بيمتص الزيت زي المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الورق بيمتص سوايل كتير.",
+    "p": "a girl smiling with paper"
+   }
+  ]
+ },
+ {
+  "id": "sound-string-tight",
+  "title": "الوتر المشدود",
+  "cat": "علم",
+  "emoji": "🎻",
+  "color": "#7b1fa2",
+  "moral": "الشد بيعلي الصوت",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر شدّ أستيك شوية وضربه، طلع صوت واطي.",
+    "p": "a loose rubber band"
+   },
+   {
+    "t": "شدّه أكتر، الصوت بقى أعلى.",
+    "p": "a tight rubber band"
+   },
+   {
+    "t": "سأل: «الصوت بقى أعلى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الشد بيخلي الاهتزاز أسرع، فالصوت أعلى»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشد بيغير النغمة.",
+    "p": "a boy smiling with a rubber band"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cup-light",
+  "title": "ظل الكوباية",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الكوباية بتمنع النور",
+  "chars": "a nine-year-old Egyptian girl named Aya in a purple dress, at home",
+  "pages": [
+   {
+    "t": "آية حطّت كوباية قدام لمبة وشافت ظلها.",
+    "p": "a glass shadow on a wall"
+   },
+   {
+    "t": "قرّبت الكوباية، والظل كبر.",
+    "p": "a bigger glass shadow"
+   },
+   {
+    "t": "سألت: «الظل كبر ليه؟»",
+    "p": "a girl looking at a shadow"
+   },
+   {
+    "t": "ماما قالت: «قرب الحاجة من النور بيكبّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير حجم الظل.",
+    "p": "a girl smiling at a wall"
+   }
+  ]
+ }
+]

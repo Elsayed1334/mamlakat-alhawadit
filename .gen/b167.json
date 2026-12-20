@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-mirror",
+  "title": "الكوباية والمراية",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#1565c0",
+  "moral": "المية بتعكس زي المراية",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية شافت وشها في كوباية مية.",
+    "p": "a face reflected in water"
+   },
+   {
+    "t": "الوش كان مقلوب شوية.",
+    "p": "a reflection in a glass"
+   },
+   {
+    "t": "سألت: «المية بتعكس زي المراية؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "بابا قال: «وش المية بيعكس الضوء زي المراية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية الساكنة بتبقى مراية.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "sun-warm-dark-water",
+  "title": "المية في الضل",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الشمس بتسخن اللي في الضل أبطأ",
+  "chars": "a nine-year-old Egyptian boy named Nader in an orange t-shirt, on a roof",
+  "pages": [
+   {
+    "t": "نادر حط طبق مية في الشمس وطبق في الضل.",
+    "p": "two plates of water"
+   },
+   {
+    "t": "بعد ساعة، مية الشمس سخنت أكتر.",
+    "p": "warm water in the sun"
+   },
+   {
+    "t": "سأل: «الاتنين في نفس الهوا، واحد سخن أسرع ليه؟»",
+    "p": "a boy touching two plates"
+   },
+   {
+    "t": "بابا قال: «الشمس بتضيف حرارة، والضل بيمنعها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الضل بيبطّأ السخونة.",
+    "p": "a boy smiling on a roof"
+   }
+  ]
+ },
+ {
+  "id": "ice-stick-finger",
+  "title": "التلج والصوابع",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "التلج بيلزق في الصوابع المبلولة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف مسك مكعب تلج بإيد مبلولة.",
+    "p": "a wet hand holding ice"
+   },
+   {
+    "t": "التلج لزق في صوابعه شوية.",
+    "p": "ice sticking to fingers"
+   },
+   {
+    "t": "سأل: «التلج لزق ليه؟»",
+    "p": "a boy looking at his hand"
+   },
+   {
+    "t": "بابا قال: «المية على إيدك جمدت حوالين التلج»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتتجمد على الساقع بسرعة.",
+    "p": "a boy smiling with ice"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-blow",
+  "title": "النفخ في الزجاجة",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#7b1fa2",
+  "moral": "الهوا جوه الزجاجة بيعمل صوت",
+  "chars": "a nine-year-old Egyptian girl named Menna in a green dress, at home",
+  "pages": [
+   {
+    "t": "منة نفخت في فوهة زجاجة فاضية وسمعت صوت.",
+    "p": "a girl blowing into a bottle"
+   },
+   {
+    "t": "حطّت مية في الزجاجة ونفخت تاني، الصوت اتغير.",
+    "p": "a bottle with water"
+   },
+   {
+    "t": "سألت: «الصوت اتغير ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي جوه بيتغير لما المية تاخد مكانه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن حجم الهوا بيغير النغمة.",
+    "p": "a girl smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "paper-bend-water",
+  "title": "الورقة والمية",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#ef6c00",
+  "moral": "المية بتخلي الورق يلين",
+  "chars": "a ten-year-old Egyptian boy named Fady in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي ثنى ورقة ناشفة، اتني بصعوبة.",
+    "p": "a dry paper folding"
+   },
+   {
+    "t": "بلّ ورقة تانية وثناها بسهولة.",
+    "p": "a wet paper folding"
+   },
+   {
+    "t": "سأل: «الورق المبلول بيلين ليه؟»",
+    "p": "a boy looking at paper"
+   },
+   {
+    "t": "بابا قال: «المية بتدخل بين ألياف الورق وتفككها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغير خواص الورق.",
+    "p": "a boy smiling with paper"
+   }
+  ]
+ }
+]

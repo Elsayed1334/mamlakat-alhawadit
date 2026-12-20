@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-bag-mother",
+  "title": "شنطة ماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "👜",
+  "color": "#3949ab",
+  "moral": "شيل مع أمك",
+  "chars": "a nine-year-old Egyptian girl named Salma in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "ماما كانت شايلة شنطة تقيلة وحاجات من السوق.",
+    "p": "a mother carrying bags"
+   },
+   {
+    "t": "كانت بتمشي ببطء.",
+    "p": "slow walking with bags"
+   },
+   {
+    "t": "سلمى قالت: «أنا أشيل الكيس الصغير»",
+    "p": "a girl carrying a bag"
+   },
+   {
+    "t": "وصلوا البيت أسرع وماما كانت مرتاحة.",
+    "p": "a mother and daughter at home"
+   },
+   {
+    "t": "عرفت إن المساعدة بتبدأ بأصغر كيس.",
+    "p": "a girl smiling with her mother"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-elder",
+  "title": "متقطعش كبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#00897b",
+  "moral": "الاستماع للكبير أدب",
+  "chars": "a ten-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "جد أمير كان بيحكي حكاية وأمير قطعه.",
+    "p": "a grandfather telling a story"
+   },
+   {
+    "t": "الجد سكت وقال: «لما أخلص، أحكي»",
+    "p": "a grandfather waiting"
+   },
+   {
+    "t": "أمير استنى لحد ما الجد خلص.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "الجد كمل الحكاية وضحكوا سوا.",
+    "p": "a grandfather smiling"
+   },
+   {
+    "t": "عرف إن الاستماع بيفرح الكبير.",
+    "p": "a boy smiling with his grandfather"
+   }
+  ]
+ },
+ {
+  "id": "share-candy",
+  "title": "قسم الحلوى",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍬",
+  "color": "#6a1b9a",
+  "moral": "القسمة بتخلي الحلو أحلى",
+  "chars": "an eight-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور جابت كيس حلوى في الفسحة.",
+    "p": "a bag of sweets"
+   },
+   {
+    "t": "صحابها كانوا بيتفرجوا.",
+    "p": "friends looking at sweets"
+   },
+   {
+    "t": "نور قالت: «خدوا كل واحد حاجة»",
+    "p": "a girl sharing sweets"
+   },
+   {
+    "t": "أكلوا سوا وضحكوا.",
+    "p": "children eating sweets"
+   },
+   {
+    "t": "عرفت إن القسمة بتخلي الحلو أحلى.",
+    "p": "children smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "return-seat-bus",
+  "title": "سيب الكرسي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "الكرسي للي محتاجه",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "رامي قعد على كرسي في الباص وهو مش تعبان.",
+    "p": "a boy on a bus seat"
+   },
+   {
+    "t": "دخل راجل كبير وبيقف بصعوبة.",
+    "p": "an old man standing"
+   },
+   {
+    "t": "رامي قام وقال: «اتفضل اقعد»",
+    "p": "a boy standing up"
+   },
+   {
+    "t": "الراجل قعد وشكره.",
+    "p": "an old man sitting"
+   },
+   {
+    "t": "عرف إن الكرسي اللي بيسيبه بيرجع له راحة.",
+    "p": "a boy smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "say-hello-teacher",
+  "title": "سلم على معلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#ef6c00",
+  "moral": "السلام بيفتح اليوم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان بيعدي على المعلمة من غير ما يسلم.",
+    "p": "a boy passing a teacher"
+   },
+   {
+    "t": "المعلمة كانت بتسلم الأول.",
+    "p": "a teacher greeting"
+   },
+   {
+    "t": "طارق قال: «صباح الخير يا أبلة»",
+    "p": "a boy greeting a teacher"
+   },
+   {
+    "t": "المعلمة ابتسمت وقالت: «صباح النور»",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرف إن السلام الصغير بيفتح اليوم.",
+    "p": "a boy smiling at school"
+   }
+  ]
+ }
+]

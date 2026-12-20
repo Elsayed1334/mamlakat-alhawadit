@@ -1,0 +1,157 @@
+[
+ {
+  "id": "magnet-move-nail",
+  "title": "المغناطيس تحت الورق",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "القوة بتعدي من الورق",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط مسمار على ورق ومغناطيس تحت الورق.",
+    "p": "a nail on paper, magnet below"
+   },
+   {
+    "t": "حرّك المغناطيس، والمسمار اتحرك فوق الورق.",
+    "p": "a nail moving on paper"
+   },
+   {
+    "t": "سأل: «المسمار اتحرك من غير ما ألمسه ليه؟»",
+    "p": "a boy watching a nail"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من الورق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a boy smiling with a magnet"
+   }
+  ]
+ },
+ {
+  "id": "sound-tube-paper",
+  "title": "الأنبوبة والصوت",
+  "cat": "علم",
+  "emoji": "📣",
+  "color": "#5e35b1",
+  "moral": "الصوت بيتجمع في الأنبوبة",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية نادت بصوت عادي، سمعتها ماما بصعوبة.",
+    "p": "a girl calling softly"
+   },
+   {
+    "t": "عملت أنبوبة من ورق ونادت فيها، الصوت وصل أوضح.",
+    "p": "a paper tube used as a megaphone"
+   },
+   {
+    "t": "سألت: «الصوت بقى أوضح ليه؟»",
+    "p": "a girl holding a tube"
+   },
+   {
+    "t": "بابا قال: «الأنبوبة بتجمع الصوت وتمنعه ينتشر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيغير وصول الصوت.",
+    "p": "a girl smiling with a tube"
+   }
+  ]
+ },
+ {
+  "id": "light-prism-color",
+  "title": "الضوء والألوان",
+  "cat": "علم",
+  "emoji": "🌈",
+  "color": "#f9a825",
+  "moral": "الضوء الأبيض فيه ألوان",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع كشاف على كوباية مية وشاف ألوان.",
+    "p": "a torch through a glass of water"
+   },
+   {
+    "t": "على الحيطة بان قوس ألوان خفيف.",
+    "p": "a faint rainbow on a wall"
+   },
+   {
+    "t": "سأل: «الألوان دي جاية منين؟»",
+    "p": "a boy looking at a wall"
+   },
+   {
+    "t": "بابا قال: «الضوء الأبيض بيتفرق لألوانه في المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الأبيض فيه كل الألوان.",
+    "p": "a boy smiling at a wall"
+   }
+  ]
+ },
+ {
+  "id": "water-freeze-bottle",
+  "title": "الزجاجة والتجمد",
+  "cat": "علم",
+  "emoji": "🧴",
+  "color": "#0097a7",
+  "moral": "المية بتكبر وهي بتتجمد",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة ملأت زجاجة مية وحطتها في الفريزر.",
+    "p": "a full bottle in a freezer"
+   },
+   {
+    "t": "لما طلّعتها، الزجاجة كانت مشدودة شوية.",
+    "p": "a swollen frozen bottle"
+   },
+   {
+    "t": "سألت: «الزجاجة اتشدت ليه؟»",
+    "p": "a girl looking at a bottle"
+   },
+   {
+    "t": "ماما قالت: «المية بتكبر حجمها لما تتجمد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتاخد مكان أكبر وهي متجمدة.",
+    "p": "a girl smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "hot-air-balloon-bag",
+  "title": "الكيس السخن",
+  "cat": "علم",
+  "emoji": "🛍️",
+  "color": "#ef6c00",
+  "moral": "الهوا السخن بيرفع",
+  "chars": "a ten-year-old Egyptian boy named Fady in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط كيس ورقي فوق لمبة سخنة.",
+    "p": "a paper bag over a warm lamp"
+   },
+   {
+    "t": "الكيس انتفخ وطلع لفوق.",
+    "p": "a bag rising"
+   },
+   {
+    "t": "سأل: «الكيس طلع ليه؟»",
+    "p": "a boy watching a bag"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي جوه سخن وبقى أخف، فطلع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السخونة بتخلي الهوا يطلع.",
+    "p": "a boy smiling at a bag"
+   }
+  ]
+ }
+]

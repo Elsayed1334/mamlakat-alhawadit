@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-open-bottle",
+  "title": "افتح الزجاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍶",
+  "color": "#3949ab",
+  "moral": "القوة الصغيرة تنفع الكبير",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "تيتة عايزة تفتح زجاجة مية ومش قادرة.",
+    "p": "a grandmother with a bottle"
+   },
+   {
+    "t": "غطا الزجاجة كان محكم.",
+    "p": "a tight bottle cap"
+   },
+   {
+    "t": "أمير قال: «أنا أفتحها لك يا تيتة»",
+    "p": "a boy opening a bottle"
+   },
+   {
+    "t": "فتحها وحط المية في كوباية لها.",
+    "p": "a boy pouring water"
+   },
+   {
+    "t": "عرف إن قوته الصغيرة تنفع حد كبير.",
+    "p": "a boy smiling with his grandmother"
+   }
+  ]
+ },
+ {
+  "id": "dont-waste-food-plate",
+  "title": "خد قد أكلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#6d4c41",
+  "moral": "الزيادة في الطبق بتترمي",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى حطّت أكل كتير في طبقها.",
+    "p": "a full plate of food"
+   },
+   {
+    "t": "ما قدرتش تخلصه وفضل في الطبق.",
+    "p": "leftover food"
+   },
+   {
+    "t": "ماما قالت: «خدي قد أكلك، ولو عايزة تزيدي خدي تاني»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بقت تاخد شوية وتزيد لو محتاجة.",
+    "p": "a girl taking less food"
+   },
+   {
+    "t": "عرفت إن الأكل الزيادة بيروح في الزبالة.",
+    "p": "a girl smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-late-school",
+  "title": "اعتذر للمعلم",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎓",
+  "color": "#00897b",
+  "moral": "الاعتذار بيحفظ الاحترام",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق اتكلم في الفصل وقطع شرح المعلمة.",
+    "p": "a boy interrupting a teacher"
+   },
+   {
+    "t": "المعلمة سكتت واستنت.",
+    "p": "a teacher waiting"
+   },
+   {
+    "t": "طارق قال: «آسف يا أبلة، أكمل أنا هسمع»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "المعلمة كملت الشرح والفصل رجع هادي.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن الاعتذار بيحفظ الاحترام.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-mosque",
+  "title": "سيب مكان",
+  "cat": "قيم وأخلاق",
+  "emoji": "🕌",
+  "color": "#283593",
+  "moral": "المكان بيسع لو اتوسّع",
+  "chars": "a ten-year-old Egyptian boy named Rami in a green t-shirt, at a mosque",
+  "pages": [
+   {
+    "t": "رامي كان قاعد في الصف الأول وابن عمه وصل.",
+    "p": "a boy in the first row"
+   },
+   {
+    "t": "مكانش في مكان فاضي جنبه.",
+    "p": "a full row"
+   },
+   {
+    "t": "رامي زقّ نفسه شوية وقال: «اتفضل اقعد»",
+    "p": "a boy making space"
+   },
+   {
+    "t": "قعدوا الاتنين في مكان واحد.",
+    "p": "two boys sitting together"
+   },
+   {
+    "t": "عرف إن المكان بيسع لو اتوسّع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-study",
+  "title": "هدوء المذاكرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#5e35b1",
+  "moral": "وقت المذاكرة محتاج هدوء",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتتكلم بصوت عالي وأخوها بيذاكر.",
+    "p": "a girl talking during study time"
+   },
+   {
+    "t": "أخوها مش قادر يركز.",
+    "p": "a boy trying to study"
+   },
+   {
+    "t": "ماما قالت: «وقت المذاكرة هدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هنا بقت تلعب بهدوء أو تخرج من الأوضة.",
+    "p": "a girl playing quietly"
+   },
+   {
+    "t": "عرفت إن هدوءها بيساعد غيرها.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ }
+]

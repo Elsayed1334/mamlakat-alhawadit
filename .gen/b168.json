@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-run-kitchen",
+  "title": "المطبخ مش ملعب",
+  "cat": "أمان",
+  "emoji": "🍳",
+  "color": "#c62828",
+  "moral": "الجري في المطبخ خطر",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيجري في المطبخ وحواليه حاجات سخنة.",
+    "p": "a boy running in a kitchen"
+   },
+   {
+    "t": "خبط في كرسي وحاجة سخنة كادت تقع.",
+    "p": "hot food almost falling"
+   },
+   {
+    "t": "ماما قالت: «المطبخ مش ملعب، امشي بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بقى يمشي في المطبخ ويلعب في الأوضة.",
+    "p": "a boy walking calmly"
+   },
+   {
+    "t": "عرف إن لكل مكان أصوله.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wear-shoes-outside",
+  "title": "البس جزمة",
+  "cat": "صحة",
+  "emoji": "👟",
+  "color": "#00897b",
+  "moral": "الجزمة بتحمي رجلك",
+  "chars": "an eight-year-old Egyptian girl named Nour in a blue dress, in a street",
+  "pages": [
+   {
+    "t": "نور خرجت من غير جزمة ورجليها على الأسفلت السخن.",
+    "p": "a girl barefoot on a street"
+   },
+   {
+    "t": "حسّت بحرقة في رجليها.",
+    "p": "hot feet"
+   },
+   {
+    "t": "ماما قالت: «البسي جزمة قبل ما تنزلي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بقت تلبس جزمة كل مرة.",
+    "p": "a girl wearing shoes"
+   },
+   {
+    "t": "عرفت إن الجزمة بتحميها من الأرض.",
+    "p": "a girl smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "help-carry-plate",
+  "title": "شيل الطبق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍛",
+  "color": "#ef6c00",
+  "moral": "شيل مع اللي شايل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتشيل طبقين من المطبخ.",
+    "p": "a mother carrying plates"
+   },
+   {
+    "t": "الطبقين تقيلين والباب بعيد.",
+    "p": "a door far from the kitchen"
+   },
+   {
+    "t": "طارق قال: «أشيل واحد معاكي»",
+    "p": "a boy carrying a plate"
+   },
+   {
+    "t": "وصلوا الأكل للترابيزة من غير ما يقع.",
+    "p": "food on a table"
+   },
+   {
+    "t": "عرف إن إيد زيادة بتحمي الشغل.",
+    "p": "a boy smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "cut-nails",
+  "title": "قصّ ضافرك",
+  "cat": "صحة",
+  "emoji": "✂️",
+  "color": "#3949ab",
+  "moral": "الضفر الطويل بيشيل تراب",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان سايب ضافره طويل ومش بينضف.",
+    "p": "long fingernails"
+   },
+   {
+    "t": "تحت الضفر كان فيه تراب.",
+    "p": "dirt under a nail"
+   },
+   {
+    "t": "ماما قصّت له ضافره وقالت: «قصّه كل أسبوع»",
+    "p": "a mother trimming nails"
+   },
+   {
+    "t": "رامي بقى يقص ضافره بانتظام.",
+    "p": "a boy with clean nails"
+   },
+   {
+    "t": "عرف إن النضافة في التفاصيل.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "quiet-in-car",
+  "title": "هدوء العربية",
+  "cat": "أمان",
+  "emoji": "🚗",
+  "color": "#455a64",
+  "moral": "الصوت العالي بيلهي السواق",
+  "chars": "a ten-year-old Egyptian girl named Rana in a red dress, in a car",
+  "pages": [
+   {
+    "t": "رنا كانت بتصرخ وتلعب في العربية.",
+    "p": "a girl shouting in a car"
+   },
+   {
+    "t": "بابا كان بيسوق ومش مركز.",
+    "p": "a driver distracted"
+   },
+   {
+    "t": "بابا قال: «هدوء شوية، أنا بسوق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رنا قعدت بهدوء وربطت الحزام.",
+    "p": "a girl sitting quietly"
+   },
+   {
+    "t": "عرفت إن هدوءها أمان للكل.",
+    "p": "a girl smiling in a car"
+   }
+  ]
+ }
+]

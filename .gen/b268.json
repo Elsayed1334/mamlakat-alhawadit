@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-water-neighbor",
+  "title": "ساعد الجار بالماء",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#3949ab",
+  "moral": "الجيرة إيد بتسند",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارتهم كانت بتشيل جردل مية تقيل.",
+    "p": "a neighbor with a heavy bucket"
+   },
+   {
+    "t": "كانت بتوقف كل شوية.",
+    "p": "a tired neighbor"
+   },
+   {
+    "t": "أمير قال: «أشيله معاكي»",
+    "p": "a boy carrying a bucket"
+   },
+   {
+    "t": "وصلوا الجردل للبيت.",
+    "p": "a bucket at a door"
+   },
+   {
+    "t": "عرف إن الجيرة إيد بتسند.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-pen",
+  "title": "متاخدش قلم حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بتتاخد بالإذن",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد قلم زميله من غير ما يسأل.",
+    "p": "a boy taking a pen"
+   },
+   {
+    "t": "الزميل دوّر عليه.",
+    "p": "a classmate searching"
+   },
+   {
+    "t": "طارق رجّعه وقال: «آسف، كان لازم أسألك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل قال: «خده بس قوللي»",
+    "p": "two boys agreeing"
+   },
+   {
+    "t": "عرف إن الحاجة بتتاخد بالإذن.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-school-run",
+  "title": "اعتذر لو اتأخرت على صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#c62828",
+  "moral": "التأخير بيتصلح بكلمة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى اتأخرت على صاحبتها في الميعاد.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "صاحبتها استنتها كتير.",
+    "p": "a waiting friend"
+   },
+   {
+    "t": "سلمى قالت: «آسف على التأخير»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "two girls together"
+   },
+   {
+    "t": "عرفت إن التأخير بيتصلح بكلمة.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-snack-class",
+  "title": "شارك السناك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥨",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت سناك في الفسحة.",
+    "p": "a snack"
+   },
+   {
+    "t": "صاحبتها ماجابتش حاجة.",
+    "p": "a friend without food"
+   },
+   {
+    "t": "هنا قالت: «خدي نصه»",
+    "p": "two girls sharing"
+   },
+   {
+    "t": "أكلوا سوا.",
+    "p": "two girls eating"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-principal",
+  "title": "سلّم على المدير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#00897b",
+  "moral": "السلام بيوري الاحترام",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "المدير كان واقف على باب المدرسة.",
+    "p": "a school principal"
+   },
+   {
+    "t": "رامي عدى من جنبه من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي قال: «صباح الخير يا أستاذ»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "المدير ابتسم ورد عليه.",
+    "p": "a principal smiling"
+   },
+   {
+    "t": "عرف إن السلام بيوري الاحترام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

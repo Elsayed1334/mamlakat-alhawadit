@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sugar-water-color-fade",
+  "title": "السكر واللون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#f9a825",
+  "moral": "السكر بيغير اللون",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت نقطة لون في كوباية مية.",
+    "p": "color in water"
+   },
+   {
+    "t": "زودت سكر، اللون بقى أفتح.",
+    "p": "lighter color"
+   },
+   {
+    "t": "سألت: «اللون فتح ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «السكر بيوزّع اللون على مية أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الذايب بيغير التركيز.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-string-pull",
+  "title": "المغناطيس والخيط",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "القوة بتشد الخيط",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر علّق مشبك في خيط وقرّب مغناطيس.",
+    "p": "a clip on a string"
+   },
+   {
+    "t": "الخيط مال ناحية المغناطيس.",
+    "p": "a string tilting"
+   },
+   {
+    "t": "سأل: «الخيط مال ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «القوة شدت المشبك فالخيط مال»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتظهر بالحركة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-mirror-two-walls",
+  "title": "مرايتين والنور",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "المرايا بتوصل النور بعيد",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة عكست النور بمراية على حيطة.",
+    "p": "light on a wall"
+   },
+   {
+    "t": "حطت مراية تانية، النور وصل حيطة تالتة.",
+    "p": "light bounced twice"
+   },
+   {
+    "t": "سألت: «النور وصل إزاي؟»",
+    "p": "a girl with mirrors"
+   },
+   {
+    "t": "ماما قالت: «كل مراية بتعكس النور للي بعدها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن العكس بيتكرر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-rice",
+  "title": "الكوباية والرز",
+  "cat": "علم",
+  "emoji": "🍚",
+  "color": "#6d4c41",
+  "moral": "الحبيبات بتتحرك بالصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط رز في كوباية وطق على الترابيزة جنبها.",
+    "p": "rice in a cup"
+   },
+   {
+    "t": "حبيبات الرز اتحركت شوية.",
+    "p": "rice grains moving"
+   },
+   {
+    "t": "سأل: «الرز اتحرك ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الاهتزاز وصل للكوباية فحرك الحبيبات»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت اهتزاز.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-toy-wall",
+  "title": "اللعبة والظل",
+  "cat": "علم",
+  "emoji": "🧸",
+  "color": "#ef6c00",
+  "moral": "الشكل بيبان في الظل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت لعبة قدام اللمبة وشافت ظلها.",
+    "p": "a toy shadow"
+   },
+   {
+    "t": "الظل كان شبه اللعبة.",
+    "p": "a shadow shaped like a toy"
+   },
+   {
+    "t": "سألت: «الظل شبه اللعبة ليه؟»",
+    "p": "a girl watching a shadow"
+   },
+   {
+    "t": "ماما قالت: «الظل بيرسم حدود الجسم اللي بيمنع النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيعكس الشكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

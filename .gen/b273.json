@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-action-words",
+  "title": "كلمات الحركة",
+  "cat": "تعليمي",
+  "emoji": "🏃",
+  "color": "#5e35b1",
+  "moral": "الفعل بيحرك الجملة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما قالت كلمات زي «يجري» و«ياكل».",
+    "p": "a mother naming actions"
+   },
+   {
+    "t": "نور عملت الحركة بإيديها.",
+    "p": "a girl acting out words"
+   },
+   {
+    "t": "بقت تعرف الفعل في الجملة.",
+    "p": "a girl reading"
+   },
+   {
+    "t": "قرأت جمل وأشارت للأفعال.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الفعل بيحرك الجملة.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "read-schedule-school",
+  "title": "جدول المدرسة",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#1565c0",
+  "moral": "الجدول بيرتب اليوم",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بينسى حصصه.",
+    "p": "a boy forgetting classes"
+   },
+   {
+    "t": "قرأ جدول اليوم.",
+    "p": "a school schedule"
+   },
+   {
+    "t": "بقى يعرف يجيب كتاب إيه.",
+    "p": "a boy with the right book"
+   },
+   {
+    "t": "بقى جاهز لكل حصة.",
+    "p": "a prepared boy"
+   },
+   {
+    "t": "عرف إن الجدول بيرتب اليوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-thanks-parents",
+  "title": "اكتب شكر لبابا وماما",
+  "cat": "تعليمي",
+  "emoji": "💌",
+  "color": "#ef6c00",
+  "moral": "الشكر بيفرح القلب",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة عايزة تشكر بابا وماما.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "كتبت ورقة صغيرة بكلمتين شكر.",
+    "p": "a thank-you note"
+   },
+   {
+    "t": "حطتها على الترابيزة.",
+    "p": "a note on a table"
+   },
+   {
+    "t": "بابا وماما قرأوها وفرحوا.",
+    "p": "parents smiling"
+   },
+   {
+    "t": "عرفت إن الشكر بيفرح القلب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-question-safe",
+  "title": "اسأل سؤال في الفصل",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#00897b",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق مش فاهم جزء.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "خاف يسأل.",
+    "p": "a shy boy"
+   },
+   {
+    "t": "رفع إيده وسأل.",
+    "p": "a boy raising his hand"
+   },
+   {
+    "t": "المعلمة شرحت وفهم.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن السؤال بيفتح الفهم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-count-by-two",
+  "title": "عد بالاتنين",
+  "cat": "تعليمي",
+  "emoji": "2️⃣",
+  "color": "#6d4c41",
+  "moral": "العد بالاتنين أسرع",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيعد واحدة واحدة.",
+    "p": "a boy counting slowly"
+   },
+   {
+    "t": "بابا علمه يعد ٢ و٤ و٦.",
+    "p": "counting by twos"
+   },
+   {
+    "t": "رامي عد لحد ٢٠ بسرعة.",
+    "p": "a boy counting fast"
+   },
+   {
+    "t": "بقى يعد أسرع من غير غلط.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن العد بالاتنين أسرع.",
+    "p": "a boy at home"
+   }
+  ]
+ }
+]

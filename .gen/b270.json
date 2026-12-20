@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-kettle",
+  "title": "متلمسش الكاتيل",
+  "cat": "أمان",
+  "emoji": "🫖",
+  "color": "#c62828",
+  "moral": "السخن مش باين",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الكاتيل كان لسه مغلي.",
+    "p": "a hot kettle"
+   },
+   {
+    "t": "أمير مد إيده ناحية الكاتيل.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «الكاتيل سخن جداً، متلمسهوش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد إيده وخلّى ماما تصب.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرفت إن السخن مش باين.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-candle",
+  "title": "متلمسش الشمعة",
+  "cat": "أمان",
+  "emoji": "🕯️",
+  "color": "#455a64",
+  "moral": "النار بتحرق بسرعة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "شمعة كانت مولّعة على الترابيزة.",
+    "p": "a lit candle"
+   },
+   {
+    "t": "سلمى قرّبت صوابعها من اللهب.",
+    "p": "a hand near a flame"
+   },
+   {
+    "t": "ماما قالت: «النار بتحرق، ابعدي إيدك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بعدت وخلّت ماما تطفيها.",
+    "p": "a candle put out"
+   },
+   {
+    "t": "عرفت إن النار بتحرق بسرعة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-slowly",
+  "title": "اشرب المية بهدوء",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الشرب السريع بيتعب",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيشرب المية بسرعة بعد اللعب.",
+    "p": "a boy drinking fast"
+   },
+   {
+    "t": "حس بمغص في بطنه.",
+    "p": "a stomach ache"
+   },
+   {
+    "t": "بابا قال: «اشرب على مراحل مش مرة واحدة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق بقى يشرب بهدوء وارتاح.",
+    "p": "a boy drinking slowly"
+   },
+   {
+    "t": "عرفت إن الشرب السريع بيتعب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-ear-loud",
+  "title": "غطي ودنك من الصوت العالي",
+  "cat": "صحة",
+  "emoji": "🔊",
+  "color": "#6a1b9a",
+  "moral": "الصوت العالي بيأذي الودن",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at a wedding",
+  "pages": [
+   {
+    "t": "في الفرح كان في مكبر صوت عالي جنب نور.",
+    "p": "a loud speaker"
+   },
+   {
+    "t": "ودنها وجعتها.",
+    "p": "an earache"
+   },
+   {
+    "t": "ماما قالت: «ابعدي عن السماعة أو غطي ودنك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بعدت وارتاحت.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الصوت العالي بيأذي الودن.",
+    "p": "a girl at a wedding"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-in-mall",
+  "title": "متجريش في المول",
+  "cat": "أمان",
+  "emoji": "🏬",
+  "color": "#00897b",
+  "moral": "الزحمة محتاجة هدوء",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a mall",
+  "pages": [
+   {
+    "t": "رامي كان بيجري في المول.",
+    "p": "a boy running in a mall"
+   },
+   {
+    "t": "خبط في راجل شايل كوبايات.",
+    "p": "a man with drinks"
+   },
+   {
+    "t": "بابا قال: «الزحمة محتاجة هدوء»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي بقى يمشي جنب بابا.",
+    "p": "a boy walking"
+   },
+   {
+    "t": "عرف إن الزحمة محتاجة هدوء.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-hot-cold-expand",
+  "title": "المية والحرارة",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#0277bd",
+  "moral": "السخن بياخد مساحة أكبر",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية في كوباية لحد علامة.",
+    "p": "water at a mark"
+   },
+   {
+    "t": "سخّنها شوية، المستوى طلع فوق.",
+    "p": "level rising"
+   },
+   {
+    "t": "سأل: «المستوى طلع ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «السخونة بتخلي المية تتمدد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغير الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-wood-paper",
+  "title": "الخشب والورق والمغناطيس",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "المغناطيس بيمسك حديد بس",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية جربت المغناطيس على قلم خشب، ملزقش.",
+    "p": "a magnet and wood"
+   },
+   {
+    "t": "جربته على ورقة، ملزقش.",
+    "p": "a magnet and paper"
+   },
+   {
+    "t": "جربته على مسمار، لزق.",
+    "p": "a magnet and a nail"
+   },
+   {
+    "t": "ماما قالت: «المغناطيس بيمسك الحديد بس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتختلف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-mirror-room",
+  "title": "المراية والأوضة",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "المراية بتوزع النور",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع كشاف على مراية في أوضة.",
+    "p": "a torch on a mirror"
+   },
+   {
+    "t": "النور انتشر في الأوضة أكتر.",
+    "p": "light spreading"
+   },
+   {
+    "t": "سأل: «الأوضة بقت أنور ليه؟»",
+    "p": "a boy with a mirror"
+   },
+   {
+    "t": "بابا قال: «المراية بتعكس النور في اتجاه واسع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن العكس بيوزع النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-paper-cone",
+  "title": "الورق المخروطي",
+  "cat": "علم",
+  "emoji": "📣",
+  "color": "#6d4c41",
+  "moral": "الشكل بيجمع الصوت",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة عملت مخروط من ورق ونادت فيه.",
+    "p": "a paper cone"
+   },
+   {
+    "t": "صوتها وصل أوضح لأخوها.",
+    "p": "a clearer sound"
+   },
+   {
+    "t": "سألت: «الصوت وصل أوضح ليه؟»",
+    "p": "a girl with a cone"
+   },
+   {
+    "t": "ماما قالت: «المخروط بيجمع الصوت ويمنعه ينتشر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيوجه الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-far-lamp",
+  "title": "اللمبة البعيدة",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "البعد عن النور بيصغّر الظل",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط لعبة قريبة من اللمبة، الظل كبر.",
+    "p": "a big shadow"
+   },
+   {
+    "t": "بعّدها، الظل صغر.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "سأل: «الظل صغر ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «البعد عن النور بيصغّر الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

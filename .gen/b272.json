@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-sister-find-shoe",
+  "title": "ساعد أختك تلاقي جزمتها",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#3949ab",
+  "moral": "البحث سوا أسرع",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخت أمير كانت بتدوّر على جزمتها.",
+    "p": "a girl searching for a shoe"
+   },
+   {
+    "t": "كانت مستعجلة للمدرسة.",
+    "p": "a rushed girl"
+   },
+   {
+    "t": "أمير قال: «أنا أدوّر تحت السرير»",
+    "p": "a boy searching"
+   },
+   {
+    "t": "لقاها ولبستها في الوقت.",
+    "p": "a girl with her shoe"
+   },
+   {
+    "t": "عرف إن البحث سوا أسرع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-food",
+  "title": "متاخدش أكل صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍞",
+  "color": "#c62828",
+  "moral": "الأكل بتاع صاحبه",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد سندوتش زميله من غير ما يسأل.",
+    "p": "a boy taking food"
+   },
+   {
+    "t": "الزميل زعل لأن ده فطاره.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "طارق رجّع السندوتش وقال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل سامحه وقسم معاه.",
+    "p": "two boys eating"
+   },
+   {
+    "t": "عرف إن الأكل بتاع صاحبه.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-hurt-feelings",
+  "title": "اعتذر لو زعلت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#ef6c00",
+  "moral": "الكلمة بتحتاج اعتذار",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى قالت كلمة زعلت صاحبتها.",
+    "p": "a girl saying something hurtful"
+   },
+   {
+    "t": "صاحبتها بعدت عنها.",
+    "p": "a friend walking away"
+   },
+   {
+    "t": "سلمى راحت وقالت: «آسفة، مش قصدي»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها ورجعوا سوا.",
+    "p": "two girls together"
+   },
+   {
+    "t": "عرفت إن الكلمة بتحتاج اعتذار.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-water-class",
+  "title": "شارك ميتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#00897b",
+  "moral": "المية بتكفي لو اتقسمت",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي كان معاه زجاجة مية.",
+    "p": "a water bottle"
+   },
+   {
+    "t": "زميله كان عطشان ومش معاه حاجة.",
+    "p": "a thirsty classmate"
+   },
+   {
+    "t": "رامي قال: «خد شربة»",
+    "p": "a boy sharing water"
+   },
+   {
+    "t": "الاتنين شربوا.",
+    "p": "two boys drinking"
+   },
+   {
+    "t": "عرف إن المية بتكفي لو اتقسمت.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-security-guard",
+  "title": "سلّم على الأمن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛡️",
+  "color": "#455a64",
+  "moral": "الكل بيستاهل تقدير",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at a mall",
+  "pages": [
+   {
+    "t": "عامل الأمن واقف على الباب كل يوم.",
+    "p": "a security guard"
+   },
+   {
+    "t": "هنا بتعدي من جنبه من غير كلمة.",
+    "p": "a girl passing"
+   },
+   {
+    "t": "هنا قالت: «صباح الخير يا عم»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "العامل ابتسم ورد.",
+    "p": "a guard smiling"
+   },
+   {
+    "t": "عرفت إن الكل بيستاهل تقدير.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-cleaner2",
+  "title": "متبلاش المنضف",
+  "cat": "أمان",
+  "emoji": "🧴",
+  "color": "#c62828",
+  "moral": "المنضف مش للعب",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لقى زجاجة منضف.",
+    "p": "a cleaning bottle"
+   },
+   {
+    "t": "كان هيفتحها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «المنضف خطر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير سابها.",
+    "p": "a boy leaving it"
+   },
+   {
+    "t": "عرف إن المنضف مش للعب.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-climb-furniture2",
+  "title": "متطلعش على الأثاث",
+  "cat": "أمان",
+  "emoji": "🪑",
+  "color": "#455a64",
+  "moral": "الأثاث بيتقلب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى طلعت على الكرسي.",
+    "p": "a girl on a chair"
+   },
+   {
+    "t": "الكرسي اتمايل.",
+    "p": "a tipping chair"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى نزلت.",
+    "p": "a girl getting down"
+   },
+   {
+    "t": "عرفت إن الأثاث بيتقلب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-cough2",
+  "title": "غطي بقك وأنت بتكح",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان بيكح في الفصل.",
+    "p": "a boy coughing"
+   },
+   {
+    "t": "غطى بقّه بمنديل.",
+    "p": "covering with a tissue"
+   },
+   {
+    "t": "رمى المنديل في السلة.",
+    "p": "a tissue in a bin"
+   },
+   {
+    "t": "المعلمة شكرته.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-sport2",
+  "title": "اشرب مية بعد الرياضة",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بترجّع الطاقة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور لعبت رياضة كتير.",
+    "p": "a girl after sport"
+   },
+   {
+    "t": "حسّت بالتعب.",
+    "p": "a tired girl"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "رجعت طاقتها.",
+    "p": "energy back"
+   },
+   {
+    "t": "عرفت إن المية بترجّع الطاقة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-night2",
+  "title": "متاكلش كتير بالليل",
+  "cat": "صحة",
+  "emoji": "🌙",
+  "color": "#f9a825",
+  "moral": "النوم محتاج هدوء",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل كتير قبل النوم.",
+    "p": "eating late"
+   },
+   {
+    "t": "مكانش قادر ينام.",
+    "p": "a sleepless boy"
+   },
+   {
+    "t": "ماما قالت: «خفّف الأكل بالليل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أكل أقل ونام كويس.",
+    "p": "a boy sleeping"
+   },
+   {
+    "t": "عرف إن النوم محتاج هدوء.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

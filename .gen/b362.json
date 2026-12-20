@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-windows2",
+  "title": "عد الشبابيك",
+  "cat": "تعليمي",
+  "emoji": "🪟",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما سألت نور: «كام شباك؟»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "نور عدّت الشبابيك.",
+    "p": "counting windows"
+   },
+   {
+    "t": "لقيت ٤ شبابيك.",
+    "p": "four windows"
+   },
+   {
+    "t": "عرفت تفتحهم بالترتيب.",
+    "p": "a girl opening them"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-schedule-school2",
+  "title": "اقرا جدول الحصص",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#00897b",
+  "moral": "الجدول بيجهز اليوم",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير مكانش عارف حصة إيه.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "قرأ جدول الحصص.",
+    "p": "a schedule"
+   },
+   {
+    "t": "جهّز كتبه الصح.",
+    "p": "the right books"
+   },
+   {
+    "t": "دخل الفصل جاهز.",
+    "p": "a ready boy"
+   },
+   {
+    "t": "عرف إن الجدول بيجهز اليوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-notebook-school2",
+  "title": "اكتب اسمك على كشكولك",
+  "cat": "تعليمي",
+  "emoji": "📓",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "الكشاكيل اتلخبطت.",
+    "p": "mixed notebooks"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank covers"
+   },
+   {
+    "t": "منة كتبت اسمها.",
+    "p": "a girl writing"
+   },
+   {
+    "t": "بقيت تعرف كشكولها.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيمنع اللخبطة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-brother-help2",
+  "title": "اطلب مساعدة أخوك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيلف هدية.",
+    "p": "wrapping a gift"
+   },
+   {
+    "t": "مكانش عارف يلفها.",
+    "p": "a stuck boy"
+   },
+   {
+    "t": "طلب من أخوه يساعده.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "لفوها سوا.",
+    "p": "wrapping together"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-more-less2",
+  "title": "أكتر وأقل",
+  "cat": "تعليمي",
+  "emoji": "📊",
+  "color": "#5e35b1",
+  "moral": "المقارنة بتوضّح",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "بابا حط مية في كوبايتين.",
+    "p": "two glasses"
+   },
+   {
+    "t": "رنا قالت: «دي فيها أكتر»",
+    "p": "a girl comparing"
+   },
+   {
+    "t": "صبّت من الكبيرة للصغيرة.",
+    "p": "pouring"
+   },
+   {
+    "t": "بقوا زي بعض.",
+    "p": "equal glasses"
+   },
+   {
+    "t": "عرفت إن المقارنة بتوضّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

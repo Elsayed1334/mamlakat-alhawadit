@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-tray-dad2",
+  "title": "شيل الصينية لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان شايل صينية.",
+    "p": "a father with a tray"
+   },
+   {
+    "t": "أمير فتحله الباب.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "حطوا الصينية على السفرة.",
+    "p": "a tray on a table"
+   },
+   {
+    "t": "بابا شكره.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-eraser2",
+  "title": "متاخدش أستيكة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت أستيكة زميلها.",
+    "p": "an eraser taken"
+   },
+   {
+    "t": "زميلها دور عليها.",
+    "p": "a classmate searching"
+   },
+   {
+    "t": "سلمى رجّعتها واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-message2",
+  "title": "اعتذر لو نسيت تبلغ رسالة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📩",
+  "color": "#c62828",
+  "moral": "الرسالة أمانة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما قالت لطارق يبلّغ رسالة.",
+    "p": "a message to pass"
+   },
+   {
+    "t": "طارق نسي.",
+    "p": "a forgotten message"
+   },
+   {
+    "t": "قال: «آسف يا ماما، نسيت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بلّغها في الآخر.",
+    "p": "a message delivered"
+   },
+   {
+    "t": "عرف إن الرسالة أمانة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pillow-brother2",
+  "title": "شارك المخدة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتنفع اتنين",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي وأخوه كانوا على الكنبة.",
+    "p": "two brothers on a sofa"
+   },
+   {
+    "t": "مكانش فيه غير مخدة واحدة.",
+    "p": "one pillow"
+   },
+   {
+    "t": "رامي قال: «خدها أنت»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أخوه ارتاح.",
+    "p": "a brother comfortable"
+   },
+   {
+    "t": "عرف إن الحاجة بتنفع اتنين.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-taxi-driver2",
+  "title": "سلّم على السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚕",
+  "color": "#00897b",
+  "moral": "السلام بيفتح اليوم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, in a car",
+  "pages": [
+   {
+    "t": "هنا ركبت تاكسي.",
+    "p": "a girl in a taxi"
+   },
+   {
+    "t": "قالت: «السلام عليكم»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "السواق رد.",
+    "p": "a driver answering"
+   },
+   {
+    "t": "نزلت وقالت: «شكراً»",
+    "p": "a girl thanking"
+   },
+   {
+    "t": "عرفت إن السلام بيفتح اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

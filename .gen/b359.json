@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-soil-absorb2",
+  "title": "التراب بيشرب",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#0277bd",
+  "moral": "التراب بيحتفظ بالميّة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر صب مية على تراب.",
+    "p": "water on soil"
+   },
+   {
+    "t": "المية اختفت.",
+    "p": "water gone"
+   },
+   {
+    "t": "سأل: «المية راحت فين؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «التراب بيشرب المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن التراب بيحتفظ بالميّة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-iron-filings2",
+  "title": "برادة الحديد",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "المغناطيس بيرتب المعدن",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت برادة حديد على ورق.",
+    "p": "iron filings on paper"
+   },
+   {
+    "t": "قرّبت مغناطيس من تحت.",
+    "p": "a magnet below"
+   },
+   {
+    "t": "البرادة اتشكلت في خطوط.",
+    "p": "filings in lines"
+   },
+   {
+    "t": "ماما قالت: «المغناطيس بيرتب المعدن»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس ليه مجال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-water-glass2",
+  "title": "الكوباية والمية والنور",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "المية بتحني النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على كوباية مية.",
+    "p": "a torch on water"
+   },
+   {
+    "t": "شافت خط نور جوّه.",
+    "p": "a line of light"
+   },
+   {
+    "t": "سألت: «الخط ده إيه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «المية بتحني النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغيّر مسار النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-tight-string2",
+  "title": "الخيط المشدود",
+  "cat": "علم",
+  "emoji": "🧶",
+  "color": "#6d4c41",
+  "moral": "الشّد بيغيّر النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي شد خيط بين كوبايتين.",
+    "p": "a tight string"
+   },
+   {
+    "t": "طق عليه، طلع صوت عالي.",
+    "p": "a high sound"
+   },
+   {
+    "t": "رخّاه، الصوت وطى.",
+    "p": "a lower sound"
+   },
+   {
+    "t": "بابا قال: «الشّد بيغيّر النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الشّد بيأثر في الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cup-two-lights2",
+  "title": "ظل الكوباية",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#f9a825",
+  "moral": "الظل بيتكرر",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا ولّعت لمبتين قدام الكوباية.",
+    "p": "two lamps"
+   },
+   {
+    "t": "شافت ظلين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "قرّبت لمبة، ظل واحد كبر.",
+    "p": "one bigger shadow"
+   },
+   {
+    "t": "ماما قالت: «كل لمبة ليها ظلها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيتكرر.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

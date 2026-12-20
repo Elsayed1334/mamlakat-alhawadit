@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-shoes-dad2",
+  "title": "هات جزمه لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "👞",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة بتبهج",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان مستعجل.",
+    "p": "a rushed father"
+   },
+   {
+    "t": "جزمته كانت بعيدة.",
+    "p": "a shoe across the room"
+   },
+   {
+    "t": "أمير جابها.",
+    "p": "a boy bringing a shoe"
+   },
+   {
+    "t": "بابا لحق ميعاده.",
+    "p": "a father on time"
+   },
+   {
+    "t": "عرف إن خدمة صغيرة بتبهج.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-lunch2",
+  "title": "متاكلش من أكل صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍱",
+  "color": "#6a1b9a",
+  "moral": "الأكل بإذن",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت من أكل زميلها.",
+    "p": "food taken"
+   },
+   {
+    "t": "زميلها زعل.",
+    "p": "a classmate upset"
+   },
+   {
+    "t": "سلمى اعتذرت واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها شاركها.",
+    "p": "a classmate sharing"
+   },
+   {
+    "t": "عرفت إن الأكل بإذن.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-bus-stop2",
+  "title": "اعتذر لو اتأخرت على الأتوبيس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#c62828",
+  "moral": "الوقت بيتحترم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق اتأخر على الأتوبيس.",
+    "p": "a late boy"
+   },
+   {
+    "t": "صاحبه استناه.",
+    "p": "a waiting friend"
+   },
+   {
+    "t": "طارق قال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "ركبوا مع بعض.",
+    "p": "two boys on a bus"
+   },
+   {
+    "t": "عرف إن الوقت بيتحترم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella-neighbor2",
+  "title": "شارك شمسيتك مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#ef6c00",
+  "moral": "الشمسية بتوسع",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي كان شايل شمسية.",
+    "p": "a boy with an umbrella"
+   },
+   {
+    "t": "جاره كان في المطر.",
+    "p": "a neighbor in the rain"
+   },
+   {
+    "t": "رامي قال: «تعالى تحت»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "مشوا الاتنين ناشفين.",
+    "p": "two people walking"
+   },
+   {
+    "t": "عرف إن الشمسية بتوسع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-grandma2",
+  "title": "سلّم على جدة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#00897b",
+  "moral": "السلام بيحترم الكبير",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جدة صاحبه كانت قاعد.",
+    "p": "a grandmother sitting"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجدة دعيتله.",
+    "p": "a grandmother smiling"
+   },
+   {
+    "t": "عرف إن السلام بيحترم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

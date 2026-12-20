@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-open-window-elder2",
+  "title": "افتح الشباك لكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪟",
+  "color": "#3949ab",
+  "moral": "الخدمة الصغيرة بتفرح",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "جده كان عايز هوا.",
+    "p": "a grandfather wanting air"
+   },
+   {
+    "t": "رامي فتح الشباك.",
+    "p": "a boy opening a window"
+   },
+   {
+    "t": "الهوا دخل.",
+    "p": "fresh air"
+   },
+   {
+    "t": "جده ارتاح.",
+    "p": "a grandfather comfortable"
+   },
+   {
+    "t": "عرف إن الخدمة الصغيرة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-water2",
+  "title": "متشربش من مية صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#6a1b9a",
+  "moral": "المية بإذن",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير شرب من زجاجة زميله.",
+    "p": "a shared bottle"
+   },
+   {
+    "t": "زميله كان عطشان.",
+    "p": "a thirsty classmate"
+   },
+   {
+    "t": "أمير اعتذر وجابله مية.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "زميله شرب.",
+    "p": "a classmate drinking"
+   },
+   {
+    "t": "عرف إن المية بإذن.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-turn2",
+  "title": "اعتذر لو خدت دور حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎮",
+  "color": "#c62828",
+  "moral": "الدور بيرجع",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت دور أخوها.",
+    "p": "a turn taken"
+   },
+   {
+    "t": "أخوها زعل.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "سلمى اعتذرت ورجّعت الدور.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "لعبوا بالدور.",
+    "p": "playing in turns"
+   },
+   {
+    "t": "عرفت إن الدور بيرجع.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-charger-friend2",
+  "title": "شارك الشاحن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔌",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتنفع",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "موبايل زميل طارق فصل.",
+    "p": "a dead phone"
+   },
+   {
+    "t": "طارق عنده شاحن.",
+    "p": "a charger"
+   },
+   {
+    "t": "قال: «خده اشحنه»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "الموبايل اشتغل.",
+    "p": "a working phone"
+   },
+   {
+    "t": "عرف إن الحاجة بتنفع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-worker-street2",
+  "title": "سلّم على عامل النضافة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "كل شغل ليه قيمة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "عامل النضافة كان بينضف الشارع.",
+    "p": "a street cleaner"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "العامل ابتسم.",
+    "p": "a cleaner smiling"
+   },
+   {
+    "t": "أمير شكره على شغله.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "عرف إن كل شغل ليه قيمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

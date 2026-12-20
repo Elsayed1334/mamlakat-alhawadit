@@ -1,0 +1,157 @@
+[
+ {
+  "id": "door-stranger-safety",
+  "title": "الباب والغريب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الباب بيفتح للي نعرفه",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الجرس رن وأمير كان لوحده.",
+    "p": "a doorbell ringing"
+   },
+   {
+    "t": "صوت غريب قال: «افتح، أنا من الشركة»",
+    "p": "a stranger at the door"
+   },
+   {
+    "t": "أمير قال: «استنى، أنادي ماما» وقفل الباب",
+    "p": "a boy not opening"
+   },
+   {
+    "t": "ماما جت وبصت من الباب، مكانش حد نعرفه.",
+    "p": "a mother checking"
+   },
+   {
+    "t": "عرف إن الباب بيفتح للي نعرفه بس.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "hold-hand-street",
+  "title": "امسك إيد ماما",
+  "cat": "أمان",
+  "emoji": "🤝",
+  "color": "#455a64",
+  "moral": "الإيد الممسوكة أمان",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور مشت في الشارع الزحمة لوحدها.",
+    "p": "a girl in a crowded street"
+   },
+   {
+    "t": "بعدت عن ماما شوية.",
+    "p": "a mother far behind"
+   },
+   {
+    "t": "ماما قالت: «في الزحمة امسكي إيدي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بقت تمسك إيد ماما في الشارع.",
+    "p": "a girl holding hands"
+   },
+   {
+    "t": "عرفت إن الإيد الممسوكة أمان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-pull-cable",
+  "title": "متشدش السلك",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#6a1b9a",
+  "moral": "السلك بيتشال من الفيشة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شد السلك عشان يفصل الشاحن.",
+    "p": "a boy pulling a cable"
+   },
+   {
+    "t": "السلك اتكشف من عند الفيشة.",
+    "p": "a damaged cable"
+   },
+   {
+    "t": "بابا قال: «اسحب من الفيشة نفسها مش من السلك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق بقى يسحب من الفيشة.",
+    "p": "a boy unplugging properly"
+   },
+   {
+    "t": "عرف إن السلك المكشوف خطر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "teeth-before-bed",
+  "title": "سنانك قبل النوم",
+  "cat": "صحة",
+  "emoji": "🦷",
+  "color": "#0277bd",
+  "moral": "الليل أطول وقت للسوس",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتنام من غير ما تغسل سنانها.",
+    "p": "a girl going to bed"
+   },
+   {
+    "t": "سنانها بقت بتوجعها.",
+    "p": "a toothache"
+   },
+   {
+    "t": "ماما قالت: «غسلي سنانك قبل النوم كل ليلة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تغسل سنانها بالليل.",
+    "p": "a girl brushing teeth"
+   },
+   {
+    "t": "عرفت إن الليل أطول وقت للسوس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-hill",
+  "title": "متجريش في المنحدر",
+  "cat": "أمان",
+  "emoji": "⛰️",
+  "color": "#00897b",
+  "moral": "المنحدر بياخدك أسرع منك",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a park",
+  "pages": [
+   {
+    "t": "رامي جري في منحدر ومسك نفسه بصعوبة.",
+    "p": "a boy running downhill"
+   },
+   {
+    "t": "كاد يقع على الأرض.",
+    "p": "a boy nearly falling"
+   },
+   {
+    "t": "بابا قال: «في المنحدر امشي بشويش»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي بقى يمشي في المنحدر.",
+    "p": "a boy walking downhill"
+   },
+   {
+    "t": "عرف إن الأرض بتحدد السرعة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

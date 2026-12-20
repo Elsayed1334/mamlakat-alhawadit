@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-colors-mix",
+  "title": "خلط الألوان",
+  "cat": "تعليمي",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "لونين بيعملوا لون جديد",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور خلطت أزرق وأصفر في طبق.",
+    "p": "blue and yellow paint"
+   },
+   {
+    "t": "اللون بقى أخضر.",
+    "p": "green paint"
+   },
+   {
+    "t": "سألت: «بقى أخضر ليه؟»",
+    "p": "a girl looking at paint"
+   },
+   {
+    "t": "ماما قالت: «لونين مع بعض بيعملوا لون جديد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الخلط بيفتح ألوان.",
+    "p": "a girl smiling with paint"
+   }
+  ]
+ },
+ {
+  "id": "count-objects-room",
+  "title": "عد حاجات الأوضة",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "العد بيرتب الدنيا",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما قالت لفادي: «عد الكراسي في الأوضة»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "فادي عدّها واحدة واحدة.",
+    "p": "counting chairs"
+   },
+   {
+    "t": "لقى أربعة كراسي.",
+    "p": "four chairs"
+   },
+   {
+    "t": "عرف عدد الكراسي قبل ما الضيوف يجوا.",
+    "p": "a boy counting chairs"
+   },
+   {
+    "t": "عرف إن العد بيرتب الدنيا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-story-aloud",
+  "title": "اقرا بصوت عالي",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#6d4c41",
+  "moral": "الصوت العالي بيثبت الكلام",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتقرا في سرها ومش فاهمة.",
+    "p": "a girl reading silently"
+   },
+   {
+    "t": "ماما قالت: «اقري بصوت عالي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة قرأت بصوت عالي وفهمت أكتر.",
+    "p": "a girl reading aloud"
+   },
+   {
+    "t": "بقت تقرا صفحة بصوت عالي كل يوم.",
+    "p": "a girl reading"
+   },
+   {
+    "t": "عرفت إن الصوت العالي بيثبت الكلام.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-repeat",
+  "title": "اطلب إعادة الشرح",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#00897b",
+  "moral": "الإعادة بتوضح",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق ضاع منه جزء من الشرح.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "افتكر إن السؤال عيب.",
+    "p": "a shy boy"
+   },
+   {
+    "t": "رفع إيده وقال: «ممكن تعيدي الجزء ده؟»",
+    "p": "a boy asking a teacher"
+   },
+   {
+    "t": "المعلمة شرحت تاني وفهم.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن الإعادة بتوضح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-thank-note",
+  "title": "اكتب شكر",
+  "cat": "تعليمي",
+  "emoji": "✉️",
+  "color": "#ef6c00",
+  "moral": "الكلمة المكتوبة بتفضل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "عمتها ساعدت هنا في الواجب.",
+    "p": "an aunt helping"
+   },
+   {
+    "t": "هنا عايزة تشكرها.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "كتبت ورقة صغيرة: «شكراً يا عمتو»",
+    "p": "a thank-you note"
+   },
+   {
+    "t": "عمتها خدت الورقة وفرحت بيها.",
+    "p": "an aunt smiling"
+   },
+   {
+    "t": "عرفت إن الكلمة المكتوبة بتفضل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-sister-homework",
+  "title": "ساعد أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#3949ab",
+  "moral": "المساعدة بتخلي الشغل أسهل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخت أمير كانت واقفة في مسألة حساب.",
+    "p": "a girl stuck on homework"
+   },
+   {
+    "t": "كانت زعلانة ومش عارفة تبدأ.",
+    "p": "a frustrated girl"
+   },
+   {
+    "t": "أمير قال: «تعالي نحلها سوا»",
+    "p": "a boy helping his sister"
+   },
+   {
+    "t": "حلوا المسألة وفهمت الخطوات.",
+    "p": "two children with a notebook"
+   },
+   {
+    "t": "عرف إن المساعدة بتخلي الشغل أسهل.",
+    "p": "a boy smiling with his sister"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-credit",
+  "title": "متنسبش شغل حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏆",
+  "color": "#c62828",
+  "moral": "الشغل لصاحبه",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة سألت مين رسم اللوحة الحلوة.",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "سلمى قالت إنها هي، واللوحة كانت لصاحبتها.",
+    "p": "a girl claiming work"
+   },
+   {
+    "t": "صاحبتها سكتت وزعلت.",
+    "p": "a sad classmate"
+   },
+   {
+    "t": "سلمى رجعت وقالت: «اللوحة لصاحبتي»",
+    "p": "a girl telling the truth"
+   },
+   {
+    "t": "عرفت إن الشغل لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-bus",
+  "title": "اعتذر لو اتأخرت",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#ef6c00",
+  "moral": "الاعتذار عن الوقت بيحفظ الثقة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق اتأخر على صاحبه في الميعاد.",
+    "p": "a boy arriving late"
+   },
+   {
+    "t": "صاحبه كان مستني ربع ساعة.",
+    "p": "a friend waiting"
+   },
+   {
+    "t": "طارق قال: «آسف على التأخير، كان لازم أقولك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه سامحه واتفقوا يبلغوا بعض لو اتأخروا.",
+    "p": "two friends agreeing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيحفظ الثقة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-crayon-new-friend",
+  "title": "شارك صاحبك الجديد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#6a1b9a",
+  "moral": "المشاركة بتعمل صداقة",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "طالب جديد دخل الفصل ومكانش معاه ألوان.",
+    "p": "a new student"
+   },
+   {
+    "t": "هنا كان عندها علبة ألوان كاملة.",
+    "p": "a box of crayons"
+   },
+   {
+    "t": "هنا قالت: «خد الألوان دي»",
+    "p": "a girl sharing crayons"
+   },
+   {
+    "t": "الطالب الجديد رسم وابتسم.",
+    "p": "a new student drawing"
+   },
+   {
+    "t": "عرفت إن المشاركة بتعمل صداقة.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "library-whisper",
+  "title": "الهمس في المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#455a64",
+  "moral": "الهدوء بيخلي الكل يقرا",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at a library",
+  "pages": [
+   {
+    "t": "رامي دخل المكتبة وهو بيتكلم بصوت عالي.",
+    "p": "a boy talking in a library"
+   },
+   {
+    "t": "الناس كانت بتقرا واتضايقت.",
+    "p": "people reading"
+   },
+   {
+    "t": "أمين المكتبة قال: «هنا بنتكلم بالهمس»",
+    "p": "a librarian explaining"
+   },
+   {
+    "t": "رامي خفّض صوته وقعد يقرا.",
+    "p": "a boy reading quietly"
+   },
+   {
+    "t": "عرف إن هدوءه بيخلي الكل يقرا.",
+    "p": "a boy smiling in a library"
+   }
+  ]
+ }
+]

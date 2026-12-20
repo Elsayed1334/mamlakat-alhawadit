@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sugar-water-sticky",
+  "title": "السكر والمية",
+  "cat": "علم",
+  "emoji": "🍯",
+  "color": "#f9a825",
+  "moral": "السكر بيسيب أثر لزج",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت سكر في مية وحرّكت لحد ما داب.",
+    "p": "sugar dissolved in water"
+   },
+   {
+    "t": "سابت نقطة على الطبق، بعد شوية بقت لزجة.",
+    "p": "a sticky drop"
+   },
+   {
+    "t": "سألت: «الطبق بقى لزج ليه؟»",
+    "p": "a girl touching a plate"
+   },
+   {
+    "t": "ماما قالت: «المية طارت والسكر فضل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الذايب بيسيب أثر لما ينشف.",
+    "p": "a girl smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "mirror-morning-sun",
+  "title": "المراية والشمس",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#0277bd",
+  "moral": "المراية بتحرك النور",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر مسك مراية صغيرة في الشمس.",
+    "p": "a small mirror in sunlight"
+   },
+   {
+    "t": "حرّكها، النور بان على الحيطة.",
+    "p": "light spot on a wall"
+   },
+   {
+    "t": "سأل: «النور بان على الحيطة ليه؟»",
+    "p": "a boy with a mirror"
+   },
+   {
+    "t": "بابا قال: «المراية بتعكس النور في اتجاه تاني»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المراية بتغير اتجاه النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-float",
+  "title": "المغناطيس والفلينة",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من المية",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط مشبك على فلينة في طبق مية.",
+    "p": "a clip on a cork in water"
+   },
+   {
+    "t": "قرّب مغناطيس من برا الطبق، الفلينة اتحركت.",
+    "p": "a cork moving"
+   },
+   {
+    "t": "سأل: «الفلينة اتحركت من غير لمس؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من المية والطبق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من مواد كتير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "damp-cloth-cool",
+  "title": "القماشة المندّية",
+  "cat": "علم",
+  "emoji": "🧣",
+  "color": "#0097a7",
+  "moral": "المبلول بيبرد أسرع",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت قماشة ناشفة وقماشة مبلولة في الهوا.",
+    "p": "dry and wet cloth"
+   },
+   {
+    "t": "المبلولة بردت أسرع.",
+    "p": "a cool wet cloth"
+   },
+   {
+    "t": "سألت: «المبلولة بردت أسرع ليه؟»",
+    "p": "a girl touching cloth"
+   },
+   {
+    "t": "ماما قالت: «المية وهي بتطير بتاخد حرارة معاها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التبخير بيبرد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-move-day",
+  "title": "الظل بيتحرك",
+  "cat": "علم",
+  "emoji": "🌞",
+  "color": "#ef6c00",
+  "moral": "الشمس بتتحرك فالظل بيتحرك",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "فادي علّم مكان ظله على الأرض الصبح.",
+    "p": "a shadow marked in the morning"
+   },
+   {
+    "t": "بعد شوية، الظل كان في مكان تاني.",
+    "p": "a shadow moved"
+   },
+   {
+    "t": "سأل: «الظل بيتحرك ليه؟»",
+    "p": "a boy looking at a shadow"
+   },
+   {
+    "t": "بابا قال: «الشمس بتتحرك في السما فالظل بيتبعها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الظل ساعة طبيعية.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

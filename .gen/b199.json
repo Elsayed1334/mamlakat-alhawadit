@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-shape-mold",
+  "title": "التلج والشكل",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#1565c0",
+  "moral": "المية بتاخد شكل الإناء",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت مية في كيس وحطته في الفريزر.",
+    "p": "water in a bag in a freezer"
+   },
+   {
+    "t": "لما جمدت، بقى على شكل الكيس.",
+    "p": "frozen water shaped like a bag"
+   },
+   {
+    "t": "سألت: «التلج خد شكل الكيس ليه؟»",
+    "p": "a girl holding ice"
+   },
+   {
+    "t": "ماما قالت: «المية بتاخد شكل الإناء اللي فيه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن السايل بياخد شكل ظرفه.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "spoon-heat-transfer",
+  "title": "المعلقة والحرارة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "الحرارة بتمشي في المعدن",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط معلقة معدن في شاي سخن.",
+    "p": "a metal spoon in hot tea"
+   },
+   {
+    "t": "بعد شوية، طرف المعلقة اللي بره سخن كمان.",
+    "p": "a warm spoon handle"
+   },
+   {
+    "t": "سأل: «السخونة وصلت للطرف إزاي؟»",
+    "p": "a boy touching a spoon"
+   },
+   {
+    "t": "بابا قال: «الحرارة بتمشي في المعدن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بينقل الحرارة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "balloon-air-cold",
+  "title": "البالون والبرودة",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الساقع بيصغّر الهوا",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت بالون منفوخ في التلاجة.",
+    "p": "a balloon in a fridge"
+   },
+   {
+    "t": "لما طلّعته، كان أصغر شوية.",
+    "p": "a smaller balloon"
+   },
+   {
+    "t": "سألت: «البالون صغر ليه؟»",
+    "p": "a girl holding a balloon"
+   },
+   {
+    "t": "ماما قالت: «الهوا بيتقلص في البرد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغير حجم الهوا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-shadow-shape",
+  "title": "الورقة والظل",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#f9a825",
+  "moral": "شكل الظل زي اللي بيمنع النور",
+  "chars": "a nine-year-old Egyptian boy named Nader in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر ولّع كشاف على الحيطة.",
+    "p": "a torch on a wall"
+   },
+   {
+    "t": "حط إيده قدام النور، ظهر ظل بشكل إيده.",
+    "p": "a hand shadow"
+   },
+   {
+    "t": "حط ورقة مثلثة، الظل بقى مثلث.",
+    "p": "a triangle shadow"
+   },
+   {
+    "t": "بابا قال: «الظل بياخد شكل اللي بيمنع النور»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الظل صورة للجسم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-wall-hand",
+  "title": "الحيطة والصوت",
+  "cat": "علم",
+  "emoji": "🧱",
+  "color": "#455a64",
+  "moral": "الحيطة بترجّع الصوت",
+  "chars": "a ten-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا نادت في أوضة فاضية وسمعت صوتها راجع.",
+    "p": "a girl calling in a room"
+   },
+   {
+    "t": "قرّبت من الحيطة، الصوت رجع أسرع.",
+    "p": "a girl near a wall"
+   },
+   {
+    "t": "سألت: «الصوت رجع أسرع ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "بابا قال: «المسافة القصيرة بتخلي الصدى أسرع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصدى بيتحسب بالمسافة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

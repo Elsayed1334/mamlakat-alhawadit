@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-mama-cooking",
+  "title": "ساعد ماما في الطبخ",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍳",
+  "color": "#ef6c00",
+  "moral": "المطبخ شغل بإيدين",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتطبخ وبتجهز الأكل لوحدها.",
+    "p": "a mother cooking alone"
+   },
+   {
+    "t": "كانت مشغولة ومحتاجة إيد.",
+    "p": "a busy mother"
+   },
+   {
+    "t": "سلمى قالت: «أجيب لك الحاجات من التلاجة»",
+    "p": "a girl helping"
+   },
+   {
+    "t": "الأكل خلص أسرع وماما ارتاحت.",
+    "p": "a family eating"
+   },
+   {
+    "t": "عرفت إن المطبخ شغل بإيدين.",
+    "p": "a girl smiling with her mother"
+   }
+  ]
+ },
+ {
+  "id": "dont-ignore-call",
+  "title": "رد لو حد ناداك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📣",
+  "color": "#3949ab",
+  "moral": "الرد بيوري إنك سامع",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا نادى أمير وهو بيلعب.",
+    "p": "a father calling"
+   },
+   {
+    "t": "أمير سمع وسكت.",
+    "p": "a boy ignoring"
+   },
+   {
+    "t": "بابا نادى تاني وقال: «رد لو حد ناداك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير رد وقال: «نعم يا بابا»",
+    "p": "a boy answering"
+   },
+   {
+    "t": "عرف إن الرد بيوري إنه سامع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-friend-book",
+  "title": "اعتذر عن كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#c62828",
+  "moral": "الاعتذار بيصلّح الغلط",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد كتاب صاحبه من غير ما يستأذن.",
+    "p": "a boy taking a book"
+   },
+   {
+    "t": "صاحبه دوّر عليه وقلق.",
+    "p": "a worried friend"
+   },
+   {
+    "t": "طارق رجّع الكتاب وقال: «آسف، كان لازم أقولك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه سامحه واتفقوا يستأذنوا الأول.",
+    "p": "two friends agreeing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيصلّح الغلط.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "give-way-street",
+  "title": "سيّب الطريق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#00897b",
+  "moral": "الطريق بيسع لو سيّبنا",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, in a street",
+  "pages": [
+   {
+    "t": "هنا كانت ماشية في ممر ضيق وجاءت ست بكيس.",
+    "p": "a narrow passage"
+   },
+   {
+    "t": "الممر كان مش كفاية للاتنين.",
+    "p": "a tight passage"
+   },
+   {
+    "t": "هنا وقفت على الجنب وقالت: «اتفضلي»",
+    "p": "a girl giving way"
+   },
+   {
+    "t": "الست عدت وشكرتها.",
+    "p": "a woman thanking"
+   },
+   {
+    "t": "عرفت إن الطريق بيسع لو سيّبنا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-plant-water",
+  "title": "اسقي الزرع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#2e7d32",
+  "moral": "الرعاية كل يوم",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "الزرع في البلكونة كان بيدبل.",
+    "p": "wilted plants"
+   },
+   {
+    "t": "ماما كانت مشغولة ونسيت تسقيه.",
+    "p": "a busy mother"
+   },
+   {
+    "t": "فادي قال: «أنا أسقي الزرع كل يوم»",
+    "p": "a boy watering plants"
+   },
+   {
+    "t": "الزرع رجع أخضر.",
+    "p": "green plants"
+   },
+   {
+    "t": "عرف إن الرعاية كل يوم بتفرق.",
+    "p": "a boy smiling with plants"
+   }
+  ]
+ }
+]

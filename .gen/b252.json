@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-jump-stairs",
+  "title": "متنتطش على السلالم",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#c62828",
+  "moral": "السلالم مش ملعب",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتنتط من درجة لدرجة.",
+    "p": "a girl jumping on stairs"
+   },
+   {
+    "t": "رجلها اتزحلقت وكادت تقع.",
+    "p": "a girl slipping"
+   },
+   {
+    "t": "ماما قالت: «السلالم بتمشي عليها بشويش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بقت تنزل درجة درجة.",
+    "p": "a girl walking down stairs"
+   },
+   {
+    "t": "عرفت إن السلالم مش ملعب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-use-phone-wet-hands",
+  "title": "الموبايل والإيد المبلولة",
+  "cat": "أمان",
+  "emoji": "📱",
+  "color": "#455a64",
+  "moral": "المية والكهربا مش أصحاب",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق مسك الشاحن بإيد مبلولة.",
+    "p": "wet hands on a charger"
+   },
+   {
+    "t": "بابا وقفه بسرعة.",
+    "p": "a father stopping him"
+   },
+   {
+    "t": "بابا قال: «نشّف إيدك قبل الكهربا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق نشّف إيده وبعدين شحن.",
+    "p": "a boy with dry hands"
+   },
+   {
+    "t": "عرف إن المية والكهربا مش أصحاب.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "eat-veg-meal",
+  "title": "كل خضار مع الأكل",
+  "cat": "صحة",
+  "emoji": "🥗",
+  "color": "#2e7d32",
+  "moral": "الخضار بيبني الجسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيسيب الخضار في طبقه.",
+    "p": "vegetables left on a plate"
+   },
+   {
+    "t": "كان بياكل العيش بس.",
+    "p": "a boy eating bread only"
+   },
+   {
+    "t": "ماما قالت: «الخضار بيبني جسمك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي بقى ياكل شوية خضار كل يوم.",
+    "p": "a boy eating vegetables"
+   },
+   {
+    "t": "عرف إن الخضار بيبني الجسم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-cough",
+  "title": "غطي بقك لو كحيت",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#0277bd",
+  "moral": "الغطا بيحمي اللي جنبك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور كانت بتكح من غير ما تغطي.",
+    "p": "a girl coughing"
+   },
+   {
+    "t": "زميلها بعد عنها.",
+    "p": "a classmate stepping back"
+   },
+   {
+    "t": "المعلمة قالت: «غطي بقك بكوعك»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "نور بقت تغطي بقها لما تكح.",
+    "p": "a girl covering her cough"
+   },
+   {
+    "t": "عرفت إن الغطا بيحمي اللي جنبها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-gas-stove",
+  "title": "متفتحش البوتاجاز",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#6a1b9a",
+  "moral": "النار محتاجة كبير",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حاول يفتح البوتاجاز.",
+    "p": "a boy near a stove"
+   },
+   {
+    "t": "ماما وقفته في وقتها.",
+    "p": "a mother stopping him"
+   },
+   {
+    "t": "ماما قالت: «البوتاجاز ليا أنا بس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد عن البوتاجاز.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرفت إن النار محتاجة كبير.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

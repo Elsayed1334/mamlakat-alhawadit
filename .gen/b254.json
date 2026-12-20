@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-mother-laundry",
+  "title": "ساعد ماما في الغسيل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧺",
+  "color": "#3949ab",
+  "moral": "البيت شغل الكل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتعلّق الغسيل لوحدها.",
+    "p": "a mother hanging laundry"
+   },
+   {
+    "t": "الغسيل كان كتير.",
+    "p": "a big pile of laundry"
+   },
+   {
+    "t": "هنا قالت: «أعلّق الهدوم الصغيرة»",
+    "p": "a girl hanging clothes"
+   },
+   {
+    "t": "خلصوا الغسيل أسرع.",
+    "p": "laundry done"
+   },
+   {
+    "t": "عرفت إن البيت شغل الكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-break-promise-friend",
+  "title": "متخلفش وعد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "الوعد أمانة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق وعد صاحبه يلعب معاه بعد الظهر.",
+    "p": "a promise to play"
+   },
+   {
+    "t": "جاله عرض يلعب كورة مع ناس تانية.",
+    "p": "another invitation"
+   },
+   {
+    "t": "طارق افتكر الوعد ورفض.",
+    "p": "a boy keeping a promise"
+   },
+   {
+    "t": "راح لصاحبه ولعبوا سوا.",
+    "p": "two boys playing"
+   },
+   {
+    "t": "عرف إن الوعد أمانة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-wrong-line",
+  "title": "اعتذر لو خدت دور حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧍",
+  "color": "#ef6c00",
+  "moral": "الدور حق",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at a shop",
+  "pages": [
+   {
+    "t": "رامي وقف قدام ست في الطابور.",
+    "p": "a boy in a line"
+   },
+   {
+    "t": "الست قالت: «أنا كنت هنا»",
+    "p": "a woman explaining"
+   },
+   {
+    "t": "رامي قال: «آسف، خدي مكانك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "رجع مكانه واستنى.",
+    "p": "a boy waiting"
+   },
+   {
+    "t": "عرف إن الدور حق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-older-man",
+  "title": "سيب مكان لراجل كبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#455a64",
+  "moral": "المكان للي محتاجه",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, in a clinic",
+  "pages": [
+   {
+    "t": "فادي كان قاعد في العيادة وجاء راجل كبير.",
+    "p": "an old man arriving"
+   },
+   {
+    "t": "مكانش في كرسي فاضي.",
+    "p": "no empty chair"
+   },
+   {
+    "t": "فادي قام وقال: «اتفضل اقعد»",
+    "p": "a boy standing up"
+   },
+   {
+    "t": "الراجل قعد وشكره.",
+    "p": "an old man sitting"
+   },
+   {
+    "t": "عرف إن المكان للي محتاجه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-pharmacist",
+  "title": "سلّم على الصيدلي",
+  "cat": "قيم وأخلاق",
+  "emoji": "💊",
+  "color": "#00897b",
+  "moral": "السلام بيسهّل الطلب",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at a pharmacy",
+  "pages": [
+   {
+    "t": "منة دخلت الصيدلية تجيب دوا لماما.",
+    "p": "a girl at a pharmacy"
+   },
+   {
+    "t": "وقفت من غير كلمة.",
+    "p": "a girl waiting"
+   },
+   {
+    "t": "منة قالت: «صباح الخير، عايزة الدوا ده»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "الصيدلي ساعدها بسرعة.",
+    "p": "a pharmacist helping"
+   },
+   {
+    "t": "عرفت إن السلام بيسهّل الطلب.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-bottle-frost",
+  "title": "التلج والزجاجة",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الساقع بيسحب بخار الهوا",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط مية وتلج في زجاجة.",
+    "p": "ice water in a bottle"
+   },
+   {
+    "t": "بعد شوية، الزجاجة من برا بقت مندّية.",
+    "p": "a wet bottle outside"
+   },
+   {
+    "t": "سأل: «الزجاجة بلّت من برا ليه؟»",
+    "p": "a boy looking at a bottle"
+   },
+   {
+    "t": "بابا قال: «بخار الهوا بيتكثف على الساقع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الساقع بيسحب بخار الهوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-color-move",
+  "title": "الملح واللون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#f9a825",
+  "moral": "الملح بيحرك اللون",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت نقطة لون في مية.",
+    "p": "a drop of color in water"
+   },
+   {
+    "t": "زودت ملح، اللون اتحرك وانتشر.",
+    "p": "color spreading with salt"
+   },
+   {
+    "t": "سألت: «اللون انتشر ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الملح بيسحب المية واللون معاها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الذايب بيحرك السايل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-cap-glass",
+  "title": "المغناطيس والغطا",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من الزجاج",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط غطا معدني في كوباية.",
+    "p": "a metal cap in a glass"
+   },
+   {
+    "t": "حرّك مغناطيس على برا الكوباية، الغطا اتحرك.",
+    "p": "a cap moving"
+   },
+   {
+    "t": "سأل: «الغطا اتحرك إزاي؟»",
+    "p": "a boy watching a glass"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من الزجاج»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من مواد كتير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-book-page",
+  "title": "النور والورقة",
+  "cat": "علم",
+  "emoji": "📖",
+  "color": "#6d4c41",
+  "moral": "الورق بيمرر نور خفيف",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على صفحة كتاب.",
+    "p": "a torch on a book page"
+   },
+   {
+    "t": "النور عدى من الورقة خفيف.",
+    "p": "faint light through paper"
+   },
+   {
+    "t": "سألت: «النور عدى ليه؟»",
+    "p": "a girl looking at a page"
+   },
+   {
+    "t": "ماما قالت: «الورق الرقيق بيمرر نور خفيف»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن بعض المواد بتمرر نور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bowl-water",
+  "title": "الطبق والمية",
+  "cat": "علم",
+  "emoji": "🥣",
+  "color": "#0097a7",
+  "moral": "المية بتغير الرنة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على طبق فاضي، الصوت كان حاد.",
+    "p": "tapping an empty bowl"
+   },
+   {
+    "t": "حط مية وطق تاني، الصوت بقى أعمق.",
+    "p": "tapping a bowl with water"
+   },
+   {
+    "t": "سأل: «الصوت اتغير ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتزود الحمل فبتوطّي النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحمل بيغير الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-spoon-magnify",
+  "title": "الكوباية والمعلقة",
+  "cat": "علم",
+  "emoji": "🔍",
+  "color": "#1565c0",
+  "moral": "المية بتكبّر",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت معلقة ورا كوباية مية.",
+    "p": "a spoon behind a glass"
+   },
+   {
+    "t": "شافت المعلقة أكبر.",
+    "p": "a bigger spoon"
+   },
+   {
+    "t": "سألت: «المعلقة كبرت ليه؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «المية بشكلها بتكبّر اللي وراها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيكبّر الصورة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sugar-crystal-plate",
+  "title": "السكر والبلورات",
+  "cat": "علم",
+  "emoji": "🍬",
+  "color": "#f9a825",
+  "moral": "السكر بيرجع بلورات",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية سكرية في طبق وسابها في الشمس.",
+    "p": "sugar water in the sun"
+   },
+   {
+    "t": "لما نشفت، لقى بلورات سكر.",
+    "p": "sugar crystals"
+   },
+   {
+    "t": "سأل: «البلورات دي جت إزاي؟»",
+    "p": "a boy looking at a plate"
+   },
+   {
+    "t": "بابا قال: «المية طارت والسكر رجع يتجمع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن التبخير بيرجع المادة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-coin-move",
+  "title": "المغناطيس والعملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#c62828",
+  "moral": "المغناطيس بيجذب المعدن",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف قرّب مغناطيس من عملة معدنية.",
+    "p": "a magnet near a coin"
+   },
+   {
+    "t": "العملة اتحركت ناحيته.",
+    "p": "a coin moving"
+   },
+   {
+    "t": "سأل: «العملة اتحركت ليه؟»",
+    "p": "a boy watching a coin"
+   },
+   {
+    "t": "بابا قال: «العملة فيها معدن فالمغناطيس بيجذبها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بيتجذب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-box-light",
+  "title": "الصندوق والنور",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#7b1fa2",
+  "moral": "الفتحة بتعمل بقعة نور",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة عملت فتحة في كرتونة وحطت كشاف جوه.",
+    "p": "a torch inside a box"
+   },
+   {
+    "t": "النور خرج من الفتحة في خط.",
+    "p": "light through a hole"
+   },
+   {
+    "t": "سألت: «النور خرج من الفتحة بس ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الكرتون بيمنع النور والفتحة بتعديه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور بيمشي في الفراغ.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-tube-long",
+  "title": "الأنبوبة الطويلة",
+  "cat": "علم",
+  "emoji": "📣",
+  "color": "#6d4c41",
+  "moral": "الطول بيغير الصوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي نادى في أنبوبة كرتون قصيرة.",
+    "p": "a short cardboard tube"
+   },
+   {
+    "t": "نادى في أنبوبة أطول، الصوت اختلف.",
+    "p": "a long cardboard tube"
+   },
+   {
+    "t": "سأل: «الصوت اختلف ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الطول بيغير طريقة رن الصوت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الطول بيغير النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

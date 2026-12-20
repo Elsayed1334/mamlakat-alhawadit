@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-neighbor-water-plants",
+  "title": "ساعد الجار في السقي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "الجيرة إيد بتسند",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "جارهم كان مسافر وزرعه محتاج سقي.",
+    "p": "a neighbor's plants"
+   },
+   {
+    "t": "الجار طلب منهم يسقوا الزرع.",
+    "p": "a neighbor asking"
+   },
+   {
+    "t": "سلمى قالت: «أنا أسقيه كل يوم»",
+    "p": "a girl watering plants"
+   },
+   {
+    "t": "الزرع فضل أخضر لحد ما رجع.",
+    "p": "green plants"
+   },
+   {
+    "t": "عرفت إن الجيرة إيد بتسند.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-lie-about-homework",
+  "title": "متكدبش في الواجب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#c62828",
+  "moral": "الصدق أسهل من الكدب",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق مقالش إنه نسي الواجب.",
+    "p": "a boy without homework"
+   },
+   {
+    "t": "قال إن الكراسة ضاعت.",
+    "p": "a boy making an excuse"
+   },
+   {
+    "t": "المعلمة عرفت الحقيقة.",
+    "p": "a teacher"
+   },
+   {
+    "t": "طارق قال: «آسف، نسيت أعمل الواجب»",
+    "p": "a boy telling the truth"
+   },
+   {
+    "t": "عرف إن الصدق أسهل من الكدب.",
+    "p": "a boy thinking"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-call",
+  "title": "اعتذر لو اتأخرت في الرد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#ef6c00",
+  "moral": "الرد في الوقت احترام",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ماما اتصلت بهنا ومردتش.",
+    "p": "a missed call"
+   },
+   {
+    "t": "هنا كانت بتلعب ونسيت.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "هنا رجعت قالت: «آسفة يا ماما، كنت بلعب»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "اتفقوا إنها ترد لو ماما اتصلت.",
+    "p": "a girl with a phone"
+   },
+   {
+    "t": "عرفت إن الرد في الوقت احترام.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-eraser-buddy",
+  "title": "شارك الأستيكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#6a1b9a",
+  "moral": "أداة صغيرة بتنجّي",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل رامي غلط في الرسم وعايز يمسح.",
+    "p": "a classmate with a mistake"
+   },
+   {
+    "t": "مكانش معاه أستيكة.",
+    "p": "no eraser"
+   },
+   {
+    "t": "رامي قال: «خد أستيكتي»",
+    "p": "a boy sharing an eraser"
+   },
+   {
+    "t": "الزميل مسح وكمل رسمه.",
+    "p": "a classmate drawing"
+   },
+   {
+    "t": "عرف إن أداة صغيرة بتنجّي.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-school-secretary",
+  "title": "سلّم على سكرتيرة المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#00897b",
+  "moral": "السلام بيفتح الأبواب",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "فادي دخل مكتب المدرسة ياخد ورقة.",
+    "p": "a school office"
+   },
+   {
+    "t": "وقف قدام السكرتيرة من غير كلمة.",
+    "p": "a boy waiting"
+   },
+   {
+    "t": "فادي قال: «صباح الخير يا أبلة»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "السكرتيرة ساعدته بسرعة.",
+    "p": "a secretary smiling"
+   },
+   {
+    "t": "عرف إن السلام بيفتح الأبواب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

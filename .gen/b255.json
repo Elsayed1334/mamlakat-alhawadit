@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-abc-order",
+  "title": "ترتيب الحروف",
+  "cat": "تعليمي",
+  "emoji": "🔤",
+  "color": "#5e35b1",
+  "moral": "الترتيب بيسهل البحث",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتلخبط ترتيب الحروف.",
+    "p": "a girl mixing letters"
+   },
+   {
+    "t": "ماما رتبت الحروف على ورقة.",
+    "p": "letters in order"
+   },
+   {
+    "t": "نور غنّت الترتيب وبقى سهل.",
+    "p": "a girl singing letters"
+   },
+   {
+    "t": "بقت تلاقي الحروف بسرعة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الترتيب بيسهل البحث.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "learn-tens-ones",
+  "title": "عشرات وآحاد",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "التقسيم بيسهل الحساب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيتلخبط في الأرقام الكبيرة.",
+    "p": "a boy confused by numbers"
+   },
+   {
+    "t": "بابا قسّم الرقم لعشرات وآحاد.",
+    "p": "tens and ones"
+   },
+   {
+    "t": "أمير بقى يجمع بسهولة.",
+    "p": "a boy adding easily"
+   },
+   {
+    "t": "بقى يحل مسائل أسرع.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن التقسيم بيسهل الحساب.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-label-food",
+  "title": "اقرا لافتة الأكل",
+  "cat": "تعليمي",
+  "emoji": "🥫",
+  "color": "#ef6c00",
+  "moral": "القراية بتحمي صحتك",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "طارق لقى علبة على الترابيزة.",
+    "p": "a food can"
+   },
+   {
+    "t": "قرأ اللافتة ولقى إن فيها حاجة مش بياكلها.",
+    "p": "a label"
+   },
+   {
+    "t": "ساب العلبة وجاب حاجة تانية.",
+    "p": "a boy choosing food"
+   },
+   {
+    "t": "عرف إن القراية بتحمي صحته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن القراية بتحمي صحته.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "write-note-mama",
+  "title": "اكتب ملاحظة لماما",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#6d4c41",
+  "moral": "المكتوب بيفضل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا عايزة تقول لماما حاجة وهي نايمة.",
+    "p": "a sleeping mother"
+   },
+   {
+    "t": "كتبت ورقة صغيرة وحطتها على التلاجة.",
+    "p": "a note on a fridge"
+   },
+   {
+    "t": "ماما صحيت وقرأت الملاحظة.",
+    "p": "a mother reading"
+   },
+   {
+    "t": "ردت على هنا بالكلام.",
+    "p": "a mother and daughter"
+   },
+   {
+    "t": "عرفت إن المكتوب بيفضل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-library-card",
+  "title": "اطلب كارت المكتبة",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#00897b",
+  "moral": "الكارت بيفتح الكتب",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a library",
+  "pages": [
+   {
+    "t": "رامي عايز يستعير كتاب من المكتبة.",
+    "p": "a boy at a library"
+   },
+   {
+    "t": "مش عارف يعمل إيه.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "سأل أمين المكتبة عن الكارت.",
+    "p": "a librarian"
+   },
+   {
+    "t": "عمل كارت واستعار كتاب.",
+    "p": "a boy with a book"
+   },
+   {
+    "t": "عرف إن الكارت بيفتح الكتب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

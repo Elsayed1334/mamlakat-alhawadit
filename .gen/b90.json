@@ -1,0 +1,162 @@
+[
+ {
+  "id": "share-seat-van",
+  "title": "مكان في الميكروباص",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚐",
+  "color": "#1565c0",
+  "moral": "المكان اللي بتفسحه بيكبر معاك",
+  "chars": "a nine-year-old Egyptian boy named Monif in a blue t-shirt, in a minibus",
+  "pages": [
+   {
+    "t": "منيف كان قاعد في الميكروباص وحاطط شنطته على الكرسي جنبه.",
+    "p": "a boy with his bag on the seat beside him"
+   },
+   {
+    "t": "ست كبيرة ركبت ومفيش مكان تقعد.",
+    "p": "an elderly woman standing in a minibus"
+   },
+   {
+    "t": "منيف شال شنطته وقال: «اتفضلي اقعدي»",
+    "b": "اتفضلي",
+    "p": "a boy offering his seat in a minibus"
+   },
+   {
+    "t": "الست قعدت وشكرته، والناس بصت له باحترام.",
+    "p": "passengers smiling in a minibus"
+   },
+   {
+    "t": "عرف إن المكان اللي بيفسحه بيكبر معاه.",
+    "p": "a boy smiling in a minibus"
+   }
+  ]
+ },
+ {
+  "id": "walk-slow-grandma",
+  "title": "على قد خطوات تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#6a1b9a",
+  "moral": "المشي البطيء مع الكبير وقته مش ضايع",
+  "chars": "an eight-year-old Egyptian girl named Amjad in a yellow dress, walking with her grandmother",
+  "pages": [
+   {
+    "t": "أمجاد كانت بتمشي بسرعة وتيتة بتمشي وراها بشقاوة.",
+    "p": "a girl walking fast ahead of her grandmother"
+   },
+   {
+    "t": "تيتة قالت: «روحي إنتِ، أنا هجيلك»",
+    "b": "روحي إنتِ",
+    "p": "an elderly woman walking slowly"
+   },
+   {
+    "t": "أمجاد رجعت وقالت: «لأ، أنا بمشي معاك»",
+    "p": "a girl walking beside her grandmother"
+   },
+   {
+    "t": "مشيت على قد خطواتها وحكوا حكايات في الطريق.",
+    "p": "a girl and her grandmother walking together"
+   },
+   {
+    "t": "عرفت إن الوقت مع الكبير مش ضايع، ده مكسب.",
+    "p": "a girl hugging her grandmother"
+   }
+  ]
+ },
+ {
+  "id": "return-cart",
+  "title": "رجّع العربية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#2e7d32",
+  "moral": "العربية المتروكة بتعطّل اللي بعدك",
+  "chars": "an eight-year-old Egyptian boy named Gaber in a green t-shirt, in a supermarket car park",
+  "pages": [
+   {
+    "t": "جابر ساب عربية السوبر ماركت في نص المكان.",
+    "p": "a shopping cart left in a car park"
+   },
+   {
+    "t": "عربية تانية اتخبطت فيها وهي بتدخل.",
+    "p": "a car stopping near a stray shopping cart"
+   },
+   {
+    "t": "بابا قال: «رجّعها مكانها، دقيقة واحدة»",
+    "b": "رجّعها",
+    "p": "a father pointing at a cart return"
+   },
+   {
+    "t": "جابر بقى يرجّع العربية كل مرة.",
+    "p": "a boy pushing a cart back"
+   },
+   {
+    "t": "المكان بقى مرتب، وعرف إن دقيقة بتوفر مشكلة على غيرك.",
+    "p": "a tidy cart return area"
+   }
+  ]
+ },
+ {
+  "id": "wipe-table-craft",
+  "title": "نضف الترابيزة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎨",
+  "color": "#ef6c00",
+  "moral": "نضف مكانك بعد ما تخلص",
+  "chars": "a seven-year-old Egyptian girl named Sama in a pink dress, at home",
+  "pages": [
+   {
+    "t": "سما خلصت رسم وسابت الألوان والورق على الترابيزة.",
+    "p": "art supplies left on a table"
+   },
+   {
+    "t": "ماما احتاجت الترابيزة ومكانش فيه مكان.",
+    "p": "a mother needing the table"
+   },
+   {
+    "t": "ماما قالت: «خلصتي؟ نضفي مكانك»",
+    "b": "نضفي مكانك",
+    "p": "a mother pointing at a messy table"
+   },
+   {
+    "t": "سما جمعت الألوان ومسحت الترابيزة.",
+    "p": "a girl cleaning a table"
+   },
+   {
+    "t": "الترابيزة بقت فاضية، وعرفت إن النضافة بعد الشغل جزء منه.",
+    "p": "a clean table with art supplies put away"
+   }
+  ]
+ },
+ {
+  "id": "wait-sibling-school",
+  "title": "استنى أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#00838f",
+  "moral": "الالتزام بموعد حد أمانة",
+  "chars": "a nine-year-old Egyptian boy named Magd in a blue t-shirt, outside a school gate",
+  "pages": [
+   {
+    "t": "مجد وعد ماما إنه يستنى أخوه الصغير عند بوابة المدرسة.",
+    "p": "a boy waiting at a school gate"
+   },
+   {
+    "t": "صحابه نادوا عليه يلعبوا بعيد، فراح ونسي.",
+    "p": "children playing away from a school gate"
+   },
+   {
+    "t": "أخوه قعد لوحده خايف لحد ما مجد افتكر ورجع.",
+    "p": "a small boy waiting alone at a school gate"
+   },
+   {
+    "t": "مجد قال: «آسف، أنا وعدت ماما إني أستناك»",
+    "b": "آسف",
+    "p": "a boy apologising to his little brother"
+   },
+   {
+    "t": "من يومها بقى يستناه، وعرف إن الوعد أمانة.",
+    "p": "two brothers walking home together"
+   }
+  ]
+ }
+]

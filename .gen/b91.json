@@ -1,0 +1,161 @@
+[
+ {
+  "id": "soap-boat-move",
+  "title": "القارب والصابون",
+  "cat": "علم",
+  "emoji": "⛵",
+  "color": "#0277bd",
+  "moral": "الصابون بيكسر شد المية فيدفع القارب",
+  "chars": "an eight-year-old Egyptian boy named Kamal in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "كمال قطع قارب من ورق وحطه على سطح مية في طبق.",
+    "p": "a paper boat floating in a plate of water"
+   },
+   {
+    "t": "حط نقطة صابون في آخر الطبق.",
+    "p": "a drop of soap at the back of a plate"
+   },
+   {
+    "t": "القارب اتحرك لوحده للأمام.",
+    "b": "مشي!",
+    "p": "a paper boat moving on water"
+   },
+   {
+    "t": "بابا قال: «الصابون بيضعّف شد المية من ناحية، فالقارب بيتزق للناحية التانية»",
+    "p": "a father explaining soap propulsion"
+   },
+   {
+    "t": "عرف إن تغيير حاجة صغيرة على السطح بيحرك حاجة كبيرة.",
+    "p": "a boy smiling at his paper boat"
+   }
+  ]
+ },
+ {
+  "id": "bottle-cloud",
+  "title": "سحابة في زجاجة",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#6d4c41",
+  "moral": "الضغط والحرارة بيعملوا سحابة",
+  "chars": "a nine-year-old Egyptian girl named Rodina in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رودينا حطت شوية مية سخنة في زجاجة وغطتها.",
+    "p": "warm water in a sealed bottle"
+   },
+   {
+    "t": "ضغطت الزجاجة وفتحتها، فظهر ضباب جواها.",
+    "b": "سحابة!",
+    "p": "fog appearing inside a bottle"
+   },
+   {
+    "t": "سألت: «إزاي ده حصل؟»",
+    "p": "a girl looking at a bottle"
+   },
+   {
+    "t": "بابا قال: «البخار لما يبرد على حاجة بيتحول نقط صغيرة، ودي السحابة»",
+    "p": "a father explaining a cloud in a bottle"
+   },
+   {
+    "t": "عرفت إن السحابة مية متحولة، مش حاجة تانية.",
+    "p": "a girl smiling at her bottle"
+   }
+  ]
+ },
+ {
+  "id": "leaves-cut",
+  "title": "لو قطعنا الورق",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "الورق هو مصنع أكل النبات",
+  "chars": "a nine-year-old Egyptian boy named Sohr in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "سهر عنده نبتتين، قص ورق واحدة منهم.",
+    "p": "two plants, one with leaves cut"
+   },
+   {
+    "t": "بعد أسبوع، اللي اتقص ورقها وقف عن النمو.",
+    "p": "a plant with no leaves not growing"
+   },
+   {
+    "t": "والتانية كملت كبر عادي.",
+    "b": "دي كبرت",
+    "p": "a plant growing normally"
+   },
+   {
+    "t": "بابا قال: «الورق هو اللي بيعمل أكل النبات من الشمس»",
+    "p": "a father explaining leaves"
+   },
+   {
+    "t": "عرف إن الورق مش زينة، ده مصنع أكل.",
+    "p": "a boy comparing two plants"
+   }
+  ]
+ },
+ {
+  "id": "sun-dry-clothes",
+  "title": "الغسيل والشمس",
+  "cat": "علم",
+  "emoji": "👕",
+  "color": "#f9a825",
+  "moral": "الشمس والهوا بينشفوا المية",
+  "chars": "an eight-year-old Egyptian girl named Ilham in a yellow dress, on a balcony",
+  "pages": [
+   {
+    "t": "إلهام ساعدت ماما تنشر الغسيل على البلكونة.",
+    "p": "clothes hanging on a balcony line"
+   },
+   {
+    "t": "بعد ساعتين، الهدوم بقت ناشفة.",
+    "p": "dry clothes on a line"
+   },
+   {
+    "t": "سألت: «المية راحت فين؟»",
+    "b": "راحت فين؟",
+    "p": "a girl touching dry clothes"
+   },
+   {
+    "t": "ماما قالت: «الشمس سخّنت المية، والهوا شالها بخار»",
+    "p": "a mother explaining drying clothes"
+   },
+   {
+    "t": "عرفت إن النشفان هو مية طلعت في الهوا.",
+    "p": "a girl smiling on a balcony"
+   }
+  ]
+ },
+ {
+  "id": "echo-cup",
+  "title": "الصدى في الكوباية",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#c2185b",
+  "moral": "الصوت بيرجع لما يلاقي حاجة يرد منها",
+  "chars": "a seven-year-old Egyptian boy named Anwar in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أنور صرخ جوه كوباية كبيرة وحس بصوت راجع.",
+    "p": "a boy shouting into a large cup"
+   },
+   {
+    "t": "جرّب في الأوضة المفتوحة، والصوت الراجع كان أضعف.",
+    "p": "a boy listening for an echo"
+   },
+   {
+    "t": "بابا قال: «الصوت بيرتد من الأسطح، والكوباية بتحبسه فبيبان أوضح»",
+    "p": "a father explaining an echo"
+   },
+   {
+    "t": "أنور جرّب في ممر طويل وسمع صدى واضح.",
+    "p": "a boy in a long hallway listening"
+   },
+   {
+    "t": "عرف إن الصدى صوت راجع من حاجة صلبة.",
+    "p": "a boy smiling in a hallway"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-water-salt-thermometer",
+  "title": "الملح والبرودة",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "الملح والتلج بيعملوا برودة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط تلج في كيس وحواليه ملح.",
+    "p": "ice with salt"
+   },
+   {
+    "t": "الكيس بقى ساقع جداً وندى على براه.",
+    "p": "a cold damp bag"
+   },
+   {
+    "t": "سأل: «الندى ده منين؟»",
+    "p": "a boy touching a bag"
+   },
+   {
+    "t": "بابا قال: «البرودة بتكثف بخار الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن البرودة بتظهر المية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sugar-water-evaporate",
+  "title": "السكر والمية الطايرة",
+  "cat": "علم",
+  "emoji": "🍯",
+  "color": "#f9a825",
+  "moral": "المية بتطير والسكر بيفضل",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية سابت مية سكرية في طبق في الشمس.",
+    "p": "sugar water in the sun"
+   },
+   {
+    "t": "بعد يوم، المية قلت والسكر فضل.",
+    "p": "less water, sugar left"
+   },
+   {
+    "t": "سألت: «المية راحت فين؟»",
+    "p": "a girl looking at a plate"
+   },
+   {
+    "t": "ماما قالت: «المية طارت في الهوا والسكر فضل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التبخير بيسيب الذايب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-paper-clip-swing",
+  "title": "المغناطيس والمشبك المعلّق",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتشد من بعيد",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف علّق مشبك في خيط وقرّب مغناطيس.",
+    "p": "a hanging clip and a magnet"
+   },
+   {
+    "t": "المشبك اتحرك ناحية المغناطيس.",
+    "p": "a clip swinging"
+   },
+   {
+    "t": "سأل: «المشبك اتحرك ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «القوة بتشد الحديد من بعيد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل بالمسافة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cup-far-wall",
+  "title": "الكوباية والحيطة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "البعد بيغير حجم الظل",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة قرّبت كوباية من اللمبة، الظل كبر.",
+    "p": "a big shadow"
+   },
+   {
+    "t": "بعّدتها، الظل صغر.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "سألت: «الظل بيتغير ليه؟»",
+    "p": "a girl watching a shadow"
+   },
+   {
+    "t": "ماما قالت: «قرب الحاجة من النور بيكبّر ظلها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-different-water",
+  "title": "كوبايات ومستويات",
+  "cat": "علم",
+  "emoji": "🥃",
+  "color": "#6d4c41",
+  "moral": "المية بتغير النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط مية بمستويات مختلفة في كوبايات.",
+    "p": "cups with different water levels"
+   },
+   {
+    "t": "طق على كل واحدة، كل واحدة نغمة.",
+    "p": "tapping cups"
+   },
+   {
+    "t": "سأل: «النغمات مختلفة ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتغير مقدار الهوا اللي بيرن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المستوى بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

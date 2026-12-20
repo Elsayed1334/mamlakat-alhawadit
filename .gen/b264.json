@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-knife-blade",
+  "title": "متلمسش حد السكينة",
+  "cat": "أمان",
+  "emoji": "🔪",
+  "color": "#c62828",
+  "moral": "الحد بيقطع بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "أمير مسك السكينة من الحد.",
+    "p": "a boy holding a blade"
+   },
+   {
+    "t": "كاد يجرح صوابعه.",
+    "p": "a near cut"
+   },
+   {
+    "t": "ماما قالت: «السكينة بتتشال من الإيد مش من الحد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير مسكها من الإيد بحذر.",
+    "p": "a boy holding a handle"
+   },
+   {
+    "t": "عرفت إن الحد بيقطع بسرعة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-remote",
+  "title": "متلعبش بالريموت",
+  "cat": "أمان",
+  "emoji": "📺",
+  "color": "#455a64",
+  "moral": "الريموت مش لعبة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتخبط الريموت في الأرض.",
+    "p": "a remote banged on the floor"
+   },
+   {
+    "t": "البطاريات طلعت منه.",
+    "p": "batteries out"
+   },
+   {
+    "t": "ماما قالت: «الريموت بيتحط في مكانه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى حطته في الدرج.",
+    "p": "a remote in a drawer"
+   },
+   {
+    "t": "عرفت إن الريموت مش لعبة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "eat-fruit-snack",
+  "title": "فاكهة بدل سناكس",
+  "cat": "صحة",
+  "emoji": "🍌",
+  "color": "#2e7d32",
+  "moral": "الفاكهة بتدي طاقة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتاكل سناكس كل يوم بعد المدرسة.",
+    "p": "snacks after school"
+   },
+   {
+    "t": "ماما قالت: «الفاكهة أحسن للجسم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور جربت موزة بدل السناك.",
+    "p": "a girl eating fruit"
+   },
+   {
+    "t": "حست إنها شبعانة وأنشط.",
+    "p": "an energetic girl"
+   },
+   {
+    "t": "عرفت إن الفاكهة بتدي طاقة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-skip-breakfast",
+  "title": "متنساش الفطار",
+  "cat": "صحة",
+  "emoji": "🍳",
+  "color": "#ef6c00",
+  "moral": "الفطار بداية اليوم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيخرج من غير فطار.",
+    "p": "a boy skipping breakfast"
+   },
+   {
+    "t": "في المدرسة حس بالجوع والدوخة.",
+    "p": "a dizzy boy"
+   },
+   {
+    "t": "ماما قالت: «الفطار مش رفاهية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق بقى يفطر كل يوم.",
+    "p": "a boy eating breakfast"
+   },
+   {
+    "t": "عرف إن الفطار بداية اليوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-sand-eyes",
+  "title": "الرمل والعين",
+  "cat": "صحة",
+  "emoji": "🏖️",
+  "color": "#0277bd",
+  "moral": "الرمل بيدخل العين بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "رامي كان بيلعب بالرمل قريب من وشه.",
+    "p": "sand near a face"
+   },
+   {
+    "t": "دخل رمل في عينه ووجعته.",
+    "p": "sand in an eye"
+   },
+   {
+    "t": "بابا قال: «الرمل بعيد عن الوش»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي غسل عينه بالماء وساب اللعب القريب.",
+    "p": "a boy rinsing an eye"
+   },
+   {
+    "t": "عرف إن الرمل بيدخل العين بسرعة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

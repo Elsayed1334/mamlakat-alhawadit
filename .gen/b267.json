@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-letters-write",
+  "title": "اكتب الحروف",
+  "cat": "تعليمي",
+  "emoji": "🔤",
+  "color": "#5e35b1",
+  "moral": "الكتابة بالتدريب",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتكتب حروف مقلوبة.",
+    "p": "a girl writing letters"
+   },
+   {
+    "t": "ماما كتبت الحروف قدامها.",
+    "p": "letters written clearly"
+   },
+   {
+    "t": "نور نسختهم كل يوم.",
+    "p": "a girl copying letters"
+   },
+   {
+    "t": "خطها بقى مرتب.",
+    "p": "neat handwriting"
+   },
+   {
+    "t": "عرفت إن الكتابة بالتدريب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-add-fingers",
+  "title": "اجمع بصوابعك",
+  "cat": "تعليمي",
+  "emoji": "✋",
+  "color": "#1565c0",
+  "moral": "الجمع بيبدأ من الحس",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيتلخبط في الجمع.",
+    "p": "a boy confused by addition"
+   },
+   {
+    "t": "بابا قال: «استخدم صوابعك الأول»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير جمع على صوابعه وفهم.",
+    "p": "a boy counting on fingers"
+   },
+   {
+    "t": "بقى يجمع في دماغه بعد شوية.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الجمع بيبدأ من الحس.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-timer-clock",
+  "title": "اقرا التايمر",
+  "cat": "تعليمي",
+  "emoji": "⏲️",
+  "color": "#00897b",
+  "moral": "الوقت بيتقاس",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة عايزة تعرف الوقت فاضل قد إيه.",
+    "p": "a girl asking about time"
+   },
+   {
+    "t": "ماما ورّتها التايمر.",
+    "p": "a timer"
+   },
+   {
+    "t": "منة بقت تقرا الوقت لوحدها.",
+    "p": "a girl reading a timer"
+   },
+   {
+    "t": "بقت تعرف تخلص شغلها في الوقت.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الوقت بيتقاس.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "write-thank-list",
+  "title": "اكتب حاجات تشكرها",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#ef6c00",
+  "moral": "الشكر بيكبّر النعمة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما قالت لطارق: «اكتب ٣ حاجات تشكر عليها»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "طارق كتب: ماما، الأكل، الصحاب.",
+    "p": "a written list"
+   },
+   {
+    "t": "حس إن يومه أحلى.",
+    "p": "a happy boy"
+   },
+   {
+    "t": "بقى يكتب كل يوم.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "عرف إن الشكر بيكبّر النعمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-name-new-friend",
+  "title": "اسأل صاحبك الجديد عن اسمه",
+  "cat": "تعليمي",
+  "emoji": "🤝",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح صداقة",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "ولد جديد قعد جنب هنا.",
+    "p": "a new boy nearby"
+   },
+   {
+    "t": "هنا كانت ساكتة.",
+    "p": "a quiet girl"
+   },
+   {
+    "t": "هنا قالت: «اسمك إيه؟»",
+    "p": "a girl asking a name"
+   },
+   {
+    "t": "اتعرفوا ولعبوا سوا.",
+    "p": "two children playing"
+   },
+   {
+    "t": "عرفت إن السؤال بيفتح صداقة.",
+    "p": "two children smiling"
+   }
+  ]
+ }
+]

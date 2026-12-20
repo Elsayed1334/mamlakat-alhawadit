@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-school-bag",
+  "title": "شيل شنطة أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#3949ab",
+  "moral": "الشيل مع الأصغر",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "أخو سلمى الصغير كان شايل شنطة تقيلة.",
+    "p": "a little brother with a bag"
+   },
+   {
+    "t": "كان بيمشي ببطء وراها.",
+    "p": "a slow brother"
+   },
+   {
+    "t": "سلمى قالت: «هاتيها أنا أشيلها شوية»",
+    "p": "a girl carrying a bag"
+   },
+   {
+    "t": "وصلوا البيت أسرع.",
+    "p": "two siblings at home"
+   },
+   {
+    "t": "عرفت إن الشيل مع الأصغر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-story",
+  "title": "متقطعش حد وهو بيحكي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#c62828",
+  "moral": "الاستماع أدب",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان بيحكي حكاية.",
+    "p": "a father telling a story"
+   },
+   {
+    "t": "طارق قطعه في النص.",
+    "p": "a boy interrupting"
+   },
+   {
+    "t": "بابا قال: «لما أخلص أحكي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق استنى وسمع للآخر.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "عرف إن الاستماع أدب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-book",
+  "title": "اعتذر لو نسيت كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيرجع الثقة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد كتاب صاحبه ونسي يرجّعه.",
+    "p": "a borrowed book"
+   },
+   {
+    "t": "صاحبه احتاجه في الحصة.",
+    "p": "a friend needing a book"
+   },
+   {
+    "t": "رامي رجّعه وقال: «آسف، نسيت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اتفقوا يرجّعوا الحاجات في نفس اليوم.",
+    "p": "two boys agreeing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجع الثقة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-lift",
+  "title": "شارك مكان في الأسانسير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛗",
+  "color": "#00897b",
+  "moral": "المكان بيسع لو اتوسّع",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in an elevator",
+  "pages": [
+   {
+    "t": "الأسانسير كان زحمة.",
+    "p": "a crowded lift"
+   },
+   {
+    "t": "ست واقفة بكيس تقيل.",
+    "p": "a woman with bags"
+   },
+   {
+    "t": "هنا زحزحت نفسها وقالت: «اتفضلي»",
+    "p": "a girl making space"
+   },
+   {
+    "t": "الست وقفت مرتاحة.",
+    "p": "a woman standing comfortably"
+   },
+   {
+    "t": "عرفت إن المكان بيسع لو اتوسّع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-new-student",
+  "title": "رحّب بالطالب الجديد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#455a64",
+  "moral": "الترحيب بيسهّل البداية",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "طالب جديد دخل الفصل.",
+    "p": "a new student"
+   },
+   {
+    "t": "قعد لوحده في الآخر.",
+    "p": "a lonely student"
+   },
+   {
+    "t": "فادي راح قال: «أنا فادي، تعالى نقعد سوا»",
+    "p": "a boy welcoming"
+   },
+   {
+    "t": "الطالب الجديد حس إنه مرتاح.",
+    "p": "a happy student"
+   },
+   {
+    "t": "عرف إن الترحيب بيسهّل البداية.",
+    "p": "two boys smiling"
+   }
+  ]
+ }
+]

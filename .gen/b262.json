@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-friend-carry-project",
+  "title": "ساعد صاحبك في المشروع",
+  "cat": "قيم وأخلاق",
+  "emoji": "📐",
+  "color": "#3949ab",
+  "moral": "الشغل سوا بيكمّل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب أمير كان شايل مشروع تقيل.",
+    "p": "a heavy school project"
+   },
+   {
+    "t": "كان لوحده ومحتاج إيد.",
+    "p": "a boy alone"
+   },
+   {
+    "t": "أمير قال: «أشيل معاك لحد الفصل»",
+    "p": "two boys carrying a project"
+   },
+   {
+    "t": "وصلوا المشروع سليم.",
+    "p": "a project delivered"
+   },
+   {
+    "t": "عرف إن الشغل سوا بيكمّل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-turn",
+  "title": "متاخدش دور صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎮",
+  "color": "#6a1b9a",
+  "moral": "الدور بيتنوب",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق وأخوه بيلعبوا بالدور.",
+    "p": "two boys playing in turns"
+   },
+   {
+    "t": "طارق خد دور أخوه.",
+    "p": "a boy taking a turn"
+   },
+   {
+    "t": "أخوه زعل.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "طارق رجّع الدور وقال: «معلش، دورك»",
+    "p": "a boy returning a turn"
+   },
+   {
+    "t": "عرف إن الدور بيتنوب.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-pencil-friend",
+  "title": "اعتذر لو كسرت قلم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى كسرت قلم صاحبتها بالغلط.",
+    "p": "a broken pencil"
+   },
+   {
+    "t": "صاحبتها زعلت لأن القلم كان جديد.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "سلمى قالت: «آسف، خد قلمي»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها خدت القلم وسامحتها.",
+    "p": "two girls smiling"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيعوّض.",
+    "p": "two girls together"
+   }
+  ]
+ },
+ {
+  "id": "share-pillow-sister",
+  "title": "شارك المخدة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#00897b",
+  "moral": "الراحة بتتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا وأختها نايمين في أوضة واحدة.",
+    "p": "two sisters in a room"
+   },
+   {
+    "t": "أختها ماعندهاش مخدة.",
+    "p": "a sister without a pillow"
+   },
+   {
+    "t": "هنا قالت: «خدي المخدة شوية»",
+    "p": "a girl sharing a pillow"
+   },
+   {
+    "t": "ناموا الاتنين مرتاحين.",
+    "p": "two sisters sleeping"
+   },
+   {
+    "t": "عرفت إن الراحة بتتقسم.",
+    "p": "two sisters smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-bus-conductor",
+  "title": "سلّم على الكمساري",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "السلام بيسهّل الرحلة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "الكمساري جه ياخد الأجرة.",
+    "p": "a bus conductor"
+   },
+   {
+    "t": "رامي ادا الفلوس من غير كلمة.",
+    "p": "a boy paying silently"
+   },
+   {
+    "t": "رامي قال: «اتفضل، وشكراً»",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "الكمساري رد وابتسم.",
+    "p": "a conductor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيسهّل الرحلة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

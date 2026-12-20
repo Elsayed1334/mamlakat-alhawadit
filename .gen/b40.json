@@ -1,0 +1,167 @@
+[
+ {
+  "id": "help-clean-yard",
+  "title": "فناء المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#689f38",
+  "moral": "المكان اللي بتنضفه بتحبه",
+  "chars": "an eight-year-old Egyptian boy named Ramadan in a green t-shirt, in a school yard",
+  "pages": [
+   {
+    "t": "فناء المدرسة كان مليان ورق وأكياس بعد الفسحة.",
+    "p": "litter scattered across a school yard after break"
+   },
+   {
+    "t": "المعلم طلب من الفصل ينضفوه، والناس زهقت.",
+    "b": "شغل كتير",
+    "p": "a teacher talking to students in a school yard"
+   },
+   {
+    "t": "رمضان بدأ يجمع لوحده، وبعد شوية ناس ساعدته.",
+    "p": "a boy picking up litter while classmates join"
+   },
+   {
+    "t": "الفناء بقى نضيف، والفسحة التانية كانت أحلى.",
+    "b": "بقى أحلى",
+    "p": "children playing in a clean school yard"
+   },
+   {
+    "t": "عرف إن المكان اللي بتنضفه بتحبه أكتر.",
+    "p": "the boy smiling in the clean yard"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella-2",
+  "title": "مطرة في الطريق",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#039be5",
+  "moral": "شمسية واحدة تكفي اتنين",
+  "chars": "a nine-year-old Egyptian girl named Doaa in a blue dress, walking home from school",
+  "pages": [
+   {
+    "t": "الدنيا أمطرت ودنيا كانت معاها شمسية، وزميلتها لاء.",
+    "p": "a girl with an umbrella walking in the rain"
+   },
+   {
+    "t": "زميلتها كانت هتتبل كلها وهي راجعة.",
+    "b": "مفيش شمسية",
+    "p": "a girl standing in the rain without an umbrella"
+   },
+   {
+    "t": "دنيا قالت: «تعالي تحت الشمسية»",
+    "b": "تعالي تحت",
+    "p": "two girls walking together under one umbrella"
+   },
+   {
+    "t": "وصلوا البيت وهما ضحكوا، ومحدش اتبل.",
+    "p": "two girls laughing under an umbrella in the rain"
+   },
+   {
+    "t": "عرفت إن حاجة واحدة تكفي اتنين لو اتقسمت.",
+    "p": "the girl closing the umbrella at a doorway"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher",
+  "title": "مش فاهم",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#5e35b1",
+  "moral": "السؤال مش عيب، العيب تسكت ومتفهمش",
+  "chars": "an eight-year-old Egyptian boy named Ayman in a white t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "أيمن مش فاهم مسألة في الحصة، وخاف يسأل.",
+    "p": "a boy looking confused at a maths problem on a board"
+   },
+   {
+    "t": "فضل ساكت، والمسألة بتكبر في دماغه.",
+    "b": "مش فاهم",
+    "p": "a boy staring at his notebook in class"
+   },
+   {
+    "t": "في الآخر رفع إيده وسأل.",
+    "p": "a boy raising his hand in a classroom"
+   },
+   {
+    "t": "المعلمة شرحتله تاني، وفهم من أول مرة.",
+    "b": "فهمت!",
+    "p": "a teacher explaining at a boy's desk"
+   },
+   {
+    "t": "عرف إن السؤال مش عيب، العيب إنه يسكت.",
+    "p": "the boy smiling and writing in his notebook"
+   }
+  ]
+ },
+ {
+  "id": "save-money-toy",
+  "title": "أجمع للعبة",
+  "cat": "تعليمي",
+  "emoji": "🐷",
+  "color": "#f9a825",
+  "moral": "الاستنى والصبر بيخلوا الحاجة أحلى",
+  "chars": "a nine-year-old Egyptian girl named Nada in a pink t-shirt, and her mother",
+  "pages": [
+   {
+    "t": "ندى كانت عايزة لعبة غالية، وماما قالت: «مش دلوقتي»",
+    "p": "a girl pointing at a toy in a shop window"
+   },
+   {
+    "t": "ندى زعلت، وبعدين قالت: «هجمع من مصروفي»",
+    "b": "هجمع من مصروفي",
+    "p": "a girl talking with her mother at home"
+   },
+   {
+    "t": "كل أسبوع تحط جزء من مصروفها في الحصالة.",
+    "p": "a girl putting coins into a piggy bank"
+   },
+   {
+    "t": "بعد شهرين جمعت تمن اللعبة واشترتها بنفسها.",
+    "b": "جمعتها!",
+    "p": "the girl holding a new toy in a shop"
+   },
+   {
+    "t": "عرفت إن اللي جمعته بتعبك بيبقى أحلى من اللي اتجاب على طول.",
+    "p": "the girl playing with the toy at home"
+   }
+  ]
+ },
+ {
+  "id": "help-dishes",
+  "title": "أغسل الأطباق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#00838f",
+  "moral": "شغل البيت مش على حد واحد",
+  "chars": "an eight-year-old Egyptian boy named Yasser in a blue t-shirt, in the kitchen",
+  "pages": [
+   {
+    "t": "بعد الغدا، الأطباق كانت كتير وماما تعبانة.",
+    "p": "a pile of dishes in a kitchen sink"
+   },
+   {
+    "t": "ياسر قال: «أنا أغسل النهاردة»",
+    "b": "أنا أغسل",
+    "p": "a boy standing at a kitchen sink"
+   },
+   {
+    "t": "غسل الأطباق وحطها في مكانها، واتوسخ شوية.",
+    "p": "a boy washing dishes at a kitchen sink"
+   },
+   {
+    "t": "ماما دخلت ولقت المطبخ نضيف وارتاحت.",
+    "b": "شكرًا يا حبيبي",
+    "p": "a mother smiling at a clean kitchen"
+   },
+   {
+    "t": "عرف إن شغل البيت مش على حد واحد.",
+    "p": "the boy drying his hands with a towel"
+   }
+  ]
+ }
+]

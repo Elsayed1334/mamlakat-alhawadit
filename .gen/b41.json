@@ -1,0 +1,167 @@
+[
+ {
+  "id": "lost-money",
+  "title": "فلوس في الشارع",
+  "cat": "قيم وأخلاق",
+  "emoji": "💵",
+  "color": "#2e7d32",
+  "moral": "الفلوس اللي مش بتاعتك مش بتاعتك",
+  "chars": "an eight-year-old Egyptian boy named Sameh in a grey t-shirt, on a street",
+  "pages": [
+   {
+    "t": "سامح لقى فلوس على الأرض في الشارع.",
+    "p": "a boy picking up banknotes from a pavement"
+   },
+   {
+    "t": "بص حواليه، محدش شايفه، وفكّر ياخدهم.",
+    "b": "محدش شافني",
+    "p": "a boy looking around while holding money"
+   },
+   {
+    "t": "بس افتكر إن حد أكيد بيدور عليهم دلوقتي.",
+    "p": "the boy thinking with the money in his hand"
+   },
+   {
+    "t": "وقف مكانه واستنى، وبعد شوية جه راجل بيدور.",
+    "b": "هما دول؟",
+    "p": "a man searching the ground near a boy"
+   },
+   {
+    "t": "سامح رجّعلوه، والراجل شكره.",
+    "p": "the boy handing money back to a man"
+   }
+  ]
+ },
+ {
+  "id": "no-phone-night",
+  "title": "موبايل بالليل",
+  "cat": "تعليمي",
+  "emoji": "🌜",
+  "color": "#283593",
+  "moral": "الموبايل بالليل بيسرق نومك",
+  "chars": "a nine-year-old Egyptian boy named Fares in blue pyjamas, and his father",
+  "pages": [
+   {
+    "t": "فارس كان بينام والموبايل جنبه، ويصحى نص الليل يبص عليه.",
+    "p": "a boy in bed looking at a phone at night"
+   },
+   {
+    "t": "بابا لاحظ إنه بقى تعبان الصبح.",
+    "b": "انت مش نايم كفاية",
+    "p": "a father talking to his son in the morning"
+   },
+   {
+    "t": "اتفقوا إن الموبايل يبات بره الأوضة.",
+    "p": "a phone left on a table outside a bedroom"
+   },
+   {
+    "t": "فارس نام بدري، وصحى نشيط.",
+    "b": "نمت كويس",
+    "p": "a boy waking up rested in the morning"
+   },
+   {
+    "t": "عرف إن النوم الحلو محتاج مكان هادي من غير شاشة.",
+    "p": "the boy stretching happily by his bed"
+   }
+  ]
+ },
+ {
+  "id": "help-sick-friend",
+  "title": "صاحبي عيان",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤒",
+  "color": "#ef5350",
+  "moral": "السؤال في المرض بيداوي شوية",
+  "chars": "a nine-year-old Egyptian girl named Heba in a green dress, visiting a sick friend",
+  "pages": [
+   {
+    "t": "صاحبة هبة غابت من المدرسة أسبوع لأنها عيانة.",
+    "p": "an empty desk in a classroom"
+   },
+   {
+    "t": "هبة قالت لماما: «عايزة أزورها»",
+    "b": "عايزة أزورها",
+    "p": "a girl talking to her mother at home"
+   },
+   {
+    "t": "راحوا زاروها وجابوا معاهم عصير وواجب اليوم.",
+    "p": "two girls visiting a sick friend in her bedroom"
+   },
+   {
+    "t": "صاحبتها فرحت وقالت: «كنتوا وحشيني»",
+    "b": "وحشتوني",
+    "p": "a sick girl smiling at her friends beside her bed"
+   },
+   {
+    "t": "هبة عرفت إن السؤال في المرض بيداوي شوية.",
+    "p": "the girls waving goodbye from a doorway"
+   }
+  ]
+ },
+ {
+  "id": "clean-bag",
+  "title": "شنطة نضيفة",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#8d6e63",
+  "moral": "الشنطة المرتّبة بتوفر وقتك",
+  "chars": "an eight-year-old Egyptian boy named Tamer in a blue t-shirt",
+  "pages": [
+   {
+    "t": "تامر كان بيدوّر على الكراسة كل صبح والشنطة مليانة ورق.",
+    "p": "a boy searching through a messy school bag"
+   },
+   {
+    "t": "ماما قالت: «فضّي الشنطة كل جمعة، ورمي اللي مش محتاجه»",
+    "b": "فضّيها كل جمعة",
+    "p": "a mother with her son emptying a school bag"
+   },
+   {
+    "t": "تامر طلع ورق قديم وأقلام مكسورة ورتّب الكتب.",
+    "p": "a boy sorting papers and books on a table"
+   },
+   {
+    "t": "بقى يلاقي كل حاجة بسرعة، والشنطة بقت أخف.",
+    "b": "خفّت!",
+    "p": "the boy lifting a neat school bag"
+   },
+   {
+    "t": "عرف إن الترتيب بيوفر وقت كل يوم.",
+    "p": "the boy putting his bag by the door"
+   }
+  ]
+ },
+ {
+  "id": "help-neighbor-key",
+  "title": "مفتاح الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔑",
+  "color": "#6a1b9a",
+  "moral": "الجار القريب أولى بالمساعدة",
+  "chars": "a nine-year-old Egyptian boy named Emad in a white t-shirt, and his neighbour",
+  "pages": [
+   {
+    "t": "جارهم الكبير نسي مفتاحه ووقف على الباب.",
+    "p": "an elderly man standing outside his flat door"
+   },
+   {
+    "t": "عماد شافه وقاله: «تعال اقعد عندنا لحد ما حد يجيب المفتاح»",
+    "b": "تعال اقعد عندنا",
+    "p": "a boy inviting a neighbour into his flat"
+   },
+   {
+    "t": "قعدوا مع بعض، وعماد جابله ماية.",
+    "p": "a boy giving a glass of water to an elderly neighbour"
+   },
+   {
+    "t": "لما ابنه وصل، شكرهم وقال: «جيران تمام»",
+    "b": "جيران تمام",
+    "p": "a man thanking a family at a doorway"
+   },
+   {
+    "t": "عماد عرف إن الجار القريب أولى بالمساعدة.",
+    "p": "the boy smiling at his neighbour"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-ink-spread2",
+  "title": "الحبر في المية",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتنقل الألوان",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط نقطة حبر في مية.",
+    "p": "ink in water"
+   },
+   {
+    "t": "الحبر انتشر.",
+    "p": "ink spreading"
+   },
+   {
+    "t": "سأل: «الحبر انتشر ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «المية بتنقل الألوان»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن المية بتنقل الألوان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-coins-stack2",
+  "title": "عملات ومغناطيس",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#1565c0",
+  "moral": "مش كل عملة زي التانية",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من عملات.",
+    "p": "coins and a magnet"
+   },
+   {
+    "t": "بعضهم اتجذب.",
+    "p": "some coins pulled"
+   },
+   {
+    "t": "وبعضهم لأ.",
+    "p": "others not"
+   },
+   {
+    "t": "ماما قالت: «كل عملة معدنها مختلف»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المعادن مختلفة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-two-holes2",
+  "title": "فتحتين والنور",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#7b1fa2",
+  "moral": "كل فتحة ليها شعاع",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة عملت فتحتين في كرتونة.",
+    "p": "two holes"
+   },
+   {
+    "t": "ولّعت كشاف جوّه.",
+    "p": "a torch inside"
+   },
+   {
+    "t": "طلع شعاعين.",
+    "p": "two beams"
+   },
+   {
+    "t": "ماما قالت: «كل فتحة ليها شعاع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور بيخرج من الفتحات.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-rice2",
+  "title": "الكوباية والرز",
+  "cat": "علم",
+  "emoji": "🍚",
+  "color": "#6d4c41",
+  "moral": "الاهتزاز بيتنقل",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط رز على ورق فوق كوباية.",
+    "p": "rice on paper"
+   },
+   {
+    "t": "طق جنب الكوباية.",
+    "p": "tapping nearby"
+   },
+   {
+    "t": "الرز نط شوية.",
+    "p": "rice jumping"
+   },
+   {
+    "t": "بابا قال: «الاهتزاز وصل للورق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الاهتزاز بيتنقل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-paper-cut2",
+  "title": "الورق المقطوع والظل",
+  "cat": "علم",
+  "emoji": "✂️",
+  "color": "#f9a825",
+  "moral": "الظل بياخد الشكل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا قطعت ورقة على شكل نجمة.",
+    "p": "a star cut from paper"
+   },
+   {
+    "t": "حطتها قدام اللمبة.",
+    "p": "paper in light"
+   },
+   {
+    "t": "الظل طلع نجمة.",
+    "p": "a star shadow"
+   },
+   {
+    "t": "ماما قالت: «الظل بياخد شكل الحاجة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيرسم الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

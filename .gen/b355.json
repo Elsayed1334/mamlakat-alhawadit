@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-friend-carry-bag2",
+  "title": "شيل شنطة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أسهل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب طارق كان شايل شنطة تقيلة.",
+    "p": "a friend with a heavy bag"
+   },
+   {
+    "t": "طارق شالها معاه.",
+    "p": "two boys carrying a bag"
+   },
+   {
+    "t": "وصلوا الفصل بسرعة.",
+    "p": "arriving faster"
+   },
+   {
+    "t": "صاحبه شكره.",
+    "p": "a friend thanking"
+   },
+   {
+    "t": "عرف إن الشيل سوا أسهل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-chair2",
+  "title": "متاخدش كرسي صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "الكرسي لصاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت كرسي أخوها.",
+    "p": "a chair taken"
+   },
+   {
+    "t": "أخوها مكانش يقعد.",
+    "p": "a brother without a chair"
+   },
+   {
+    "t": "سلمى جابت كرسي تاني.",
+    "p": "a girl bringing a chair"
+   },
+   {
+    "t": "قعدوا الاتنين.",
+    "p": "two siblings sitting"
+   },
+   {
+    "t": "عرفت إن الكرسي لصاحبه.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-book2",
+  "title": "اعتذر لو نسيت كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي كان واخد كتاب صاحبه.",
+    "p": "a borrowed book"
+   },
+   {
+    "t": "نسي يرجّعه.",
+    "p": "a forgotten book"
+   },
+   {
+    "t": "قال: «آسف، نسيت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "رجّعه تاني يوم.",
+    "p": "a book returned"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toys-cousin2",
+  "title": "شارك ألعابك مع ولد خالتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ولد خالة أمير زاره.",
+    "p": "a cousin visiting"
+   },
+   {
+    "t": "أمير كان بيلعب لوحده.",
+    "p": "a boy playing alone"
+   },
+   {
+    "t": "قال: «تعالى نلعب سوا»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two boys playing"
+   },
+   {
+    "t": "عرف إن اللعب بيكبر.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-shop-owner2",
+  "title": "سلّم على صاحب المحل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏪",
+  "color": "#00897b",
+  "moral": "السلام بيفتح المحل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير دخل المحل.",
+    "p": "a boy entering a shop"
+   },
+   {
+    "t": "سلّم على صاحب المحل.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "صاحب المحل ساعده.",
+    "p": "a shop owner helping"
+   },
+   {
+    "t": "أمير خرج وهو مبسوط.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن السلام بيفتح المحل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

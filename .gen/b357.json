@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-clean-table2",
+  "title": "ساعد في نضافة السفرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "النضافة شغل الكل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "السفرة كانت مليانة أطباق.",
+    "p": "plates on a table"
+   },
+   {
+    "t": "هنا شالت أطباقها.",
+    "p": "a girl carrying plates"
+   },
+   {
+    "t": "ماما شالت الباقي.",
+    "p": "a mother helping"
+   },
+   {
+    "t": "السفرة بقت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرفت إن النضافة شغل الكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-ball2",
+  "title": "متاخدش كورة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#6a1b9a",
+  "moral": "الطلب قبل الخد",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي خد كورة صاحبه.",
+    "p": "a ball taken"
+   },
+   {
+    "t": "صاحبه زعل.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "رامي رجّعها وقال: «ممكن ألعب؟»",
+    "p": "a boy asking"
+   },
+   {
+    "t": "صاحبه وافق.",
+    "p": "a friend agreeing"
+   },
+   {
+    "t": "عرف إن الطلب قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-visit2",
+  "title": "اعتذر لو نسيت زيارة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الوعد",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان وعد جده يزوره.",
+    "p": "a promise to visit"
+   },
+   {
+    "t": "نسي وراح يلعب.",
+    "p": "a forgotten visit"
+   },
+   {
+    "t": "افتكر وراح.",
+    "p": "a boy going"
+   },
+   {
+    "t": "قال: «آسف يا جدي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الوعد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-lunch-classmate2",
+  "title": "شارك غداك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "النص بيشبع",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى جابت غدا.",
+    "p": "a lunch box"
+   },
+   {
+    "t": "زميلها ماجابش حاجة.",
+    "p": "a classmate with nothing"
+   },
+   {
+    "t": "سلمى قسمته.",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "two children eating"
+   },
+   {
+    "t": "عرفت إن النص بيشبع.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-sister2",
+  "title": "سلّم على أخت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخته فتحت الباب.",
+    "p": "a sister at the door"
+   },
+   {
+    "t": "طارق سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "دخل وقعد بأدب.",
+    "p": "a boy sitting politely"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

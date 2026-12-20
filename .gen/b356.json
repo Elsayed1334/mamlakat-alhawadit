@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-money2",
+  "title": "عد الفلوس",
+  "cat": "تعليمي",
+  "emoji": "🪙",
+  "color": "#1565c0",
+  "moral": "العد قبل الشراء",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان عايز يشتري حاجة.",
+    "p": "a boy wanting to buy"
+   },
+   {
+    "t": "عد فلوسه.",
+    "p": "counting money"
+   },
+   {
+    "t": "لقى معاه ٢٠ جنيه.",
+    "p": "twenty pounds"
+   },
+   {
+    "t": "عرف يقدر يشتري إيه.",
+    "p": "a boy knowing"
+   },
+   {
+    "t": "عرف إن العد قبل الشراء.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-bill-name2",
+  "title": "اقرا اسمك على الفاتورة",
+  "cat": "تعليمي",
+  "emoji": "🧾",
+  "color": "#00897b",
+  "moral": "القراية بتمنع الغلط",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور خدت فاتورة.",
+    "p": "a receipt"
+   },
+   {
+    "t": "قرأت الاسم والمبلغ.",
+    "p": "a name and a total"
+   },
+   {
+    "t": "لقت غلط.",
+    "p": "a mistake found"
+   },
+   {
+    "t": "رجعت للمحل وصلّحوه.",
+    "p": "a correction"
+   },
+   {
+    "t": "عرفت إن القراية بتمنع الغلط.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-list-homework2",
+  "title": "اكتب ليستة الواجب",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#ef6c00",
+  "moral": "الليستة بتمنع النسيان",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق نسي واجب.",
+    "p": "a forgotten homework"
+   },
+   {
+    "t": "المعلم قال: «اكتب الليستة»",
+    "p": "a teacher advising"
+   },
+   {
+    "t": "طارق كتب واجباته.",
+    "p": "a written list"
+   },
+   {
+    "t": "خلّص كل حاجة.",
+    "p": "all done"
+   },
+   {
+    "t": "عرف إن الليستة بتمنع النسيان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-father-explain2",
+  "title": "اطلب من بابا يشرح",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "الشرح بيسهّل",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة مكانتش فاهمة درس.",
+    "p": "a hard lesson"
+   },
+   {
+    "t": "طلبت من بابا يشرح.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "بابا شرح بالرسم.",
+    "p": "a father drawing"
+   },
+   {
+    "t": "منة فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن الشرح بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-count-sides2",
+  "title": "عد أضلاع الشكل",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "كل شكل ليه أضلاع",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رسم مثلث.",
+    "p": "a triangle"
+   },
+   {
+    "t": "فادي عد أضلاعه.",
+    "p": "counting sides"
+   },
+   {
+    "t": "لقى ٣ أضلاع.",
+    "p": "three sides"
+   },
+   {
+    "t": "عد المربع كمان.",
+    "p": "a square"
+   },
+   {
+    "t": "عرف إن كل شكل ليه أضلاع.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

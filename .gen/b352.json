@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-water-plant2",
+  "title": "اسقي الزرع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#3949ab",
+  "moral": "الزرع محتاج رعاية",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "الزرع في البلكونة كان دايب.",
+    "p": "a wilting plant"
+   },
+   {
+    "t": "هنا جابت مية.",
+    "p": "a girl with water"
+   },
+   {
+    "t": "سقت الزرع.",
+    "p": "watering a plant"
+   },
+   {
+    "t": "الزرع رجع أخضر.",
+    "p": "a green plant"
+   },
+   {
+    "t": "عرفت إن الزرع محتاج رعاية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-pencil-case2",
+  "title": "متاخدش مقلمة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذنها",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير خد مقلمة زميله.",
+    "p": "a pencil case taken"
+   },
+   {
+    "t": "زميله دور عليها.",
+    "p": "a classmate searching"
+   },
+   {
+    "t": "أمير رجّعها وقال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "زميله سامحه.",
+    "p": "a classmate forgiving"
+   },
+   {
+    "t": "عرف إن الحاجة بإذنها.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-glass2",
+  "title": "اعتذر لو كسرت حاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#c62828",
+  "moral": "الصدق أحسن من التخفي",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كسرت كوباية.",
+    "p": "a broken glass"
+   },
+   {
+    "t": "خافت تقول.",
+    "p": "a scared girl"
+   },
+   {
+    "t": "قالت لماما: «آسف، أنا كسرتها»",
+    "p": "a girl admitting"
+   },
+   {
+    "t": "ماما ساعدتها تنضّف.",
+    "p": "cleaning together"
+   },
+   {
+    "t": "عرفت إن الصدق أحسن من التخفي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-cake-friend2",
+  "title": "شارك الكيكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#ef6c00",
+  "moral": "الحلو بيحلى سوا",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي جاب كيكة.",
+    "p": "a cake"
+   },
+   {
+    "t": "زميله مكانش عنده حاجة.",
+    "p": "a classmate with nothing"
+   },
+   {
+    "t": "رامي قسمها معاه.",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "two boys eating"
+   },
+   {
+    "t": "عرف إن الحلو بيحلى سوا.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-aunt-phone2",
+  "title": "سلّم على خالتك في التليفون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#00897b",
+  "moral": "السلام بيوصل بالصوت",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتتكلم مع خالتها.",
+    "p": "a mother on the phone"
+   },
+   {
+    "t": "نور خدت التليفون.",
+    "p": "a girl taking the phone"
+   },
+   {
+    "t": "قالت: «إزيك يا خالتي»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "خالتها فرحت.",
+    "p": "an aunt happy"
+   },
+   {
+    "t": "عرفت إن السلام بيوصل بالصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

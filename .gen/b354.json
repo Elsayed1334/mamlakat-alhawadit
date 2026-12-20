@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-socket2",
+  "title": "متلعبش في الفيشة",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#c62828",
+  "moral": "الكهربا مش لعبة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيقرّب حاجة من الفيشة.",
+    "p": "a socket"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "ماما شرحتله الخطر.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن الكهربا مش لعبة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-lean-chair2",
+  "title": "متتمايلش على الكرسي",
+  "cat": "أمان",
+  "emoji": "🪑",
+  "color": "#455a64",
+  "moral": "الكرسي بيتقلب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى كانت بتتمايل على الكرسي.",
+    "p": "leaning on a chair"
+   },
+   {
+    "t": "الكرسي كاد يتقلب.",
+    "p": "a tipping chair"
+   },
+   {
+    "t": "المعلمة قالت: «اقعدي عدل»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "سلمى قعدت عدل.",
+    "p": "a girl sitting straight"
+   },
+   {
+    "t": "عرفت إن الكرسي بيتقلب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-dirty-hands2",
+  "title": "متاكلش بإيد متوسخة",
+  "cat": "صحة",
+  "emoji": "🍞",
+  "color": "#6a1b9a",
+  "moral": "الإيد الوسخة بتنقل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان بيلعب في التراب.",
+    "p": "playing in dust"
+   },
+   {
+    "t": "كان هيمسك أكل.",
+    "p": "about to eat"
+   },
+   {
+    "t": "غسل إيده الأول.",
+    "p": "washing hands"
+   },
+   {
+    "t": "أكل وهو مطمن.",
+    "p": "eating safely"
+   },
+   {
+    "t": "عرف إن الإيد الوسخة بتنقل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-early-school-day2",
+  "title": "نام بدري عشان المدرسة",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#5e35b1",
+  "moral": "النوم بيجهز الصبح",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور سهّرت على التابلت.",
+    "p": "late screen time"
+   },
+   {
+    "t": "الصبح كانت تعبانة.",
+    "p": "a tired morning"
+   },
+   {
+    "t": "ماما قالت: «نامي بدري»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نامت بدري وقامت نشيطة.",
+    "p": "a fresh girl"
+   },
+   {
+    "t": "عرفت إن النوم بيجهز الصبح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-medicine2",
+  "title": "متاخدش دوا من غير ماما",
+  "cat": "أمان",
+  "emoji": "💊",
+  "color": "#0097a7",
+  "moral": "الدوا بجرعة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لقى دوا على الترابيزة.",
+    "p": "medicine on a table"
+   },
+   {
+    "t": "كان هيفتحه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «الدوا بميعاد وجرعة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير سابه.",
+    "p": "a boy leaving it"
+   },
+   {
+    "t": "عرف إن الدوا بجرعة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

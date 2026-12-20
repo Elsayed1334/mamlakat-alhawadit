@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sugar-water-thick",
+  "title": "السكر والمية",
+  "cat": "علم",
+  "emoji": "🍯",
+  "color": "#f9a825",
+  "moral": "السكر بيكثّف المية",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت سكر كتير في كوباية مية وحرّكت.",
+    "p": "lots of sugar in water"
+   },
+   {
+    "t": "المية بقت تقيلة وتلزق.",
+    "p": "thick water"
+   },
+   {
+    "t": "سألت: «المية بقت تقيلة ليه؟»",
+    "p": "a girl stirring"
+   },
+   {
+    "t": "ماما قالت: «السكر داب فيها فزود كثافتها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الذايب بيغير المية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-paper-bridge",
+  "title": "المغناطيس والورق",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من رق",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط ورقة على مشبك.",
+    "p": "paper on a clip"
+   },
+   {
+    "t": "قرّب مغناطيس من فوق الورقة، المشبك اتحرك.",
+    "p": "a clip moving under paper"
+   },
+   {
+    "t": "سأل: «المشبك اتحرك من ورا الورق ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من الورق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من الرقايق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cup-spoon-reflect",
+  "title": "الكوباية والمعلقة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "السطح المنحني بيقلب",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة بصّت في كوباية فيها معلقة.",
+    "p": "a spoon in a glass"
+   },
+   {
+    "t": "شافت وشها مقلوب.",
+    "p": "a reversed face"
+   },
+   {
+    "t": "سألت: «وشي مقلوب ليه؟»",
+    "p": "a girl looking at a spoon"
+   },
+   {
+    "t": "ماما قالت: «السطح المنحني بيعكس الصورة مقلوبة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيغير الصورة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-inside",
+  "title": "الصوت من جوه",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#7b1fa2",
+  "moral": "الداخل بيرن أكتر",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على صندوق من برا.",
+    "p": "tapping a box outside"
+   },
+   {
+    "t": "فتح الصندوق وطق من جوه، الصوت كان أعلى.",
+    "p": "tapping inside"
+   },
+   {
+    "t": "سأل: «من جوه أعلى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الحوائط بترجع الصوت فبيتجمع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحوائط بتعكس الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-window-bars",
+  "title": "الشباك الحديد والظل",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#455a64",
+  "moral": "الفراغات بترسم الظل",
+  "chars": "a ten-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا شافت ظل شباك حديد على الأرض.",
+    "p": "a window shadow"
+   },
+   {
+    "t": "الظل كان فيه خطوط ونور.",
+    "p": "a striped shadow"
+   },
+   {
+    "t": "سألت: «الخطوط دي إيه؟»",
+    "p": "a girl looking at a shadow"
+   },
+   {
+    "t": "ماما قالت: «الحديد بيمنع النور، والفراغ بيعديه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيرسم شكل الجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

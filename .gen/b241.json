@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-cup-freeze-expand",
+  "title": "المية والتجمد",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "المية بتكبر وهي بتجمد",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر ملأ كوباية مية للحافة وحطها في الفريزر.",
+    "p": "a full cup in a freezer"
+   },
+   {
+    "t": "لما جمدت، المية طلعت فوق الحافة.",
+    "p": "ice above the rim"
+   },
+   {
+    "t": "سأل: «المية كبرت ليه؟»",
+    "p": "a boy looking at a cup"
+   },
+   {
+    "t": "بابا قال: «المية بتتمدد وهي بتجمد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن التجمد بيكبّر الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-oil-mix-shake",
+  "title": "الملح والزيت",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#ef6c00",
+  "moral": "الملح بيتقلب في الزيت",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت ملح في زيت ورجّت الكوباية.",
+    "p": "salt in oil"
+   },
+   {
+    "t": "الملح فضل تحت ومش داب.",
+    "p": "salt at the bottom"
+   },
+   {
+    "t": "سألت: «الملح مش داب ليه؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «الملح بيدوب في المية مش في الزيت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل سايل بيذوّب حاجات معينة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "mirror-water-reflect",
+  "title": "المراية والمية",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#1565c0",
+  "moral": "المية الساكنة بترجع الصورة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "شريف بص في مية ساكنة وشاف صورته.",
+    "p": "a reflection in still water"
+   },
+   {
+    "t": "حدف حجر، الصورة اتكسرت.",
+    "p": "ripples in water"
+   },
+   {
+    "t": "سأل: «الصورة اتكسرت ليه؟»",
+    "p": "a boy looking at water"
+   },
+   {
+    "t": "بابا قال: «الحركة بتكسر سطح المية الناعم»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الساكن بيعكس أوضح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-two-poles",
+  "title": "المغناطيس والقطبين",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "القطبين المختلفين بيتجذبوا",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة قرّبت مغناطيسين من بعض.",
+    "p": "two magnets"
+   },
+   {
+    "t": "مرة اتجذبوا ومرة اتنافروا.",
+    "p": "attracting and repelling"
+   },
+   {
+    "t": "سألت: «مرة كده ومرة كده ليه؟»",
+    "p": "a girl with magnets"
+   },
+   {
+    "t": "ماما قالت: «القطبين المختلفين بيتجذبوا، والمتشابهين بيتنافروا»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس ليه قطبين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bell-glass",
+  "title": "الكوباية والرنة",
+  "cat": "علم",
+  "emoji": "🥂",
+  "color": "#6d4c41",
+  "moral": "الزجاج بيرن طويل",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على كوباية زجاج، الرنة طولت.",
+    "p": "a ringing glass"
+   },
+   {
+    "t": "طق على كوباية بلاستيك، الصوت كان قصير.",
+    "p": "a dull plastic sound"
+   },
+   {
+    "t": "سأل: «الزجاج بيرن أطول ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الزجاج بيهتز لفترة أطول»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المادة بتحدد مدة الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

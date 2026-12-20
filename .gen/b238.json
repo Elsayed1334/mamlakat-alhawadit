@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-luggage",
+  "title": "ساعد في شنطة السفر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧳",
+  "color": "#3949ab",
+  "moral": "الشيل مع أهلك عادة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان بيجهز شنطة سفر تقيلة.",
+    "p": "a heavy suitcase"
+   },
+   {
+    "t": "كان لوحده والشنطة تقيلة.",
+    "p": "a father alone"
+   },
+   {
+    "t": "أمير قال: «أشيل الطرف التاني»",
+    "p": "a boy helping with a suitcase"
+   },
+   {
+    "t": "طلعوا الشنطة للعربية.",
+    "p": "a suitcase in a car"
+   },
+   {
+    "t": "عرف إن الشيل مع أهله عادة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-photo-people",
+  "title": "متصورش الناس من غير إذن",
+  "cat": "قيم وأخلاق",
+  "emoji": "📷",
+  "color": "#6a1b9a",
+  "moral": "الصورة حق صاحبها",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, in a park",
+  "pages": [
+   {
+    "t": "سلمى صورت ناس في الجنينة من غير ما تسأل.",
+    "p": "a girl taking photos"
+   },
+   {
+    "t": "الناس اتضايقت.",
+    "p": "people upset"
+   },
+   {
+    "t": "ماما قالت: «الصورة محتاجة إذن»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى مسحت الصور ومبقتش تصور حد من غير إذن.",
+    "p": "a girl deleting photos"
+   },
+   {
+    "t": "عرفت إن الصورة حق صاحبها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-said-secret",
+  "title": "اعتذر لو قلت سر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#c62828",
+  "moral": "السر أمانة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق قال سر صاحبه لزميل تاني.",
+    "p": "a boy telling a secret"
+   },
+   {
+    "t": "السر انتشر وصاحبه زعل جداً.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "طارق قال: «آسف، غلطت ومش هتكرر»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه قال: «مش هقولك سر تاني»",
+    "p": "a friend explaining"
+   },
+   {
+    "t": "عرف إن السر أمانة.",
+    "p": "a boy thinking"
+   }
+  ]
+ },
+ {
+  "id": "share-gum-friend",
+  "title": "شارك اللبانة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍬",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي كان معاه لبانة واحدة.",
+    "p": "one piece of gum"
+   },
+   {
+    "t": "صاحبه قال إنه عايز واحدة.",
+    "p": "a friend asking"
+   },
+   {
+    "t": "رامي قسمها نصين وقال: «خد نص»",
+    "p": "a boy sharing gum"
+   },
+   {
+    "t": "ضحكوا الاتنين.",
+    "p": "two boys laughing"
+   },
+   {
+    "t": "عرف إن القليل بيتقسم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-grandfather-morning",
+  "title": "صبّح على جدك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#00897b",
+  "moral": "السلام بيبدأ اليوم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "جدها كان قاعد في البلكونة الصبح.",
+    "p": "a grandfather on a balcony"
+   },
+   {
+    "t": "هنا عدت من جنبه من غير كلمة.",
+    "p": "a girl passing"
+   },
+   {
+    "t": "ماما قالت: «صبّحي على جدك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هنا رجعت وقالت: «صباح الخير يا جدي»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "عرفت إن السلام بيبدأ اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

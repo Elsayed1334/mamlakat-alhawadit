@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-on-road",
+  "title": "متلعبش في الشارع",
+  "cat": "أمان",
+  "emoji": "🛣️",
+  "color": "#c62828",
+  "moral": "الشارع للعربيات",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب كورة في الشارع.",
+    "p": "a boy playing on a street"
+   },
+   {
+    "t": "عربية جت بسرعة وفرملت.",
+    "p": "a car braking"
+   },
+   {
+    "t": "السواق قال: «الشارع مش ملعب»",
+    "p": "a driver explaining"
+   },
+   {
+    "t": "أمير راح يلعب في الساحة.",
+    "p": "a boy playing in a yard"
+   },
+   {
+    "t": "عرف إن الشارع للعربيات.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-electric-pole",
+  "title": "متلمسش عمود الكهربا",
+  "cat": "أمان",
+  "emoji": "⚡",
+  "color": "#455a64",
+  "moral": "الكهربا مش بتشوف",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان بيلعب جنب عمود كهربا.",
+    "p": "an electric pole"
+   },
+   {
+    "t": "مد إيده عشان يتسند عليه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "بابا قال: «العمود ده فيه كهربا، ابعد عنه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق بعد ووقف بعيد.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرفت إن الكهربا مش بتشوف.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-money",
+  "title": "اغسل إيدك بعد الفلوس",
+  "cat": "صحة",
+  "emoji": "💵",
+  "color": "#0097a7",
+  "moral": "الفلوس بتتنقل بين إيدين",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at a shop",
+  "pages": [
+   {
+    "t": "نور خدت الباقي من البياع.",
+    "p": "change from a vendor"
+   },
+   {
+    "t": "راحت تاكل على طول.",
+    "p": "a girl going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك بعد الفلوس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها وبعدين أكلت.",
+    "p": "a girl with clean hands"
+   },
+   {
+    "t": "عرفت إن الفلوس بتتنقل بين إيدين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-dropped-food",
+  "title": "متاكلش حاجة وقعت",
+  "cat": "صحة",
+  "emoji": "🍞",
+  "color": "#6a1b9a",
+  "moral": "الأرض فيها جراثيم",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "لقمة رامي وقعت على الأرض.",
+    "p": "food on the floor"
+   },
+   {
+    "t": "كان عايز ياكلها زي ما هي.",
+    "p": "a boy reaching for food"
+   },
+   {
+    "t": "ماما قالت: «اللي وقع على الأرض بيتجابش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي رماها وجاب واحدة تانية.",
+    "p": "a boy taking new food"
+   },
+   {
+    "t": "عرفت إن الأرض فيها جراثيم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-on-time-school",
+  "title": "نوم في ميعاد",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#0277bd",
+  "moral": "النوم المنتظم بيبني اليوم",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتنام في أوقات مختلفة.",
+    "p": "a girl sleeping at odd times"
+   },
+   {
+    "t": "الصبح كانت تعبانة ومش قادرة تصحى.",
+    "p": "a tired girl"
+   },
+   {
+    "t": "ماما قالت: «نوم في نفس الميعاد كل يوم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تنام في ميعاد وتصحى نشيطة.",
+    "p": "a rested girl"
+   },
+   {
+    "t": "عرفت إن النوم المنتظم بيبني اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

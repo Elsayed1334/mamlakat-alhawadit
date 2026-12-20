@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-papers-teacher",
+  "title": "شيل الورق",
+  "cat": "قيم وأخلاق",
+  "emoji": "📄",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة بتفرق",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة كانت شايلة ورق كتير للفصل.",
+    "p": "a teacher with papers"
+   },
+   {
+    "t": "الورق كاد يطير من إيدها.",
+    "p": "papers almost falling"
+   },
+   {
+    "t": "سلمى قالت: «أشيل نصهم»",
+    "p": "a girl helping"
+   },
+   {
+    "t": "وصلوا الورق للفصل من غير ما يطير.",
+    "p": "papers delivered"
+   },
+   {
+    "t": "عرفت إن مساعدة صغيرة بتفرق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-tease-name",
+  "title": "متناديش حد بلقب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏷️",
+  "color": "#c62828",
+  "moral": "اللقب بيوجع",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بينادي زميله بلقب بيزعله.",
+    "p": "a boy calling a nickname"
+   },
+   {
+    "t": "الزميل سكت ومبقاش يلعب معاه.",
+    "p": "a quiet classmate"
+   },
+   {
+    "t": "المعلمة قالت: «الاسم بيحبّه صاحبه»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "أمير اعتذر وبقى يناديه باسمه.",
+    "p": "two boys together"
+   },
+   {
+    "t": "عرف إن اللقب بيوجع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-cup",
+  "title": "اعتذر لو كسرت كوباية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيعوّض الغلط",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كسر كوباية وهو بيلعب في المطبخ.",
+    "p": "a broken glass"
+   },
+   {
+    "t": "الكوباية كانت بتاعة ماما.",
+    "p": "a mother's cup"
+   },
+   {
+    "t": "طارق قال: «آسف، أنا كسرتها، هجمع القزاز»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "جمع القزاز بحذر وماما سامحته.",
+    "p": "a cleaned floor"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض الغلط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-question-answer",
+  "title": "شارك إجابتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#00897b",
+  "moral": "الشرح بيثبت الفهم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة سألت سؤال صعب.",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "هنا عرفت الإجابة.",
+    "p": "a girl knowing the answer"
+   },
+   {
+    "t": "زميلها اللي جنبها مش فاهم.",
+    "p": "a confused classmate"
+   },
+   {
+    "t": "هنا شرحت له الإجابة بهدوء.",
+    "p": "two children talking"
+   },
+   {
+    "t": "عرفت إن الشرح بيثبت الفهم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-return",
+  "title": "رحّب بجارك الراجع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏡",
+  "color": "#455a64",
+  "moral": "الترحيب بيسعد",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارهم رجع من السفر بعد أسبوعين.",
+    "p": "a neighbor returning"
+   },
+   {
+    "t": "رامي كان في الشارع ولقاه.",
+    "p": "a boy in a street"
+   },
+   {
+    "t": "رامي قال: «حمد لله على السلامة يا عم»",
+    "p": "a boy greeting a neighbor"
+   },
+   {
+    "t": "الجار ابتسم وقال: «ربنا يخليك»",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرفت إن الترحيب بيسعد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

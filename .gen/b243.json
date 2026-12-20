@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-numbers-words",
+  "title": "الأرقام بالكلام",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "الاسم بيثبت الرقم",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت تعرف الأرقام بس مش تنطقها.",
+    "p": "a girl with numbers"
+   },
+   {
+    "t": "ماما قالت الأرقام بالكلام.",
+    "p": "a mother naming numbers"
+   },
+   {
+    "t": "نور بقت تقول «خمسة» و«ستة».",
+    "p": "a girl saying numbers"
+   },
+   {
+    "t": "ساعدت ماما في عد الحاجات.",
+    "p": "a girl counting"
+   },
+   {
+    "t": "عرفت إن الاسم بيثبت الرقم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shape-draw",
+  "title": "ارسم الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيرتب النظر",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيرسم خطوط عشوائية.",
+    "p": "random lines"
+   },
+   {
+    "t": "بابا قال: «ارسم دايرة ومربع ومثلث»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير رسم الأشكال واحد واحد.",
+    "p": "a boy drawing shapes"
+   },
+   {
+    "t": "بقى يعرف الأشكال بسرعة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الرسم بيرتب النظر.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-weather-today",
+  "title": "الجو النهارده",
+  "cat": "تعليمي",
+  "emoji": "🌤️",
+  "color": "#00897b",
+  "moral": "الملاحظة بتقول الحقيقة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتخرج من غير ما تبص للجو.",
+    "p": "a girl going out"
+   },
+   {
+    "t": "خرجت في مطر من غير مطرية.",
+    "p": "a girl in the rain"
+   },
+   {
+    "t": "ماما قالت: «بصي للسما قبل ما تنزلي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تبص للجو وتلبس على حسابه.",
+    "p": "a girl checking weather"
+   },
+   {
+    "t": "عرفت إن الملاحظة بتقول الحقيقة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-sign",
+  "title": "اكتب اسمك على كتبك",
+  "cat": "تعليمي",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "الاسم بيحفظ الحاجة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "كتب طارق اتلخبطت مع كتب زميله.",
+    "p": "mixed up books"
+   },
+   {
+    "t": "مكانوش مكتوب عليهم اسم.",
+    "p": "blank book covers"
+   },
+   {
+    "t": "طارق كتب اسمه على كل كتاب.",
+    "p": "a boy writing his name"
+   },
+   {
+    "t": "بقى يلاقي كتبه بسرعة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيحفظ الحاجة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-time-safely",
+  "title": "اسأل عن الوقت",
+  "cat": "تعليمي",
+  "emoji": "⏰",
+  "color": "#6d4c41",
+  "moral": "السؤال بأدب بيتقبل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "هنا عايزة تعرف الوقت ومفيش ساعة.",
+    "p": "a girl without a watch"
+   },
+   {
+    "t": "سألت زميلتها بصوت عالي.",
+    "p": "a girl asking loudly"
+   },
+   {
+    "t": "المعلمة قالت: «اسألي بهدوء وبعد الحصة»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "هنا سألت بهدوء وعرفت الوقت.",
+    "p": "a girl asking politely"
+   },
+   {
+    "t": "عرفت إن السؤال بأدب بيتقبل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

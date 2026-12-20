@@ -1,0 +1,162 @@
+[
+ {
+  "id": "water-surface-tension",
+  "title": "الدبوس بيعوم",
+  "cat": "علم",
+  "emoji": "📌",
+  "color": "#0277bd",
+  "moral": "سطح المية ليه قوة خفية",
+  "chars": "an eight-year-old Egyptian girl named Radwa in a purple dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "رضوى حطت دبوس معدني في كباية مية فغرق على طول.",
+    "p": "a metal pin sinking in a glass of water"
+   },
+   {
+    "t": "بابا قال: «جرّبي تحطيه على منديل ورقي فوق المية»",
+    "b": "على المنديل",
+    "p": "a father showing a paper tissue on water"
+   },
+   {
+    "t": "المنديل غرق، والدبوس فضل عايم على السطح.",
+    "p": "a pin floating on water surface"
+   },
+   {
+    "t": "بابا قال: «سطح المية مشدود زي غطا خفيف»",
+    "p": "a father pointing at water surface"
+   },
+   {
+    "t": "عرفت إن في قوى خفية بتمسك حاجات فوق المية.",
+    "p": "a girl smiling at a floating pin"
+   }
+  ]
+ },
+ {
+  "id": "seed-in-dark",
+  "title": "البذرة في الضلمة",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "النبات محتاج ضوء عشان يبقى أخضر",
+  "chars": "a nine-year-old Egyptian boy named Khalil in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "خليل زرع حبتين فول في كبابتين.",
+    "p": "two cups with bean seeds on a table"
+   },
+   {
+    "t": "حط واحدة جنب الشباك وواحدة في درج مقفول.",
+    "p": "a cup on a windowsill and a cup in a dark drawer"
+   },
+   {
+    "t": "اللي في الضلمة طلع طويل بس لونه أصفر ضعيف.",
+    "b": "أصفر!",
+    "p": "a pale yellow sprout in the dark"
+   },
+   {
+    "t": "اللي جنب الشباك طلع أخضر وقوي.",
+    "p": "a green healthy sprout on a windowsill"
+   },
+   {
+    "t": "عرف إن النبات محتاج ضوء مش مية بس.",
+    "p": "a boy comparing two sprouts"
+   }
+  ]
+ },
+ {
+  "id": "ice-salt",
+  "title": "الملح والتلج",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "حاجة بسيطة بتغيّر سرعة الحاجة",
+  "chars": "a seven-year-old Egyptian girl named Darin in a green dress, at home",
+  "pages": [
+   {
+    "t": "دارين حطت مكعب تلج في طبقين.",
+    "p": "two plates each with an ice cube"
+   },
+   {
+    "t": "حطت ملح على واحد منهم وسابت التاني.",
+    "p": "salt poured on one ice cube"
+   },
+   {
+    "t": "اللي عليه ملح حل أسرع بكتير.",
+    "b": "حل بسرعة",
+    "p": "melted ice in one plate"
+   },
+   {
+    "t": "بابا قال: «الملح بيخلي التلج يحل أسرع»",
+    "p": "a father explaining salt and ice"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة بتغيّر السرعة.",
+    "p": "a girl watching the two plates"
+   }
+  ]
+ },
+ {
+  "id": "hand-warm-water",
+  "title": "إيدك في المية",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#c2185b",
+  "moral": "إحساسك بيعتمد على اللي قبله",
+  "chars": "an eight-year-old Egyptian boy named Wissam in a blue t-shirt, in a home kitchen",
+  "pages": [
+   {
+    "t": "وسام حط إيده في مية سخنة شوية، وبعدها في مية عادية.",
+    "p": "a boy putting his hand in warm water"
+   },
+   {
+    "t": "حس إن المية العادية ساقعة جدًا.",
+    "p": "a boy touching water in a bowl"
+   },
+   {
+    "t": "بابا قال: «حط إيدك التانية في مية تلج وبعدين في العادية»",
+    "b": "جرّب التانية",
+    "p": "a father showing two bowls of water"
+   },
+   {
+    "t": "الإيد التانية حسّت إن المية العادية دافية.",
+    "p": "a boy comparing two hands in water"
+   },
+   {
+    "t": "عرف إن الإحساس بيعتمد على اللي كان قبله، مش على المية بس.",
+    "p": "a boy smiling with two bowls of water"
+   }
+  ]
+ },
+ {
+  "id": "rain-cloud-cotton",
+  "title": "سحابة من قطن",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#0277bd",
+  "moral": "المية بتطلع لفوق وترجع تحت",
+  "chars": "a six-year-old Egyptian girl named Salma in a pink dress, at home",
+  "pages": [
+   {
+    "t": "المعلمة عملت سحابة من قطن وحطت فوقها مية بلون.",
+    "p": "cotton cloud with blue water drops"
+   },
+   {
+    "t": "المية بدأت تنقط من تحت القطن.",
+    "p": "water dripping from cotton"
+   },
+   {
+    "t": "قالت: «زي السحابة لما تتملي مية، بتمطر»",
+    "b": "بتمطر",
+    "p": "a teacher showing a cotton cloud experiment"
+   },
+   {
+    "t": "سلمى عملت التجربة في البيت تاني.",
+    "p": "a girl repeating the cloud experiment at home"
+   },
+   {
+    "t": "عرفت إن المية بتطلع فوق وترجع تحت تاني.",
+    "p": "a girl smiling at her cotton cloud"
+   }
+  ]
+ }
+]

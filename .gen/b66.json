@@ -1,0 +1,162 @@
+[
+ {
+  "id": "hang-bag",
+  "title": "علّق شنطتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#1565c0",
+  "moral": "الشنطة على الأرض بتتلكك وبتتعطل",
+  "chars": "a seven-year-old Egyptian boy named Samir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "سمير كان بيرمي شنطته على الأرض أول ما يدخل.",
+    "p": "a school bag on the floor at home"
+   },
+   {
+    "t": "حد خبط في الشنطة ووقع، والكتب اتبعترت.",
+    "p": "a bag knocked over with books spilled"
+   },
+   {
+    "t": "بابا قال: «الشنطة ليها علاقة، علّقها أول ما تدخل»",
+    "b": "علّقها",
+    "p": "a father pointing at a wall hook"
+   },
+   {
+    "t": "سمير بقى يعلق شنطته كل يوم.",
+    "p": "a boy hanging his school bag on a hook"
+   },
+   {
+    "t": "الشنطة بقت مرتبة ومحدش بيتعثر، وعرف إن المكان المخصص بيريح.",
+    "p": "a tidy entrance with a bag on a hook"
+   }
+  ]
+ },
+ {
+  "id": "sit-properly",
+  "title": "اقعد عدل",
+  "cat": "صحة",
+  "emoji": "🪑",
+  "color": "#00838f",
+  "moral": "قعدتك الصح بتريح ضهرك",
+  "chars": "a seven-year-old Egyptian girl named Nira in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "نيرة كانت بتقعد على الكرسي بضهرها محني طول الحصة.",
+    "p": "a girl slouching at a school desk"
+   },
+   {
+    "t": "آخر اليوم كان ضهرها بيوجعها.",
+    "p": "a girl holding her back after school"
+   },
+   {
+    "t": "المعلمة قالت: «اقعدي عدل، ضهرك على الكرسي ورجليك على الأرض»",
+    "b": "اقعدي عدل",
+    "p": "a teacher showing a girl how to sit"
+   },
+   {
+    "t": "نيرة بقت تظبط قعدتها كل شوية.",
+    "p": "a girl sitting upright at a desk"
+   },
+   {
+    "t": "الوجع خف، وعرفت إن القعدة الصح جزء من الراحة.",
+    "p": "a girl smiling while sitting properly in class"
+   }
+  ]
+ },
+ {
+  "id": "help-teacher-distribute",
+  "title": "وزّع الورق",
+  "cat": "قيم وأخلاق",
+  "emoji": "📄",
+  "color": "#ef6c00",
+  "moral": "مساعدة صغيرة بتوفر وقت على الفصل كله",
+  "chars": "an eight-year-old Egyptian boy named Sameh in a green t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتوزّع الورق على تلاتين طفل لوحدها.",
+    "p": "a teacher handing papers to many children"
+   },
+   {
+    "t": "سامح شاف إن ده بياخد وقت من الحصة.",
+    "p": "a boy watching a teacher distribute papers"
+   },
+   {
+    "t": "قام وقال: «أنا أوزّع النص التاني»",
+    "b": "أنا أساعد",
+    "p": "a boy taking papers from a teacher"
+   },
+   {
+    "t": "الورق خلص بسرعة والحصة كملت بدري.",
+    "p": "children holding papers in a classroom"
+   },
+   {
+    "t": "عرف إن المساعدة الصغيرة بتوفر وقت على الكل.",
+    "p": "a boy smiling at his teacher"
+   }
+  ]
+ },
+ {
+  "id": "no-running-stairs",
+  "title": "السلم مش ملعب",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#c62828",
+  "moral": "السلم بيتعب اللي بيجري عليه",
+  "chars": "a seven-year-old Egyptian boy named Abed in a red t-shirt, on the stairs of his building",
+  "pages": [
+   {
+    "t": "عابد كان بينزل السلم جري عشان يلحق أصحابه.",
+    "p": "a boy running down stairs"
+   },
+   {
+    "t": "رجلاه اتزحلقت وكاد يقع على الوش.",
+    "p": "a boy slipping on stairs holding the railing"
+   },
+   {
+    "t": "بابا قال: «السلم بيتنزل بالراحة وإيدك على السور»",
+    "b": "إيدك على السور",
+    "p": "a father holding a railing on stairs"
+   },
+   {
+    "t": "عابد بقى ينزل بهدوء وإيده على السور.",
+    "p": "a boy walking down stairs holding a railing"
+   },
+   {
+    "t": "مبقى بيقع، وعرف إن الاستعجال على السلم خطر.",
+    "p": "a boy walking safely down stairs"
+   }
+  ]
+ },
+ {
+  "id": "wash-bottle",
+  "title": "اغسل زمزمتك",
+  "cat": "صحة",
+  "emoji": "🧴",
+  "color": "#0277bd",
+  "moral": "الزمزمة اللي بتتغسل بتحمي اللي بيشرب منها",
+  "chars": "an eight-year-old Egyptian girl named Hanan in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "حنان كانت بتملا زمزمتها من غير ما تغسلها.",
+    "p": "a girl filling an unwashed water bottle"
+   },
+   {
+    "t": "بعد أيام الزمزمة بقت ريحتها مش حلوة.",
+    "p": "a water bottle with a bad smell"
+   },
+   {
+    "t": "ماما قالت: «اغسليها بمية وصابون كل يومين»",
+    "b": "اغسليها",
+    "p": "a mother washing a water bottle at a sink"
+   },
+   {
+    "t": "حنان بقت تغسل زمزمتها وتسيحها تنشف.",
+    "p": "a girl cleaning a water bottle in a kitchen"
+   },
+   {
+    "t": "المية بقت طعمها حلو، وعرفت إن النضافة مش للكوباية بس.",
+    "p": "a girl drinking from a clean bottle"
+   }
+  ]
+ }
+]

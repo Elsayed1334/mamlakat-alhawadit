@@ -1,0 +1,157 @@
+[
+ {
+  "id": "share-notes-class",
+  "title": "نوتة الدرس",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#3949ab",
+  "moral": "اللي معاك زيادة ينفع حد محتاج",
+  "chars": "a nine-year-old Egyptian girl named Nour in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "نور كانت بتكتب نوتة الدرس وزميلها كان غايب.",
+    "p": "a girl writing notes in class"
+   },
+   {
+    "t": "الزميل رجع ومش عارف الدرس.",
+    "p": "a boy with an empty notebook"
+   },
+   {
+    "t": "نور قالت: «خد النوتة وصوّرها»",
+    "p": "a girl handing notes"
+   },
+   {
+    "t": "الزميل قرا الدرس ولحق الفصل.",
+    "p": "a boy reading notes"
+   },
+   {
+    "t": "عرفت إن النوتة بتفيد اتنين.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-line",
+  "title": "متقطعش الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧍",
+  "color": "#00897b",
+  "moral": "الطابور بيمشي بالدور",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a green t-shirt, at a bakery",
+  "pages": [
+   {
+    "t": "طارق دخل الفرن ولقى طابور طويل.",
+    "p": "a queue at a bakery"
+   },
+   {
+    "t": "كان مستعجل وقرر يعدّي الناس.",
+    "p": "a boy stepping in front"
+   },
+   {
+    "t": "راجل قال: «كلنا مستعجلين، خد دورك»",
+    "p": "a man explaining"
+   },
+   {
+    "t": "طارق وقف آخر الطابور واستنى.",
+    "p": "a boy at the end of a line"
+   },
+   {
+    "t": "عرف إن الطابور بيمشي بالدور مش بالسرعة.",
+    "p": "a boy smiling with bread"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-bus",
+  "title": "سكوت الباص",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "الهدوء في الباص بيريح الكل",
+  "chars": "a nine-year-old Egyptian girl named Hala in a red dress, on a bus",
+  "pages": [
+   {
+    "t": "هالة كانت بتتكلم بصوت عالي في الباص.",
+    "p": "a girl talking loudly on a bus"
+   },
+   {
+    "t": "الناس كانت تعبانة وجاية من الشغل.",
+    "p": "tired passengers on a bus"
+   },
+   {
+    "t": "السواق قال: «خلي الصوت واطي شوية»",
+    "p": "a bus driver talking"
+   },
+   {
+    "t": "هالة بقت تتكلم بصوت واطي.",
+    "p": "a girl whispering on a bus"
+   },
+   {
+    "t": "عرفت إن الهدوء بيريح اللي حواليك.",
+    "p": "a girl smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "help-new-student",
+  "title": "الزميل الجديد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#6a1b9a",
+  "moral": "الترحيب بيخلي الغريب صاحب",
+  "chars": "a ten-year-old Egyptian boy named Rami in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طالب جديد جه الفصل ومش عارف حد.",
+    "p": "a new student standing alone"
+   },
+   {
+    "t": "كان قاعد لوحده في الفسحة.",
+    "p": "a boy eating alone"
+   },
+   {
+    "t": "رامي قعد جنبه وقال: «أنا رامي، تحب نلعب سوا؟»",
+    "p": "two boys talking"
+   },
+   {
+    "t": "الطالب الجديد بقى عنده صحاب.",
+    "p": "children playing together"
+   },
+   {
+    "t": "عرف إن الترحيب بيحول الغريب لصاحب.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "return-borrowed-tool",
+  "title": "رجّع اللي استلفته",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔧",
+  "color": "#ef6c00",
+  "moral": "اللي بتستلفه رجّعه نضيف",
+  "chars": "a nine-year-old Egyptian girl named Salma in a purple dress, at home",
+  "pages": [
+   {
+    "t": "سلمى استلفت مقص من جارتها.",
+    "p": "a girl holding scissors"
+   },
+   {
+    "t": "خلّصت شغلها ونسيت ترجّعه.",
+    "p": "scissors left on a table"
+   },
+   {
+    "t": "افتكرت ورجّعته نظيف ومعاها شكر.",
+    "p": "a girl returning scissors"
+   },
+   {
+    "t": "الجارة قالت: «أي وقت تحتاجيه»",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرفت إن الرجوع في وقته بيسيب ثقة.",
+    "p": "a girl smiling at a door"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wash-face-morning",
+  "title": "اغسل وشك",
+  "cat": "صحة",
+  "emoji": "🚿",
+  "color": "#0288d1",
+  "moral": "النضافة بتبدأ بالصبح",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف بيصحى وينزل على الفطار من غير ما يغسل وشه.",
+    "p": "a boy waking up"
+   },
+   {
+    "t": "عينيه كانت تقيلة ووشه تعبان.",
+    "p": "a sleepy face"
+   },
+   {
+    "t": "ماما قالت: «اغسل وشك عشان تصحى»",
+    "p": "a mother at a sink"
+   },
+   {
+    "t": "شريف غسل وشه وحس إنه صحي.",
+    "p": "a boy washing his face"
+   },
+   {
+    "t": "عرف إن النضافة بتبدأ بالصبح.",
+    "p": "a boy smiling at breakfast"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-fridge",
+  "title": "غطّي الأكل في التلاجة",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#00897b",
+  "moral": "الغطا بيحفظ الأكل والريحة",
+  "chars": "a ten-year-old Egyptian girl named Mona in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطّت طبق أكل في التلاجة من غير غطا.",
+    "p": "uncovered food in a fridge"
+   },
+   {
+    "t": "بعد شوية الأكل نشف وخد ريحة حاجة تانية.",
+    "p": "dry food with a smell"
+   },
+   {
+    "t": "منة غطّت الطبق وقالت: «مش هسيب أكل مكشوف»",
+    "p": "a girl covering food"
+   },
+   {
+    "t": "الأكل فضل طري وطعمه زي ما هو.",
+    "p": "covered food in a fridge"
+   },
+   {
+    "t": "عرفت إن الغطا بيحفظ الأكل والريحة.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "brush-teeth-night",
+  "title": "اغسل سنانك",
+  "cat": "صحة",
+  "emoji": "🪥",
+  "color": "#3949ab",
+  "moral": "غسل السنان بالليل بيحميها",
+  "chars": "a nine-year-old Egyptian boy named Fady in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بينام من غير ما يغسل سنانه.",
+    "p": "a boy going to bed"
+   },
+   {
+    "t": "سنانُه بدأت توجعه بعد أيام.",
+    "p": "a boy touching his teeth"
+   },
+   {
+    "t": "ماما قالت: «اغسل سنانك قبل النوم كل يوم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "فادي بقى يغسل سنانه كل ليلة.",
+    "p": "a boy brushing teeth"
+   },
+   {
+    "t": "عرف إن الوقاية أسهل من الوجع.",
+    "p": "a boy smiling at a sink"
+   }
+  ]
+ },
+ {
+  "id": "drink-milk-breakfast",
+  "title": "كوباية لبن",
+  "cat": "صحة",
+  "emoji": "🥛",
+  "color": "#ef6c00",
+  "moral": "الفطار بيقوي اليوم",
+  "chars": "an eight-year-old Egyptian girl named Hala in a pink dress, at home",
+  "pages": [
+   {
+    "t": "هالة كانت بتخرج من غير فطار.",
+    "p": "a girl leaving without breakfast"
+   },
+   {
+    "t": "في المدرسة حسّت بتعب ومش قادرة تركز.",
+    "p": "a tired girl in class"
+   },
+   {
+    "t": "ماما قالت: «الفطار وكوباية لبن بيقوّوك»",
+    "p": "a mother at a table"
+   },
+   {
+    "t": "هالة بقت تفطر كل يوم قبل المدرسة.",
+    "p": "a girl drinking milk"
+   },
+   {
+    "t": "عرفت إن الفطار بيقوّي يومها.",
+    "p": "a girl smiling at school"
+   }
+  ]
+ },
+ {
+  "id": "rest-after-play",
+  "title": "استراحة اللعب",
+  "cat": "صحة",
+  "emoji": "😌",
+  "color": "#5e35b1",
+  "moral": "الجسم محتاج راحة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a green t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "رامي لعب كورة ساعتين من غير راحة.",
+    "p": "a boy playing football"
+   },
+   {
+    "t": "حس بتعب شديد وضيق نفس.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "بابا قال: «اقعد واسترح وشرب مية»",
+    "p": "a father with water"
+   },
+   {
+    "t": "رامي استراح ورجع يلعب وهو أحسن.",
+    "p": "a boy resting in shade"
+   },
+   {
+    "t": "عرف إن الراحة جزء من اللعب.",
+    "p": "a boy smiling in a yard"
+   }
+  ]
+ }
+]

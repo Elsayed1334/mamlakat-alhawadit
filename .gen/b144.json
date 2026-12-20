@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-waste-paper",
+  "title": "الورق",
+  "cat": "قيم وأخلاق",
+  "emoji": "📄",
+  "color": "#2e7d32",
+  "moral": "الورق من شجرة، متكسرهوش",
+  "chars": "a nine-year-old Egyptian girl named Rana in a blue dress, at school",
+  "pages": [
+   {
+    "t": "رنا كانت بتاخد ورقة جديدة كل ما تغلط.",
+    "p": "a girl taking new paper"
+   },
+   {
+    "t": "الورق كان بيتكوم في السلة.",
+    "p": "a bin full of paper"
+   },
+   {
+    "t": "المعلمة قالت: «الورق من شجرة، استخدمه صح»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "رنا بقت تكتب على الوشين وتستخدم القليل.",
+    "p": "a girl writing on both sides"
+   },
+   {
+    "t": "عرفت إن التوفير بيحمي حاجة أكبر.",
+    "p": "a girl smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "say-thanks-pharmacist",
+  "title": "شكراً للصيدلي",
+  "cat": "قيم وأخلاق",
+  "emoji": "💊",
+  "color": "#0277bd",
+  "moral": "الشكر بيفرح اللي بيساعدك",
+  "chars": "a ten-year-old Egyptian boy named Youssef in a white t-shirt, at a pharmacy",
+  "pages": [
+   {
+    "t": "يوسف كان تعبان وراح الصيدلية.",
+    "p": "a boy at a pharmacy"
+   },
+   {
+    "t": "الصيدلي شرح له الدوا بهدوء.",
+    "p": "a pharmacist explaining"
+   },
+   {
+    "t": "يوسف قال: «شكراً، فهمت»",
+    "p": "a boy thanking a pharmacist"
+   },
+   {
+    "t": "الصيدلي ابتسم وقال: «سلامتك»",
+    "p": "a pharmacist smiling"
+   },
+   {
+    "t": "عرف إن الشكر بيفرح اللي بيساعد.",
+    "p": "a boy smiling with medicine"
+   }
+  ]
+ },
+ {
+  "id": "keep-promise-homework",
+  "title": "الواجب في وقته",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الواجب في وقته بيريّح",
+  "chars": "a nine-year-old Egyptian boy named Amir in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير وعد ماما إنه يعمل الواجب قبل العشا.",
+    "p": "a boy promising homework"
+   },
+   {
+    "t": "صحابه ندهوه يلعب، وكان نفسه يخرج.",
+    "p": "children playing outside"
+   },
+   {
+    "t": "أمير عمل الواجب الأول وبعدها خرج.",
+    "p": "a boy writing homework"
+   },
+   {
+    "t": "ماما اطمنت وسمحت له يلعب براحته.",
+    "p": "a boy smiling outside"
+   },
+   {
+    "t": "عرف إن الوعد في وقته بيريّح الطرفين.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-class",
+  "title": "كرسي جنبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "سيب مكان للي جاي",
+  "chars": "an eight-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا حطت شنطتها على الكرسي اللي جنبها.",
+    "p": "a girl with a bag on a chair"
+   },
+   {
+    "t": "زميلة جت ومفيش كرسي فاضي.",
+    "p": "a girl standing with books"
+   },
+   {
+    "t": "هنا شالت الشنطة وقالت: «اتفضلي اقعدي»",
+    "p": "a girl making space"
+   },
+   {
+    "t": "قعدوا سوا واتكلموا.",
+    "p": "two girls smiling"
+   },
+   {
+    "t": "عرفت إن مكان صغير بيفرق لحد.",
+    "p": "two girls in class"
+   }
+  ]
+ },
+ {
+  "id": "help-find-book",
+  "title": "كتاب ضايع",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#00897b",
+  "moral": "ساعد اللي بيدوّر",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at a library",
+  "pages": [
+   {
+    "t": "زميل كان بيدوّر على كتاب ومش لاقيه.",
+    "p": "a boy searching shelves"
+   },
+   {
+    "t": "كان محتاجه للواجب.",
+    "p": "books on shelves"
+   },
+   {
+    "t": "طارق قال: «أنا هدوّر معاك»",
+    "p": "two boys searching"
+   },
+   {
+    "t": "لقوه في الرف التاني وضحكوا.",
+    "p": "two boys with a book"
+   },
+   {
+    "t": "عرف إن دقيقة انتباه بتوفر تعب.",
+    "p": "two boys smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-dissolve-warm-cold",
+  "title": "الملح السخن والساقع",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#1565c0",
+  "moral": "السخونة بتسرّع الذوبان",
+  "chars": "a ten-year-old Egyptian girl named Lamia in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "لمياء حطّت ملح في مية ساقعة وملح في مية دافية.",
+    "p": "salt in cold and warm water"
+   },
+   {
+    "t": "الملح في الدافية سيح أسرع.",
+    "p": "salt dissolving quickly"
+   },
+   {
+    "t": "سألت: «السخونة بتسرّع الذوبان ليه؟»",
+    "p": "a girl looking at two glasses"
+   },
+   {
+    "t": "ماما قالت: «المية السخنة بتحرك أسرع فبتلمس الملح أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتسرّع التفاعل.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "water-cycle-cup",
+  "title": "الدورة في الكوباية",
+  "cat": "تعليمي",
+  "emoji": "💧",
+  "color": "#00838f",
+  "moral": "المية بتطير وترجع تاني",
+  "chars": "a nine-year-old Egyptian boy named Rami in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي حط مية في كوباية وغطاها بكيس شفاف وحطها في الشمس.",
+    "p": "a covered cup in the sun"
+   },
+   {
+    "t": "بان بخار على الكيس ونقط مية من جوه.",
+    "p": "condensation inside a bag"
+   },
+   {
+    "t": "سأل: «النقط دي جاية منين؟»",
+    "p": "a boy looking at a bag"
+   },
+   {
+    "t": "بابا قال: «المية طارت بخار، وبعدها رجعت نقط»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتلف دورة في الطبيعة.",
+    "p": "a boy smiling at a cup"
+   }
+  ]
+ },
+ {
+  "id": "sound-through-table",
+  "title": "الصوت في الترابيزة",
+  "cat": "علم",
+  "emoji": "🪵",
+  "color": "#6d4c41",
+  "moral": "الصوت بيمشي في الصلب",
+  "chars": "a ten-year-old Egyptian boy named Magdy in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماجدي خبط على الترابيزة وسمع الصوت.",
+    "p": "a boy tapping a table"
+   },
+   {
+    "t": "حط ودنه على الترابيزة وخبط تاني، الصوت بقى أوضح.",
+    "p": "an ear on a table"
+   },
+   {
+    "t": "سأل: «الصوت بيبان أوضح ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الخشب بينقل الاهتزاز أسرع من الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت بيمشي في المواد الصلبة.",
+    "p": "a boy smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "magnet-paper-clip",
+  "title": "المغناطيس",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "المغناطيس بيشد الحديد",
+  "chars": "a nine-year-old Egyptian girl named Nada in a green dress, at home",
+  "pages": [
+   {
+    "t": "ندى قرّبت مغناطيس من مشابك ورق، لزقوا فيه.",
+    "p": "paper clips sticking to a magnet"
+   },
+   {
+    "t": "قرّبته من ورق، مفيش حاجة لزقت.",
+    "p": "a magnet near paper"
+   },
+   {
+    "t": "سألت: «المشابك لزقت والورق لأ ليه؟»",
+    "p": "a girl looking at a magnet"
+   },
+   {
+    "t": "ماما قالت: «المغناطيس بيشد الحديد بس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس ليه أنواع معينة بيشدها.",
+    "p": "a girl smiling with a magnet"
+   }
+  ]
+ },
+ {
+  "id": "light-through-glass",
+  "title": "النور والمية",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "المية بتلف النور",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق حط كوباية مية في الشمس وشاف بقعة ضوء على الترابيزة.",
+    "p": "a glass of water in sunlight"
+   },
+   {
+    "t": "البقعة كانت ملوّنة شوية.",
+    "p": "colored light on a table"
+   },
+   {
+    "t": "سأل: «الضوء اتلون إزاي؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "بابا قال: «المية والكوباية بيفرقوا الضوء لألوانه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الضوء الأبيض فيه كل الألوان.",
+    "p": "a boy smiling with a glass"
+   }
+  ]
+ }
+]

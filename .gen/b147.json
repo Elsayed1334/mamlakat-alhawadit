@@ -1,0 +1,157 @@
+[
+ {
+  "id": "paper-boat-load",
+  "title": "القارب وحمله",
+  "cat": "علم",
+  "emoji": "⛵",
+  "color": "#1565c0",
+  "moral": "الشكل بيحدد الحمل",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر عمل قارب ورق وحطّه في طبق مية.",
+    "p": "a paper boat in water"
+   },
+   {
+    "t": "حطّ فيه عملات لحد ما غرق.",
+    "p": "a boat sinking with coins"
+   },
+   {
+    "t": "عمل قارب تاني أعرض وحمّل فيه أكتر.",
+    "p": "a wider boat carrying coins"
+   },
+   {
+    "t": "بابا قال: «القارب الأعرض بيشيل أكتر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيحدد الحمل اللي الحاجة تشيله.",
+    "p": "a boy smiling with a boat"
+   }
+  ]
+ },
+ {
+  "id": "water-drop-spread",
+  "title": "النقطة على الورق",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#00838f",
+  "moral": "الورق بيمتص المية",
+  "chars": "a nine-year-old Egyptian girl named Nour in a purple dress, at home",
+  "pages": [
+   {
+    "t": "نور حطّت نقطة مية على ورق نشاف ونقطة على ورق مصفّر.",
+    "p": "water drops on two papers"
+   },
+   {
+    "t": "النقطة على الورق النشاف انتشرت بسرعة.",
+    "p": "a drop spreading on paper"
+   },
+   {
+    "t": "سألت: «الانتشار مختلف ليه؟»",
+    "p": "a girl looking at paper"
+   },
+   {
+    "t": "ماما قالت: «الورق النشاف بيمتص أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل ورق ليه قدرة امتصاص.",
+    "p": "a girl smiling with paper"
+   }
+  ]
+ },
+ {
+  "id": "ice-color-melt",
+  "title": "التلج الملون",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#7b1fa2",
+  "moral": "اللون بيبان لما التلج يسيح",
+  "chars": "a ten-year-old Egyptian boy named Sherif in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف جمّد مية فيها لون في الفريزر.",
+    "p": "colored water freezing"
+   },
+   {
+    "t": "حط المكعب الملون في كوباية مية، وساح وبان اللون.",
+    "p": "color spreading from ice"
+   },
+   {
+    "t": "سأل: «اللون بان بعد السيحان ليه؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "بابا قال: «اللون كان محبوس في التلج، ولما ساح انتشر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحالة بتغير شكل الحاجة.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "cold-balloon-shrink",
+  "title": "البالون في التلاجة",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#0277bd",
+  "moral": "البرودة بتصغّر الهوا",
+  "chars": "a nine-year-old Egyptian girl named Rana in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رنا نفخت بالون وحطّته في التلاجة شوية.",
+    "p": "a balloon in a fridge"
+   },
+   {
+    "t": "لما طلّعته كان أصغر شوية.",
+    "p": "a smaller balloon"
+   },
+   {
+    "t": "سألت: «البالون صغر ليه؟»",
+    "p": "a girl holding a balloon"
+   },
+   {
+    "t": "ماما قالت: «الهوا جوه برد وانكمش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيتغير حجمه مع الحرارة.",
+    "p": "a girl smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "sound-distance-call",
+  "title": "الصوت من بعيد",
+  "cat": "علم",
+  "emoji": "📣",
+  "color": "#455a64",
+  "moral": "الصوت بيخف مع المسافة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "طارق نادى صاحبه من قريب، سمعه على طول.",
+    "p": "a boy calling nearby"
+   },
+   {
+    "t": "نادى من آخر الشارع، صاحبه بالعافية سمعه.",
+    "p": "a boy calling from far"
+   },
+   {
+    "t": "سأل: «الصوت بيخف ليه مع المسافة؟»",
+    "p": "a boy looking down a street"
+   },
+   {
+    "t": "بابا قال: «الصوت بينتشر وبيضعف وهو ماشي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت محتاج مسافة ينفع فيها.",
+    "p": "a boy smiling in a street"
+   }
+  ]
+ }
+]

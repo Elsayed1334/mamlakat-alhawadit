@@ -1,0 +1,157 @@
+[
+ {
+  "id": "metal-wood-heat",
+  "title": "الخشب والمعدن",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "المعدن بيسخن أسرع من الخشب",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط معلقة معدن ومعلقة خشب في شوربة سخنة.",
+    "p": "two spoons in hot soup"
+   },
+   {
+    "t": "بعد شوية، إيد المعدن سخنت والخشب لأ.",
+    "p": "hands touching two spoons"
+   },
+   {
+    "t": "سأل: «الاتنين في نفس الشوربة، واحد سخن ليه؟»",
+    "p": "a boy looking at spoons"
+   },
+   {
+    "t": "ماما قالت: «المعدن بينقل الحرارة أسرع من الخشب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل مادة ليها سرعة في نقل الحرارة.",
+    "p": "a boy smiling with spoons"
+   }
+  ]
+ },
+ {
+  "id": "ice-salt-freeze-water",
+  "title": "الملح والتلج",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0097a7",
+  "moral": "الملح والتلج بيعملوا برودة أقوى",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطّت تلج وملح في كيس وحواليه كيس مية.",
+    "p": "ice and salt around water"
+   },
+   {
+    "t": "المية في الكيس الصغير بدأت تتجمد.",
+    "p": "water freezing in a bag"
+   },
+   {
+    "t": "سألت: «المية اتجمدت إزاي من غير تلاجة؟»",
+    "p": "a girl looking at a bag"
+   },
+   {
+    "t": "ماما قالت: «الملح بيخلي التلج يسحب حرارة أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الخلط بين حاجتين بيغير الحرارة.",
+    "p": "a girl smiling at a bag"
+   }
+  ]
+ },
+ {
+  "id": "balloon-air-push",
+  "title": "البالون بيدفع",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الهوا الطالع بيدفع",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق بالون في عربية لعبة ونفخه.",
+    "p": "a balloon on a toy car"
+   },
+   {
+    "t": "ساب البالون، والعربية مشيت لوحدها.",
+    "p": "a toy car moving"
+   },
+   {
+    "t": "سأل: «العربية مشيت ليه؟»",
+    "p": "a boy watching a car"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي طلع دفع العربية في العكس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا لما يطلع بيدفع حاجة.",
+    "p": "a boy smiling at a car"
+   }
+  ]
+ },
+ {
+  "id": "paper-cup-heat",
+  "title": "كوباية الورق",
+  "cat": "علم",
+  "emoji": "☕",
+  "color": "#ef6c00",
+  "moral": "المية بتحمي الورق من النار",
+  "chars": "a nine-year-old Egyptian girl named Menna in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ماما حطّت كوباية ورق فيها مية على نار هادية.",
+    "p": "a paper cup of water over a flame"
+   },
+   {
+    "t": "الكوباية ما اتحرقتش والمية سخنت.",
+    "p": "a paper cup with hot water"
+   },
+   {
+    "t": "سألت منة: «الكوباية ما اتحرقتش ليه؟»",
+    "p": "a girl watching a cup"
+   },
+   {
+    "t": "ماما قالت: «المية بتاخد الحرارة قبل الورق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتحمي الورق من الحرارة.",
+    "p": "a girl smiling at a cup"
+   }
+  ]
+ },
+ {
+  "id": "shadow-colored-glass",
+  "title": "ظل ملون",
+  "cat": "علم",
+  "emoji": "🌈",
+  "color": "#0277bd",
+  "moral": "النور الملون بيعمل ظل ملون",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط كيس شفاف ملون قدام لمبة.",
+    "p": "a colored sheet in front of a lamp"
+   },
+   {
+    "t": "الضوء على الحيطة بقى ملون.",
+    "p": "colored light on a wall"
+   },
+   {
+    "t": "سأل: «الضوء اتلون إزاي؟»",
+    "p": "a boy looking at a wall"
+   },
+   {
+    "t": "بابا قال: «الكيس بيسيب لون ويمنع الباقي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الضوء الأبيض فيه ألوان كتير.",
+    "p": "a boy smiling at a wall"
+   }
+  ]
+ }
+]

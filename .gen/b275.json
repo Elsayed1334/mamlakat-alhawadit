@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-hot-cold-hands",
+  "title": "كوبايتين وإحساس",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الإحساس بيخدع",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت إيد في مية سخنة وإيد في مية ساقعة.",
+    "p": "hands in hot and cold water"
+   },
+   {
+    "t": "بعدين حطت الاتنين في مية وسط.",
+    "p": "hands in lukewarm water"
+   },
+   {
+    "t": "إيد قالت سخنة وإيد قالت ساقعة.",
+    "p": "two different feelings"
+   },
+   {
+    "t": "ماما قالت: «الإحساس بيتقارن باللي قبله»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الإحساس مش دايماً دقيق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-roll",
+  "title": "المغناطيس والمشبك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتحرك الحاجة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط مشبك على ورقة وقرّب مغناطيس من تحت.",
+    "p": "a clip on paper"
+   },
+   {
+    "t": "المشبك اتدحرج ناحية المغناطيس.",
+    "p": "a clip rolling"
+   },
+   {
+    "t": "سأل: «المشبك اتدحرج ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «القوة شدته فاتحرك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتسبب حركة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-bottle-water",
+  "title": "الزجاجة والمية والنور",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#7b1fa2",
+  "moral": "المية بتحني النور",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على زجاجة مية.",
+    "p": "a torch on a water bottle"
+   },
+   {
+    "t": "النور اللي عدى بان فيه ألوان.",
+    "p": "colored light"
+   },
+   {
+    "t": "سألت: «الألوان دي جت منين؟»",
+    "p": "a girl looking at a bottle"
+   },
+   {
+    "t": "ماما قالت: «المية بتفرّق النور لألوانه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتحني النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-cotton",
+  "title": "الصندوق والقطن",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#6d4c41",
+  "moral": "القطن بيمتص الصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق على صندوق فاضي، الصوت كان عالي.",
+    "p": "tapping an empty box"
+   },
+   {
+    "t": "حط قطن جوه وطق تاني، الصوت بقى خفيف.",
+    "p": "tapping a box with cotton"
+   },
+   {
+    "t": "سأل: «الصوت خف ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «القطن بيمتص الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن فيه مواد بتمتص الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-pencil-wall",
+  "title": "القلم والظل",
+  "cat": "علم",
+  "emoji": "✏️",
+  "color": "#f9a825",
+  "moral": "الشكل الطويل بيعمل ظل طويل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت قلم قدام اللمبة وشافت ظل طويل.",
+    "p": "a long pencil shadow"
+   },
+   {
+    "t": "حطت ممحاة، الظل بقى قصير.",
+    "p": "a short shadow"
+   },
+   {
+    "t": "سألت: «الظل بيتغير ليه؟»",
+    "p": "a girl watching shadows"
+   },
+   {
+    "t": "ماما قالت: «الظل بياخد شكل الجسم وطوله»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-books-brother",
+  "title": "شيل كتب أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل مع الأهل",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "أخو سلمى كان شايل كتب كتير من المكتبة.",
+    "p": "a brother with books"
+   },
+   {
+    "t": "كان بيمشي ببطء.",
+    "p": "a slow walk"
+   },
+   {
+    "t": "سلمى قالت: «هات نصهم»",
+    "p": "a girl carrying books"
+   },
+   {
+    "t": "وصلوا البيت أسرع.",
+    "p": "two siblings at home"
+   },
+   {
+    "t": "عرفت إن الشيل مع الأهل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-chair",
+  "title": "متاخدش كرسي حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد كرسي زميله.",
+    "p": "a boy taking a chair"
+   },
+   {
+    "t": "الزميل رجع ومكانش يقعد.",
+    "p": "a classmate without a seat"
+   },
+   {
+    "t": "طارق رجّع الكرسي وقال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل قعد وضحكوا.",
+    "p": "two boys sitting"
+   },
+   {
+    "t": "عرف إن المكان لصاحبه.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-visit",
+  "title": "اعتذر لو اتأخرت على زيارة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#c62828",
+  "moral": "الوقت بيتحترم",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي اتأخر على زيارة جدته.",
+    "p": "a late visit"
+   },
+   {
+    "t": "جدته كانت مستنياه.",
+    "p": "a waiting grandmother"
+   },
+   {
+    "t": "رامي قال: «آسف يا تيتة، اتأخرت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "قعد معاها وحكا لها.",
+    "p": "a boy with his grandmother"
+   },
+   {
+    "t": "عرف إن الوقت بيتحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-charger-friend",
+  "title": "شارك الشاحن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔌",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا كانت بتشحن موبايلها.",
+    "p": "a phone charging"
+   },
+   {
+    "t": "صاحبتها موبايلها وقف.",
+    "p": "a dead phone"
+   },
+   {
+    "t": "هنا قالت: «خدي الشاحن شوية»",
+    "p": "a girl sharing a charger"
+   },
+   {
+    "t": "صاحبتها شحنت وطمنت ماما.",
+    "p": "a friend on the phone"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-old-lady-street",
+  "title": "سلّم على الست الكبيرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#00897b",
+  "moral": "السلام بيكرّم الكبير",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "ست كبيرة كانت قاعدة على كرسي في الشارع.",
+    "p": "an old lady sitting"
+   },
+   {
+    "t": "فادي عدى من جنبها من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "فادي رجع وقال: «إزيك يا حاجة»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الست ابتسمت وقالت: «ربنا يخليك»",
+    "p": "an old lady smiling"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

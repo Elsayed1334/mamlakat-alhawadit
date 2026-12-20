@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-mother-market",
+  "title": "ساعد ماما في السوق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#3949ab",
+  "moral": "الشيل مع أمك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at a market",
+  "pages": [
+   {
+    "t": "ماما كانت بتشيل أكياس من السوق.",
+    "p": "a mother with bags"
+   },
+   {
+    "t": "الأكياس تقيلة.",
+    "p": "heavy bags"
+   },
+   {
+    "t": "أمير قال: «أشيل كيسين معاكي»",
+    "p": "a boy carrying bags"
+   },
+   {
+    "t": "وصلوا البيت أسرع.",
+    "p": "a family at home"
+   },
+   {
+    "t": "عرف إن الشيل مع أمه واجب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-blame-brother",
+  "title": "متلومش أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙅",
+  "color": "#c62828",
+  "moral": "اللوم بيوجع",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "الكوباية وقعت وسلمى قالت إن أخوها هو السبب.",
+    "p": "a fallen cup"
+   },
+   {
+    "t": "أخوها كان بعيد مكانش هو.",
+    "p": "a brother far away"
+   },
+   {
+    "t": "سلمى اعتذرت وقالت: «أنا اللي وقعتها»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "أخوها سامحها وساعدها تنظف.",
+    "p": "two siblings cleaning"
+   },
+   {
+    "t": "عرفت إن اللوم بيوجع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-thanks",
+  "title": "اعتذر لو نسيت تشكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#ef6c00",
+  "moral": "الشكر رد بسيط",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل ساعد طارق يشيل الكتب.",
+    "p": "a classmate helping"
+   },
+   {
+    "t": "طارق مشي من غير ما يشكره.",
+    "p": "a boy walking away"
+   },
+   {
+    "t": "طارق رجع وقال: «شكراً، نسيت أشكرك»",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "الزميل ابتسم.",
+    "p": "a classmate smiling"
+   },
+   {
+    "t": "عرف إن الشكر رد بسيط.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-neighbor",
+  "title": "شارك لعبتك مع الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#00897b",
+  "moral": "اللعب سوا أحلى",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "ابن الجار كان واقف لوحده.",
+    "p": "a lonely neighbor boy"
+   },
+   {
+    "t": "رامي كان بيلعب بكورة.",
+    "p": "a boy with a ball"
+   },
+   {
+    "t": "رامي قال: «تعالى نلعب سوا»",
+    "p": "two boys playing"
+   },
+   {
+    "t": "لعبوا لحد المغرب.",
+    "p": "two boys smiling"
+   },
+   {
+    "t": "عرف إن اللعب سوا أحلى.",
+    "p": "two boys together"
+   }
+  ]
+ },
+ {
+  "id": "greet-teacher-name",
+  "title": "نادي معلمتك باسمها",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎓",
+  "color": "#455a64",
+  "moral": "الاسم بيعمل ألفة",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا كانت بتنادي معلمتها بـ«يا أبلة» بس.",
+    "p": "a girl calling her teacher"
+   },
+   {
+    "t": "المعلمة قالت: «اسمي سارة»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "هنا قالت: «شكراً يا أبلة سارة»",
+    "p": "a girl using a name"
+   },
+   {
+    "t": "المعلمة ابتسمت وحست بألفة.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيعمل ألفة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

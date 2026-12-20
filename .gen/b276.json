@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-drink-street-tap",
+  "title": "متشربش من حنفية الشارع",
+  "cat": "صحة",
+  "emoji": "🚰",
+  "color": "#0277bd",
+  "moral": "مية الشارع مش مضمونة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان عطشان وشاف حنفية في الشارع.",
+    "p": "a street tap"
+   },
+   {
+    "t": "كان هيشرب منها.",
+    "p": "a boy reaching for a tap"
+   },
+   {
+    "t": "بابا قال: «مية الشارع مش مضمونة، استنى البيت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير استنى وشرب مية نضيفة في البيت.",
+    "p": "a boy drinking at home"
+   },
+   {
+    "t": "عرف إن مية الشارع مش مضمونة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-carry-glass-run",
+  "title": "متجريش وكوباية في إيدك",
+  "cat": "أمان",
+  "emoji": "🥛",
+  "color": "#c62828",
+  "moral": "الكوباية بتقع بسرعة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري وكوباية في إيدها.",
+    "p": "a girl running with a glass"
+   },
+   {
+    "t": "الكوباية كادت تقع.",
+    "p": "a nearly dropped glass"
+   },
+   {
+    "t": "ماما قالت: «الكوباية بتتشال بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى مشيت بشويش وحطت الكوباية.",
+    "p": "a girl walking slowly"
+   },
+   {
+    "t": "عرفت إن الكوباية بتقع بسرعة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "eat-veg-lunch",
+  "title": "خضار في الغدا",
+  "cat": "صحة",
+  "emoji": "🥗",
+  "color": "#2e7d32",
+  "moral": "الخضار بيبني الجسم",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيسيب الخضار في طبقه.",
+    "p": "vegetables left"
+   },
+   {
+    "t": "كان بياكل الرز واللحمة بس.",
+    "p": "a boy eating rice and meat"
+   },
+   {
+    "t": "ماما قالت: «الخضار بيدي فيتامينات»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق بقى ياكل شوية خضار.",
+    "p": "a boy eating vegetables"
+   },
+   {
+    "t": "عرف إن الخضار بيبني الجسم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "screen-rest-eyes",
+  "title": "ريّح عينك من الشاشة",
+  "cat": "صحة",
+  "emoji": "👀",
+  "color": "#6a1b9a",
+  "moral": "الشاشة بتتعب العين",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتلعب على التابلت ساعتين.",
+    "p": "a girl on a tablet"
+   },
+   {
+    "t": "عينها وجعتها.",
+    "p": "sore eyes"
+   },
+   {
+    "t": "ماما قالت: «كل شوية بُصّي بعيد وريّحي عينك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بقت تريّح عينها كل شوية.",
+    "p": "a girl resting her eyes"
+   },
+   {
+    "t": "عرفت إن الشاشة بتتعب العين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-cold",
+  "title": "غطي مناخيرك في البرد",
+  "cat": "صحة",
+  "emoji": "🧣",
+  "color": "#0097a7",
+  "moral": "البرد بيدخل من المناخير",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "منة كانت بتمشي في برد شديد.",
+    "p": "cold weather"
+   },
+   {
+    "t": "مناخيرها بقت حمرا ووجعتها.",
+    "p": "a cold nose"
+   },
+   {
+    "t": "ماما قالت: «غطي مناخيرك بالشال»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة غطت مناخيرها ودفيت.",
+    "p": "a girl with a scarf"
+   },
+   {
+    "t": "عرفت إن البرد بيدخل من المناخير.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

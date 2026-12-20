@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-cars",
+  "title": "عد العربيات",
+  "cat": "تعليمي",
+  "emoji": "🚗",
+  "color": "#1565c0",
+  "moral": "العد بيمشي في الحياة",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي كان واقف مع بابا في الشارع.",
+    "p": "a boy in a street"
+   },
+   {
+    "t": "عد العربيات الحمرا.",
+    "p": "counting red cars"
+   },
+   {
+    "t": "لقى ٧ عربيات.",
+    "p": "seven cars"
+   },
+   {
+    "t": "بقى يعد كل حاجة حواليه.",
+    "p": "a boy counting"
+   },
+   {
+    "t": "عرف إن العد بيمشي في الحياة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-name",
+  "title": "أسماء الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الاسم بيثبت الشكل",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت تعرف الشكل بس مش اسمه.",
+    "p": "a girl pointing at shapes"
+   },
+   {
+    "t": "ماما قالت: «ده مثلث وده مربع»",
+    "p": "a mother naming shapes"
+   },
+   {
+    "t": "نور بقت تسمي الأشكال.",
+    "p": "a girl naming shapes"
+   },
+   {
+    "t": "لقيت أشكال في البيت.",
+    "p": "a girl pointing"
+   },
+   {
+    "t": "عرفت إن الاسم بيثبت الشكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-clock-hour",
+  "title": "الساعة الكاملة",
+  "cat": "تعليمي",
+  "emoji": "🕒",
+  "color": "#00897b",
+  "moral": "الوقت بيتقرأ بالتدريب",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت مش عارفة تقرا الساعة.",
+    "p": "a girl looking at a clock"
+   },
+   {
+    "t": "ماما علمتها العقارب.",
+    "p": "clock hands"
+   },
+   {
+    "t": "منة بقت تقرا الساعة الكاملة.",
+    "p": "a girl reading time"
+   },
+   {
+    "t": "بقت تعرف ميعاد المدرسة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الوقت بيتقرأ بالتدريب.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "write-letter-friend",
+  "title": "اكتب خطاب لصاحبك",
+  "cat": "تعليمي",
+  "emoji": "💌",
+  "color": "#ef6c00",
+  "moral": "المكتوب بيفضل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق عايز يقول لصاحبه إنه وحشه.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "كتب خطاب صغير بجملتين.",
+    "p": "a short letter"
+   },
+   {
+    "t": "ادي الخطاب لصاحبه.",
+    "p": "a letter delivered"
+   },
+   {
+    "t": "صاحبه قرأه وفرح.",
+    "p": "a happy friend"
+   },
+   {
+    "t": "عرف إن المكتوب بيفضل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-permission-borrow",
+  "title": "استأذن قبل ما تستلف",
+  "cat": "تعليمي",
+  "emoji": "🙂",
+  "color": "#6d4c41",
+  "moral": "الاستئذان بيمنع المشاكل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "هنا عايزة تستلف كراسة من زميلها.",
+    "p": "a girl wanting a notebook"
+   },
+   {
+    "t": "كانت هتاخدها من غير ما تسأل.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "هنا قالت: «ممكن أستلف الكراسة؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "الزميل اداها وحدد وقت الرجوع.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الاستئذان بيمنع المشاكل.",
+    "p": "two children smiling"
+   }
+  ]
+ }
+]

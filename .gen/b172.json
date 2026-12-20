@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-tray",
+  "title": "شيل الصينية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍵",
+  "color": "#3949ab",
+  "moral": "إيدين أحسن من إيد",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتشيل صينية عليها كوبايات شاي.",
+    "p": "a mother carrying a tray"
+   },
+   {
+    "t": "الصينية كانت بتتمايل والباب بعيد.",
+    "p": "a wobbling tray"
+   },
+   {
+    "t": "سلمى قالت: «أشيل معاكي من الناحية التانية»",
+    "p": "a girl helping carry a tray"
+   },
+   {
+    "t": "وصلوا الشاي للضيوف من غير ما يقع.",
+    "p": "tea served to guests"
+   },
+   {
+    "t": "عرفت إن إيدين بتشيل أحسن من إيد.",
+    "p": "a girl smiling with her mother"
+   }
+  ]
+ },
+ {
+  "id": "say-thanks-bus-driver",
+  "title": "اشكر السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#00897b",
+  "moral": "الشكر بيرجع لصاحبه",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "أمير نزل من الباص وهو مستعجل.",
+    "p": "a boy getting off a bus"
+   },
+   {
+    "t": "السواق استنى له لحد ما نزل بأمان.",
+    "p": "a bus driver waiting"
+   },
+   {
+    "t": "أمير رجع وقال: «شكراً يا أسطى»",
+    "p": "a boy thanking a driver"
+   },
+   {
+    "t": "السواق ابتسم وقال: «العفو يا حبيبي»",
+    "p": "a driver smiling"
+   },
+   {
+    "t": "عرف إن الشكر بيفرق في يوم حد.",
+    "p": "a boy smiling on a street"
+   }
+  ]
+ },
+ {
+  "id": "dont-lie-score",
+  "title": "متكدبش في اللعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#c62828",
+  "moral": "الصدق أهم من الفوز",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "طارق لعب كورة وقال إنه جاب جون وهو مجابش.",
+    "p": "a boy claiming a goal"
+   },
+   {
+    "t": "أصحابه اختلفوا معاه.",
+    "p": "friends arguing"
+   },
+   {
+    "t": "طارق قال: «معلش، ما جبتوش»",
+    "p": "a boy admitting"
+   },
+   {
+    "t": "لعبوا تاني من غير خناق.",
+    "p": "children playing football"
+   },
+   {
+    "t": "عرف إن الصدق أهم من الفوز.",
+    "p": "children smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "share-raincoat",
+  "title": "شارك المطرية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧥",
+  "color": "#0277bd",
+  "moral": "غطا زيادة بيسع اتنين",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "هنا كانت لابسة مطرية في يوم مطر.",
+    "p": "a girl in a raincoat"
+   },
+   {
+    "t": "شافت ولد واقف في المطر من غير مطرية.",
+    "p": "a boy in the rain"
+   },
+   {
+    "t": "هنا قالت: «تعالى تحت المطرية»",
+    "p": "two children under one raincoat"
+   },
+   {
+    "t": "مشوا سوا وهدومهم نشفت.",
+    "p": "two children walking"
+   },
+   {
+    "t": "عرفت إن الغطا الزيادة بيسع اتنين.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-queue-bakery",
+  "title": "استنى دورك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥖",
+  "color": "#ef6c00",
+  "moral": "الدور بيسع الكل",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at a bakery",
+  "pages": [
+   {
+    "t": "رامي دخل المخبز ولقى طابور.",
+    "p": "a queue at a bakery"
+   },
+   {
+    "t": "كان مستعجل وفكر يعدي قدام الناس.",
+    "p": "a boy thinking of skipping"
+   },
+   {
+    "t": "بابا قال: «الطابور لكل الناس، استنى دورك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي استنى دوره وخد العيش.",
+    "p": "a boy waiting in line"
+   },
+   {
+    "t": "عرف إن استناه بيسعد اللي وراه.",
+    "p": "a boy smiling with bread"
+   }
+  ]
+ }
+]

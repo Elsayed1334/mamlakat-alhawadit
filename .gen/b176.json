@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-clean-table",
+  "title": "نضف الترابيزة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#3949ab",
+  "moral": "النضافة شغل الكل",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "بعد الغدا، الترابيزة كانت مليانة أطباق.",
+    "p": "a messy table after lunch"
+   },
+   {
+    "t": "ماما كانت بتلم لوحدها.",
+    "p": "a mother cleaning alone"
+   },
+   {
+    "t": "أمير قال: «أنا أمسح الترابيزة»",
+    "p": "a boy wiping a table"
+   },
+   {
+    "t": "خلصوا بسرعة والترابيزة بقت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرف إن البيت شغل الكل.",
+    "p": "a boy smiling with his mother"
+   }
+  ]
+ },
+ {
+  "id": "dont-brag-toy",
+  "title": "متفاخرش بلعبتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "الفخر الزيادة بيزعل الناس",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق جاب لعبة جديدة وفضل يفخر بيها.",
+    "p": "a boy showing off a toy"
+   },
+   {
+    "t": "صحابه زعلوا وسابوه.",
+    "p": "friends walking away"
+   },
+   {
+    "t": "طارق حس إنه لوحده.",
+    "p": "a lonely boy"
+   },
+   {
+    "t": "راح قال: «تعالوا نلعب بيها سوا»",
+    "p": "children playing together"
+   },
+   {
+    "t": "عرف إن اللعب سوا أحلى من الفخر.",
+    "p": "children smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-goodbye-guest",
+  "title": "ودّع الضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#00897b",
+  "moral": "الوداع بيسيب أثر حلو",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "الضيف كان خارج من الباب.",
+    "p": "a guest leaving"
+   },
+   {
+    "t": "هنا كانت بتلعب ومش مركزة.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "ماما قالت: «روحي ودّعيه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هنا راحت وقالت: «مع السلامة، تعالوا تاني»",
+    "p": "a girl saying goodbye"
+   },
+   {
+    "t": "عرفت إن الوداع جزء من الكرم.",
+    "p": "a girl smiling at a door"
+   }
+  ]
+ },
+ {
+  "id": "share-book-class",
+  "title": "شارك كتابك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#0277bd",
+  "moral": "الكتاب بيتقري أحسن مع صاحب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a blue dress, at school",
+  "pages": [
+   {
+    "t": "سلمى جابت كتاب حكايات للفصل.",
+    "p": "a storybook at school"
+   },
+   {
+    "t": "صاحبتها ماعندهاش كتاب.",
+    "p": "a girl without a book"
+   },
+   {
+    "t": "سلمى قالت: «نقراه سوا»",
+    "p": "two girls reading together"
+   },
+   {
+    "t": "قرأوا وضحكوا على الحكايات.",
+    "p": "girls laughing over a book"
+   },
+   {
+    "t": "عرفت إن المشاركة بتضاعف المتعة.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-promise-eraser",
+  "title": "وعد الواجب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#ef6c00",
+  "moral": "الوعد بيتقال مرة وبيتنفذ",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي وعد صاحبه إنه يجيب له واجب الرياضة.",
+    "p": "a boy making a promise"
+   },
+   {
+    "t": "بعد كده حس إنه تعبان ومش عايز يكتب.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "افتكر الوعد وكتب الواجب.",
+    "p": "a boy writing homework"
+   },
+   {
+    "t": "صاحبه كان مستني وفرح لما خده.",
+    "p": "a friend happy with homework"
+   },
+   {
+    "t": "عرف إن الوعد أمانة.",
+    "p": "two boys smiling"
+   }
+  ]
+ }
+]

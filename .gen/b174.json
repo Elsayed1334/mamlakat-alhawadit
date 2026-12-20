@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-wires",
+  "title": "الأسلاك المكشوفة",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#c62828",
+  "moral": "السلك المكشوف خطر",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف سلك مكشوف جانب السرير.",
+    "p": "an exposed wire"
+   },
+   {
+    "t": "مد إيده عشان يلمسه.",
+    "p": "a hand reaching for a wire"
+   },
+   {
+    "t": "ماما قالت: «السلك المكشوف بيكهرب، بلغني بيه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بلغ ماما والسلك اتغير.",
+    "p": "a fixed wire"
+   },
+   {
+    "t": "عرف إن البلاغ أحسن من اللمس.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "helmet-scooter",
+  "title": "الخوذة والسكوتر",
+  "cat": "أمان",
+  "emoji": "🛴",
+  "color": "#00897b",
+  "moral": "الخوذة بتحمي راسك",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق جرب سكوتر صاحبه من غير خوذة.",
+    "p": "a boy on a scooter without helmet"
+   },
+   {
+    "t": "السكوتر اتزحلق وكاد يوقع.",
+    "p": "a scooter slipping"
+   },
+   {
+    "t": "بابا قال: «أي حاجة بعجل محتاجة خوذة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق بقى يلبس الخوذة قبل السكوتر.",
+    "p": "a boy wearing a helmet"
+   },
+   {
+    "t": "عرف إن الوقاية بتبدأ قبل الحركة.",
+    "p": "a boy smiling on a scooter"
+   }
+  ]
+ },
+ {
+  "id": "water-break-play",
+  "title": "استراحة مية",
+  "cat": "صحة",
+  "emoji": "🥤",
+  "color": "#0277bd",
+  "moral": "الاستراحة بترجع القوة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at a park",
+  "pages": [
+   {
+    "t": "نور كانت بتلعب كورة وما خدتش استراحة.",
+    "p": "a girl playing football"
+   },
+   {
+    "t": "لعبها بقى ضعيف وشعرت بتعب.",
+    "p": "a tired girl"
+   },
+   {
+    "t": "بابا قال: «كل شوية استراحة ومية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "نور خدت استراحة وشربت ورجعت تلعب.",
+    "p": "a girl drinking water"
+   },
+   {
+    "t": "عرفت إن الاستراحة جزء من اللعب.",
+    "p": "a girl smiling in a park"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-flies",
+  "title": "غطي الأكل",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#6d4c41",
+  "moral": "الغطا بيحمي الأكل",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى سابت الأكل مكشوف على الترابيزة.",
+    "p": "uncovered food"
+   },
+   {
+    "t": "دخلت ذبابة على الأكل.",
+    "p": "a fly near food"
+   },
+   {
+    "t": "ماما قالت: «غطي الأكل قبل ما تسيبيه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى غطت الأكل وبقى نضيف.",
+    "p": "covered food"
+   },
+   {
+    "t": "عرفت إن الغطا بيحمي من الحشرات.",
+    "p": "a girl smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "dont-lean-window",
+  "title": "متتسندش على الشباك",
+  "cat": "أمان",
+  "emoji": "🪟",
+  "color": "#455a64",
+  "moral": "الشباك مش حيطة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي اتسند على شباك مفتوح وهو بيتفرج.",
+    "p": "a boy leaning on a window"
+   },
+   {
+    "t": "الشباك اتحرك تحته.",
+    "p": "a moving window frame"
+   },
+   {
+    "t": "ماما قالت: «الشباك مش حيطة، اتسند على الحيطة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي بعد عن الشباك وقعد على كرسي.",
+    "p": "a boy sitting safely"
+   },
+   {
+    "t": "عرف إن فيه حاجات بتبان قوية ومش قوية.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ }
+]

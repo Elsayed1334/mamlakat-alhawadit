@@ -1,0 +1,157 @@
+[
+ {
+  "id": "read-before-sleep",
+  "title": "اقرا قبل النوم",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#5e35b1",
+  "moral": "القراية بتفتح الدنيا",
+  "chars": "a nine-year-old Egyptian girl named Nour in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتلعب بالموبايل قبل النوم.",
+    "p": "a girl on a phone at night"
+   },
+   {
+    "t": "ماما قالت: «اقري صفحة قبل النوم أحسن»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور قرأت صفحة كل ليلة.",
+    "p": "a girl reading in bed"
+   },
+   {
+    "t": "بقت تحكي حكايات من اللي قرأته.",
+    "p": "a girl telling stories"
+   },
+   {
+    "t": "عرفت إن القراية بتفتح الدنيا.",
+    "p": "a girl smiling with a book"
+   }
+  ]
+ },
+ {
+  "id": "count-stairs",
+  "title": "عد السلالم",
+  "cat": "تعليمي",
+  "emoji": "🪜",
+  "color": "#1565c0",
+  "moral": "العد بيلاقي الإجابة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طلع السلالم وهو بيعد.",
+    "p": "a boy counting stairs"
+   },
+   {
+    "t": "سأل: «فيه كام درجة؟»",
+    "p": "a boy looking at stairs"
+   },
+   {
+    "t": "عدها تاني من فوق لتحت ولقى نفس الرقم.",
+    "p": "counting stairs again"
+   },
+   {
+    "t": "بابا قال: «لو عديت من الاتجاهين وطلعت نفس الحاجة، يبقى صح»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن العد بيأكد الإجابة.",
+    "p": "a boy smiling on stairs"
+   }
+  ]
+ },
+ {
+  "id": "write-name-neat",
+  "title": "اكتب اسمك",
+  "cat": "تعليمي",
+  "emoji": "✍️",
+  "color": "#6d4c41",
+  "moral": "الكتابة النضيفة بتتوصل",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كتب اسمه بسرعة ومش واضح.",
+    "p": "messy handwriting"
+   },
+   {
+    "t": "المعلمة مش عارفة تقراه.",
+    "p": "a teacher squinting"
+   },
+   {
+    "t": "أمير كتبه تاني بشويش.",
+    "p": "neat handwriting"
+   },
+   {
+    "t": "المعلمة قرأته وابتسمت.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرف إن الكتابة النضيفة بتتوصل.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "ask-when-lost",
+  "title": "اسأل لو ضعت",
+  "cat": "تعليمي",
+  "emoji": "🧭",
+  "color": "#c62828",
+  "moral": "السؤال بيرجعك للطريق",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, in a market",
+  "pages": [
+   {
+    "t": "منة ضاعت من ماما في السوق.",
+    "p": "a girl lost in a market"
+   },
+   {
+    "t": "خافت وفضلت واقفة مكانها.",
+    "p": "a scared girl"
+   },
+   {
+    "t": "افتكرت كلام ماما: «اسألي راجل في دكان»",
+    "p": "a shopkeeper"
+   },
+   {
+    "t": "سألت والبائع ساعدها توصل لماما.",
+    "p": "a girl with her mother"
+   },
+   {
+    "t": "عرفت إن السؤال بيرجعها للطريق.",
+    "p": "a girl smiling with her mother"
+   }
+  ]
+ },
+ {
+  "id": "tidy-bag-school",
+  "title": "رتّب شنطتك",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#00897b",
+  "moral": "الترتيب بيوفر وقتك",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيدور على كتابه في شنطة مليانة.",
+    "p": "a messy school bag"
+   },
+   {
+    "t": "فضل يدور وقت طويل.",
+    "p": "searching in a bag"
+   },
+   {
+    "t": "رتب الشنطة وحط كل كتاب في مكانه.",
+    "p": "a tidy school bag"
+   },
+   {
+    "t": "بعد كده لقى كل حاجة بسرعة.",
+    "p": "a boy finding his book"
+   },
+   {
+    "t": "عرف إن الترتيب بيوفر الوقت.",
+    "p": "a boy smiling with a bag"
+   }
+  ]
+ }
+]

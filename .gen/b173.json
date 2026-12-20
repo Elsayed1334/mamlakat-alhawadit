@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-salt-melt",
+  "title": "التلج والملح",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0097a7",
+  "moral": "الملح بيسرّع ذوبان التلج",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت مكعب تلج في طبق ومكعب تاني وعليه ملح.",
+    "p": "two ice cubes, one salted"
+   },
+   {
+    "t": "اللي عليه ملح ذاب أسرع.",
+    "p": "melting ice with salt"
+   },
+   {
+    "t": "سألت: «الملح بيسرّع الذوبان ليه؟»",
+    "p": "a girl watching ice"
+   },
+   {
+    "t": "بابا قال: «الملح بينزّل درجة التجمد فالتلج بيسيح أسرع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيغير درجة تجمد المية.",
+    "p": "a girl smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "balloon-static-hair",
+  "title": "البالون والشعر",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الدلك بيعمل كهربا",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر دلك بالون في شعره.",
+    "p": "a balloon rubbed on hair"
+   },
+   {
+    "t": "البالون شال شعره لفوق.",
+    "p": "hair lifted by a balloon"
+   },
+   {
+    "t": "سأل: «الشعر اتشد للبالون ليه؟»",
+    "p": "a boy looking at a balloon"
+   },
+   {
+    "t": "بابا قال: «الدلك عمل كهربا ساكنة بتشد الشعر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الدلك بيولّد شحنة.",
+    "p": "a boy smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "water-wick-cloth",
+  "title": "القماشة والمية",
+  "cat": "علم",
+  "emoji": "🧻",
+  "color": "#1565c0",
+  "moral": "القماش بيسحب المية",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت طرف قماشة في كوباية مية.",
+    "p": "a cloth edge in water"
+   },
+   {
+    "t": "بعد شوية، القماشة بقت مبلولة لفوق.",
+    "p": "water climbing the cloth"
+   },
+   {
+    "t": "سألت: «المية طلعت في القماشة ليه؟»",
+    "p": "a girl watching a cloth"
+   },
+   {
+    "t": "ماما قالت: «القماش بيسحب المية في خيوطه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتمشي في الخيوط الضيقة.",
+    "p": "a girl smiling with a cloth"
+   }
+  ]
+ },
+ {
+  "id": "sound-table-knock",
+  "title": "الطق على الترابيزة",
+  "cat": "علم",
+  "emoji": "🪵",
+  "color": "#6d4c41",
+  "moral": "الطق بيرن في الخشب",
+  "chars": "a ten-year-old Egyptian boy named Sherif in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق على ترابيزة خشب وسمع صوت.",
+    "p": "knocking on wood"
+   },
+   {
+    "t": "طق على ترابيزة معدن، الصوت كان مختلف.",
+    "p": "knocking on metal"
+   },
+   {
+    "t": "سأل: «الصوت بيختلف ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «كل مادة بترن بطريقتها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت بيعرّفنا المادة.",
+    "p": "a boy smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "mirror-write-backward",
+  "title": "المراية والكتابة",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#5e35b1",
+  "moral": "المراية بتقلب الشمال يمين",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا كتبت اسمها وحطت الورقة قدام المراية.",
+    "p": "a name in front of a mirror"
+   },
+   {
+    "t": "الاسم بان مقلوب في المراية.",
+    "p": "reversed writing in a mirror"
+   },
+   {
+    "t": "سألت: «الحروف اتعكست ليه؟»",
+    "p": "a girl looking in a mirror"
+   },
+   {
+    "t": "بابا قال: «المراية بتقلب الشمال يمين»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المراية بتعكس الصورة.",
+    "p": "a girl smiling in a mirror"
+   }
+  ]
+ }
+]

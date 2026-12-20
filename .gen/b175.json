@@ -1,0 +1,157 @@
+[
+ {
+  "id": "soap-oil-dish",
+  "title": "الصابون والزيت",
+  "cat": "علم",
+  "emoji": "🧼",
+  "color": "#1565c0",
+  "moral": "الصابون بيمسك الزيت",
+  "chars": "a ten-year-old Egyptian boy named Nader in a red t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط زيت في طبق مية وشاف الزيت طافي فوق.",
+    "p": "oil floating on water"
+   },
+   {
+    "t": "حط صابون في الطبق وحرّك، الزيت اتفرق.",
+    "p": "soap breaking up oil"
+   },
+   {
+    "t": "سأل: «الزيت اتفرق ليه؟»",
+    "p": "a boy watching a dish"
+   },
+   {
+    "t": "بابا قال: «الصابون بيمسك الزيت والمية مع بعض»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصابون بيخلي المية تغسل الزيت.",
+    "p": "a boy smiling at a dish"
+   }
+  ]
+ },
+ {
+  "id": "warm-water-sugar-dissolve",
+  "title": "السكر والمية السخنة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#ef6c00",
+  "moral": "السخونة بتسرّع الذوبان",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت سكر في مية باردة وسكر في مية سخنة.",
+    "p": "sugar in cold and warm water"
+   },
+   {
+    "t": "اللي في السخنة ذاب أسرع.",
+    "p": "sugar dissolving fast"
+   },
+   {
+    "t": "سألت: «السخنة بتذوّب أسرع ليه؟»",
+    "p": "a girl stirring"
+   },
+   {
+    "t": "ماما قالت: «السخونة بتخلي المية تستقبل السكر أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتسرّع الذوبان.",
+    "p": "a girl smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "cold-air-dry-clothes",
+  "title": "الهوا والهدوم",
+  "cat": "علم",
+  "emoji": "👕",
+  "color": "#0097a7",
+  "moral": "الهوا بينشف الهدوم",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, on a roof",
+  "pages": [
+   {
+    "t": "منة علّقت قميصين على الحبل.",
+    "p": "two shirts on a line"
+   },
+   {
+    "t": "واحد في الشمس وواحد في الضل مع هوا.",
+    "p": "shirts in sun and shade"
+   },
+   {
+    "t": "الاتنين نشفوا، بس اللي في الهوا نشف أسرع.",
+    "p": "drying shirts"
+   },
+   {
+    "t": "ماما قالت: «الهوا بيشيل المية من القماش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بينشف زي الشمس.",
+    "p": "a girl smiling on a roof"
+   }
+  ]
+ },
+ {
+  "id": "shadow-tree-shade",
+  "title": "الشجرة والظل",
+  "cat": "علم",
+  "emoji": "🌳",
+  "color": "#2e7d32",
+  "moral": "الشجرة بتحمي من الشمس",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "فادي قعد تحت شجرة في يوم حر.",
+    "p": "a boy under a tree"
+   },
+   {
+    "t": "حس إن المكان أبرد من الشمس.",
+    "p": "cool shade"
+   },
+   {
+    "t": "سأل: «تحت الشجرة أبرد ليه؟»",
+    "p": "a boy looking up"
+   },
+   {
+    "t": "بابا قال: «ورق الشجرة بيمنع النور والحرارة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشجرة ظل وبرودة.",
+    "p": "a boy smiling under a tree"
+   }
+  ]
+ },
+ {
+  "id": "bag-air-press",
+  "title": "الكيس المقفول",
+  "cat": "علم",
+  "emoji": "🛍️",
+  "color": "#7b1fa2",
+  "moral": "الهوا بيتكبس",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف قفل كيس بلاستيك فيه هوا وضغط عليه.",
+    "p": "pressing a sealed bag"
+   },
+   {
+    "t": "الكيس قاوم وبعدين اتكبس شوية.",
+    "p": "a pressed bag"
+   },
+   {
+    "t": "سأل: «الكيس بيقاوم ليه؟»",
+    "p": "a boy looking at a bag"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي جوه بيضغط على الكيس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا ليه ضغط. ",
+    "p": "a boy smiling with a bag"
+   }
+  ]
+ }
+]

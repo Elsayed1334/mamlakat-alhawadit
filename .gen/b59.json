@@ -1,0 +1,161 @@
+[
+ {
+  "id": "pack-lunch",
+  "title": "جهّز سندوتشك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#2e7d32",
+  "moral": "اللي يجهز أكله بنفسه بياكل اللي يحبه",
+  "chars": "an eight-year-old Egyptian girl named Lama in a purple dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "لمى كانت بترجع من المدرسة وسندوتشها مش مأكول.",
+    "p": "a girl opening a full lunch box after school"
+   },
+   {
+    "t": "ماما كانت بتجهزه على مزاجها هي مش مزاج لمى.",
+    "p": "a mother preparing a sandwich in a kitchen"
+   },
+   {
+    "t": "ماما قالت: «جهزيه إنتِ، وخدي اللي بتحبيه»",
+    "b": "جهزيه إنتِ",
+    "p": "a mother and girl at a kitchen counter"
+   },
+   {
+    "t": "لمى بقت تحط جبنة وخيار وتغلفه بنفسها.",
+    "p": "a girl packing her own sandwich in a kitchen"
+   },
+   {
+    "t": "مبقى فيه أكل بيرجع، وعرفت إن اللي بيعمله بإيده بياكله.",
+    "p": "a girl eating her sandwich at school"
+   }
+  ]
+ },
+ {
+  "id": "waiting-room-quiet",
+  "title": "اهدى في العيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🩺",
+  "color": "#0277bd",
+  "moral": "في مكان فيه تعبانين، الصوت الواطي رحمة",
+  "chars": "a six-year-old Egyptian boy named Hossam in a red t-shirt, in a clinic waiting room",
+  "pages": [
+   {
+    "t": "حسام كان بيجري ويصرخ في قاعة الانتظار في العيادة.",
+    "p": "a boy running and shouting in a clinic waiting room"
+   },
+   {
+    "t": "في ست قاعدة جنبه كانت تعبانة ومش قادرة ترتاح.",
+    "p": "a tired woman sitting in a waiting room"
+   },
+   {
+    "t": "ماما قالت: «في ناس هنا تعبانة، اقعد بهدوء»",
+    "b": "اهدی شوية",
+    "p": "a mother talking with her son in a clinic"
+   },
+   {
+    "t": "حسام قعد جنب ماما ومسك كتاب صغير.",
+    "p": "a boy sitting quietly with a book in a waiting room"
+   },
+   {
+    "t": "الست قالت له «شكرًا»، وعرف إن الهدوء بيساعد الناس.",
+    "p": "a boy smiling at a woman in a waiting room"
+   }
+  ]
+ },
+ {
+  "id": "quiet-hallway",
+  "title": "الممر مش ملعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#c2185b",
+  "moral": "الجري في الممر بيأذي حد مش شايفك",
+  "chars": "a seven-year-old Egyptian girl named Maya in a green dress, in a school corridor",
+  "pages": [
+   {
+    "t": "مايا كانت بتجري في ممر المدرسة بين الحصص.",
+    "p": "a girl running in a school corridor"
+   },
+   {
+    "t": "خبطت في زميل شايل كوباية مية فوقع على الأرض.",
+    "p": "water spilling in a school corridor"
+   },
+   {
+    "t": "المعلمة قالت: «الممر للمشي، والجري في الفسحة»",
+    "b": "الممر للمشي",
+    "p": "a teacher talking to children in a corridor"
+   },
+   {
+    "t": "مايا مشيت بهدوء وساعدت زميلها ينضف.",
+    "p": "a girl helping wipe a corridor floor"
+   },
+   {
+    "t": "مبقى حد بيتخبط، وعرفت إن الجري مكانه مش الممر.",
+    "p": "children walking calmly in a school corridor"
+   }
+  ]
+ },
+ {
+  "id": "mouth-closed",
+  "title": "اقفل بقك وإنت بتاكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "😋",
+  "color": "#ef6c00",
+  "moral": "الأكل بهدوء أحسن للكل على السفرة",
+  "chars": "a six-year-old Egyptian boy named Ghali in a white t-shirt, at a family table",
+  "pages": [
+   {
+    "t": "غالي كان بيتكلم وهو بياكل، والأكل بيبان في بقّه.",
+    "p": "a boy talking with his mouth full at a table"
+   },
+   {
+    "t": "أخته قالت له: «ده مقرف» وقامت من على السفرة.",
+    "p": "a girl leaving a table looking upset"
+   },
+   {
+    "t": "بابا قال: «بلع الأول، وبعدين اتكلم»",
+    "b": "بلع الأول",
+    "p": "a father talking with his son at a table"
+   },
+   {
+    "t": "غالي بقى ياكل بهدوء ويشرب قبل ما يتكلم.",
+    "p": "a boy eating calmly at a family table"
+   },
+   {
+    "t": "اللمة رجعت حلوة، وعرف إن أدب الأكل بسيط ومهم.",
+    "p": "a happy family eating together"
+   }
+  ]
+ },
+ {
+  "id": "phone-silent",
+  "title": "الموبايل صامت",
+  "cat": "قيم وأخلاق",
+  "emoji": "📵",
+  "color": "#5e35b1",
+  "moral": "الصوت في الفصل بياخد تركيز الكل",
+  "chars": "a nine-year-old Egyptian boy named Yasser in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "ياسر نسي موبايله في شنطته وهو مش على الصامت.",
+    "p": "a phone ringing inside a school bag"
+   },
+   {
+    "t": "في نص الحصة، الموبايل رنّ وكل الفصل بص عليه.",
+    "p": "children turning to look at a ringing bag"
+   },
+   {
+    "t": "المعلمة وقفت الحصة لحد ما الصوت وقف.",
+    "p": "a teacher standing quietly in a classroom"
+   },
+   {
+    "t": "ياسر بقى يتأكد كل صبح إن الموبايل صامت ومش في إيده.",
+    "p": "a boy putting his phone on silent before class"
+   },
+   {
+    "t": "عرف إن موبايله مسؤوليته، وصوته بياخد تركيز الكل.",
+    "p": "a boy smiling at his desk in class"
+   }
+  ]
+ }
+]

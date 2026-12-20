@@ -1,0 +1,162 @@
+[
+ {
+  "id": "dont-interrupt",
+  "title": "متقاطعش الكلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#00838f",
+  "moral": "لحد ما حد يخلص كلامه، دورك جاي",
+  "chars": "a seven-year-old Egyptian boy named Adham in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أدهم كان بيقاطع ماما وهي بتتكلم في التليفون.",
+    "p": "a boy pulling his mother's arm while she is on a phone call"
+   },
+   {
+    "t": "ماما سابت المكالمة وقالت: «استنى دورك»",
+    "b": "استنى دورك",
+    "p": "a mother talking with her son at home"
+   },
+   {
+    "t": "أدهم زعل شوية، وبعدين قعد يستنى بهدوء.",
+    "p": "a boy sitting quietly waiting"
+   },
+   {
+    "t": "لما ماما خلصت، سمعته للآخر وردّت على سؤاله.",
+    "p": "a mother listening to her son at home"
+   },
+   {
+    "t": "عرف إن الاستنى شوية بيخلي الكلام يتسمع أحسن.",
+    "p": "a boy smiling while talking with his mother"
+   }
+  ]
+ },
+ {
+  "id": "good-morning",
+  "title": "صبّح على أهلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☀️",
+  "color": "#f9a825",
+  "moral": "كلمة الصبح بتغيّر يوم البيت كله",
+  "chars": "an eight-year-old Egyptian girl named Mayar in a pink dress, at home in the morning",
+  "pages": [
+   {
+    "t": "ميار كانت بتصحى وتنزل من غير ما تسلم على حد.",
+    "p": "a girl walking past her family in the morning"
+   },
+   {
+    "t": "البيت كان هادي ومحدش بيتكلم في الصبح.",
+    "p": "a quiet family kitchen in the morning"
+   },
+   {
+    "t": "ماما قالت: «صبّحي علينا، الصبح محتاج كلمة حلوة»",
+    "b": "صباح الخير",
+    "p": "a mother talking with her daughter in a kitchen"
+   },
+   {
+    "t": "ميار بقت تقول «صباح الخير» لبابا وماما وأخوها.",
+    "p": "a girl greeting her family at breakfast"
+   },
+   {
+    "t": "الصبح بقى أحلى، وعرفت إن كلمة واحدة بتعدّل مزاج البيت.",
+    "p": "a smiling family at a breakfast table"
+   }
+  ]
+ },
+ {
+  "id": "first-sleepover",
+  "title": "أول مرة أنام بره",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#5e35b1",
+  "moral": "الشوق طبيعي، والكلام عنه بيريح",
+  "chars": "an eight-year-old Egyptian boy named Bilal in pyjamas, at a friend's home at night",
+  "pages": [
+   {
+    "t": "بلال أول مرة ينام عند صاحبه، وحس إنه عايز يرجع بيته.",
+    "p": "a boy sitting on a bed in a friend's room at night"
+   },
+   {
+    "t": "قعد ساكت ومحبش ياكل معاهم.",
+    "p": "a quiet boy at a dinner table with a friend's family"
+   },
+   {
+    "t": "صاحبه قال: «أنا كمان أول مرة نمت بره خفت»",
+    "b": "أنا كمان",
+    "p": "two boys talking on a bed at night"
+   },
+   {
+    "t": "بلال اتكلم في التليفون مع ماما وقال لها إنه بخير.",
+    "p": "a boy talking on a phone in a bedroom"
+   },
+   {
+    "t": "نام في الآخر، وعرف إن الشوق عادي ومش عيب.",
+    "p": "two boys sleeping in a bedroom at night"
+   }
+  ]
+ },
+ {
+  "id": "fold-clothes",
+  "title": "اطوي هدومك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#6a1b9a",
+  "moral": "الطوي بيخلي الدولاب يوسع",
+  "chars": "an eight-year-old Egyptian girl named Tasneem in a yellow dress, in her bedroom",
+  "pages": [
+   {
+    "t": "تسنيم كانت بتحط الهدوم النضيفة في الدولاب ملخبطة.",
+    "p": "a girl putting clothes into a wardrobe"
+   },
+   {
+    "t": "لما تدور على حاجة، كل الهدوم تقع على الأرض.",
+    "p": "clothes falling out of a wardrobe"
+   },
+   {
+    "t": "ماما قالت: «اطويها الأول، هتلاقي مكان لكل حاجة»",
+    "b": "اطويها",
+    "p": "a mother folding clothes with her daughter"
+   },
+   {
+    "t": "تسنيم بقت تطوي هدومها وتعملهم في رصّات.",
+    "p": "a girl folding clothes neatly in a bedroom"
+   },
+   {
+    "t": "الدولاب بقى مرتب وواسع، وعرفت إن الترتيب بيوفر مكان ووقت.",
+    "p": "a tidy wardrobe with folded clothes"
+   }
+  ]
+ },
+ {
+  "id": "clear-plate",
+  "title": "شيل طبقك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "شيل حاجتك من السفرة عادة صغيرة وكبيرة",
+  "chars": "a seven-year-old Egyptian boy named Serag in a green t-shirt, in a family dining room",
+  "pages": [
+   {
+    "t": "سراج كان بيقوم من على السفرة ويسيب طبقه والكرسي مفتوح.",
+    "p": "a boy leaving a table with his plate still on it"
+   },
+   {
+    "t": "ماما كانت بتحمل كل الأطباق لوحدها بعد الأكل.",
+    "p": "a mother carrying plates from a table"
+   },
+   {
+    "t": "بابا قال: «كل واحد يشيل طبقه، ده أدب بسيط»",
+    "b": "شيل طبقك",
+    "p": "a father talking at a family table"
+   },
+   {
+    "t": "سراج بقى يشيل طبقه ويحطه جنب الحوض.",
+    "p": "a boy carrying his plate to a kitchen sink"
+   },
+   {
+    "t": "الأكل بقى يخلص بسرعة، وعرف إن المساعدة الصغيرة بتفرق.",
+    "p": "a clean table with a boy helping his mother"
+   }
+  ]
+ }
+]

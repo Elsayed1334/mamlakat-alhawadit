@@ -1,0 +1,162 @@
+[
+ {
+  "id": "cover-food-plate",
+  "title": "غطّي الأكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "الغطا بيحفظ الأكل نضيف",
+  "chars": "a nine-year-old Egyptian girl named Nada in a green dress, at home",
+  "pages": [
+   {
+    "t": "ندى سابت طبق الأكل مكشوف على الترابيزة.",
+    "p": "an uncovered plate of food on a table"
+   },
+   {
+    "t": "بعد شوية لقيت ذبابة واقفة على الأكل.",
+    "p": "a fly landing on food"
+   },
+   {
+    "t": "ندى غطّت الطبق وقالت: «مش هسيب أكل مكشوف تاني»",
+    "b": "غطّيه",
+    "p": "a girl covering a plate"
+   },
+   {
+    "t": "ماما قالت: «الغطا بيحفظ الأكل من التراب والحشرات»",
+    "p": "a mother explaining food cover"
+   },
+   {
+    "t": "ندى عرفت إن حماية الأكل بتبدأ بغطا بسيط.",
+    "p": "a girl smiling at a covered plate"
+   }
+  ]
+ },
+ {
+  "id": "borrow-return-book",
+  "title": "الكتاب المسلّف",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#6a1b9a",
+  "moral": "اللي بتستلفه رجّعه في وقته",
+  "chars": "a ten-year-old Egyptian boy named Tamer in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "تامر استلف كتاب من مكتبة المدرسة وسابه في البيت شهرين.",
+    "p": "a boy holding a library book"
+   },
+   {
+    "t": "أمين المكتبة سأل عليه، وتامر افتكر إنه ناسي يرجّعه.",
+    "p": "a librarian at a desk"
+   },
+   {
+    "t": "تامر رجّع الكتاب وقال: «آسف اتأخرت»",
+    "b": "آسف",
+    "p": "a boy returning a book"
+   },
+   {
+    "t": "أمين المكتبة قال: «مفيش مشكلة، بس الكتاب محتاجينه كلنا»",
+    "p": "a librarian smiling"
+   },
+   {
+    "t": "تامر بقى يرجّع أي حاجة يستلفها في ميعادها.",
+    "p": "a boy putting a book on a shelf"
+   }
+  ]
+ },
+ {
+  "id": "clean-table-after",
+  "title": "لمّ الترابيزة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#00838f",
+  "moral": "اللي بتوسّخه انت اللي بتنضفه",
+  "chars": "an eight-year-old Egyptian girl named Farida in a pink dress, at home",
+  "pages": [
+   {
+    "t": "فريدة خلّصت أكلها وسابت الطبق والفتافيت ومشيت.",
+    "p": "a messy table after a meal"
+   },
+   {
+    "t": "ماما شالت الأطباق وحدها وهي تعبانة.",
+    "p": "a mother carrying plates"
+   },
+   {
+    "t": "فريدة رجعت وقالت: «أنا هلمّ اللي أنا عملته»",
+    "b": "أنا هلمّ",
+    "p": "a girl clearing a table"
+   },
+   {
+    "t": "فريدة شالت طبقها ومسحت مكانها.",
+    "p": "a girl wiping a table"
+   },
+   {
+    "t": "ماما ابتسمت، وفريدة عرفت إن اللي بيوسّخ هو اللي بينضف.",
+    "p": "a girl smiling with a clean table"
+   }
+  ]
+ },
+ {
+  "id": "wait-in-line-pharmacy",
+  "title": "الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧾",
+  "color": "#455a64",
+  "moral": "الطابور بيوصل الكل بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a pharmacy",
+  "pages": [
+   {
+    "t": "رامي دخل الصيدلية ولقى طابور طويل.",
+    "p": "a long line in a pharmacy"
+   },
+   {
+    "t": "رامي كان مستعجل وفكّر يعدّي الناس.",
+    "p": "a boy looking at a queue"
+   },
+   {
+    "t": "رامي وقف آخر الطابور وقال لنفسه: «دوري زي الكل»",
+    "b": "دوري",
+    "p": "a boy standing at the end of a line"
+   },
+   {
+    "t": "الطابور مشي بسرعة والكل وصل دوره.",
+    "p": "people moving in a line"
+   },
+   {
+    "t": "رامي عرف إن الطابور بيوصل الكل أسرع من الزحمة.",
+    "p": "a boy smiling with his medicine"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-morning",
+  "title": "صباح الخير يا جار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌅",
+  "color": "#f9a825",
+  "moral": "السلام بيقرّب الجيران",
+  "chars": "an eight-year-old Egyptian girl named Doaa in a yellow dress, in a building entrance",
+  "pages": [
+   {
+    "t": "دعاء بتعدّي على جيرانها كل يوم من غير ما تسلم.",
+    "p": "a girl walking past a neighbor"
+   },
+   {
+    "t": "الجار كان قاعد على الباب لوحده ومش بيتكلم مع حد.",
+    "p": "a neighbor sitting alone at a doorway"
+   },
+   {
+    "t": "دعاء قالت: «صباح الخير يا عم»",
+    "b": "صباح الخير",
+    "p": "a girl greeting a neighbor"
+   },
+   {
+    "t": "الجار ابتسم وقال: «صباح النور، أخيراً حد سلم»",
+    "p": "a smiling neighbor"
+   },
+   {
+    "t": "دعاء عرفت إن سلام واحد صغير بيخلي البيت كله أدفأ.",
+    "p": "a girl waving at a doorway"
+   }
+  ]
+ }
+]

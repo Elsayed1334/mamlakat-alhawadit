@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-drop-coin",
+  "title": "نقطة على العملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#1565c0",
+  "moral": "المية بتتماسك على نفسها",
+  "chars": "a ten-year-old Egyptian boy named Salah in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "صلاح حط عملة على الترابيزة وبدأ ينقط مية عليها.",
+    "p": "a coin with a drop of water"
+   },
+   {
+    "t": "المية اتلمّت على العملة كقبة ومفيش ولا نقطة وقعت.",
+    "p": "water forming a dome on a coin"
+   },
+   {
+    "t": "سأل: «المية بتقف كده ليه؟»",
+    "p": "a boy looking at a coin"
+   },
+   {
+    "t": "بابا قال: «جزيئات المية بتتمسك ببعضها، فبتعمل قبة»",
+    "p": "a father explaining surface tension"
+   },
+   {
+    "t": "عرف إن المية ليها غلاف بيخليها تتماسك.",
+    "p": "a boy smiling at a wet coin"
+   }
+  ]
+ },
+ {
+  "id": "ice-salt-frost",
+  "title": "صقيع على الكوباية",
+  "cat": "علم",
+  "emoji": "❄️",
+  "color": "#0097a7",
+  "moral": "البرودة بتحوّل بخار الهوا لصقيع",
+  "chars": "a nine-year-old Egyptian girl named Lamia in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "لمياء حطّت تلج وملح في كوباية وسابت الكوباية.",
+    "p": "a glass with ice and salt"
+   },
+   {
+    "t": "بعد شوية، بره الكوباية بقى فيه طبقة صقيع أبيض.",
+    "p": "frost on the outside of a glass"
+   },
+   {
+    "t": "سألت: «الصقيع جه منين والكوباية مقفولة؟»",
+    "p": "a girl touching a cold glass"
+   },
+   {
+    "t": "ماما قالت: «بخار المية في الهوا بيتجمد على الكوباية الساقعة»",
+    "p": "a mother explaining condensation"
+   },
+   {
+    "t": "عرفت إن الهوا فيه مية، والساقع بيوريها.",
+    "p": "a girl smiling at a frosted glass"
+   }
+  ]
+ },
+ {
+  "id": "sugar-dissolve-speed",
+  "title": "السكر بيسيح",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "التقليب والسخونة بيقرّبوا الذوبان",
+  "chars": "an eight-year-old Egyptian boy named Hesham in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "هشام حط سكر في كوباية مية ساقعة وسابه من غير تقليب.",
+    "p": "sugar at the bottom of a glass"
+   },
+   {
+    "t": "السكر قعد في القاع كتير وما سيحش.",
+    "p": "sugar sitting at the bottom"
+   },
+   {
+    "t": "قلّب السكر، وبعدها حط كوباية تانية بمية دافية.",
+    "p": "a spoon stirring a glass"
+   },
+   {
+    "t": "بابا قال: «التقليب بيخلي المية تلمس السكر كله، والسخونة بتسرّع»",
+    "p": "a father explaining dissolving"
+   },
+   {
+    "t": "عرف إن السكر بيسيح أسرع لما نقلّب ونستخدم مية دافية.",
+    "p": "a boy smiling at a clear glass"
+   }
+  ]
+ },
+ {
+  "id": "balloon-bottle-air",
+  "title": "البالون والزجاجة",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الهوا السخن بيتمدد ويرفع",
+  "chars": "a nine-year-old Egyptian girl named Hanan in a red dress, at home",
+  "pages": [
+   {
+    "t": "حنان لبّست بالون على فوهة زجاجة وحطت الزجاجة في مية سخنة.",
+    "p": "a balloon on a bottle in warm water"
+   },
+   {
+    "t": "البالون انتفخ لوحده من غير ما حد ينفخه.",
+    "p": "a balloon inflating on a bottle"
+   },
+   {
+    "t": "سألت: «البالون انتفخ ليه؟»",
+    "p": "a girl looking at a balloon"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي جوه سخن واتمدد، فطلع في البالون»",
+    "p": "a father explaining warm air"
+   },
+   {
+    "t": "عرفت إن الهوا السخن بياخد مكان أكبر.",
+    "p": "a girl smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "glass-water-tone",
+  "title": "الكوبايات بتغني",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#3949ab",
+  "moral": "المية بتغيّر نغمة الكوباية",
+  "chars": "a ten-year-old Egyptian boy named Yassin in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ياسين حط أربع كوبايات وملاهم مية بمقادير مختلفة.",
+    "p": "four glasses with different water levels"
+   },
+   {
+    "t": "ضرب الكوبايات بقلم، وكل كوباية طلعت صوت مختلف.",
+    "p": "a boy tapping glasses with a pencil"
+   },
+   {
+    "t": "سأل: «كل كوباية صوتها مختلف ليه؟»",
+    "p": "a boy listening to glasses"
+   },
+   {
+    "t": "بابا قال: «المية بتغيّر سرعة اهتزاز الكوباية، فالنغمة بتتغير»",
+    "p": "a father explaining glass tones"
+   },
+   {
+    "t": "عرف إن كمية المية بتعمل موسيقى من كوبايات عادية.",
+    "p": "a boy smiling beside glasses"
+   }
+  ]
+ }
+]

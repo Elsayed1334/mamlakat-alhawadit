@@ -1,0 +1,157 @@
+[
+ {
+  "id": "knock-neighbor-door",
+  "title": "خبطة الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#5d4037",
+  "moral": "الجار اللي بيسأل بيبقى أخ",
+  "chars": "a nine-year-old Egyptian boy named Sabry in a green t-shirt, in a building corridor",
+  "pages": [
+   {
+    "t": "صبري سمع صوت غريب من شقة الجار اللي جنبه.",
+    "p": "a boy listening at a door"
+   },
+   {
+    "t": "خبط وسأل: «في حد محتاج حاجة؟»",
+    "p": "a boy knocking on a neighbor's door"
+   },
+   {
+    "t": "الجار كان تعبان وطلب منه يجيب دوا من الصيدلية.",
+    "p": "a neighbor talking at a door"
+   },
+   {
+    "t": "صبري جاب الدوا وطلعه للجار.",
+    "p": "a boy handing medicine at a door"
+   },
+   {
+    "t": "الجار شكره، وعرف صبري إن الجار اللي بيسأل بيبقى أخ.",
+    "p": "a boy smiling at a doorway"
+   }
+  ]
+ },
+ {
+  "id": "dont-shout-indoor",
+  "title": "صوتك في البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔇",
+  "color": "#455a64",
+  "moral": "الصوت العالي بضايق اللي حواليك",
+  "chars": "an eight-year-old Egyptian girl named Sherine in a red dress, at home",
+  "pages": [
+   {
+    "t": "شيرين كانت بتتكلم بصوت عالي في البيت وهي بتلعب.",
+    "p": "a girl talking loudly indoors"
+   },
+   {
+    "t": "أخوها الصغير كان نايم وصحي من الصوت.",
+    "p": "a baby waking up"
+   },
+   {
+    "t": "ماما قالت: «الصوت واطي، أخوك نايم»",
+    "p": "a mother talking quietly"
+   },
+   {
+    "t": "شيرين بقت تلعب بصوت واطي وتضحك بالهمس.",
+    "p": "a girl playing quietly"
+   },
+   {
+    "t": "عرفت إن الصوت العالي بضايق اللي حواليك حتى لو مش قاصد.",
+    "p": "a girl smiling quietly"
+   }
+  ]
+ },
+ {
+  "id": "wait-your-turn-game",
+  "title": "الدور في اللعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎲",
+  "color": "#6a1b9a",
+  "moral": "الدور بيخلي اللعب للكل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير وأصحابه بيلعبوا لعبة، وأمير كان عايز يلعب على طول.",
+    "p": "children playing a board game"
+   },
+   {
+    "t": "أمير كان بياخد دور غيره ويزعلهم.",
+    "p": "a boy grabbing game pieces"
+   },
+   {
+    "t": "صاحبه قال: «كل واحد له دور، استنى دورك»",
+    "p": "a child talking to a friend"
+   },
+   {
+    "t": "أمير استنى دوره ولعب، واللعبة بقت أحلى للكل.",
+    "p": "children playing happily"
+   },
+   {
+    "t": "عرف إن الدور مش تضييع وقت، هو اللي بيخلي اللعب للكل.",
+    "p": "a boy smiling at a game"
+   }
+  ]
+ },
+ {
+  "id": "give-way-elder",
+  "title": "الطريق للكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#00897b",
+  "moral": "اللي بيسيب الطريق بيكسب احترام",
+  "chars": "an eight-year-old Egyptian girl named Nour in a purple dress, in a school corridor",
+  "pages": [
+   {
+    "t": "نور كانت بتمشي في الممر الضيق في المدرسة.",
+    "p": "a girl walking in a narrow corridor"
+   },
+   {
+    "t": "معلمة بتحمل كتب كانت جاية من الناحية التانية.",
+    "p": "a teacher carrying books"
+   },
+   {
+    "t": "نور وقفت على جنب وقالت: «اتفضلي يا أبلة»",
+    "p": "a girl stepping aside"
+   },
+   {
+    "t": "المعلمة شكرتها وعدّت، ونور كملت طريقها.",
+    "p": "a teacher passing a girl"
+   },
+   {
+    "t": "عرفت إن تسييب الطريق حاجة صغيرة بس محسوسة.",
+    "p": "a girl smiling in a corridor"
+   }
+  ]
+ },
+ {
+  "id": "say-thanks-driver",
+  "title": "شكراً يا عم",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚕",
+  "color": "#ef6c00",
+  "moral": "الشكر بيفرق في يوم اللي بيخدمك",
+  "chars": "a nine-year-old Egyptian boy named Marwan in a white t-shirt, in a taxi",
+  "pages": [
+   {
+    "t": "مروان ركب تاكسي وراح المدرسة.",
+    "p": "a boy in a taxi"
+   },
+   {
+    "t": "السواق كان بيتكلم بلطف وبيوصله بسرعة.",
+    "p": "a taxi driver smiling"
+   },
+   {
+    "t": "مروان قال: «شكراً يا عم، ربنا يخليك»",
+    "p": "a boy paying a taxi driver"
+   },
+   {
+    "t": "السواق ابتسم وقال: «ربنا يبارك فيك»",
+    "p": "a taxi driver waving"
+   },
+   {
+    "t": "مروان عرف إن كلمة شكر بتفضل مع اللي بيخدمك طول اليوم.",
+    "p": "a boy smiling at school"
+   }
+  ]
+ }
+]

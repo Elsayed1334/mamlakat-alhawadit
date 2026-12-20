@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-in-sun-shadow",
+  "title": "التلج في الضل",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#1565c0",
+  "moral": "الظل أبرد من الشمس",
+  "chars": "a ten-year-old Egyptian girl named Amal in a yellow dress, in a yard",
+  "pages": [
+   {
+    "t": "أمل حطّت مكعب تلج في الشمس ومكعب تاني في الضل.",
+    "p": "ice in sun and in shade"
+   },
+   {
+    "t": "اللي في الشمس ساح الأول بسرعة.",
+    "p": "melting ice in sunlight"
+   },
+   {
+    "t": "سألت: «الاتنين في نفس الهوا، واحد ساح أسرع ليه؟»",
+    "p": "a girl looking at two ice cubes"
+   },
+   {
+    "t": "بابا قال: «الشمس بتضيف حرارة، والضل بيمنعها»",
+    "p": "a father explaining sun and shade"
+   },
+   {
+    "t": "عرفت إن الضل مش بارد، هو بس من غير شمس.",
+    "p": "a girl smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "dark-cloth-hot",
+  "title": "القماش الغامق",
+  "cat": "علم",
+  "emoji": "👕",
+  "color": "#6d4c41",
+  "moral": "الغامق بيشرب حرارة أكتر",
+  "chars": "a nine-year-old Egyptian boy named Karim in a blue t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "كريم حط قميص أبيض وقميص أسود في الشمس.",
+    "p": "a white shirt and a black shirt in the sun"
+   },
+   {
+    "t": "بعد شوية، القميص الأسود بقى سخن أكتر بكتير.",
+    "p": "hands touching warm shirts"
+   },
+   {
+    "t": "سأل: «الأسود بيسخن أكتر ليه؟»",
+    "p": "a boy looking at two shirts"
+   },
+   {
+    "t": "بابا قال: «الغامق بيشرب نور وحرارة أكتر من الفاتح»",
+    "p": "a father explaining dark colors"
+   },
+   {
+    "t": "عرف إن لون الحاجة بيغير حرارتها في الشمس.",
+    "p": "a boy smiling with a shirt"
+   }
+  ]
+ },
+ {
+  "id": "water-in-cup-tilt",
+  "title": "الكوباية المايلة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#00838f",
+  "moral": "المية بتفضل أفقية",
+  "chars": "an eight-year-old Egyptian girl named Salma in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى ملأت كوباية مية ومالتها على جنب.",
+    "p": "a tilted glass of water"
+   },
+   {
+    "t": "وش المية فضل أفقي حتى والكوباية مايلة.",
+    "p": "water surface in a tilted glass"
+   },
+   {
+    "t": "سألت: «المية ليه مش مايلة مع الكوباية؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «المية بتاخد شكل الإناء من تحت، ووشها بيفضل أفقي»",
+    "p": "a mother explaining water level"
+   },
+   {
+    "t": "عرفت إن المية بتحافظ على مستواها لوحدها.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "cup-string-water",
+  "title": "كوباية فيها مية",
+  "cat": "علم",
+  "emoji": "🪢",
+  "color": "#7b1fa2",
+  "moral": "الدوران بيخلي المية تفضل جوه",
+  "chars": "a ten-year-old Egyptian boy named Fadi in a green t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "فادي حط مية في كوباية وربطها بخيط ولفّها بسرعة.",
+    "p": "a cup of water swinging on a string"
+   },
+   {
+    "t": "الكوباية لفّت فوق دماغه والمية ما وقعتش.",
+    "p": "a swinging cup of water"
+   },
+   {
+    "t": "سأل: «المية ليه ما وقعتش؟»",
+    "p": "a boy watching a cup"
+   },
+   {
+    "t": "بابا قال: «اللف بيشد الكوباية لجوه، والمية بتمشي معاها»",
+    "p": "a father explaining circular motion"
+   },
+   {
+    "t": "عرف إن الحركة السريعة بتغيّر إحساس الأجسام.",
+    "p": "a boy smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "salt-lemon-bubbles",
+  "title": "الملح والليمون",
+  "cat": "علم",
+  "emoji": "🍋",
+  "color": "#f9a825",
+  "moral": "الملح بيعمل فقاقيع في الليمون",
+  "chars": "a nine-year-old Egyptian girl named Rehab in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رهاب عصرت ليمون وحطّت عليه ملح.",
+    "p": "salt on lemon juice"
+   },
+   {
+    "t": "الخليط بقى فيه فقاقيع صغيرة كتير.",
+    "p": "bubbles in lemon juice"
+   },
+   {
+    "t": "سألت: «الفقاقيع جاية منين؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «الملح بيتفاعل مع الحمض ويطلع غاز»",
+    "p": "a mother explaining the reaction"
+   },
+   {
+    "t": "عرفت إن حاجتين عاديتين بيعملوا حاجة جديدة لما يتقابلوا.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ }
+]

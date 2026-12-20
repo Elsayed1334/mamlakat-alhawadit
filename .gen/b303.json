@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-steps2",
+  "title": "عد خطواتك",
+  "cat": "تعليمي",
+  "emoji": "👣",
+  "color": "#1565c0",
+  "moral": "العد بيقيس المسافة",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير عايز يعرف أوضته قد إيه.",
+    "p": "a boy measuring a room"
+   },
+   {
+    "t": "عد خطواته من الباب للشباك.",
+    "p": "counting steps"
+   },
+   {
+    "t": "لقى ١٢ خطوة.",
+    "p": "twelve steps"
+   },
+   {
+    "t": "عرف إن المسافة بتتقاس بخطوات.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن العد بيقيس المسافة.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-label-medicine",
+  "title": "اقرا لافتة الدوا",
+  "cat": "تعليمي",
+  "emoji": "💊",
+  "color": "#00897b",
+  "moral": "القراية بتحمي",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور لقيت علبة دوا على الترابيزة.",
+    "p": "a medicine box"
+   },
+   {
+    "t": "قرأت اللافتة ولقت مكتوب «للكبار»",
+    "p": "a label"
+   },
+   {
+    "t": "عرفت إنه مش ليها.",
+    "p": "a girl putting it down"
+   },
+   {
+    "t": "قالت لماما ومش لمسته.",
+    "p": "a girl telling her mother"
+   },
+   {
+    "t": "عرفت إن القراية بتحميها.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "write-name-books",
+  "title": "اكتب اسمك على كتبك",
+  "cat": "تعليمي",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "الاسم بيحفظ الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "كتب منة اتلخبطت مع كتب زميلتها.",
+    "p": "mixed up books"
+   },
+   {
+    "t": "مكانش مكتوب عليهم اسم.",
+    "p": "blank covers"
+   },
+   {
+    "t": "منة كتبت اسمها على كتبها.",
+    "p": "a girl writing her name"
+   },
+   {
+    "t": "بقت تلاقي كتبها بسرعة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيحفظ الحاجة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-help",
+  "title": "اطلب مساعدة معلمتك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان واقف في مسألة.",
+    "p": "a stuck boy"
+   },
+   {
+    "t": "خاف يسأل.",
+    "p": "a shy boy"
+   },
+   {
+    "t": "رفع إيده وسأل المعلمة.",
+    "p": "a boy raising his hand"
+   },
+   {
+    "t": "المعلمة شرحت وفهم.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن السؤال بيفتح الفهم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw2",
+  "title": "ارسم الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيرتب النظر",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بترسم خطوط عشوائية.",
+    "p": "random lines"
+   },
+   {
+    "t": "ماما قالت: «ارسمي مربع ومثلث»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هنا رسمتهم واحد واحد.",
+    "p": "a girl drawing shapes"
+   },
+   {
+    "t": "بقت تعرف الأشكال بسرعة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الرسم بيرتب النظر.",
+    "p": "a girl at home"
+   }
+  ]
+ }
+]

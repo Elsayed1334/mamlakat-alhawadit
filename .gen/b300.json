@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-broken-toy",
+  "title": "متلعبش بحاجة مكسورة",
+  "cat": "أمان",
+  "emoji": "🧸",
+  "color": "#c62828",
+  "moral": "المكسور ممكن يجرح",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لقى لعبة مكسورة فيها طرف حاد.",
+    "p": "a broken toy"
+   },
+   {
+    "t": "كان عايز يلعب بيها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «الحاجة المكسورة ممكن تجرح»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير حطها في الزبالة.",
+    "p": "a toy thrown away"
+   },
+   {
+    "t": "عرف إن المكسور ممكن يجرح.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-put-things-ear",
+  "title": "متحطش حاجة في ودنك",
+  "cat": "صحة",
+  "emoji": "👂",
+  "color": "#6a1b9a",
+  "moral": "الودن حساسة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى حطت قلم في ودنها وهي بتلعب.",
+    "p": "a pencil near an ear"
+   },
+   {
+    "t": "ودنها وجعتها.",
+    "p": "an earache"
+   },
+   {
+    "t": "ماما قالت: «الودن مش مكان للعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بعدت القلم.",
+    "p": "a girl putting a pencil away"
+   },
+   {
+    "t": "عرفت إن الودن حساسة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-slippery-floor",
+  "title": "متجريش على أرض مبلولة",
+  "cat": "أمان",
+  "emoji": "🧹",
+  "color": "#455a64",
+  "moral": "المبلول بيزحلق",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأرضية كانت مبلولة بعد المسح.",
+    "p": "a wet floor"
+   },
+   {
+    "t": "طارق جري عليها واتزحلق.",
+    "p": "a boy slipping"
+   },
+   {
+    "t": "ماما قالت: «امشي بشويش لحد ما تنشف»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق بقى يمشي بشويش.",
+    "p": "a boy walking slowly"
+   },
+   {
+    "t": "عرفت إن المبلول بيزحلق.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-before-eat2",
+  "title": "اغسل إيدك قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#00897b",
+  "moral": "الإيد بتنقل الجراثيم",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور قعدت تاكل وإيدها مش نضيفة.",
+    "p": "dirty hands at a table"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك قبل الأكل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها بالصابون.",
+    "p": "clean hands"
+   },
+   {
+    "t": "أكلت وهي مطمنة.",
+    "p": "a girl eating"
+   },
+   {
+    "t": "عرفت إن الإيد بتنقل الجراثيم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-jump-sofa",
+  "title": "متنتطش على الكنبة",
+  "cat": "أمان",
+  "emoji": "🛋️",
+  "color": "#0097a7",
+  "moral": "الكنبة مش ترامبولين",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتنتط على الكنبة.",
+    "p": "a girl jumping on a sofa"
+   },
+   {
+    "t": "الكنبة اتحركت وكادت تقع.",
+    "p": "a moving sofa"
+   },
+   {
+    "t": "ماما قالت: «الكنبة مش ترامبولين»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة نزلت وقعدت على الأرض.",
+    "p": "a girl on the floor"
+   },
+   {
+    "t": "عرفت إن الكنبة مش ترامبولين.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

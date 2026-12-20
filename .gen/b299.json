@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-ice-cold-melt",
+  "title": "التلج في مية سخنة",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "السخن بيسيح التلج أسرع",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط تلج في مية سخنة وتلج في مية باردة.",
+    "p": "ice in hot and cold water"
+   },
+   {
+    "t": "اللي في السخنة داب أسرع.",
+    "p": "melting ice"
+   },
+   {
+    "t": "سأل: «السخنة أسرع ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الحرارة بتسرّع الذوبان»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغير السرعة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-move-paper",
+  "title": "المغناطيس تحت الورق",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من الورق",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشبك على ورق وقرّبت مغناطيس من تحت.",
+    "p": "a clip on paper"
+   },
+   {
+    "t": "المشبك اتحرك مع حركة المغناطيس.",
+    "p": "a clip moving"
+   },
+   {
+    "t": "سألت: «المشبك اتحرك إزاي؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من الورق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-cup-shadow",
+  "title": "الكوباية والظل",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "الكوباية الشفافة ظلها خفيف",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كوباية شفافة قدام اللمبة.",
+    "p": "a clear glass"
+   },
+   {
+    "t": "الظل كان خفيف.",
+    "p": "a faint shadow"
+   },
+   {
+    "t": "حطت كوباية غامقة، الظل بقى غامق.",
+    "p": "a dark shadow"
+   },
+   {
+    "t": "ماما قالت: «الشفاف بيعدّي نور أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشفافية بتحدد الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-fork-tap",
+  "title": "الكوباية والشوكة",
+  "cat": "علم",
+  "emoji": "🍴",
+  "color": "#6d4c41",
+  "moral": "الحجم بيغير الرنة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق شوكة على كوباية صغيرة.",
+    "p": "tapping a small cup"
+   },
+   {
+    "t": "طق على كوباية كبيرة، الرنة وطيت.",
+    "p": "a deeper tone"
+   },
+   {
+    "t": "سأل: «الرنة وطيت ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الكوباية الكبيرة بتهتز أبطأ»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحجم بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sand-dry-wet-feel",
+  "title": "الرمل الناشف والمبلول",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#f9a825",
+  "moral": "المبلول بيتماسك",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at a beach",
+  "pages": [
+   {
+    "t": "رنا حاولت تعمل بيت من رمل ناشف، متماسكش.",
+    "p": "dry sand falling apart"
+   },
+   {
+    "t": "عملته من رمل مبلول، تماسك.",
+    "p": "wet sand holding shape"
+   },
+   {
+    "t": "سألت: «المبلول تماسك ليه؟»",
+    "p": "a girl with sand"
+   },
+   {
+    "t": "بابا قال: «المية بتمسك الحبيبات مع بعض»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغير تماسك الرمل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-bag-grandma",
+  "title": "شيل شنطة تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👜",
+  "color": "#3949ab",
+  "moral": "الشيل مع الكبير",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "تيتة كانت راجعة من السوق بشنطة تقيلة.",
+    "p": "a grandmother with a bag"
+   },
+   {
+    "t": "كانت بتمشي ببطء.",
+    "p": "a slow walk"
+   },
+   {
+    "t": "أمير قال: «أشيلها يا تيتة»",
+    "p": "a boy carrying a bag"
+   },
+   {
+    "t": "وصلوا البيت وارتاحت.",
+    "p": "a grandmother at home"
+   },
+   {
+    "t": "عرف إن الشيل مع الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-cup",
+  "title": "متشربش من كوباية حد",
+  "cat": "صحة",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الكوباية بتاعة صاحبها",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى شربت من كوباية أخوها.",
+    "p": "a girl using a brother's cup"
+   },
+   {
+    "t": "أخوها زعل وقال إن ده مش صحي.",
+    "p": "a brother explaining"
+   },
+   {
+    "t": "سلمى قالت: «آسف، هستخدم كوبايتي»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "بقت تشرب من كوبايتها.",
+    "p": "a girl with her own cup"
+   },
+   {
+    "t": "عرفت إن الكوباية بتاعة صاحبها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-friend-crayon",
+  "title": "اعتذر لو كسرت ألوان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كسر قلم ألوان زميله.",
+    "p": "a broken crayon"
+   },
+   {
+    "t": "الزميل زعل لأن العلبة كانت جديدة.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "طارق قال: «آسف، خد من ألواني»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل خد اللون ورجعوا يرتسموا.",
+    "p": "two boys drawing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-mirror-class",
+  "title": "شارك المراية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪞",
+  "color": "#ef6c00",
+  "moral": "حاجة صغيرة بتفرق",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت مراية صغيرة للفصل.",
+    "p": "a small mirror"
+   },
+   {
+    "t": "صاحبتها محتاجة تشوف شعرها.",
+    "p": "a friend fixing her hair"
+   },
+   {
+    "t": "هنا قالت: «خدي المراية»",
+    "p": "a girl sharing a mirror"
+   },
+   {
+    "t": "صاحبتها ظبطت شعرها وشكرتها.",
+    "p": "a friend thanking"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة بتفرق.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-sister",
+  "title": "سلّم على أخت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#00897b",
+  "moral": "السلام بيكرّم الكل",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at a door",
+  "pages": [
+   {
+    "t": "رامي راح لبيت صاحبه.",
+    "p": "a boy at a friend's door"
+   },
+   {
+    "t": "أخته فتحت الباب.",
+    "p": "a sister opening a door"
+   },
+   {
+    "t": "رامي قال: «السلام عليكم، إزيك»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الأخت ردت وقالت له إن صاحبه جوه.",
+    "p": "a sister replying"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

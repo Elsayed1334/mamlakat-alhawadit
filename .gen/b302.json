@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-books-cousin",
+  "title": "شيل كتب ابن عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أسهل",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "ابن عمها كان شايل كتب كتير.",
+    "p": "a cousin with books"
+   },
+   {
+    "t": "كان بيمشي ببطء.",
+    "p": "a slow walk"
+   },
+   {
+    "t": "سلمى قالت: «هات نصهم»",
+    "p": "a girl carrying books"
+   },
+   {
+    "t": "وصلوا بسرعة.",
+    "p": "two cousins at home"
+   },
+   {
+    "t": "عرفت إن الشيل سوا أسهل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-seat2",
+  "title": "متقعدش في مكان حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق قعد على كرسي بابا.",
+    "p": "a boy on his father's chair"
+   },
+   {
+    "t": "بابا جه ومكانش يقعد.",
+    "p": "a father without a chair"
+   },
+   {
+    "t": "طارق قام وقال: «آسف يا بابا»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بابا قعد وضحك.",
+    "p": "a father smiling"
+   },
+   {
+    "t": "عرف إن المكان لصاحبه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-school2",
+  "title": "اعتذر لو اتأخرت على الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#c62828",
+  "moral": "الاعتذار بيحفظ النظام",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي دخل الفصل متأخر.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "المعلمة كانت بتشرح.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "رامي قال: «آسف على التأخير يا أبلة»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "قعد بهدوء وسمع.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "عرف إن الاعتذار بيحفظ النظام.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pen-friend",
+  "title": "شارك قلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#ef6c00",
+  "moral": "أداة صغيرة بتنجّي",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "صاحبة هنا قلمها خلص في الحصة.",
+    "p": "a friend without ink"
+   },
+   {
+    "t": "كانت مش قادرة تكتب.",
+    "p": "a stuck friend"
+   },
+   {
+    "t": "هنا قالت: «خدي القلم التاني»",
+    "p": "a girl sharing a pen"
+   },
+   {
+    "t": "صاحبتها كتبت الواجب.",
+    "p": "a friend writing"
+   },
+   {
+    "t": "عرفت إن أداة صغيرة بتنجّي.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-uncle-neighbor",
+  "title": "سلّم على عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيكرّم الكبير",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عمه جه يزورهم.",
+    "p": "an uncle visiting"
+   },
+   {
+    "t": "فادي كان في أوضته.",
+    "p": "a boy in his room"
+   },
+   {
+    "t": "ماما نادت: «تعالى سلّم على عمك»",
+    "p": "a mother calling"
+   },
+   {
+    "t": "فادي خرج وسلّم وقعد يسمع.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

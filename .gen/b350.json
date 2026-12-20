@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-days2",
+  "title": "عد أيام الأسبوع",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#1565c0",
+  "moral": "العد بيرتب الأسبوع",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما سألت نور: «إمتى الجمعة؟»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "نور عدّت الأيام.",
+    "p": "counting days"
+   },
+   {
+    "t": "لقيت الجمعة بعد ٣ أيام.",
+    "p": "three days left"
+   },
+   {
+    "t": "عرفت تستنى صح.",
+    "p": "a girl knowing"
+   },
+   {
+    "t": "عرفت إن العد بيرتب الأسبوع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-pharmacy2",
+  "title": "اقرا لافتة الصيدلية",
+  "cat": "تعليمي",
+  "emoji": "💊",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على صيدلية.",
+    "p": "searching for a pharmacy"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وجاب الدوا.",
+    "p": "a boy with medicine"
+   },
+   {
+    "t": "رجع بسرعة.",
+    "p": "a boy home"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-birthday-card2",
+  "title": "اكتب كارت عيد ميلاد",
+  "cat": "تعليمي",
+  "emoji": "🎂",
+  "color": "#ef6c00",
+  "moral": "الكتابة بتفرّح",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "عيد ميلاد صاحبة منة كان قرب.",
+    "p": "a birthday coming"
+   },
+   {
+    "t": "منة كتبتلها كارت.",
+    "p": "a written card"
+   },
+   {
+    "t": "صاحبتها قريته وفرحت.",
+    "p": "a friend smiling"
+   },
+   {
+    "t": "علّقته في أوضتها.",
+    "p": "a card on a wall"
+   },
+   {
+    "t": "عرفت إن الكتابة بتفرّح.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-mother-question2",
+  "title": "اسأل ماما لو مش فاهم",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان مش فاهم حاجة.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "سأل ماما.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "ماما شرحتله.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "فادي فهم.",
+    "p": "a boy understanding"
+   },
+   {
+    "t": "عرف إن السؤال بيفتح الفهم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-around2",
+  "title": "الأشكال حوالينا",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الشكل موجود في كل حاجة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما سألت رنا: «فين الدايره؟»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "رنا لقيت طبق دايرة.",
+    "p": "a round plate"
+   },
+   {
+    "t": "لقيت شباك مربع.",
+    "p": "a square window"
+   },
+   {
+    "t": "عرفت تسمّي الأشكال.",
+    "p": "a girl naming shapes"
+   },
+   {
+    "t": "عرفت إن الشكل موجود في كل حاجة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

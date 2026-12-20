@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-cup-cold-glass2",
+  "title": "الكوباية الساقعة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "البخار بيتحول مية",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر جاب كوباية من التلاجة.",
+    "p": "a cold glass"
+   },
+   {
+    "t": "لقي عليها نقط مية.",
+    "p": "drops on the glass"
+   },
+   {
+    "t": "سأل: «النقط دي منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بخار الهوا بيتحول مية على البارد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن البخار بيتحول مية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-safety-pin2",
+  "title": "الدبوس والمغناطيس",
+  "cat": "علم",
+  "emoji": "📌",
+  "color": "#1565c0",
+  "moral": "الصغير بيتجذب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من دبوس.",
+    "p": "a pin and a magnet"
+   },
+   {
+    "t": "الدبوس اتجذب.",
+    "p": "a pin pulled"
+   },
+   {
+    "t": "قرّبت من ورقة، مفيش حاجة.",
+    "p": "paper"
+   },
+   {
+    "t": "ماما قالت: «المعدن بيتجذب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بيتجذب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-mirror-two2",
+  "title": "مرايتين والنور",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "النور بيرتد",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت مرايتين قدام بعض.",
+    "p": "two mirrors"
+   },
+   {
+    "t": "النور فضل يرتد.",
+    "p": "light bouncing"
+   },
+   {
+    "t": "سألت: «النور بيروح فين؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «بيرتد بين المرايات»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور بيرتد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-hum-glass2",
+  "title": "الرنّة في الكوباية",
+  "cat": "علم",
+  "emoji": "🥂",
+  "color": "#6d4c41",
+  "moral": "الزجاج بيرن",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي بلّ المية على حرف الكوباية.",
+    "p": "a wet finger"
+   },
+   {
+    "t": "الكوباية رنّت.",
+    "p": "a ringing glass"
+   },
+   {
+    "t": "سأل: «الصوت ده منين؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الزجاج بيرن لما يهتز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الزجاج بيرن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-fork-spoon2",
+  "title": "الشوكة والمعلقة",
+  "cat": "علم",
+  "emoji": "🍴",
+  "color": "#f9a825",
+  "moral": "الظل بيوضّح الشكل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت شوكة ومعلقة قدام اللمبة.",
+    "p": "a fork and a spoon"
+   },
+   {
+    "t": "شافت ظلين مختلفين.",
+    "p": "two different shadows"
+   },
+   {
+    "t": "سألت: «الظلين مختلفين ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «كل واحد ليه شكله»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيوضّح الشكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

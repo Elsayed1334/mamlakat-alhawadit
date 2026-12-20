@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-books-uncle2",
+  "title": "شيل كتب عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عم أمير كان شايل كتب.",
+    "p": "an uncle with books"
+   },
+   {
+    "t": "أمير شال نصهم.",
+    "p": "a boy carrying books"
+   },
+   {
+    "t": "وصلوا بسرعة.",
+    "p": "arriving faster"
+   },
+   {
+    "t": "العم شكره.",
+    "p": "an uncle thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-place2",
+  "title": "متاخدش مكان صاحبك في الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى قعدت في مكان زميلها.",
+    "p": "a friend's seat"
+   },
+   {
+    "t": "زميلها رجع.",
+    "p": "a classmate returning"
+   },
+   {
+    "t": "سلمى قامت.",
+    "p": "a girl standing up"
+   },
+   {
+    "t": "اعتذرت وقعدت في مكانها.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "عرفت إن المكان لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-hurt-hand2",
+  "title": "اعتذر لو خبطت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "الاعتذار بيهدّي",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق خبط صاحبه وهو بيجري.",
+    "p": "a boy bumped"
+   },
+   {
+    "t": "صاحبه وجعه.",
+    "p": "a friend hurting"
+   },
+   {
+    "t": "طارق قال: «آسف، أنا ما شفتك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه قال: «معلش»",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرف إن الاعتذار بيهدّي.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-water-bottle2",
+  "title": "شارك ميتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#ef6c00",
+  "moral": "القليل بيكفي",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "هنا كانت شايلة زجاجة مية.",
+    "p": "a water bottle"
+   },
+   {
+    "t": "زميلها كان عطشان.",
+    "p": "a thirsty friend"
+   },
+   {
+    "t": "هنا قالت: «اشرب»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "شرب وارتاح.",
+    "p": "a friend drinking"
+   },
+   {
+    "t": "عرفت إن القليل بيكفي.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-pharmacist2",
+  "title": "سلّم على الصيدلي",
+  "cat": "قيم وأخلاق",
+  "emoji": "💊",
+  "color": "#00897b",
+  "moral": "السلام بيفتح الكلام",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي دخل الصيدلية.",
+    "p": "a pharmacy"
+   },
+   {
+    "t": "سلّم على الصيدلي.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الصيدلي سأله وشرحله.",
+    "p": "a pharmacist explaining"
+   },
+   {
+    "t": "رامي فهم واستفاد.",
+    "p": "a boy understanding"
+   },
+   {
+    "t": "عرف إن السلام بيفتح الكلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

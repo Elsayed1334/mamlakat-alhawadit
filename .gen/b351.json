@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-feed-cat2",
+  "title": "حط أكل للقط",
+  "cat": "قيم وأخلاق",
+  "emoji": "🐈",
+  "color": "#3949ab",
+  "moral": "الرفق بالحيوان",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "القطة كانت بتلف حوالين البيت.",
+    "p": "a hungry cat"
+   },
+   {
+    "t": "أمير حطلها أكل.",
+    "p": "a boy feeding a cat"
+   },
+   {
+    "t": "القطة أكلت وارتاحت.",
+    "p": "a cat eating"
+   },
+   {
+    "t": "أمير فرح.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الرفق بالحيوان.",
+    "p": "a boy with a cat"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-cap2",
+  "title": "متاخدش كاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧢",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد كاب صاحبه.",
+    "p": "a cap taken"
+   },
+   {
+    "t": "صاحبه زعل.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "طارق رجّعه واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "صاحبه وافقه.",
+    "p": "a friend agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-name2",
+  "title": "اعتذر لو نسيت اسم حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙂",
+  "color": "#c62828",
+  "moral": "السؤال أحسن من التخمين",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى شافت زميل قديم.",
+    "p": "an old classmate"
+   },
+   {
+    "t": "نسيت اسمه.",
+    "p": "a forgotten name"
+   },
+   {
+    "t": "سلمى قالت: «آسفة، نسيت اسمك»",
+    "p": "a girl admitting"
+   },
+   {
+    "t": "قالها اسمه وضحكوا.",
+    "p": "two people laughing"
+   },
+   {
+    "t": "عرفت إن السؤال أحسن من التخمين.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pen-class2",
+  "title": "شارك قلمك في الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#ef6c00",
+  "moral": "القلم بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "زميل هنا كان من غير قلم.",
+    "p": "a classmate without a pen"
+   },
+   {
+    "t": "هنا قالت: «خد قلمي»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "كتب واجبه.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "رجّع القلم.",
+    "p": "a pen returned"
+   },
+   {
+    "t": "عرفت إن القلم بيتقسم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-guard-building2",
+  "title": "سلّم على حارس العمارة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏢",
+  "color": "#00897b",
+  "moral": "السلام بيحترم كل شغل",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "الحارس كان واقف على البوابة.",
+    "p": "a guard at a gate"
+   },
+   {
+    "t": "رامي سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الحارس رد وابتسم.",
+    "p": "a guard smiling"
+   },
+   {
+    "t": "رامي بقى يعرفه.",
+    "p": "a boy and a guard"
+   },
+   {
+    "t": "عرف إن السلام بيحترم كل شغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

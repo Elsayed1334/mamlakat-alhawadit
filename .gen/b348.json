@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-heater2",
+  "title": "متحطش حاجة على الدفاية",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "الدفاية بتحرق",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حط هدوم على الدفاية.",
+    "p": "clothes on a heater"
+   },
+   {
+    "t": "الهدوم سخنت جداً.",
+    "p": "hot clothes"
+   },
+   {
+    "t": "ماما شالتها بسرعة.",
+    "p": "a mother removing them"
+   },
+   {
+    "t": "أمير عرف إنها خطر.",
+    "p": "a boy learning"
+   },
+   {
+    "t": "عرف إن الدفاية بتحرق.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-street-ball2",
+  "title": "متجريش ورا الكورة في الشارع",
+  "cat": "أمان",
+  "emoji": "⚽",
+  "color": "#455a64",
+  "moral": "الشارع فيه عربيات",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "الكورة نطت في الشارع.",
+    "p": "a ball in the street"
+   },
+   {
+    "t": "سلمى كانت هتجري وراها.",
+    "p": "a girl about to run"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى استنت لغاية الطريق فضى.",
+    "p": "a girl waiting"
+   },
+   {
+    "t": "عرفت إن الشارع فيه عربيات.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-smoke2",
+  "title": "غطي نفسك من الدخان",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "الدخان بيضر النفس",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "كان فيه دخان في المطبخ.",
+    "p": "kitchen smoke"
+   },
+   {
+    "t": "طارق نفس الدخان.",
+    "p": "a boy coughing"
+   },
+   {
+    "t": "غطى بقّه وخرج برّه.",
+    "p": "a boy going outside"
+   },
+   {
+    "t": "فتحوا الشبابيك.",
+    "p": "windows opened"
+   },
+   {
+    "t": "عرف إن الدخان بيضر النفس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-money2",
+  "title": "اغسل إيدك بعد الفلوس",
+  "cat": "صحة",
+  "emoji": "💵",
+  "color": "#0277bd",
+  "moral": "الفلوس بتتنقل بإيدين كتير",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لمس فلوس ورجع ياكل.",
+    "p": "money then food"
+   },
+   {
+    "t": "ماما قالت: «اغسل إيدك»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "أمير غسل إيده.",
+    "p": "washing hands"
+   },
+   {
+    "t": "أكل وهو مطمن.",
+    "p": "a boy eating"
+   },
+   {
+    "t": "عرف إن الفلوس بتتنقل بإيدين كتير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-unwashed-fruit2",
+  "title": "اغسل الفاكهة قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🍇",
+  "color": "#f9a825",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت هتاكل عنب من غير غسل.",
+    "p": "unwashed grapes"
+   },
+   {
+    "t": "ماما قالت: «اغسليه الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة غسلت العنب.",
+    "p": "washing grapes"
+   },
+   {
+    "t": "أكلت وهو نضيف.",
+    "p": "clean grapes"
+   },
+   {
+    "t": "عرفت إن الغسل بيشيل التراب.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

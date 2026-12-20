@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-open-door-elder",
+  "title": "افتح الباب لكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#3949ab",
+  "moral": "الباب بيتفتح للكبير",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كبير كان واقف عند الباب.",
+    "p": "an elder at a door"
+   },
+   {
+    "t": "أمير فتحله الباب.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "الكبير دخل وشكره.",
+    "p": "an elder thanking"
+   },
+   {
+    "t": "أمير فرح إنه ساعد.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الباب بيتفتح للكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-book2",
+  "title": "متاخدش كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#6a1b9a",
+  "moral": "الكتاب بيرجع لصاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت كتاب صاحبتها.",
+    "p": "a book taken"
+   },
+   {
+    "t": "صاحبتها كانت محتاجاه.",
+    "p": "a friend needing it"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "صاحبتها وافقت.",
+    "p": "a friend agreeing"
+   },
+   {
+    "t": "عرفت إن الكتاب بيرجع لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-game2",
+  "title": "اعتذر لو اتأخرت على اللعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الصحبة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق اتأخر على أصحابه.",
+    "p": "a late boy"
+   },
+   {
+    "t": "كانوا مستنيينه.",
+    "p": "friends waiting"
+   },
+   {
+    "t": "طارق قال: «آسف على التأخير»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "playing together"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الصحبة.",
+    "p": "boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-ball-friend2",
+  "title": "شارك الكورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#ef6c00",
+  "moral": "الكورة أحلى سوا",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "هنا جابت كورة.",
+    "p": "a girl with a ball"
+   },
+   {
+    "t": "زميلها مكانش عنده.",
+    "p": "a friend with nothing"
+   },
+   {
+    "t": "هنا قالت: «تعالى نلعب سوا»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "لعبوا الاتنين.",
+    "p": "two children playing"
+   },
+   {
+    "t": "عرفت إن الكورة أحلى سوا.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-bus-driver2",
+  "title": "سلّم على السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#00897b",
+  "moral": "السلام بيحترم الشغل",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a bus",
+  "pages": [
+   {
+    "t": "رامي ركب الأتوبيس.",
+    "p": "a boy on a bus"
+   },
+   {
+    "t": "سلّم على السواق.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "السواق رد.",
+    "p": "a driver answering"
+   },
+   {
+    "t": "نزل وشكره.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "عرف إن السلام بيحترم الشغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

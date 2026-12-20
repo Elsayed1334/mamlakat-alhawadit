@@ -1,0 +1,162 @@
+[
+ {
+  "id": "bottle-cap-on",
+  "title": "اقفل الزجاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍶",
+  "color": "#0277bd",
+  "moral": "الغطا الصغير بيحمي المية من التراب",
+  "chars": "a seven-year-old Egyptian boy named Aseel in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أصيل كان بيشرب من الزجاجة ويسيبها مفتوحة على الترابيزة.",
+    "p": "an open water bottle on a table"
+   },
+   {
+    "t": "في مرة لقى في المية حاجة صغيرة غريبة.",
+    "p": "a bottle with something floating in it"
+   },
+   {
+    "t": "ماما قالت: «اقفل الغطا بعد كل شرب»",
+    "b": "اقفل الغطا",
+    "p": "a mother closing a bottle cap"
+   },
+   {
+    "t": "أصيل بقى يقفل الزجاجة على طول.",
+    "p": "a boy closing his water bottle"
+   },
+   {
+    "t": "المية بقت نضيفة، وعرف إن الغطا مش حاجة زيادة.",
+    "p": "a closed water bottle on a table"
+   }
+  ]
+ },
+ {
+  "id": "quiet-before-class",
+  "title": "اهدى قبل الحصة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔔",
+  "color": "#5e35b1",
+  "moral": "دقيقة هدوء بتخلي الحصة تبدأ صح",
+  "chars": "an eight-year-old Egyptian girl named Balqis in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "الجرس ضرب والولاد لسه بيتكلموا بصوت عالي.",
+    "p": "children talking loudly after a bell"
+   },
+   {
+    "t": "المعلمة وقفت تستنى الهدوء عشر دقايق.",
+    "p": "a teacher waiting in a noisy classroom"
+   },
+   {
+    "t": "بلقيس قالت لصحابها: «تعالوا نهدى، إحنا بنضيع وقتنا»",
+    "b": "تعالوا نهدى",
+    "p": "a girl talking to classmates"
+   },
+   {
+    "t": "الفصل هدي والمعلمة بدأت الشرح.",
+    "p": "a quiet classroom with a teacher"
+   },
+   {
+    "t": "الحصة خلصت بدري، وعرفت إن الهدوء بيوفر وقت الكل.",
+    "p": "children listening in a calm classroom"
+   }
+  ]
+ },
+ {
+  "id": "hang-uniform",
+  "title": "علّق الزي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👔",
+  "color": "#6a1b9a",
+  "moral": "الزي المعلق بيصحى معاك",
+  "chars": "an eight-year-old Egyptian boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف كان بيرمي الزي المدرسي على الأرض بعد ما يرجع.",
+    "p": "a school uniform on a bedroom floor"
+   },
+   {
+    "t": "الصبح كان بيلاقيه مكرمش ومحتاج مكواة وهو مستعجل.",
+    "p": "a crumpled school uniform on a chair"
+   },
+   {
+    "t": "ماما قالت: «علّق الزي أول ما تقلعه»",
+    "b": "علّقه",
+    "p": "a mother hanging a uniform"
+   },
+   {
+    "t": "شريف بقى يعلق زيه كل يوم.",
+    "p": "a boy hanging his school uniform"
+   },
+   {
+    "t": "الصبح بقى أسهل، وعرف إن العادة الصغيرة بتوفر عجلة.",
+    "p": "a neat school uniform hanging at home"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-use-phone",
+  "title": "استأذن قبل الموبايل",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#00838f",
+  "moral": "موبايل حد تاني ملكه، وبيستأذن عليه",
+  "chars": "an eight-year-old Egyptian girl named Rital in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ريتال أخدت موبايل ماما تلعب عليه من غير ما تسأل.",
+    "p": "a girl taking her mother's phone"
+   },
+   {
+    "t": "ماما كانت بتدور على موبايلها وقلقانة.",
+    "p": "a mother searching for her phone"
+   },
+   {
+    "t": "ريتال رجعت الموبايل وقالت: «آسفة، خدته من غير ما أسأل»",
+    "b": "آسفة",
+    "p": "a girl returning a phone to her mother"
+   },
+   {
+    "t": "ماما قالت: «خدي بالاستئذان في وقت معين»",
+    "p": "a mother talking with her daughter"
+   },
+   {
+    "t": "ريتال بقت تسأل الأول، وعرفت إن الاستئذان بيحفظ ثقة.",
+    "p": "a girl asking her mother for a phone"
+   }
+  ]
+ },
+ {
+  "id": "tidy-pencil-case",
+  "title": "رتب مقلمتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#ef6c00",
+  "moral": "المقلمة المرتبة بتلاقي فيها حاجتك",
+  "chars": "a seven-year-old Egyptian girl named Ebtisam in a green dress, at school",
+  "pages": [
+   {
+    "t": "مقلمة ابتسام كانت فيها أقلام مكسورة وممحاة وبراية مخلوطين.",
+    "p": "a messy pencil case with broken pens"
+   },
+   {
+    "t": "كل مرة تدور على الممحاة تقلب المقلمة كلها.",
+    "p": "a girl searching a messy pencil case"
+   },
+   {
+    "t": "المعلمة قالت: «الأقلام لوحدها والبراية لوحدها»",
+    "b": "كل حاجة مكانها",
+    "p": "a teacher showing a tidy pencil case"
+   },
+   {
+    "t": "ابتسام رتبت مقلمتها ورمت المكسور.",
+    "p": "a girl tidying her pencil case"
+   },
+   {
+    "t": "بقت تلاقي حاجتها في ثانية، وعرفت إن الترتيب بيوفر وقت الحصة.",
+    "p": "a tidy pencil case on a desk"
+   }
+  ]
+ }
+]

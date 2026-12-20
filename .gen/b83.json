@@ -1,0 +1,162 @@
+[
+ {
+  "id": "breath-glass-water",
+  "title": "نفسك على الزجاج",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#0277bd",
+  "moral": "في نفسك مية في الهوا",
+  "chars": "a seven-year-old Egyptian boy named Badr in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بدر نَفَس على زجاج ساقع فشاف ضباب.",
+    "p": "breath fogging a cold glass"
+   },
+   {
+    "t": "مسحه بإيده ورجع تاني بعد شوية.",
+    "p": "a boy wiping fog off glass"
+   },
+   {
+    "t": "سأل: «الضباب ده جاي منين؟»",
+    "b": "منين؟",
+    "p": "a boy looking at foggy glass"
+   },
+   {
+    "t": "بابا قال: «النفس فيه بخار مية، والزجاج البارد بيحوّله نقط»",
+    "p": "a father explaining breath on glass"
+   },
+   {
+    "t": "عرف إن في مية في النفس وإحنا مش شايفينها.",
+    "p": "a boy smiling at foggy glass"
+   }
+  ]
+ },
+ {
+  "id": "sound-through-wall",
+  "title": "الصوت من الأوضة",
+  "cat": "علم",
+  "emoji": "🚪",
+  "color": "#6d4c41",
+  "moral": "الصوت بيوصل من الحيطان والأرض",
+  "chars": "an eight-year-old Egyptian girl named Somaya in a purple dress, at home",
+  "pages": [
+   {
+    "t": "سمية سمعت صوت التلفزيون من أوضة تانية والباب مقفول.",
+    "p": "a girl listening to a sound through a wall"
+   },
+   {
+    "t": "حطت ودنها على الحيطة وسمعت أوضح.",
+    "p": "a girl with her ear against a wall"
+   },
+   {
+    "t": "سألت: «الصوت بيعدي من الحيطة إزاي؟»",
+    "b": "إزاي؟",
+    "p": "a girl touching a wall"
+   },
+   {
+    "t": "بابا قال: «الصوت بيهز الحيطة، والحيطة بتوصّله»",
+    "p": "a father explaining sound through walls"
+   },
+   {
+    "t": "عرفت إن الصوت محتاج حاجة يهزها عشان يوصل.",
+    "p": "a girl smiling near a wall"
+   }
+  ]
+ },
+ {
+  "id": "floating-orange",
+  "title": "البرتقالة العايمة",
+  "cat": "علم",
+  "emoji": "🍊",
+  "color": "#ef6c00",
+  "moral": "القشرة اللي فيها هوا بتخلي الحاجة تعوم",
+  "chars": "a nine-year-old Egyptian boy named Tharwat in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ثروت حط برتقالة بقشرها في كباية مية، فعامت.",
+    "p": "an orange floating in a glass of water"
+   },
+   {
+    "t": "قشرها وحطها تاني، فغرقت.",
+    "p": "a peeled orange sinking in water"
+   },
+   {
+    "t": "سأل: «ليه؟ هي هي نفس البرتقالة»",
+    "b": "ليه؟",
+    "p": "a boy looking at an orange"
+   },
+   {
+    "t": "بابا قال: «القشرة فيها هوا، والهوا بيخليها أخف»",
+    "p": "a father explaining a floating orange"
+   },
+   {
+    "t": "عرف إن الهوا اللي جوه الحاجة بيغيّر وزنها.",
+    "p": "a boy smiling at a floating orange"
+   }
+  ]
+ },
+ {
+  "id": "windmill-paper",
+  "title": "طاحونة الورق",
+  "cat": "علم",
+  "emoji": "🌬️",
+  "color": "#2e7d32",
+  "moral": "الهوا بيلف اللي قدامه",
+  "chars": "a nine-year-old Egyptian girl named Nesrine in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نسرين عملت طاحونة ورق وثبتتها في عصاية.",
+    "p": "a paper windmill on a stick"
+   },
+   {
+    "t": "طلعت بيها البلكونة والهوا لعبها.",
+    "p": "a paper windmill spinning in the wind"
+   },
+   {
+    "t": "جرّبت تجري بيها في الأوضة، فلفّت برضه.",
+    "b": "لفّت!",
+    "p": "a girl running with a paper windmill"
+   },
+   {
+    "t": "بابا قال: «الطاحونة بتحوّل الهوا لحركة»",
+    "p": "a father explaining a paper windmill"
+   },
+   {
+    "t": "عرفت إن الهوا شغل، بس إحنا لازم نديله حاجة يلفها.",
+    "p": "a girl smiling at her windmill"
+   }
+  ]
+ },
+ {
+  "id": "magnet-poles",
+  "title": "المغناطيسين",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "في أطراف بتتجذب وأطراف بتصد",
+  "chars": "a nine-year-old Egyptian boy named Hazem in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "حازم جاب مغناطيسين وقرّبهم من بعض.",
+    "p": "two magnets being brought together"
+   },
+   {
+    "t": "مرة التزقوا جامد، ومرة زقّوا بعض.",
+    "p": "magnets attracting and repelling"
+   },
+   {
+    "t": "سأل: «ليه مرة كده ومرة كده؟»",
+    "b": "ليه؟",
+    "p": "a boy looking at two magnets"
+   },
+   {
+    "t": "بابا قال: «في ناحية بتحب الناحية التانية، وفي ناحية بتزقها»",
+    "p": "a father explaining magnet poles"
+   },
+   {
+    "t": "عرف إن المغناطيس ليه اتجاهات، مش حاجة واحدة.",
+    "p": "a boy smiling with two magnets"
+   }
+  ]
+ }
+]

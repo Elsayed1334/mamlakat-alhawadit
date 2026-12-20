@@ -1,0 +1,163 @@
+[
+ {
+  "id": "noise-downstairs",
+  "title": "الجيران تحت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏢",
+  "color": "#5e35b1",
+  "moral": "بيتك فوق حد، فصوتك بيوصله",
+  "chars": "an eight-year-old Egyptian boy named Karim in a blue t-shirt, in an apartment living room",
+  "pages": [
+   {
+    "t": "كرم كان بينط في الصالة وهو بيلعب، والأرض بتترج.",
+    "p": "a boy jumping in an apartment living room"
+   },
+   {
+    "t": "الجار اللي تحت خبط الباب وقال إنه مش قادر ينام.",
+    "p": "a neighbour knocking at an apartment door"
+   },
+   {
+    "t": "بابا قال: «إحنا فوق حد، فالنط في الصالة بيوصله في سريره»",
+    "b": "فوق حد",
+    "p": "a father talking with his son in a living room"
+   },
+   {
+    "t": "كرم بقى يلعب بالكورة الطرية وبينط في النادي مش في البيت.",
+    "p": "a boy playing quietly with a soft ball indoors"
+   },
+   {
+    "t": "الجار بقى يسلم عليه في السلم، وعرف إن الهدوء هدية بسيطة للجار.",
+    "p": "a boy greeting a neighbour on a staircase"
+   }
+  ]
+ },
+ {
+  "id": "wash-fruit",
+  "title": "اغسل الفاكهة",
+  "cat": "صحة",
+  "emoji": "🍎",
+  "color": "#c62828",
+  "moral": "الفاكهة بتتغسل قبل ما تتاكل",
+  "chars": "a seven-year-old Egyptian girl named Marwa in a yellow dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "مروة كانت بتاخد التفاحة من السبت وتاكلها على طول.",
+    "p": "a girl taking an apple from a basket and eating it"
+   },
+   {
+    "t": "في يوم حست بمغص، والدكتور قال يمكن من أكل مش مغسول.",
+    "p": "a girl sitting unwell at home with her mother"
+   },
+   {
+    "t": "ماما قالت: «دقيقة مية على الفاكهة وبعدين كلي»",
+    "b": "اغسليها الأول",
+    "p": "a mother washing fruit at a kitchen sink"
+   },
+   {
+    "t": "مروة بقت تغسل التفاحة والموزة قبل ما تاكل.",
+    "p": "a girl washing an apple under a tap"
+   },
+   {
+    "t": "مبقى عندها مغص، وعرفت إن حاجة بسيطة بتحمي صحتها.",
+    "p": "a girl eating a clean apple at a kitchen table"
+   }
+  ]
+ },
+ {
+  "id": "bed-wet-night",
+  "title": "الليلة اللي بللت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌙",
+  "color": "#0277bd",
+  "moral": "اللي بيحصل بالليل مش عيب، والسكوت هو اللي بيتعب",
+  "chars": "a six-year-old Egyptian boy named Malek in pyjamas, in his bedroom at night",
+  "pages": [
+   {
+    "t": "مالك صحى الصبح ولقى سريره مبلول وخاف يقول.",
+    "p": "a boy sitting in a bed looking worried"
+   },
+   {
+    "t": "قعد مستخبي لحد ما ماما شافت الغطا.",
+    "p": "a boy hiding under a blanket in a bedroom"
+   },
+   {
+    "t": "ماما قالت: «ده بيحصل لكل الولاد، تعالى نغيّره مع بعض»",
+    "b": "مش عيب",
+    "p": "a mother changing bed sheets with her son"
+   },
+   {
+    "t": "مالك بقى يشرب مية أقل بالليل ويقوم قبل ما ينام.",
+    "p": "a boy drinking a small glass of water before bed"
+   },
+   {
+    "t": "بقى يقول لماما على طول، وعرف إن الكلام بيريح أكتر من الاختباء.",
+    "p": "a boy hugging his mother in a bedroom"
+   }
+  ]
+ },
+ {
+  "id": "shot-brave",
+  "title": "الإبرة",
+  "cat": "صحة",
+  "emoji": "💉",
+  "color": "#00838f",
+  "moral": "الشجاعة إنك تعمل الحاجة وإنت خايف",
+  "chars": "a seven-year-old Egyptian girl named Leen in a pink dress, at a clinic",
+  "pages": [
+   {
+    "t": "لين كانت خايفة من الإبرة ورفضت تدخل.",
+    "p": "a girl standing at a clinic door looking scared"
+   },
+   {
+    "t": "ماما قالت: «ثانية واحدة وخلصنا، وإنتِ هتعدي لثالثة»",
+    "b": "لحد تلاتة",
+    "p": "a mother kneeling beside her daughter in a clinic"
+   },
+   {
+    "t": "لين قعدت، وشدت إيد ماما، والدكتور خلّص بسرعة.",
+    "p": "a girl sitting in a clinic holding her mother's hand"
+   },
+   {
+    "t": "لين قالت: «أنا كنت خايفة بس عملتها»",
+    "b": "عملتها",
+    "p": "a girl smiling in a clinic corridor"
+   },
+   {
+    "t": "عرفت إن الشجاعة مش إنك متخافش، هي إنك تعملها وإنت خايف.",
+    "p": "a girl leaving the clinic with her mother"
+   }
+  ]
+ },
+ {
+  "id": "share-bike",
+  "title": "أعير العجلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚲",
+  "color": "#ef6c00",
+  "moral": "الحاجة اللي بتعيرها بترجع، والصحبة بتكبر",
+  "chars": "a nine-year-old Egyptian boy named Hatem in a red t-shirt, in a street with a bicycle",
+  "pages": [
+   {
+    "t": "حاتم كان عنده عجلة جديدة ومحبش حد يركبها.",
+    "p": "a boy standing beside a new bicycle"
+   },
+   {
+    "t": "صاحبه قعد يبص من بعيد وهو زعلان.",
+    "p": "a boy watching from a distance sadly"
+   },
+   {
+    "t": "حاتم افتكر لما صاحبه عاره كورة قبل كده.",
+    "p": "a boy thinking while holding a bicycle"
+   },
+   {
+    "t": "قال له: «خدها لفّة بس رجّعها قبل المغرب»",
+    "b": "خدها لفّة",
+    "p": "a boy handing a bicycle to a friend"
+   },
+   {
+    "t": "صاحبه رجّعها في وقتها، وعرف إن العجلة اللي بتتعار بتفضل عجلة.",
+    "p": "two boys smiling beside a bicycle"
+   }
+  ]
+ }
+]

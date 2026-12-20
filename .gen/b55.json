@@ -1,0 +1,162 @@
+[
+ {
+  "id": "refill-bottle",
+  "title": "املا زمزمتك",
+  "cat": "صحة",
+  "emoji": "🥤",
+  "color": "#1565c0",
+  "moral": "مية معاك بتوفر عليك عطش طول اليوم",
+  "chars": "an eight-year-old Egyptian girl named Gamila in a green dress, at school",
+  "pages": [
+   {
+    "t": "جميلة كانت بتنسى زمزمتها كل يوم في البيت.",
+    "p": "a girl leaving home without a water bottle"
+   },
+   {
+    "t": "في الفسحة كانت بتشرب من زمزمة حد تاني وتعطش.",
+    "p": "a girl looking thirsty in a schoolyard"
+   },
+   {
+    "t": "ماما قالت: «املاها بالليل وحطها في الشنطة»",
+    "b": "بالليل",
+    "p": "a mother filling a water bottle at a sink"
+   },
+   {
+    "t": "جميلة بقت تملا الزمزمة كل ليلة وتحطها جنب الشنطة.",
+    "p": "a girl filling a water bottle in a kitchen"
+   },
+   {
+    "t": "مبقتش تعطش، وعرفت إن الاستعداد الصغير بيفرق طول اليوم.",
+    "p": "a girl drinking water at school"
+   }
+  ]
+ },
+ {
+  "id": "return-ball",
+  "title": "رجّع الكورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#2e7d32",
+  "moral": "الحاجة اللي مش بتاعتك ترجع لصاحبها",
+  "chars": "a nine-year-old Egyptian boy named Sami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "الكورة وقعت في طريق سامي من ولاد بيلعبوا بعيد.",
+    "p": "a football rolling toward a boy on a street"
+   },
+   {
+    "t": "سامي حبها وقال خلاص دي بقت بتاعتي.",
+    "p": "a boy holding a football"
+   },
+   {
+    "t": "بعد شوية شاف الولاد بيدوروا عليها.",
+    "p": "children searching for a ball in a street"
+   },
+   {
+    "t": "راح لهم وقال: «الكورة دي لقتها هنا»",
+    "b": "خدها",
+    "p": "a boy handing a football back to children"
+   },
+   {
+    "t": "فرحوا ودعوه يلعب معاهم، وعرف إن الرجوع أحلى من الاحتفاظ.",
+    "p": "children playing football together on a street"
+   }
+  ]
+ },
+ {
+  "id": "sleep-early",
+  "title": "نام بدري",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#6a1b9a",
+  "moral": "النوم بدري بيخلي الصبح سهل",
+  "chars": "a seven-year-old Egyptian girl named Dina in pyjamas, in her bedroom",
+  "pages": [
+   {
+    "t": "دينا كانت بتسهر على التابلت لحد نص الليل.",
+    "p": "a girl watching a tablet late at night in bed"
+   },
+   {
+    "t": "الصبح كانت بتصحى تعبانة ومش قادرة تقوم.",
+    "p": "a tired girl struggling to get up in the morning"
+   },
+   {
+    "t": "بابا قال: «الجهاز يقفل تسعة، والنوم بدري»",
+    "b": "تسعة",
+    "p": "a father talking with his daughter in a bedroom"
+   },
+   {
+    "t": "دينا بقت تقفل التابلت وتنام بدري كل يوم.",
+    "p": "a girl putting a tablet away and going to bed"
+   },
+   {
+    "t": "بقت تصحى نشيطة قبل المنبه، وعرفت إن النوم بدري بيظبط الصبح.",
+    "p": "a girl waking up fresh in a bright bedroom"
+   }
+  ]
+ },
+ {
+  "id": "thankyou-note",
+  "title": "ورقة شكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "💌",
+  "color": "#c2185b",
+  "moral": "كلمة شكر مكتوبة بتفضل مع اللي بياخدها",
+  "chars": "an eight-year-old Egyptian boy named Louay in a blue t-shirt, at home with a pen and paper",
+  "pages": [
+   {
+    "t": "جارتهم كانت بتجيب للؤي فطار كل جمعة.",
+    "p": "an elderly neighbour handing food to a boy at a door"
+   },
+   {
+    "t": "لؤي كان بياخد ويقول شكرًا وخلاص.",
+    "p": "a boy taking a plate at a doorway"
+   },
+   {
+    "t": "ماما قالت: «اكتب لها ورقة شكر، الكلام المكتوب بيفضل»",
+    "b": "اكتب ورقة",
+    "p": "a mother giving paper and a pen to her son"
+   },
+   {
+    "t": "لؤي كتب ورقة صغيرة وحطها تحت بابها.",
+    "p": "a boy slipping a note under a neighbour's door"
+   },
+   {
+    "t": "الجارة علّقت الورقة على التلاجة، وعرف إن الشكر المكتوب بيفضل.",
+    "p": "an elderly woman smiling at a note on her fridge"
+   }
+  ]
+ },
+ {
+  "id": "study-corner",
+  "title": "مكان المذاكرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "مكان واحد للمذاكرة بيخلي دماغك تعرف تبدأ",
+  "chars": "a nine-year-old Egyptian boy named Khaled in a grey t-shirt, in his bedroom",
+  "pages": [
+   {
+    "t": "خالد كان بيذاكر على السرير مرة وعلى الأرض مرة.",
+    "p": "a boy studying on a bed with books around"
+   },
+   {
+    "t": "كان بيقعد ساعة وبعدها يلاقي نفسه نايم على الكتاب.",
+    "p": "a boy asleep over an open book"
+   },
+   {
+    "t": "بابا قال: «خد ناحية من الأوضة، ترابيزة وكرسي، ومفيش حاجة تانية»",
+    "b": "مكان واحد",
+    "p": "a father setting a small desk in a bedroom"
+   },
+   {
+    "t": "خالد بقى يذاكر في نفس المكان كل يوم.",
+    "p": "a boy studying at a tidy small desk"
+   },
+   {
+    "t": "خلص واجبه أسرع، وعرف إن المكان بيساعد الدماغ تبدأ.",
+    "p": "a boy smiling at his desk with finished homework"
+   }
+  ]
+ }
+]

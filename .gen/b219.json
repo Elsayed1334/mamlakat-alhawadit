@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-numbers-order",
+  "title": "ترتيب الأرقام",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "الترتيب بيمنع الغلط",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتعد غلط وبتنط أرقام.",
+    "p": "a girl counting wrong"
+   },
+   {
+    "t": "ماما كتبت الأرقام على ورقة.",
+    "p": "numbers on paper"
+   },
+   {
+    "t": "نور رتبتهم من ١ لـ٢٠.",
+    "p": "numbers in order"
+   },
+   {
+    "t": "بقت تعد صح من غير مساعدة.",
+    "p": "a girl counting"
+   },
+   {
+    "t": "عرفت إن الترتيب بيمنع الغلط.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-letter-sounds",
+  "title": "أصوات الحروف",
+  "cat": "تعليمي",
+  "emoji": "🔤",
+  "color": "#5e35b1",
+  "moral": "الصوت بيفتح القراية",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بيقرا الحروف من غير أصواتها.",
+    "p": "a boy reading letters"
+   },
+   {
+    "t": "المعلمة قالت: «كل حرف ليه صوت»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "أمير ربط الصوت بالحرف.",
+    "p": "a boy sounding letters"
+   },
+   {
+    "t": "بقت القراية أسهل عليه.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "عرف إن الصوت بيفتح القراية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "count-steps-school",
+  "title": "عد خطواتك",
+  "cat": "تعليمي",
+  "emoji": "👣",
+  "color": "#00897b",
+  "moral": "العد بيقيس المسافة",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at school",
+  "pages": [
+   {
+    "t": "منة عايزة تعرف البيت قريب من المدرسة قد إيه.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "عدّت خطواتها من الباب للفصل.",
+    "p": "counting steps"
+   },
+   {
+    "t": "لقيت ٤٠ خطوة.",
+    "p": "forty steps"
+   },
+   {
+    "t": "عرفت إن المسافة بتتقاس بخطوات.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن العد بيقيس المسافة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "read-label-bottle",
+  "title": "اقرا اللافتة",
+  "cat": "تعليمي",
+  "emoji": "🧴",
+  "color": "#ef6c00",
+  "moral": "القراية بتحميك",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق لقى زجاجة على الترابيزة.",
+    "p": "a bottle on a table"
+   },
+   {
+    "t": "قرأ اللافتة ولقى مكتوب «للنضافة»",
+    "p": "a label on a bottle"
+   },
+   {
+    "t": "عرف إنها مش للشرب.",
+    "p": "a boy putting it down"
+   },
+   {
+    "t": "قال لماما ومش شربها.",
+    "p": "a boy telling his mother"
+   },
+   {
+    "t": "عرف إن القراية بتحميه.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "write-list-homework",
+  "title": "اكتب واجباتك",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#6d4c41",
+  "moral": "اللي مكتوب مش بيتنسي",
+  "chars": "a ten-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا نسيت واجب من واجباتها.",
+    "p": "a girl forgetting homework"
+   },
+   {
+    "t": "المعلمة زعلت شوية.",
+    "p": "a teacher"
+   },
+   {
+    "t": "هنا بدأت تكتب الواجبات في كراسة.",
+    "p": "a homework list"
+   },
+   {
+    "t": "بقيت تجيب كل واجب في ميعاده.",
+    "p": "a girl with a notebook"
+   },
+   {
+    "t": "عرفت إن اللي مكتوب مش بيتنسي.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

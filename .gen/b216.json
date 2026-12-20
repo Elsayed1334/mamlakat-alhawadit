@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-run-mouth-full",
+  "title": "متجريش وحاجة في بقك",
+  "cat": "أمان",
+  "emoji": "🍭",
+  "color": "#c62828",
+  "moral": "البلع محتاج هدوء",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيجري وحاجة في بقّه.",
+    "p": "a boy running while eating"
+   },
+   {
+    "t": "كاد يشرق وهو بيتنفس بسرعة.",
+    "p": "a boy choking slightly"
+   },
+   {
+    "t": "ماما قالت: «متجريش وحاجة في بقّك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير قعد ياكل وبعدين جري.",
+    "p": "a boy eating calmly"
+   },
+   {
+    "t": "عرف إن البلع محتاج هدوء.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-stand-in-bus",
+  "title": "متقفش في الباص",
+  "cat": "أمان",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "الباص بيفرمل فجأة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "طارق كان واقف في الباص وماسك بس في الهوا.",
+    "p": "a boy standing on a bus"
+   },
+   {
+    "t": "الباص فرمل فجأة واتزحلق.",
+    "p": "a bus braking"
+   },
+   {
+    "t": "السواق قال: «امسك الإيد أو اقعد»",
+    "p": "a driver explaining"
+   },
+   {
+    "t": "طارق قعد على كرسي لحد ما وصل.",
+    "p": "a boy sitting on a bus"
+   },
+   {
+    "t": "عرف إن الباص بيفرمل فجأة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-toilet",
+  "title": "اغسل إيدك بعد الحمام",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0277bd",
+  "moral": "الغسل بيحمي من الجراثيم",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور خرجت من الحمام وراحت تاكل.",
+    "p": "a girl going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها بالصابون.",
+    "p": "soapy hands"
+   },
+   {
+    "t": "بقت تغسل إيدها كل مرة.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن الغسل بيحميها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-stray-cat",
+  "title": "متلمسش قط شارع",
+  "cat": "صحة",
+  "emoji": "🐈",
+  "color": "#6a1b9a",
+  "moral": "الحيوانات الغريبة محتاجة حذر",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي شاف قط في الشارع وعايز يلمسه.",
+    "p": "a stray cat"
+   },
+   {
+    "t": "القط كان خايف وبينخر.",
+    "p": "a scared cat"
+   },
+   {
+    "t": "بابا قال: «متلمسش حيوان غريب، ممكن يخربش»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي بعد إيده وساب القط في حاله.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن الحيوان الغريب محتاج مسافة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "sleep-enough-night",
+  "title": "نوم كفاية",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#0097a7",
+  "moral": "النوم بيبني الجسم",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتسهر وتصحى تعبانة.",
+    "p": "a sleepy girl"
+   },
+   {
+    "t": "مش قادرة تركز في المدرسة.",
+    "p": "a tired student"
+   },
+   {
+    "t": "ماما قالت: «النوم بدري بيخلي الصبح أسهل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تنام بدري وتصحى نشيطة.",
+    "p": "a rested girl"
+   },
+   {
+    "t": "عرفت إن النوم بيبني الجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

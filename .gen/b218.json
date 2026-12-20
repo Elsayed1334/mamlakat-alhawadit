@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-baby-things",
+  "title": "هات حاجات البيبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍼",
+  "color": "#3949ab",
+  "moral": "إيد كبيرة بتساعد",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتغيّر للبيبي ومحتاجة حاجة.",
+    "p": "a mother with a baby"
+   },
+   {
+    "t": "مش قادرة تسيب البيبي.",
+    "p": "a busy mother"
+   },
+   {
+    "t": "سلمى قالت: «أنا أجيبها لك»",
+    "p": "a girl helping"
+   },
+   {
+    "t": "جابت الحاجة وماما ارتاحت.",
+    "p": "a mother and baby"
+   },
+   {
+    "t": "عرفت إن إيد كبيرة بتساعد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-complain-food",
+  "title": "متشتكيش من الأكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#c62828",
+  "moral": "الشكر على الأكل نعمة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأكل اتحط وكان فيه حاجة مش مفضلة لتارك.",
+    "p": "food on a table"
+   },
+   {
+    "t": "تارك قال: «ده مش حلو»",
+    "p": "a boy complaining"
+   },
+   {
+    "t": "ماما سكتت وزعلت شوية.",
+    "p": "a sad mother"
+   },
+   {
+    "t": "تارك قال: «معلش يا ماما، هاخد اللي أنا عايزه»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "عرف إن الشكر على الأكل نعمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-missed-bus",
+  "title": "اعتذر لو فوّت الميعاد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚏",
+  "color": "#ef6c00",
+  "moral": "التأخير بيتصلح بكلمة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at a bus stop",
+  "pages": [
+   {
+    "t": "رامي اتأخر وصاحبه فاته الباص.",
+    "p": "a friend missing a bus"
+   },
+   {
+    "t": "صاحبه زعل وقال: «استنيتك كتير»",
+    "p": "an upset friend"
+   },
+   {
+    "t": "رامي قال: «آسف، كان لازم أقولك إني جاي متأخر»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اتفقوا يبلغوا بعض لو اتأخروا.",
+    "p": "two friends agreeing"
+   },
+   {
+    "t": "عرف إن التأخير بيتصلح بكلمة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-snack-bus",
+  "title": "شارك السناك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥨",
+  "color": "#00897b",
+  "moral": "الطريق أحلى مع حد",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, on a bus",
+  "pages": [
+   {
+    "t": "هنا كانت بتاكل سناك في الباص.",
+    "p": "a girl eating on a bus"
+   },
+   {
+    "t": "الطفل اللي جنبها كان بيبص.",
+    "p": "a child looking"
+   },
+   {
+    "t": "هنا قالت: «خد حتة»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا سوا في الطريق.",
+    "p": "two children eating"
+   },
+   {
+    "t": "عرفت إن الطريق أحلى مع حد.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-building-guard",
+  "title": "سلّم على البواب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏢",
+  "color": "#455a64",
+  "moral": "الكل بيستاهل سلام",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي بيعدي على بواب العمارة كل يوم.",
+    "p": "a building guard"
+   },
+   {
+    "t": "عمره ما سلّم عليه.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "فادي قال: «صباح الخير يا عم»",
+    "p": "a boy greeting a guard"
+   },
+   {
+    "t": "البواب رد وابتسم وفتح له الباب.",
+    "p": "a guard smiling"
+   },
+   {
+    "t": "عرف إن الكل بيستاهل سلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

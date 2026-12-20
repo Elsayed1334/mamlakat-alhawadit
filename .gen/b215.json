@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-float-egg",
+  "title": "الملح والبيضة",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#0097a7",
+  "moral": "الملح بيرفع الطفو",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط بيضة في مية عادية، غطست.",
+    "p": "an egg sinking"
+   },
+   {
+    "t": "حط ملح في المية، البيضة طلعت عايمة.",
+    "p": "an egg floating"
+   },
+   {
+    "t": "سأل: «البيضة عايمت ليه؟»",
+    "p": "a boy watching an egg"
+   },
+   {
+    "t": "بابا قال: «الملح خلّى المية أتقل فالبيضة عايمت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الكثافة بتحكم الطفو.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-cup-steam",
+  "title": "كوباية الورق والبخار",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#ef6c00",
+  "moral": "البخار بيطرق الورق",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت كوباية ورق فوق مية سخنة.",
+    "p": "a paper cup over hot water"
+   },
+   {
+    "t": "الكوباية بقت مندّية شوية.",
+    "p": "a damp paper cup"
+   },
+   {
+    "t": "سألت: «الكوباية اتبلت إزاي؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «البخار بيتكثف على الورق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن البخار بيرجع مية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "mirror-two-mirrors",
+  "title": "المرايتين",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "المرايتين بيكرروا الصورة",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت مرايتين قدام بعض.",
+    "p": "two mirrors facing"
+   },
+   {
+    "t": "شافت صور كتير متكررة.",
+    "p": "repeated reflections"
+   },
+   {
+    "t": "سألت: «الصور دي كلها منين؟»",
+    "p": "a girl looking at mirrors"
+   },
+   {
+    "t": "ماما قالت: «كل مراية بتعكس صورة التانية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن العكس بيتكرر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clips-count",
+  "title": "المغناطيس وعدد المشابك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#c62828",
+  "moral": "القوة بتقل بالحمل",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق مشبك في المغناطيس.",
+    "p": "one clip on a magnet"
+   },
+   {
+    "t": "زود مشبك تاني وتالت لحد ما وقعوا.",
+    "p": "clips falling"
+   },
+   {
+    "t": "سأل: «المشابك وقعت ليه؟»",
+    "p": "a boy watching clips"
+   },
+   {
+    "t": "بابا قال: «القوة ليها حد، لما الحمل يزيد الحاجة بتقع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن كل قوة ليها حد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-door-knock",
+  "title": "الباب والطق",
+  "cat": "علم",
+  "emoji": "🚪",
+  "color": "#6d4c41",
+  "moral": "المادة بتغير الصوت",
+  "chars": "a ten-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا طقت على باب خشب وسمعت صوت دافي.",
+    "p": "knocking a wooden door"
+   },
+   {
+    "t": "طقت على باب معدن، الصوت كان حاد.",
+    "p": "knocking a metal door"
+   },
+   {
+    "t": "سألت: «الصوت مختلف ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "بابا قال: «كل مادة بتهتز بطريقتها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت بيعرّفنا المادة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

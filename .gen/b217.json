@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-crystal-string",
+  "title": "الملح والخيط",
+  "cat": "علم",
+  "emoji": "🧵",
+  "color": "#0097a7",
+  "moral": "الملح بيتجمع على الخيط",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت خيط في مية مملحة وسابته في الشمس.",
+    "p": "a string in salt water"
+   },
+   {
+    "t": "بعد يومين، لقيت بلورات على الخيط.",
+    "p": "salt crystals on a string"
+   },
+   {
+    "t": "سألت: «البلورات دي جت إزاي؟»",
+    "p": "a girl looking at a string"
+   },
+   {
+    "t": "ماما قالت: «المية طارت والملح اتجمع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التبخير بيسيب الملح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "soap-bubble-hold",
+  "title": "الفقاعة واللمس",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#7b1fa2",
+  "moral": "الفقاعة بتقع من اللمس",
+  "chars": "a nine-year-old Egyptian boy named Nader in a red t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر عمل فقاعة صابون على إيده.",
+    "p": "a soap bubble on a hand"
+   },
+   {
+    "t": "فقاعة تانية لمسها بإيده الناشفة، وقعت.",
+    "p": "a bubble popping"
+   },
+   {
+    "t": "سأل: «فقاعة وقعت ليه؟»",
+    "p": "a boy watching bubbles"
+   },
+   {
+    "t": "بابا قال: «اللمس بيكسر الغلاف الرقيق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الفقاعة غلاف رقيق جداً.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-hole-light",
+  "title": "الورقة المخرّمة",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "الفتحة الصغيرة بتحدد النور",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع كشاف على ورق.",
+    "p": "a torch on paper"
+   },
+   {
+    "t": "عمل فتحة صغيرة في الورق، النور عدى في نقطة.",
+    "p": "light through a hole"
+   },
+   {
+    "t": "سأل: «النور طلع نقطة ليه؟»",
+    "p": "a boy looking at paper"
+   },
+   {
+    "t": "بابا قال: «الفتحة بتخلي النور يعدي في مكان واحد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الفتحة بتشكل النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drops-on-coin",
+  "title": "نقط المية على العملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#f9a825",
+  "moral": "سطح المية بيشد نفسه",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت نقط مية على عملة معدنية.",
+    "p": "water drops on a coin"
+   },
+   {
+    "t": "المية عملت شكل مرتفع ومش سايحة.",
+    "p": "water forming a dome"
+   },
+   {
+    "t": "سألت: «المية مش سايحة ليه؟»",
+    "p": "a girl looking at a coin"
+   },
+   {
+    "t": "ماما قالت: «شد سطح المية بيمسكها مع بعض»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن سطح المية ليه شد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-spoon-cup",
+  "title": "المعلقة والكوباية",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "المعلقة بتنقل الاهتزاز",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق بالمعلقة على كوباية فاضية.",
+    "p": "tapping a glass with a spoon"
+   },
+   {
+    "t": "حط مية، والصوت بقى أوطى.",
+    "p": "tapping a full glass"
+   },
+   {
+    "t": "سأل: «الصوت وطى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتعمل حمل فبتهدّي الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحمل بيغير الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

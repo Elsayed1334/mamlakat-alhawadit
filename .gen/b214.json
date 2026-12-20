@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-teacher-chairs",
+  "title": "رتّب الكراسي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "الترتيب شغل جماعي",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "الفصل كان محتاج ترتيب بعد الحصة.",
+    "p": "a messy classroom"
+   },
+   {
+    "t": "المعلمة كانت بترتب لوحدها.",
+    "p": "a teacher arranging chairs"
+   },
+   {
+    "t": "أمير قال: «أنا أرتب الناحية دي»",
+    "p": "a boy arranging chairs"
+   },
+   {
+    "t": "الفصل بقى مرتب في دقايق.",
+    "p": "a tidy classroom"
+   },
+   {
+    "t": "عرف إن الترتيب شغل جماعي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-friend",
+  "title": "متقطعش صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#6a1b9a",
+  "moral": "الاستماع احترام",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "صاحبة سلمى كانت بتحكي حاجة مهمة.",
+    "p": "a friend talking"
+   },
+   {
+    "t": "سلمى قطعتها بكلامها.",
+    "p": "a girl interrupting"
+   },
+   {
+    "t": "صاحبتها سكتت وزعلت.",
+    "p": "a sad friend"
+   },
+   {
+    "t": "سلمى قالت: «آسفة، كمّلي أنا سامعة»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "عرفت إن الاستماع احترام.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-borrow-forgot",
+  "title": "اعتذر لو نسيت ترجّع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔁",
+  "color": "#c62828",
+  "moral": "الرجوع في الميعاد أمانة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق استلف مسطرة من زميله ونسي يرجّعها.",
+    "p": "a borrowed ruler"
+   },
+   {
+    "t": "الزميل احتاجها في الحصة.",
+    "p": "a classmate needing a ruler"
+   },
+   {
+    "t": "طارق رجّعها وقال: «آسف، نسيت»",
+    "p": "a boy returning a ruler"
+   },
+   {
+    "t": "اتفقوا يرجّعوا الحاجات في نفس اليوم.",
+    "p": "two boys agreeing"
+   },
+   {
+    "t": "عرف إن الرجوع في الميعاد أمانة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-tablet-sister",
+  "title": "شارك التابلت",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#00897b",
+  "moral": "الوقت بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتلعب على التابلت لوحدها.",
+    "p": "a girl on a tablet"
+   },
+   {
+    "t": "أخوها كان مستني دوره.",
+    "p": "a waiting brother"
+   },
+   {
+    "t": "هنا قالت: «خد ربع ساعة وبعدين دوري»",
+    "p": "a girl sharing a tablet"
+   },
+   {
+    "t": "اتفقوا على وقت لكل واحد.",
+    "p": "two children agreeing"
+   },
+   {
+    "t": "عرفت إن الوقت بيتقسم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-uncle-visit",
+  "title": "سلّم على عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#ef6c00",
+  "moral": "السلام بيكرّم الكبير",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "عمه دخل البيت ووقف يسلم.",
+    "p": "an uncle arriving"
+   },
+   {
+    "t": "رامي كان في أوضته.",
+    "p": "a boy in his room"
+   },
+   {
+    "t": "ماما نادت: «تعالى سلّم على عمك»",
+    "p": "a mother calling"
+   },
+   {
+    "t": "رامي خرج وسلّم وقعد يسمع.",
+    "p": "a boy greeting his uncle"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

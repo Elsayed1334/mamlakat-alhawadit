@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wash-hands-before-meal2",
+  "title": "اغسل إيدك قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#0277bd",
+  "moral": "الغسل بيحمي البطن",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان جاي من برّه.",
+    "p": "a boy coming home"
+   },
+   {
+    "t": "قعد ياكل على طول.",
+    "p": "a boy eating"
+   },
+   {
+    "t": "ماما قالت: «اغسل إيدك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "غسل إيده وأكل.",
+    "p": "washing hands"
+   },
+   {
+    "t": "عرف إن الغسل بيحمي البطن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-window-open2",
+  "title": "افتح شباك الأوضة",
+  "cat": "صحة",
+  "emoji": "🪟",
+  "color": "#6a1b9a",
+  "moral": "الهوا النضيف بيريّح",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "أوضة سلمى كانت مكتومة.",
+    "p": "a stuffy room"
+   },
+   {
+    "t": "فتحت الشباك.",
+    "p": "opening a window"
+   },
+   {
+    "t": "الهوا دخل.",
+    "p": "fresh air"
+   },
+   {
+    "t": "نامت مرتاحة.",
+    "p": "a girl sleeping well"
+   },
+   {
+    "t": "عرفت إن الهوا النضيف بيريّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-share-bottle2",
+  "title": "متشربش من زجاجة حد",
+  "cat": "صحة",
+  "emoji": "🧴",
+  "color": "#c62828",
+  "moral": "الحاجات الشخصية لصاحبها",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور شربت من زجاجة زميلها.",
+    "p": "a shared bottle"
+   },
+   {
+    "t": "زميلها كان عنده زكام.",
+    "p": "a classmate with a cold"
+   },
+   {
+    "t": "نور عيّت بعده.",
+    "p": "a sick girl"
+   },
+   {
+    "t": "بقت تشرب من زجاجتها.",
+    "p": "own bottle"
+   },
+   {
+    "t": "عرفت إن الحاجات الشخصية لصاحبها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-skip-dinner2",
+  "title": "متبطّلش العشا",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#f9a825",
+  "moral": "العشا بيريّح النوم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق مأكلش عشا.",
+    "p": "no dinner"
+   },
+   {
+    "t": "صحى في الليل جعان.",
+    "p": "a hungry night"
+   },
+   {
+    "t": "ماما قالت: «العشا مهم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "تانى يوم عشا.",
+    "p": "a boy eating dinner"
+   },
+   {
+    "t": "عرف إن العشا بيريّح النوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-stove2",
+  "title": "متحطش إيدك على البوتاجاز",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#455a64",
+  "moral": "البوتاجاز سخن",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة لمست البوتاجاز وهو شغال.",
+    "p": "a hot stove"
+   },
+   {
+    "t": "إيدها اتلسعت.",
+    "p": "a burned hand"
+   },
+   {
+    "t": "ماما حطتلها مية باردة.",
+    "p": "cold water"
+   },
+   {
+    "t": "منة بعدت عن البوتاجاز.",
+    "p": "a girl stepping back"
+   },
+   {
+    "t": "عرفت إن البوتاجاز سخن.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-with-glass2",
+  "title": "متلعبش بالكوباية الزجاج",
+  "cat": "أمان",
+  "emoji": "🥂",
+  "color": "#c62828",
+  "moral": "الزجاج بيتكسر",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب بكوباية زجاج.",
+    "p": "a glass in hand"
+   },
+   {
+    "t": "الكوباية وقعت واتكسرت.",
+    "p": "a broken glass"
+   },
+   {
+    "t": "ماما نضّفت الشظايا بحرص.",
+    "p": "cleaning shards"
+   },
+   {
+    "t": "أمير شرب في كوباية بلاستيك.",
+    "p": "a plastic cup"
+   },
+   {
+    "t": "عرف إن الزجاج بيتكسر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-hang-window2",
+  "title": "متتعلقش في الشباك",
+  "cat": "أمان",
+  "emoji": "🪟",
+  "color": "#455a64",
+  "moral": "الشباك مش ملعب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتتعلق في الشباك.",
+    "p": "hanging on a window"
+   },
+   {
+    "t": "الشباك اتحرك.",
+    "p": "a moving window frame"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى بعدت وقعدت.",
+    "p": "a girl stepping back"
+   },
+   {
+    "t": "عرفت إن الشباك مش ملعب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-ears-noise2",
+  "title": "غطي ودنك من الصوت العالي",
+  "cat": "صحة",
+  "emoji": "🔊",
+  "color": "#6a1b9a",
+  "moral": "الودن بتحتاج حماية",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كان فيه صوت عالي جداً.",
+    "p": "a loud noise"
+   },
+   {
+    "t": "طارق حس إن ودنه بتوجعه.",
+    "p": "an earache"
+   },
+   {
+    "t": "غطى ودنه وبعد.",
+    "p": "a boy covering his ears"
+   },
+   {
+    "t": "الصوت خف.",
+    "p": "quieter"
+   },
+   {
+    "t": "عرف إن الودن بتحتاج حماية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "eat-fruit-breakfast2",
+  "title": "كل فاكهة في الفطار",
+  "cat": "صحة",
+  "emoji": "🍎",
+  "color": "#0277bd",
+  "moral": "الفاكهة بتقوّي",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور مكانتش بتحب الفاكهة.",
+    "p": "a girl refusing fruit"
+   },
+   {
+    "t": "ماما حطت تفاحة في فطارها.",
+    "p": "an apple"
+   },
+   {
+    "t": "نور أكلتها ولقتها حلوة.",
+    "p": "a girl eating"
+   },
+   {
+    "t": "بقت تاكل فاكهة كل يوم.",
+    "p": "fruit every day"
+   },
+   {
+    "t": "عرفت إن الفاكهة بتقوّي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-wet-floor2",
+  "title": "متجريش على أرضية مبلولة",
+  "cat": "أمان",
+  "emoji": "🧽",
+  "color": "#0097a7",
+  "moral": "الأرضية المبلولة بتزحلق",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "الأرضية كانت مبلولة.",
+    "p": "a wet floor"
+   },
+   {
+    "t": "منة كانت بتجري.",
+    "p": "a girl running"
+   },
+   {
+    "t": "اتزحلقت وكادت تقع.",
+    "p": "a slip"
+   },
+   {
+    "t": "مشت بهدوء بعد كده.",
+    "p": "walking slowly"
+   },
+   {
+    "t": "عرفت إن الأرضية المبلولة بتزحلق.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-neighbor2",
+  "title": "شيل طبق لجارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#3949ab",
+  "moral": "الجيرة بتبان في الصغير",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "الجار كان شايل طبق سخن.",
+    "p": "a neighbor with a hot dish"
+   },
+   {
+    "t": "أمير فتحله الباب.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "الجار شكره.",
+    "p": "a neighbor thanking"
+   },
+   {
+    "t": "أمير فرح إنه ساعد.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الجيرة بتبان في الصغير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-friend2",
+  "title": "متقطعش كلام صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#6a1b9a",
+  "moral": "السمع بيحترم",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "صاحبة سلمى كانت بتحكي.",
+    "p": "a friend talking"
+   },
+   {
+    "t": "سلمى قطعتها في النص.",
+    "p": "a girl interrupting"
+   },
+   {
+    "t": "صاحبتها سكتت.",
+    "p": "a friend stopping"
+   },
+   {
+    "t": "سلمى قالت: «كمّلي، أنا سامعة»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "عرفت إن السمع بيحترم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-promise2",
+  "title": "اعتذر لو نسيت وعدك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "الوعد بيتقال بصراحة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق وعد أخوه يلعب معاه.",
+    "p": "a promise made"
+   },
+   {
+    "t": "نسي وخرج.",
+    "p": "a forgotten promise"
+   },
+   {
+    "t": "رجع وقال: «آسف، نسيت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two brothers playing"
+   },
+   {
+    "t": "عرف إن الوعد بيتقال بصراحة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-bus2",
+  "title": "اقعد صاحبك جنبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#ef6c00",
+  "moral": "المكان بيتوسع",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a bus",
+  "pages": [
+   {
+    "t": "هنا كانت قاعدة في الأتوبيس.",
+    "p": "a girl on a bus"
+   },
+   {
+    "t": "شافت زميلتها واقفة.",
+    "p": "a standing classmate"
+   },
+   {
+    "t": "هنا وسّعتلها.",
+    "p": "a girl making room"
+   },
+   {
+    "t": "قعدوا الاتنين.",
+    "p": "two girls sitting"
+   },
+   {
+    "t": "عرفت إن المكان بيتوسع.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-cleaner-school2",
+  "title": "سلّم على عامل المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "كل واحد ليه قيمة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "عامل المدرسة كان بينضف.",
+    "p": "a school cleaner"
+   },
+   {
+    "t": "رامي عدى من جنبه.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي سلّم عليه وقال: «شكراً»",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "العامل ابتسم.",
+    "p": "a cleaner smiling"
+   },
+   {
+    "t": "عرف إن كل واحد ليه قيمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

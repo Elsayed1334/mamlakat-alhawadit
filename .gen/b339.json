@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-chairs2",
+  "title": "عد الكراسي",
+  "cat": "تعليمي",
+  "emoji": "🪑",
+  "color": "#1565c0",
+  "moral": "العد قبل الجلوس",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "كان فيه ضيوف جايين.",
+    "p": "guests coming"
+   },
+   {
+    "t": "نور عدّت الكراسي.",
+    "p": "counting chairs"
+   },
+   {
+    "t": "لقيت ٥ كراسي.",
+    "p": "five chairs"
+   },
+   {
+    "t": "جابت كرسي زيادة.",
+    "p": "an extra chair"
+   },
+   {
+    "t": "عرفت إن العد قبل الجلوس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-menu-simple2",
+  "title": "اقرا المنيو",
+  "cat": "تعليمي",
+  "emoji": "📋",
+  "color": "#00897b",
+  "moral": "القراية بتختار صح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان في مطعم صغير.",
+    "p": "a small restaurant"
+   },
+   {
+    "t": "قرأ المنيو.",
+    "p": "reading a menu"
+   },
+   {
+    "t": "اختار اللي يحبه.",
+    "p": "a boy choosing"
+   },
+   {
+    "t": "طلب اللي هو عايزه.",
+    "p": "a boy ordering"
+   },
+   {
+    "t": "عرف إن القراية بتختار صح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-note-mom2",
+  "title": "اكتب ورقة لماما",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#ef6c00",
+  "moral": "الكتابة بتوصّل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت رايحة تلعب برّه.",
+    "p": "a girl going out"
+   },
+   {
+    "t": "ماما كانت نايمة.",
+    "p": "a sleeping mother"
+   },
+   {
+    "t": "هنا كتبت ورقة: «أنا برّه»",
+    "p": "a written note"
+   },
+   {
+    "t": "ماما لقيتها واطمنت.",
+    "p": "a mother reassured"
+   },
+   {
+    "t": "عرفت إن الكتابة بتوصّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-neighbor-help2",
+  "title": "اطلب مساعدة جارك",
+  "cat": "تعليمي",
+  "emoji": "🏠",
+  "color": "#6d4c41",
+  "moral": "الجار بيساعد",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي كان مش لاقي طريقه.",
+    "p": "a lost boy"
+   },
+   {
+    "t": "سأل الجار.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "الجار وراه الطريق.",
+    "p": "a neighbor pointing"
+   },
+   {
+    "t": "فادي وصل بيته.",
+    "p": "a boy home"
+   },
+   {
+    "t": "عرف إن الجار بيساعد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-day-nights2",
+  "title": "النهار والليل",
+  "cat": "تعليمي",
+  "emoji": "🌙",
+  "color": "#5e35b1",
+  "moral": "الوقت ليه علامات",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا سأل رامي: «إمتى ننام؟»",
+    "p": "a father asking"
+   },
+   {
+    "t": "رامي قال: «بالليل»",
+    "p": "a boy answering"
+   },
+   {
+    "t": "قال: «وإمتى نلعب برّه؟»",
+    "p": "another question"
+   },
+   {
+    "t": "رامي قال: «بالنهار»",
+    "p": "a boy answering"
+   },
+   {
+    "t": "عرف إن الوقت ليه علامات.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

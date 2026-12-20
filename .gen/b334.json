@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-dad-tool",
+  "title": "هات العدة لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔧",
+  "color": "#3949ab",
+  "moral": "المساعدة بتقرّب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان بيصلّح كرسي.",
+    "p": "a father fixing a chair"
+   },
+   {
+    "t": "نسي المفك.",
+    "p": "a forgotten screwdriver"
+   },
+   {
+    "t": "أمير جابه بسرعة.",
+    "p": "a boy bringing a tool"
+   },
+   {
+    "t": "الكرسي اتصلّح.",
+    "p": "a fixed chair"
+   },
+   {
+    "t": "عرف إن المساعدة بتقرّب.",
+    "p": "a father and son smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-crayon2",
+  "title": "متاخدش قلم صاحبك من غير إذن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#6a1b9a",
+  "moral": "الإذن بيمنع الزعل",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى كانت عايزة قلم ألوان.",
+    "p": "a crayon wanted"
+   },
+   {
+    "t": "خدته من غير إذن.",
+    "p": "a crayon taken"
+   },
+   {
+    "t": "صاحبتها زعلت.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "عرفت إن الإذن بيمنع الزعل.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-class2",
+  "title": "اعتذر لو دخلت الفصل متأخر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الاعتذار بيحترم الوقت",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق دخل الفصل متأخر.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "المعلم كان بيشرح.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "طارق قال: «آسف على التأخير»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "قعد بهدوء وسمع.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "عرف إن الاعتذار بيحترم الوقت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-tablet-brother2",
+  "title": "شارك التابلت مع أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#ef6c00",
+  "moral": "الدور بيخلّي الكل يلعب",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتلعب على التابلت.",
+    "p": "a girl with a tablet"
+   },
+   {
+    "t": "أخوها كان عايز يلعب.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "هنا قالت: «خد دورك»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "لعبوا بالدور.",
+    "p": "two children playing"
+   },
+   {
+    "t": "عرفت إن الدور بيخلّي الكل يلعب.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-mother2",
+  "title": "سلّم على أم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أم صاحبه فتحت الباب.",
+    "p": "a mother at a door"
+   },
+   {
+    "t": "رامي قال: «السلام عليكم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "دخل وقعد بأدب.",
+    "p": "a boy sitting politely"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

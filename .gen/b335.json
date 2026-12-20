@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-juice-freeze2",
+  "title": "العصير في الفريزر",
+  "cat": "علم",
+  "emoji": "🧃",
+  "color": "#0277bd",
+  "moral": "البرودة بتجمّد",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط عصير في الفريزر.",
+    "p": "juice in a freezer"
+   },
+   {
+    "t": "بعد ساعة لقاه تلج.",
+    "p": "frozen juice"
+   },
+   {
+    "t": "سأل: «العصير بقى تلج ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «البرودة الشديدة بتجمّد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن البرودة بتغيّر الحالة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-scissors-attract2",
+  "title": "المغناطيس والمقص",
+  "cat": "علم",
+  "emoji": "✂️",
+  "color": "#1565c0",
+  "moral": "الحديد بيتجذب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مقص.",
+    "p": "scissors and a magnet"
+   },
+   {
+    "t": "المقص اتجذب.",
+    "p": "scissors pulled"
+   },
+   {
+    "t": "جرّبت على كوباية، مفيش حاجة.",
+    "p": "a glass"
+   },
+   {
+    "t": "ماما قالت: «الحديد بيتجذب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن فيه معادن بتتجذب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-coloured-paper2",
+  "title": "الورق الملوّن والنور",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "اللون بيمتص جزء من النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت ورق أحمر قدام اللمبة.",
+    "p": "red paper"
+   },
+   {
+    "t": "الحيطة بان عليها أحمر.",
+    "p": "red light on a wall"
+   },
+   {
+    "t": "جرّبت ورق أخضر.",
+    "p": "green paper"
+   },
+   {
+    "t": "ماما قالت: «الورق بيعدّي لونه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن اللون بيفلتر النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-rubber-band2",
+  "title": "الاستيك المطاطي",
+  "cat": "علم",
+  "emoji": "🎸",
+  "color": "#6d4c41",
+  "moral": "الشّد بيغيّر النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي شد استيك على علبة.",
+    "p": "a rubber band"
+   },
+   {
+    "t": "طق عليه، طلع صوت.",
+    "p": "a plucked sound"
+   },
+   {
+    "t": "شدّه أكتر، الصوت بقى أعلى.",
+    "p": "a higher sound"
+   },
+   {
+    "t": "بابا قال: «الشّد بيغيّر النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الشّد بيأثر في الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-fork-light2",
+  "title": "الشوكة والظل",
+  "cat": "علم",
+  "emoji": "🍴",
+  "color": "#f9a825",
+  "moral": "الشكل بيرسم الظل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت شوكة قدام كشاف.",
+    "p": "a fork in light"
+   },
+   {
+    "t": "الظل طلع بسنون.",
+    "p": "a toothed shadow"
+   },
+   {
+    "t": "لفّت الشوكة، الظل اتغير.",
+    "p": "a turning fork"
+   },
+   {
+    "t": "ماما قالت: «الظل بياخد شكل الحاجة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيرسم الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-oil-mix2",
+  "title": "المية والزيت",
+  "cat": "علم",
+  "emoji": "🫗",
+  "color": "#0277bd",
+  "moral": "الزيت مش بيدوب في المية",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط زيت في مية.",
+    "p": "oil in water"
+   },
+   {
+    "t": "الزيت طلع فوق.",
+    "p": "oil on top"
+   },
+   {
+    "t": "سأل: «الزيت مش داب ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الزيت أخف ومش بيدوب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن فيه سوائل مش بتختلط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-coin-nail2",
+  "title": "المغناطيس والعملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#1565c0",
+  "moral": "مش كل معدن بيتجذب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من عملة.",
+    "p": "a coin and a magnet"
+   },
+   {
+    "t": "العملة اتحركت شوية.",
+    "p": "a coin moving"
+   },
+   {
+    "t": "قرّبت من مسمار، التصق بقوة.",
+    "p": "a nail sticking"
+   },
+   {
+    "t": "ماما قالت: «مش كل معدن بيتجذب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن فيه معادن مختلفة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-mirror-bounce2",
+  "title": "المراية والنور",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "المراية بترجّع النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على مراية.",
+    "p": "a torch on a mirror"
+   },
+   {
+    "t": "النور رجع على الحيطة.",
+    "p": "light bouncing"
+   },
+   {
+    "t": "سألت: «النور رجع ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «المراية بترجّع النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور بيترجّع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-string-cup2",
+  "title": "الكوبايات والخيط",
+  "cat": "علم",
+  "emoji": "🧶",
+  "color": "#6d4c41",
+  "moral": "الخيط بينقل الصوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي وصل كوبايتين بخيط.",
+    "p": "two cups and a string"
+   },
+   {
+    "t": "تكلم في واحدة.",
+    "p": "a boy speaking"
+   },
+   {
+    "t": "صاحبه سمع في التانية.",
+    "p": "a friend listening"
+   },
+   {
+    "t": "بابا قال: «الخيط بينقل الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الخيط بينقل الصوت.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-glass-water2",
+  "title": "الكوباية المليانة والظل",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#f9a825",
+  "moral": "المية بتغيّر الظل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت كوباية فاضية قدام اللمبة.",
+    "p": "an empty glass"
+   },
+   {
+    "t": "الظل كان فاتح.",
+    "p": "a light shadow"
+   },
+   {
+    "t": "حطت مية، الظل بقى غامق.",
+    "p": "a darker shadow"
+   },
+   {
+    "t": "ماما قالت: «المية بتمنع نور أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المحتوى بيغيّر الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

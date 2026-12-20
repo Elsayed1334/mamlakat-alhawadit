@@ -1,0 +1,157 @@
+[
+ {
+  "id": "say-thanks-bus",
+  "title": "قول شكراً للسواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#3949ab",
+  "moral": "الشكر بيفرح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a bus",
+  "pages": [
+   {
+    "t": "أمير نزل من الأتوبيس.",
+    "p": "a boy leaving a bus"
+   },
+   {
+    "t": "السواق استناه.",
+    "p": "a waiting driver"
+   },
+   {
+    "t": "أمير قال: «شكراً يا عم»",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "السواق ابتسم.",
+    "p": "a driver smiling"
+   },
+   {
+    "t": "عرف إن الشكر بيفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-push-line2",
+  "title": "متزقّقش في الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧍",
+  "color": "#6a1b9a",
+  "moral": "الطابور بيحفظ الحق",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى زقّت في الطابور.",
+    "p": "a girl pushing in line"
+   },
+   {
+    "t": "زميلها وقع.",
+    "p": "a classmate falling"
+   },
+   {
+    "t": "المعلمة قالت: «الطابور بالترتيب»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "سلمى وقفت في آخر الطابور.",
+    "p": "a girl at the back"
+   },
+   {
+    "t": "عرفت إن الطابور بيحفظ الحق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-homework2",
+  "title": "اعتذر لو نسيت الواجب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#c62828",
+  "moral": "الصدق أحسن من التبرير",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق نسي الواجب.",
+    "p": "a forgotten homework"
+   },
+   {
+    "t": "خاف يقول.",
+    "p": "a worried boy"
+   },
+   {
+    "t": "قال للمعلم: «نسيته، آسف»",
+    "p": "a boy admitting"
+   },
+   {
+    "t": "المعلم قال: «اعمله النهاردة»",
+    "p": "a teacher answering"
+   },
+   {
+    "t": "عرف إن الصدق أحسن من التبرير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella-rain2",
+  "title": "شارك الشمسية",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#ef6c00",
+  "moral": "الشمسية بتوسع اتنين",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "هنا كانت شايلة شمسية في المطر.",
+    "p": "a girl with an umbrella"
+   },
+   {
+    "t": "شافت زميلها مبلول.",
+    "p": "a wet classmate"
+   },
+   {
+    "t": "هنا قالت: «تعالى تحت الشمسية»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "مشوا الاتنين ناشفين.",
+    "p": "two children walking"
+   },
+   {
+    "t": "عرفت إن الشمسية بتوسع اتنين.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-teacher-street2",
+  "title": "سلّم على معلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨‍🏫",
+  "color": "#00897b",
+  "moral": "السلام بيحترم",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي شاف معلمه في الشارع.",
+    "p": "a teacher on a street"
+   },
+   {
+    "t": "خاف يسلّم.",
+    "p": "a shy boy"
+   },
+   {
+    "t": "رامي قال: «السلام عليكم يا أستاذ»",
+    "p": "a boy greeting a teacher"
+   },
+   {
+    "t": "المعلم رد وفرح.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرف إن السلام بيحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

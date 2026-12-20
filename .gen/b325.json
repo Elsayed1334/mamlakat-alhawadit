@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-steps-home",
+  "title": "عد الدرج",
+  "cat": "تعليمي",
+  "emoji": "🪜",
+  "color": "#1565c0",
+  "moral": "العد بيسهّل الطلوع",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور طلعت السلم بسرعة.",
+    "p": "a girl on stairs"
+   },
+   {
+    "t": "ماما قالت: «عد الدرج»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "نور عدّت ١٢ درجة.",
+    "p": "counting steps"
+   },
+   {
+    "t": "بقيت تعرف كام درجة فاضلة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن العد بيسهّل الطلوع.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "read-shop-sign2",
+  "title": "اقرا لافتة المحل",
+  "cat": "تعليمي",
+  "emoji": "🏪",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على مخبز.",
+    "p": "a boy searching"
+   },
+   {
+    "t": "قرأ لافتة مكتوب عليها «مخبز»",
+    "p": "a shop sign"
+   },
+   {
+    "t": "دخل وجاب عيش.",
+    "p": "a boy with bread"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy in a street"
+   }
+  ]
+ },
+ {
+  "id": "write-list-shopping2",
+  "title": "اكتب ليستة المشتريات",
+  "cat": "تعليمي",
+  "emoji": "🛒",
+  "color": "#ef6c00",
+  "moral": "الليستة بتمنع النسيان",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة راحت السوق ونسيت حاجات.",
+    "p": "forgotten items"
+   },
+   {
+    "t": "ماما قالت: «اكتبي ليستة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة كتبت الليستة وجابت كل حاجة.",
+    "p": "a written list"
+   },
+   {
+    "t": "عرفت إن الليستة بتمنع النسيان.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الليستة بتمنع النسيان.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-question2",
+  "title": "اسأل معلمك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق مكانش فاهم مسألة.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "سأل المعلم.",
+    "p": "a boy asking a teacher"
+   },
+   {
+    "t": "المعلم شرح على السبورة.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "طارق فهم وحلّها.",
+    "p": "a boy solving"
+   },
+   {
+    "t": "عرف إن السؤال بيفتح الفهم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-match-numbers2",
+  "title": "وصّل الأرقام",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#5e35b1",
+  "moral": "الوصل بيرتب الأفكار",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ماما كتبت أرقام على ورقة.",
+    "p": "numbers on paper"
+   },
+   {
+    "t": "هنا وصلت كل رقم بمجموعه.",
+    "p": "matching numbers"
+   },
+   {
+    "t": "خلصت كل الصفوف.",
+    "p": "a finished sheet"
+   },
+   {
+    "t": "عرفت إن الأرقام ليها مجموع.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الوصل بيرتب الأفكار.",
+    "p": "a girl at home"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-skip-breakfast2",
+  "title": "متسيبش الفطار",
+  "cat": "صحة",
+  "emoji": "🥣",
+  "color": "#f9a825",
+  "moral": "الفطار بيقوّي الصبح",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير خرج من غير فطار.",
+    "p": "a boy leaving without food"
+   },
+   {
+    "t": "في الفسحة كان تعبان.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "ماما قالت: «الفطار مهم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "تانى يوم فطر قبل ما يخرج.",
+    "p": "a boy eating breakfast"
+   },
+   {
+    "t": "عرف إن الفطار بيقوّي الصبح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-hot-noon",
+  "title": "اشرب مية في الحر",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتعوّض اللي راح",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى كانت بتلعب في الشمس.",
+    "p": "a girl playing in sun"
+   },
+   {
+    "t": "عطشت جداً.",
+    "p": "a thirsty girl"
+   },
+   {
+    "t": "شربت مية وارتاحت.",
+    "p": "drinking water"
+   },
+   {
+    "t": "عرفت إن المية بترجّع الطاقة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن المية بتعوّض اللي راح.",
+    "p": "a girl resting"
+   }
+  ]
+ },
+ {
+  "id": "sleep-early-school2",
+  "title": "نام بدري",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#5e35b1",
+  "moral": "النوم بيجهز بكرة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق سهر لآخر الليل.",
+    "p": "a late night"
+   },
+   {
+    "t": "الصبح كان تعبان.",
+    "p": "a sleepy morning"
+   },
+   {
+    "t": "ماما قالت: «نام بدري»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق نام بدري وقام نشيط.",
+    "p": "a fresh morning"
+   },
+   {
+    "t": "عرف إن النوم بيجهز بكرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-helmet-bike2",
+  "title": "البس الخوذة",
+  "cat": "أمان",
+  "emoji": "🚴",
+  "color": "#c62828",
+  "moral": "الخوذة بتحمي الراس",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نادر ركب العجلة من غير خوذة.",
+    "p": "a boy without a helmet"
+   },
+   {
+    "t": "وقع وخبط راسه.",
+    "p": "a fall"
+   },
+   {
+    "t": "بابا جابله خوذة.",
+    "p": "a helmet"
+   },
+   {
+    "t": "لبسها وبقى يركب بأمان.",
+    "p": "a boy riding safely"
+   },
+   {
+    "t": "عرف إن الخوذة بتحمي الراس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-plug-wet2",
+  "title": "متحطش إيد مبلولة في الكهربا",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#455a64",
+  "moral": "المية والكهربا أعداء",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت إيدها مبلولة.",
+    "p": "wet hands"
+   },
+   {
+    "t": "كانت هتحط الفيشة.",
+    "p": "a plug"
+   },
+   {
+    "t": "ماما قالت: «نشف إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور نشفت إيدها.",
+    "p": "drying hands"
+   },
+   {
+    "t": "عرفت إن المية والكهربا أعداء.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

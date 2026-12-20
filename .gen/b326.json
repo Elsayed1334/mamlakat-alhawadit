@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-eat-street-food2",
+  "title": "متاكلش من الشارع",
+  "cat": "صحة",
+  "emoji": "🍢",
+  "color": "#c62828",
+  "moral": "الأكل المكشوف بيوجع",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير أكل حاجة مكشوفة من الشارع.",
+    "p": "street food"
+   },
+   {
+    "t": "بطنه وجعته بالليل.",
+    "p": "a stomach ache"
+   },
+   {
+    "t": "ماما قالت: «الأكل المكشوف بيوجع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بقى ياكل في البيت.",
+    "p": "a boy at home"
+   },
+   {
+    "t": "عرف إن الأكل المكشوف بيوجع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-sneeze2",
+  "title": "غطي بقك وأنت بتعطس",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي غيرك",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى عطست في الفصل.",
+    "p": "a girl sneezing"
+   },
+   {
+    "t": "زميلها اللي جنبها اتضايق.",
+    "p": "a classmate bothered"
+   },
+   {
+    "t": "سلمى غطت بقها بمنديل.",
+    "p": "a girl covering her mouth"
+   },
+   {
+    "t": "المعلمة شكرتها.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرفت إن التغطية بتحمي غيرك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "change-wet-clothes2",
+  "title": "غيّر هدومك المبلولة",
+  "cat": "صحة",
+  "emoji": "👕",
+  "color": "#0277bd",
+  "moral": "المبلول بيبرد",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق اتغطس في المطر.",
+    "p": "a wet boy"
+   },
+   {
+    "t": "فضل بهدومه المبلولة.",
+    "p": "wet clothes"
+   },
+   {
+    "t": "ماما قالت: «غيّر هدومك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "غيّر ودفا.",
+    "p": "dry clothes"
+   },
+   {
+    "t": "عرف إن المبلول بيبرد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-knife2",
+  "title": "متلعبش بالسكينة",
+  "cat": "أمان",
+  "emoji": "🔪",
+  "color": "#455a64",
+  "moral": "السكينة مش لعبة",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتلعب بالسكينة.",
+    "p": "a knife in hand"
+   },
+   {
+    "t": "جرحت صباعها.",
+    "p": "a cut finger"
+   },
+   {
+    "t": "ماما حطت لزقة.",
+    "p": "a plaster"
+   },
+   {
+    "t": "نور سابت السكينة.",
+    "p": "a knife put away"
+   },
+   {
+    "t": "عرفت إن السكينة مش لعبة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "donot-lean-balcony2",
+  "title": "متتسندش على البلكونة",
+  "cat": "أمان",
+  "emoji": "🏢",
+  "color": "#c62828",
+  "moral": "السند ممكن يكسر",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي اتسند على سور البلكونة.",
+    "p": "leaning on a balcony"
+   },
+   {
+    "t": "السور اتحرك شوية.",
+    "p": "a shaking railing"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "رامي بعد عن السور.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن السند ممكن يكسر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-sugar-dissolve2",
+  "title": "السكر في المية",
+  "cat": "علم",
+  "emoji": "🍬",
+  "color": "#0277bd",
+  "moral": "السكر بيدوب",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط سكر في مية وحرّك.",
+    "p": "sugar in water"
+   },
+   {
+    "t": "السكر اختفى.",
+    "p": "sugar dissolving"
+   },
+   {
+    "t": "سأل: «السكر راح فين؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «داب في المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الدوبان بيغيّر الشكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-paper-clip-chain2",
+  "title": "سلسلة المشابك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "المغناطيس بيمشي في المعدن",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مشبك من مغناطيس.",
+    "p": "a clip to a magnet"
+   },
+   {
+    "t": "المشبك التصق.",
+    "p": "a clip sticking"
+   },
+   {
+    "t": "حطت مشبك تاني، التصق كمان.",
+    "p": "a chain of clips"
+   },
+   {
+    "t": "سألت: «التصق ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "عرفت إن المغناطيس بيمشي في المعدن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-cardboard-hole",
+  "title": "الكرتونة والفتحة",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#7b1fa2",
+  "moral": "الفتحة بتحوّل النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة عملت فتحة في كرتونة.",
+    "p": "a hole in a box"
+   },
+   {
+    "t": "حطت كشاف قدامها.",
+    "p": "a torch in front"
+   },
+   {
+    "t": "النور خرج في خط رفيع.",
+    "p": "a thin beam"
+   },
+   {
+    "t": "ماما قالت: «الفتحة بتحوّل النور لشعاع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الفتحة بتحدد النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-spoon-table2",
+  "title": "المعلقة على الترابيزة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "الخشب بيمتص الصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق معلقة على ترابيزة خشب.",
+    "p": "tapping wood"
+   },
+   {
+    "t": "الصوت كان خفيف.",
+    "p": "a dull sound"
+   },
+   {
+    "t": "طق على حديد، الصوت كان أعلى.",
+    "p": "a loud sound"
+   },
+   {
+    "t": "بابا قال: «الخشب بيمتص الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الخشب بيمتص الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-pencil-light2",
+  "title": "القلم والظل",
+  "cat": "علم",
+  "emoji": "✏️",
+  "color": "#f9a825",
+  "moral": "الظل بيطول ويقصر",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت قلم قدام كشاف.",
+    "p": "a pencil in light"
+   },
+   {
+    "t": "الظل كان طويل.",
+    "p": "a long shadow"
+   },
+   {
+    "t": "قرّبت القلم، الظل قصّر.",
+    "p": "a short shadow"
+   },
+   {
+    "t": "ماما قالت: «القرب بيقصّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيتغير بالمسافة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

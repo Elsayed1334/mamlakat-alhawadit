@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-water-level-rise",
+  "title": "التلج والمستوى",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "التلج بياخد مساحة أكبر",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية لحد علامة في كوباية.",
+    "p": "water at a mark"
+   },
+   {
+    "t": "حط تلج، المستوى طلع فوق العلامة.",
+    "p": "level above the mark"
+   },
+   {
+    "t": "سأل: «المستوى طلع ليه؟»",
+    "p": "a boy watching a glass"
+   },
+   {
+    "t": "بابا قال: «التلج بياخد مساحة والمية بتعلى حواليه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحجم بيتغير بالحالة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-dissolve-heat",
+  "title": "الملح والحرارة",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#ef6c00",
+  "moral": "الحرارة بتسرّع الذوبان",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت ملح في مية باردة وملح في مية سخنة.",
+    "p": "salt in cold and warm water"
+   },
+   {
+    "t": "الملح في السخنة داب أسرع.",
+    "p": "salt dissolving fast"
+   },
+   {
+    "t": "سألت: «السخنة أسرع ليه؟»",
+    "p": "a girl stirring"
+   },
+   {
+    "t": "ماما قالت: «الحرارة بتسرّع الذوبان»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغير السرعة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-between",
+  "title": "مغناطيسين ومشبك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي بين الحاجات",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط مشبك بين مغناطيسين.",
+    "p": "a clip between two magnets"
+   },
+   {
+    "t": "المشبك اتعلق في النص.",
+    "p": "a clip held in the middle"
+   },
+   {
+    "t": "سأل: «المشبك اتعلق ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «القوة من الاتنين بتوصله»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتتجمع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-color-torch",
+  "title": "الكشاف الملون والظل",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#f9a825",
+  "moral": "اللون مايغيرش شكل الظل",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف أبيض على كوباية، شافت ظل.",
+    "p": "a white light shadow"
+   },
+   {
+    "t": "حطت كيس أحمر قدام الكشاف، الظل فضل زي ما هو.",
+    "p": "a red light shadow"
+   },
+   {
+    "t": "سألت: «الظل مش اتغير ليه؟»",
+    "p": "a girl watching a shadow"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتكون من المنع مش من اللون»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيعتمد على الجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-different-size",
+  "title": "زجاجات مختلفة",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "الحجم بيغير النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على زجاجة صغيرة وزجاجة كبيرة.",
+    "p": "tapping two bottles"
+   },
+   {
+    "t": "كل واحدة طلعت نغمة مختلفة.",
+    "p": "two different notes"
+   },
+   {
+    "t": "سأل: «النغمات مختلفة ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الحجم بيغير سرعة الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحجم بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

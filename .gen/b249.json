@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-pairs-match",
+  "title": "طابق الأزواج",
+  "cat": "تعليمي",
+  "emoji": "🧩",
+  "color": "#5e35b1",
+  "moral": "التطابق بيرتب الأفكار",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما حطت كروت فيها صور وحاجات.",
+    "p": "cards with pictures"
+   },
+   {
+    "t": "نور طابقت كل صورة بالاسم.",
+    "p": "a girl matching cards"
+   },
+   {
+    "t": "كل زوج لقي مكانه.",
+    "p": "matched pairs"
+   },
+   {
+    "t": "بقيت تعرف الأسماء بسرعة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن التطابق بيرتب الأفكار.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "learn-number-line",
+  "title": "خط الأرقام",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "الترتيب بيسهل الحساب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيتلخبط في الجمع.",
+    "p": "a boy confused by addition"
+   },
+   {
+    "t": "بابا رسم خط أرقام.",
+    "p": "a number line"
+   },
+   {
+    "t": "أمير بقى يمشي على الخط ويجمع.",
+    "p": "a boy using a number line"
+   },
+   {
+    "t": "بقى يجمع من غير غلط.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الترتيب بيسهل الحساب.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-shop-sign",
+  "title": "لافتة المحل",
+  "cat": "تعليمي",
+  "emoji": "🏪",
+  "color": "#00897b",
+  "moral": "القراية بتوفر وقت",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان بيدور على محل معين.",
+    "p": "looking for a shop"
+   },
+   {
+    "t": "قرأ اللافتة وعرف إنه هنا.",
+    "p": "a shop sign"
+   },
+   {
+    "t": "دخل على طول من غير ما يسأل.",
+    "p": "a boy entering a shop"
+   },
+   {
+    "t": "عرف إن القراية بتوفر وقت.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن القراية بتوفر وقت.",
+    "p": "a boy at a shop"
+   }
+  ]
+ },
+ {
+  "id": "write-thank-teacher",
+  "title": "اكتب شكر لمعلمتك",
+  "cat": "تعليمي",
+  "emoji": "✉️",
+  "color": "#ef6c00",
+  "moral": "الكلمة المكتوبة بتفضل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "آخر السنة هنا عايزة تشكر معلمتها.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "كتبت ورقة صغيرة بكلمة شكر.",
+    "p": "a thank-you note"
+   },
+   {
+    "t": "اديتهالها في آخر اليوم.",
+    "p": "a teacher receiving a note"
+   },
+   {
+    "t": "المعلمة قالت إنها هتحتفظ بيها.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرفت إن الكلمة المكتوبة بتفضل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-book-library",
+  "title": "اطلب كتاب من المكتبة",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح المكتبة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at a library",
+  "pages": [
+   {
+    "t": "منة عايزة كتاب عن الحيوانات.",
+    "p": "a girl looking for a book"
+   },
+   {
+    "t": "مش عارفة مكانه.",
+    "p": "shelves of books"
+   },
+   {
+    "t": "سألت أمين المكتبة.",
+    "p": "a librarian"
+   },
+   {
+    "t": "ورّالها الرف الصح وخدت الكتاب.",
+    "p": "a girl with a book"
+   },
+   {
+    "t": "عرفت إن السؤال بيفتح المكتبة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

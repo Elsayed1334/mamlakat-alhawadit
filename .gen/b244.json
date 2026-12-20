@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-sister-draw",
+  "title": "هات ألوان لأختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#3949ab",
+  "moral": "إيد بتساعد",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخت أمير كانت بترسم ومحتاجة ألوان.",
+    "p": "a girl drawing"
+   },
+   {
+    "t": "الألوان كانت في الأوضة التانية.",
+    "p": "crayons in another room"
+   },
+   {
+    "t": "أمير قال: «أنا أجيبها»",
+    "p": "a boy bringing crayons"
+   },
+   {
+    "t": "أختها كملت رسمتها وفرحت.",
+    "p": "a happy girl drawing"
+   },
+   {
+    "t": "عرف إن إيد بتساعد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-ignore-greeting",
+  "title": "رد على السلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#6a1b9a",
+  "moral": "الرد بيكمّل السلام",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل طارق سلّم عليه ومشي.",
+    "p": "a classmate greeting"
+   },
+   {
+    "t": "طارق سمع ومردش.",
+    "p": "a boy not replying"
+   },
+   {
+    "t": "المعلمة قالت: «السلام بيت رد»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "طارق بقى يرد على كل سلام.",
+    "p": "a boy replying"
+   },
+   {
+    "t": "عرف إن الرد بيكمّل السلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-toy",
+  "title": "اعتذر لو كسرت لعبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كسرت لعبة أخوها وهي بترتب.",
+    "p": "a broken toy"
+   },
+   {
+    "t": "أخوها زعل جداً.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "سلمى قال: «آسف، هحاول أصلّحها»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "حاولت تصلّحها وساعدته يلعب بحاجة تانية.",
+    "p": "two siblings playing"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيعوّض.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-bike-friend",
+  "title": "شارك العجلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚲",
+  "color": "#ef6c00",
+  "moral": "اللعب سوا أحلى",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي كان بيركب عجلته لوحده.",
+    "p": "a boy on a bike"
+   },
+   {
+    "t": "صاحبه كان بيتفرج ومش معاه عجلة.",
+    "p": "a friend watching"
+   },
+   {
+    "t": "رامي قال: «اركب شوية ودورني»",
+    "p": "two boys sharing a bike"
+   },
+   {
+    "t": "تبادلوا الركوب.",
+    "p": "two boys on a bike"
+   },
+   {
+    "t": "عرف إن اللعب سوا أحلى.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-doctor",
+  "title": "سلّم على الدكتور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🩺",
+  "color": "#00897b",
+  "moral": "السلام بيسهّل الكلام",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at a clinic",
+  "pages": [
+   {
+    "t": "هنا دخلت العيادة وهي خايفة.",
+    "p": "a scared girl"
+   },
+   {
+    "t": "الدكتور قال: «إزيك يا هنا»",
+    "p": "a doctor greeting"
+   },
+   {
+    "t": "هنا ردت: «الحمد لله، إزيك يا دكتور»",
+    "p": "a girl replying"
+   },
+   {
+    "t": "الكلام فتح وارتاحت.",
+    "p": "a calm girl"
+   },
+   {
+    "t": "عرفت إن السلام بيسهّل الكلام.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

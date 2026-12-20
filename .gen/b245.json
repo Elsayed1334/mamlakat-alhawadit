@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-icecream-freeze",
+  "title": "الملح والآيس كريم",
+  "cat": "علم",
+  "emoji": "🍦",
+  "color": "#f9a825",
+  "moral": "الملح بيجمّد أسرع",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت طبق صغير فيه خليط آيس كريم جوه طبق تلج وملح.",
+    "p": "ice cream mix in salt and ice"
+   },
+   {
+    "t": "الخليط جمد بعد شوية.",
+    "p": "frozen mix"
+   },
+   {
+    "t": "سألت: «جمد إزاي؟»",
+    "p": "a girl looking at a bowl"
+   },
+   {
+    "t": "ماما قالت: «الملح والتلج بيعملوا برودة قوية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيسحب حرارة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-bottle-cap-spin",
+  "title": "المغناطيس والغطا",
+  "cat": "علم",
+  "emoji": "🔘",
+  "color": "#1565c0",
+  "moral": "القوة بتدور الحاجة",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط غطا زجاجة معدني في مية على طبق.",
+    "p": "a metal cap in water"
+   },
+   {
+    "t": "حرّك مغناطيس تحته، الغطا دار.",
+    "p": "a spinning cap"
+   },
+   {
+    "t": "سأل: «الغطا دار ليه؟»",
+    "p": "a boy watching a cap"
+   },
+   {
+    "t": "بابا قال: «المغناطيس شد الغطا فدار»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتسبب حركة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-mirror-torch-two",
+  "title": "لمبة ومراية",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#7b1fa2",
+  "moral": "المراية بتوزع النور",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط مراية قدام لمبة.",
+    "p": "a mirror in front of a lamp"
+   },
+   {
+    "t": "النور بان على الحيطة المقابلة.",
+    "p": "light on a wall"
+   },
+   {
+    "t": "سأل: «النور وصل الحيطة ليه؟»",
+    "p": "a boy with a mirror"
+   },
+   {
+    "t": "بابا قال: «المراية بتعكس النور في اتجاه تاني»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المراية بتوزع النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-drop-glass-window",
+  "title": "المية والزجاج",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#0097a7",
+  "moral": "النقط الصغيرة بتغير الصورة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة بصّت من زجاج عليه نقط مطر.",
+    "p": "raindrops on glass"
+   },
+   {
+    "t": "الصورة برا كانت مش واضحة.",
+    "p": "blurred view"
+   },
+   {
+    "t": "سألت: «الصورة مش واضحة ليه؟»",
+    "p": "a girl looking at glass"
+   },
+   {
+    "t": "ماما قالت: «كل نقطة بتعمل عدسة صغيرة بتلخبط النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغير مسار النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-different",
+  "title": "صناديق مختلفة",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#6d4c41",
+  "moral": "الحجم بيغير الصوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على علبة صغيرة.",
+    "p": "tapping a small box"
+   },
+   {
+    "t": "طق على كرتونة كبيرة.",
+    "p": "tapping a big box"
+   },
+   {
+    "t": "الصوتين مختلفين.",
+    "p": "two different sounds"
+   },
+   {
+    "t": "بابا قال: «الحجم والفراغ بيغيروا النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيحدد الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

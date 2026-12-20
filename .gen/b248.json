@@ -1,0 +1,157 @@
+[
+ {
+  "id": "move-chair-room",
+  "title": "نقل الكرسي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة بتفرق",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بترتب الصالة لوحدها.",
+    "p": "a mother arranging a room"
+   },
+   {
+    "t": "الكراسي كانت تقيلة عليها.",
+    "p": "heavy chairs"
+   },
+   {
+    "t": "سلمى قالت: «أشيل الكرسي الصغير»",
+    "p": "a girl carrying a chair"
+   },
+   {
+    "t": "خلصت الترتيب أسرع.",
+    "p": "a tidy room"
+   },
+   {
+    "t": "عرفت إن مساعدة صغيرة بتفرق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-cheat-game",
+  "title": "متغشش في اللعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎲",
+  "color": "#c62828",
+  "moral": "اللعب النضيف أحلى",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيغش في لعبة مع أخوه.",
+    "p": "a boy cheating in a game"
+   },
+   {
+    "t": "أخوه لاحظ وزعل.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "طارق قال: «معلش، هلاعب بنضافة»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا تاني ولعبوا أطول.",
+    "p": "two brothers playing"
+   },
+   {
+    "t": "عرف إن اللعب النضيف أحلى.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-hurt-cousin",
+  "title": "اعتذر لابن عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيرجع الود",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا قالت كلمة زعلت ابن عمها.",
+    "p": "a girl saying something hurtful"
+   },
+   {
+    "t": "ابن عمها قعد لوحده.",
+    "p": "a lonely cousin"
+   },
+   {
+    "t": "هنا راحت وقالت: «آسفة يا ابن عمي»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "لعبوا سوا تاني.",
+    "p": "two children playing"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجع الود.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-cake-friend",
+  "title": "شارك الكيكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#00897b",
+  "moral": "القسمة بتفرح",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at school",
+  "pages": [
+   {
+    "t": "منة جابت حتة كيكة في شنطتها.",
+    "p": "a piece of cake"
+   },
+   {
+    "t": "صاحبتها كانت جعانة.",
+    "p": "a hungry friend"
+   },
+   {
+    "t": "منة قالت: «نقسمها»",
+    "p": "two girls sharing cake"
+   },
+   {
+    "t": "أكلوا سوا في الفسحة.",
+    "p": "two girls eating"
+   },
+   {
+    "t": "عرفت إن القسمة بتفرح.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-lift-neighbor",
+  "title": "سلّم على جارك في الأسانسير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛗",
+  "color": "#455a64",
+  "moral": "السلام بيكسر الحرج",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in an elevator",
+  "pages": [
+   {
+    "t": "رامي وجاره دخلوا الأسانسير سوا.",
+    "p": "two people in a lift"
+   },
+   {
+    "t": "السكوت كان محرج.",
+    "p": "an awkward silence"
+   },
+   {
+    "t": "رامي قال: «إزيك يا عم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد واتكلموا لحد الدور.",
+    "p": "two people talking"
+   },
+   {
+    "t": "عرف إن السلام بيكسر الحرج.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

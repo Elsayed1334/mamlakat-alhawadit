@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-roof",
+  "title": "متطلعش السطح",
+  "cat": "أمان",
+  "emoji": "🏠",
+  "color": "#c62828",
+  "moral": "السطح مش مكان لعب",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير عايز يطلع السطح يلعب.",
+    "p": "a boy climbing stairs"
+   },
+   {
+    "t": "السطح فيه حديد ومكان عالي.",
+    "p": "a roof"
+   },
+   {
+    "t": "ماما قالت: «السطح مش ملعب، ممكن تقع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير لعب في الأوضة.",
+    "p": "a boy playing inside"
+   },
+   {
+    "t": "عرف إن الأماكن العالية خطر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-broken-glass",
+  "title": "القزاز المكسور",
+  "cat": "أمان",
+  "emoji": "🔺",
+  "color": "#455a64",
+  "moral": "القزاز بيقطع",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "كوباية اتكسرت على الأرض.",
+    "p": "broken glass on the floor"
+   },
+   {
+    "t": "سلمى كانت هتلم القزاز بإيدها.",
+    "p": "a girl reaching for glass"
+   },
+   {
+    "t": "ماما قالت: «القزاز بيتلم بمقشة ودرج»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى جابت المقشة ووقفت بعيد.",
+    "p": "a girl with a broom"
+   },
+   {
+    "t": "عرفت إن القزاز بيقطع.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-face-dust",
+  "title": "اغسل وشك بعد التراب",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0097a7",
+  "moral": "التراب بيقعد على الجلد",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق رجع من الشارع ووشه فيه تراب.",
+    "p": "a dusty face"
+   },
+   {
+    "t": "قعد على الترابيزة ياكل.",
+    "p": "a boy at a table"
+   },
+   {
+    "t": "ماما قالت: «اغسل وشك وإيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق غسل وشه وأكل مطمن.",
+    "p": "a clean boy eating"
+   },
+   {
+    "t": "عرفت إن التراب بيقعد على الجلد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-hot-food-fast",
+  "title": "متاكلش سخن بسرعة",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#6a1b9a",
+  "moral": "السخن بيحرق الفم",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "الأكل كان لسه سخن.",
+    "p": "hot food"
+   },
+   {
+    "t": "نور خدت لقمة كبيرة بسرعة.",
+    "p": "a girl eating fast"
+   },
+   {
+    "t": "بقّها اتحرق.",
+    "p": "a burnt mouth"
+   },
+   {
+    "t": "ماما قالت: «استني الأكل يبرد شوية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن السخن بيحرق الفم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-dark-room",
+  "title": "نام في أوضة مظلمة",
+  "cat": "صحة",
+  "emoji": "🌙",
+  "color": "#0277bd",
+  "moral": "الضلمة بتريح النوم",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتنام واللمبة مولّعة.",
+    "p": "a girl sleeping with lights on"
+   },
+   {
+    "t": "كانت بتصحى تعبانة.",
+    "p": "a tired girl"
+   },
+   {
+    "t": "ماما قالت: «الضلمة بتخلي النوم أعمق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تنام واللمبة مقفولة.",
+    "p": "a girl sleeping in the dark"
+   },
+   {
+    "t": "عرفت إن الضلمة بتريح النوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

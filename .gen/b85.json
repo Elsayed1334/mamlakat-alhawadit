@@ -1,0 +1,162 @@
+[
+ {
+  "id": "dark-cloth-heat",
+  "title": "اللون والحر",
+  "cat": "علم",
+  "emoji": "🌞",
+  "color": "#c62828",
+  "moral": "اللون الغامق بياخد حرارة أكتر",
+  "chars": "an eight-year-old Egyptian boy named Shaher in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شاهر حط كباية مية في قماش أبيض وكباية في قماش أسود في الشمس.",
+    "p": "two glasses wrapped in white and black cloth"
+   },
+   {
+    "t": "بعد ساعة، مية القماش الأسود كانت أسخن.",
+    "b": "أسخن!",
+    "p": "a boy checking water temperature"
+   },
+   {
+    "t": "سأل: «ليه الاتنين في نفس الشمس؟»",
+    "p": "a boy looking at two glasses"
+   },
+   {
+    "t": "بابا قال: «اللون الغامق بيشرب ضوء وحرارة أكتر»",
+    "p": "a father explaining dark colours"
+   },
+   {
+    "t": "عرف إن اللون بيفرق في الحرارة، عشان كده بنلبس فاتح في الصيف.",
+    "p": "a boy smiling with two glasses"
+   }
+  ]
+ },
+ {
+  "id": "magnet-through-paper",
+  "title": "المغناطيس من ورا الورق",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#5e35b1",
+  "moral": "قوة المغناطيس بتعدي من حاجات رقيقة",
+  "chars": "an eight-year-old Egyptian girl named Ghaliya in a purple dress, at home",
+  "pages": [
+   {
+    "t": "غالية حطت ورقة فوق مغناطيس وقرّبت دبوس من فوق الورقة.",
+    "p": "a magnet under paper with a pin above"
+   },
+   {
+    "t": "الدبوس اتحرك من غير ما يلمس المغناطيس.",
+    "p": "a pin moving on paper"
+   },
+   {
+    "t": "جرّبت ورقتين، فبقى أضعف.",
+    "b": "ضعيف",
+    "p": "a pin moving weakly on stacked paper"
+   },
+   {
+    "t": "بابا قال: «القوة بتعدي من الورق الرقيق، وبتضعف لو الحاجز تخين»",
+    "p": "a father explaining magnetic force"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من الحاجات الرقيقة.",
+    "p": "a girl smiling at a moving pin"
+   }
+  ]
+ },
+ {
+  "id": "soap-pepper-move",
+  "title": "الفلفل بيهرب",
+  "cat": "علم",
+  "emoji": "🌶️",
+  "color": "#ef6c00",
+  "moral": "الصابون بيغيّر سطح المية",
+  "chars": "a nine-year-old Egyptian boy named Bahaa in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "بهاء رشّ فلفل على سطح مية في طبق.",
+    "p": "pepper sprinkled on water in a plate"
+   },
+   {
+    "t": "حط صباعه في الصابون ولمس وسط المية.",
+    "p": "a finger with soap touching water"
+   },
+   {
+    "t": "الفلفل جري على الأطراف بعيد عن الصباع.",
+    "b": "هرب!",
+    "p": "pepper moving away from a finger"
+   },
+   {
+    "t": "بابا قال: «الصابون بيضعّف شد سطح المية، فالفلفل بيتزق بره»",
+    "p": "a father explaining the pepper trick"
+   },
+   {
+    "t": "عرف إن الصابون بيغيّر سطح المية نفسه.",
+    "p": "a boy smiling at a plate of pepper"
+   }
+  ]
+ },
+ {
+  "id": "lemon-ink",
+  "title": "الليمون والحبر",
+  "cat": "علم",
+  "emoji": "🍋",
+  "color": "#f9a825",
+  "moral": "في حاجات بتختفي وحاجات بتبان بالحرارة",
+  "chars": "a nine-year-old Egyptian girl named Samia in a green dress, at home",
+  "pages": [
+   {
+    "t": "سامية كتبت بعصير الليمون على ورقة.",
+    "p": "lemon juice writing on paper"
+   },
+   {
+    "t": "الورقة نشفت والكلام اختفى.",
+    "p": "invisible writing on paper"
+   },
+   {
+    "t": "ماما قرّبت الورقة من حرارة خفيفة، والكلام بنّي وبان.",
+    "b": "بان!",
+    "p": "brown writing appearing on paper"
+   },
+   {
+    "t": "بابا قال: «الليمون بيتأكسد بالحرارة وبيغمق»",
+    "p": "a father explaining invisible ink"
+   },
+   {
+    "t": "عرفت إن في كلام مخفي بيتكشف بالحرارة.",
+    "p": "a girl smiling at her paper"
+   }
+  ]
+ },
+ {
+  "id": "onion-roots",
+  "title": "جذور البصلة",
+  "cat": "علم",
+  "emoji": "🧅",
+  "color": "#6d4c41",
+  "moral": "الجذور هي اللي بتشرب",
+  "chars": "a nine-year-old Egyptian boy named Hisham in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "هشام حط بصلة في كباية مية عند الشباك.",
+    "p": "an onion in a glass of water"
+   },
+   {
+    "t": "بعد أيام طلعت جذور بيضا من تحت.",
+    "p": "white roots growing from an onion"
+   },
+   {
+    "t": "كبّر الكباية وشاف الجذور بقت أطول.",
+    "b": "طويلة!",
+    "p": "long roots in a glass of water"
+   },
+   {
+    "t": "بابا قال: «الجذور دي اللي بتشرب المية وتوصلها للنبات»",
+    "p": "a father explaining roots"
+   },
+   {
+    "t": "عرف إن الجزء اللي تحت الأرض هو اللي بيغذي اللي فوقها.",
+    "p": "a boy smiling at an onion with roots"
+   }
+  ]
+ }
+]

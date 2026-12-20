@@ -1,0 +1,162 @@
+[
+ {
+  "id": "put-seat-up",
+  "title": "رجّع كرسيك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#00838f",
+  "moral": "الكرسي المرجّع بيسهّل على اللي بعده",
+  "chars": "a seven-year-old Egyptian boy named Zaki in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "زكي كان بيقوم من الحصة ويسيب كرسيه في النص.",
+    "p": "a chair left in the middle of a classroom"
+   },
+   {
+    "t": "المعلمة كانت بتتعثر فيه وهي بتعدي.",
+    "p": "a teacher stepping around a chair"
+   },
+   {
+    "t": "المعلمة قالت: «رجّع كرسيك تحت الترابيزة قبل ما تخرج»",
+    "b": "رجّعه",
+    "p": "a teacher pointing at a chair"
+   },
+   {
+    "t": "زكي بقى يرجّع كرسيه كل حصة.",
+    "p": "a boy pushing his chair in"
+   },
+   {
+    "t": "الفصل بقى أوسع، وعرف إن حاجة صغيرة بتحمي غيره.",
+    "p": "a tidy classroom with chairs pushed in"
+   }
+  ]
+ },
+ {
+  "id": "open-window-air",
+  "title": "افتح الشباك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪟",
+  "color": "#0277bd",
+  "moral": "الهوا النضيف بيخلي الأوضة أحلى",
+  "chars": "an eight-year-old Egyptian girl named Farida in a pink dress, at home",
+  "pages": [
+   {
+    "t": "أوضة فريدة كانت مقفولة طول اليوم والهوا وحش.",
+    "p": "a closed bedroom with stuffy air"
+   },
+   {
+    "t": "كانت بتصحى بتعبانة ومصدعة.",
+    "p": "a girl waking up with a headache"
+   },
+   {
+    "t": "ماما قالت: «افتحي الشباك عشر دقايق كل يوم»",
+    "b": "افتحي الشباك",
+    "p": "a mother opening a window"
+   },
+   {
+    "t": "فريدة بقت تفتح الشباك وتدخل هوا نضيف.",
+    "p": "a girl opening a bedroom window"
+   },
+   {
+    "t": "الأوضة بقت أحلى ونفسها بقى مريح، وعرفت إن الهوا جزء من النضافة.",
+    "p": "a bright bedroom with an open window"
+   }
+  ]
+ },
+ {
+  "id": "vase-water",
+  "title": "مية الفازة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌷",
+  "color": "#c2185b",
+  "moral": "الورد محتاج مية نضيفة كل يومين",
+  "chars": "an eight-year-old Egyptian girl named Haya in a green dress, at home",
+  "pages": [
+   {
+    "t": "الفازة في بيت هيا كانت مية راكدة والورد دبل.",
+    "p": "a vase with stale water and wilted flowers"
+   },
+   {
+    "t": "هيا لاحظت إن الورد بينزل راسه بسرعة.",
+    "p": "a girl looking at wilting flowers"
+   },
+   {
+    "t": "ماما قالت: «غيّري المية كل يومين وقصّي الساق شوية»",
+    "b": "غيّري المية",
+    "p": "a mother changing water in a vase"
+   },
+   {
+    "t": "هيا بقت تغيّر المية بانتظام.",
+    "p": "a girl refreshing water in a vase"
+   },
+   {
+    "t": "الورد عاش أطول، وعرفت إن العناية الصغيرة بتحيي حاجة.",
+    "p": "fresh flowers in a clean vase"
+   }
+  ]
+ },
+ {
+  "id": "pack-groceries",
+  "title": "عبّي الشنط",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#ef6c00",
+  "moral": "الترتيب في التعبئة بيحمي الأكل",
+  "chars": "a nine-year-old Egyptian boy named Awad in a blue t-shirt, at a grocery shop",
+  "pages": [
+   {
+    "t": "عوض وبابا جابوا مشتريات كتير وحطوها كلها فوق بعض.",
+    "p": "groceries piled in a bag"
+   },
+   {
+    "t": "الطماطم اتخبطت والبيض اتكسر في الطريق.",
+    "p": "broken eggs and squashed tomatoes in a bag"
+   },
+   {
+    "t": "بابا قال: «التقيل تحت والخفيف فوق»",
+    "b": "التقيل تحت",
+    "p": "a father packing groceries in bags"
+   },
+   {
+    "t": "عوض بقى يعبّي الشنط بالترتيب.",
+    "p": "a boy packing groceries carefully"
+   },
+   {
+    "t": "مبقى حاجة بتتكسر، وعرف إن الترتيب بيحمي الحاجة.",
+    "p": "bags of groceries arriving home intact"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-cooking",
+  "title": "إيدك قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#2e7d32",
+  "moral": "اللي بيحضّر الأكل لازم إيده نضيفة",
+  "chars": "a seven-year-old Egyptian girl named Arwa in a yellow dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "أروى ساعدت ماما في تحضير السلطة بإيدها على طول.",
+    "p": "a girl helping prepare salad in a kitchen"
+   },
+   {
+    "t": "ماما قالت: «إيدك لسه جاية من الشارع»",
+    "b": "اغسلي إيدك",
+    "p": "a mother talking in a kitchen"
+   },
+   {
+    "t": "أروى غسلت إيدها بالصابون قبل ما تلمس الأكل.",
+    "p": "a girl washing hands at a kitchen sink"
+   },
+   {
+    "t": "بقوا يغسلوا إيديهم قبل أي حاجة في المطبخ.",
+    "p": "a family washing hands in a kitchen"
+   },
+   {
+    "t": "عرفت إن النضافة قبل الأكل بتحمي اللي بياكل.",
+    "p": "a clean salad on a kitchen table"
+   }
+  ]
+ }
+]

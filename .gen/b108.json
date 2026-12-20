@@ -1,0 +1,159 @@
+[
+ {
+  "id": "share-lunch-friend",
+  "title": "سندوتش زيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "الأكل بيطيب لما تتشاركه",
+  "chars": "a nine-year-old Egyptian boy named Ayman in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أيمن فتح شنطته في الفسحة ولقى سندوتشين.",
+    "p": "a boy opening his lunch box"
+   },
+   {
+    "t": "صاحبه كان قاعد من غير أكل لأن شنطته اتنسيت في البيت.",
+    "p": "a boy sitting without food"
+   },
+   {
+    "t": "أيمن قال: «خد واحد، أنا مش هخلص الاتنين»",
+    "b": "خد",
+    "p": "a boy sharing a sandwich"
+   },
+   {
+    "t": "أكلوا سوا وضحكوا في الفسحة.",
+    "p": "two boys eating together"
+   },
+   {
+    "t": "أيمن عرف إن الأكل بيطيب أكتر لما حد يشاركك فيه.",
+    "p": "two boys smiling in a school yard"
+   }
+  ]
+ },
+ {
+  "id": "bus-door-queue",
+  "title": "دور الباص",
+  "cat": "أمان",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "الزحمة عند الباب خطر",
+  "chars": "an eight-year-old Egyptian girl named Nadine in a blue dress, at a bus stop",
+  "pages": [
+   {
+    "t": "نادين جريت على باب الباص مع كل العيال.",
+    "p": "children rushing to a bus door"
+   },
+   {
+    "t": "الزحمة خلت واحد يقع على الأرض.",
+    "p": "a child falling near a bus door"
+   },
+   {
+    "t": "السواق قال: «قفوا طابور والكل هيركب»",
+    "p": "a bus driver talking to children"
+   },
+   {
+    "t": "العيال وقفوا طابور وركبوا بهدوء واحد ورا التاني.",
+    "p": "children boarding a bus in a line"
+   },
+   {
+    "t": "نادين عرفت إن الطابور بيحمي الكل من الوقوع.",
+    "p": "a girl smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "listen-grandma-story",
+  "title": "حكاية تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#6a1b9a",
+  "moral": "الاستماع للكبير بيفرحه",
+  "chars": "a nine-year-old Egyptian boy named Fathy in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "تيتة كانت بتحكي حكاية وفتحي كان بيلعب بالموبايل.",
+    "p": "an older woman talking while a boy looks at a phone"
+   },
+   {
+    "t": "تيتة سكتت وقالت: «مش مهم، هكمّل بعدين»",
+    "p": "an older woman looking down"
+   },
+   {
+    "t": "فتحي حط الموبايل وقال: «احكيلي يا تيتة، أنا سامع»",
+    "b": "أنا سامع",
+    "p": "a boy sitting beside his grandmother"
+   },
+   {
+    "t": "تيتة حكت وضحكت، وفتحي سمع الحكاية للآخر.",
+    "p": "a grandmother telling a story"
+   },
+   {
+    "t": "عرف إن الاستماع هدية، والكبير بيحب إن حد يسمعه.",
+    "p": "a boy hugging his grandmother"
+   }
+  ]
+ },
+ {
+  "id": "litter-in-pocket",
+  "title": "الزبالة في إيدك",
+  "cat": "بيئة",
+  "emoji": "🗑️",
+  "color": "#2e7d32",
+  "moral": "الشارع بيتحسن بحاجة صغيرة",
+  "chars": "an eight-year-old Egyptian girl named Rana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "رنا كانت بتمشي في الشارع وأكلت حلوى ورمت الغلاف على الأرض.",
+    "p": "a girl dropping a wrapper in a street"
+   },
+   {
+    "t": "راجل كبير شافها ووقف يلم الغلاف.",
+    "p": "an older man picking up a wrapper"
+   },
+   {
+    "t": "رنا اتكسفت ورجعت خدت الغلاف منه وقالت: «أنا آسفة»",
+    "p": "a girl taking a wrapper back"
+   },
+   {
+    "t": "رنا حطت الغلاف في جيبها لحد ما لقت سلة.",
+    "p": "a girl putting a wrapper in a bin"
+   },
+   {
+    "t": "عرفت إن الشارع بيتحسن بحاجة صغيرة في إيدك.",
+    "p": "a girl smiling in a clean street"
+   }
+  ]
+ },
+ {
+  "id": "lost-in-market",
+  "title": "تايه في السوق",
+  "cat": "أمان",
+  "emoji": "🏪",
+  "color": "#0277bd",
+  "moral": "لما تتوه اطلب مساعدة حد كبير",
+  "chars": "a nine-year-old Egyptian boy named Atef in a white t-shirt, in a market",
+  "pages": [
+   {
+    "t": "عاطف ساب إيد ماما وهو بيتفرج على اللعب في السوق.",
+    "p": "a boy looking at toys in a market"
+   },
+   {
+    "t": "لف حواليه ومبقاش شايف ماما ولا عارف هو فين.",
+    "p": "a boy alone among market stalls"
+   },
+   {
+    "t": "عاطف وقف مكانه وطلب من راجل كبير يساعده.",
+    "p": "a boy talking to a shopkeeper"
+   },
+   {
+    "t": "الراجل خده للكشك وقال في المايك: «طفل اسمه عاطف مستني مامته»",
+    "p": "a shopkeeper announcing on a microphone"
+   },
+   {
+    "t": "ماما جت على طول وحضنته، وعرف إن الوقوف والسؤال أحسن من الجري.",
+    "p": "a mother hugging her son"
+   }
+  ]
+ }
+]

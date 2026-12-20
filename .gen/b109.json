@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sugar-cube-tower",
+  "title": "برج السكر",
+  "cat": "تعليمي",
+  "emoji": "🧱",
+  "color": "#6d4c41",
+  "moral": "المية بتعدي بين الحبيبات",
+  "chars": "a nine-year-old Egyptian girl named Samira in a purple dress, at home",
+  "pages": [
+   {
+    "t": "سميرة رصّت مكعبات سكر فوق بعضها وبدأت تصبّ مية من فوق.",
+    "p": "water poured on stacked sugar cubes"
+   },
+   {
+    "t": "المية طلعت من تحت الأخر، والسكر بدأ يسيح.",
+    "p": "water passing through sugar cubes"
+   },
+   {
+    "t": "سألت: «المية عدّت من بين السكر إزاي؟»",
+    "p": "a girl watching sugar cubes"
+   },
+   {
+    "t": "ماما قالت: «بين حبيبات السكر فراغات، والمية بتعدي فيها»",
+    "p": "a mother explaining sugar and water"
+   },
+   {
+    "t": "عرفت إن كل حاجة ليها فراغات صغيرة جواها.",
+    "p": "a girl smiling at wet sugar"
+   }
+  ]
+ },
+ {
+  "id": "mirror-sun-spot",
+  "title": "المرايا والضوء",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#f9a825",
+  "moral": "الضوء بيمشي في خط مستقيم",
+  "chars": "a ten-year-old Egyptian boy named Hazem in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حازم جاب مراية صغيرة ووجّهها للشمس.",
+    "p": "a small mirror in sunlight"
+   },
+   {
+    "t": "الضوء انعكس على الحيطة وبقى بقعة مضيئة.",
+    "p": "a light spot on a wall"
+   },
+   {
+    "t": "لف المراية، والبقعة اتحركت على الحيطة.",
+    "p": "a moving light spot"
+   },
+   {
+    "t": "بابا قال: «الضوء بيمشي في خط مستقيم، والمراية بتلفه»",
+    "p": "a father explaining reflection"
+   },
+   {
+    "t": "عرف إنه يقدر يحرّك الضوء من غير ما يلمسه.",
+    "p": "a boy smiling with a mirror"
+   }
+  ]
+ },
+ {
+  "id": "wet-cloth-cool",
+  "title": "الفوطة المبلولة",
+  "cat": "علم",
+  "emoji": "🧻",
+  "color": "#0097a7",
+  "moral": "البخر بياخد حرارة ويبرّد",
+  "chars": "a nine-year-old Egyptian girl named Nadia in a red dress, at home",
+  "pages": [
+   {
+    "t": "نادية بلّت فوطة وحطّتها على وشها في يوم حر.",
+    "p": "a girl with a wet cloth on her face"
+   },
+   {
+    "t": "الفوطة بقت دافية بعد شوية، ووشها برد.",
+    "p": "a wet cloth on a face"
+   },
+   {
+    "t": "سألت: «الفوطة بتدفى وإحنا بنبرد ليه؟»",
+    "p": "a girl holding a cloth"
+   },
+   {
+    "t": "ماما قالت: «المية بتتبخر وبتحمل الحرارة معاها»",
+    "p": "a mother explaining evaporation"
+   },
+   {
+    "t": "عرفت إن البخر هو اللي بيبرد الجسم.",
+    "p": "a girl smiling with a cloth"
+   }
+  ]
+ },
+ {
+  "id": "balloon-rub-hair",
+  "title": "البالون والشعر",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الفرك بيعمل كهربا ساكنة",
+  "chars": "an eight-year-old Egyptian boy named Maged in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماجد فرك بالون في شعره وحطّه على الحيطة.",
+    "p": "a balloon rubbed on hair"
+   },
+   {
+    "t": "البالون لزق في الحيطة ومش عايز يقع.",
+    "p": "a balloon sticking to a wall"
+   },
+   {
+    "t": "سأل: «البالون بيلزق ليه؟»",
+    "p": "a boy looking at a balloon"
+   },
+   {
+    "t": "بابا قال: «الفرك بيعمل كهربا ساكنة، والكهربا بتشد»",
+    "p": "a father explaining static electricity"
+   },
+   {
+    "t": "عرف إن الفرك بيغيّر حاجة في البالون مش في شكله.",
+    "p": "a boy smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "bean-cotton-cup",
+  "title": "فولة في القطن",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "البذرة محتاجة مية وهوا",
+  "chars": "a nine-year-old Egyptian girl named Dina in a green dress, at home",
+  "pages": [
+   {
+    "t": "دينا حطّت فولة في قطن مبلول في كوباية.",
+    "p": "a bean on wet cotton in a cup"
+   },
+   {
+    "t": "بعد يومين طلعت منها حاجة بيضا صغيرة.",
+    "p": "a small white sprout"
+   },
+   {
+    "t": "سألت: «الفولة بتطلع منها إيه؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «ده جذر صغير، البذرة بتبدأ تنبت»",
+    "p": "a mother explaining a sprout"
+   },
+   {
+    "t": "عرفت إن البذرة محتاجة مية وهوا عشان تبدأ تعيش.",
+    "p": "a girl smiling at a green sprout"
+   }
+  ]
+ }
+]

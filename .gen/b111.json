@@ -1,0 +1,157 @@
+[
+ {
+  "id": "tv-loud-window",
+  "title": "صوت التليفزيون",
+  "cat": "علم",
+  "emoji": "📺",
+  "color": "#5e35b1",
+  "moral": "الصوت بيهز الهوا",
+  "chars": "a nine-year-old Egyptian boy named Nader in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط إيده على التليفزيون وهو بصوت عالي.",
+    "p": "a boy touching a loud television"
+   },
+   {
+    "t": "حس إن الشاشة بتهتز مع الصوت.",
+    "p": "a vibrating television"
+   },
+   {
+    "t": "سأل: «الصوت بيعمل اهتزاز ليه؟»",
+    "p": "a boy looking at a screen"
+   },
+   {
+    "t": "بابا قال: «الصوت موجات بتهز الهوا، والهوا بيهز الحاجة»",
+    "p": "a father explaining sound waves"
+   },
+   {
+    "t": "عرف إن الصوت مش ساكت، هو حركة مش بنشوفها.",
+    "p": "a boy smiling in front of a television"
+   }
+  ]
+ },
+ {
+  "id": "shadow-tree-shape",
+  "title": "ظل الشجرة",
+  "cat": "علم",
+  "emoji": "🌳",
+  "color": "#2e7d32",
+  "moral": "الظل بياخد شكل الحاجة",
+  "chars": "a ten-year-old Egyptian girl named Aisha in a yellow dress, in a park",
+  "pages": [
+   {
+    "t": "عائشة وقفت تحت شجرة كبيرة في يوم شمس.",
+    "p": "a girl under a big tree"
+   },
+   {
+    "t": "شافت ظل الشجرة على الأرض مليان أوراق وأغصان.",
+    "p": "a tree shadow on the ground"
+   },
+   {
+    "t": "سألت: «الظل ليه شكله زي الشجرة؟»",
+    "p": "a girl looking at a shadow"
+   },
+   {
+    "t": "بابا قال: «الضوء بيتقطع على قد الحاجة اللي بتمنعه»",
+    "p": "a father explaining shadows"
+   },
+   {
+    "t": "عرفت إن الظل صورة الحاجة لما النور يعدّي عليها.",
+    "p": "a girl smiling in a park"
+   }
+  ]
+ },
+ {
+  "id": "spoon-heat-conduct",
+  "title": "المعلقة السخنة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "المعدن بينقل الحرارة بسرعة",
+  "chars": "an eight-year-old Egyptian boy named Khaled in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "خالد ساب معلقة معدنية في شوربة سخنة.",
+    "p": "a metal spoon in hot soup"
+   },
+   {
+    "t": "بعد شوية، إيد المعلقة اللي بره بقت سخنة.",
+    "p": "a warm spoon handle"
+   },
+   {
+    "t": "سأل: «المعلقة سخنت إزاي وهي مش في الشوربة؟»",
+    "p": "a boy touching a spoon"
+   },
+   {
+    "t": "ماما قالت: «المعدن بينقل الحرارة من مكان لمكان»",
+    "p": "a mother explaining heat conduction"
+   },
+   {
+    "t": "عرف إن في حاجات بتوصّل الحرارة أسرع من غيرها.",
+    "p": "a boy smiling with a spoon"
+   }
+  ]
+ },
+ {
+  "id": "ant-sugar-line",
+  "title": "النمل والسكر",
+  "cat": "تعليمي",
+  "emoji": "🐜",
+  "color": "#6d4c41",
+  "moral": "النمل بيتبع ريحة الأكل",
+  "chars": "a nine-year-old Egyptian girl named Huda in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "هدى سابت نقطة عسل على الأرض ورجعت بعد شوية.",
+    "p": "a drop of honey on the floor"
+   },
+   {
+    "t": "لقت نمل كتير ماشي في خط ناحية النقطة.",
+    "p": "ants walking toward honey"
+   },
+   {
+    "t": "سألت: «النمل لقى العسل إزاي؟»",
+    "p": "a girl watching ants"
+   },
+   {
+    "t": "ماما قالت: «النمل بيشم الريحة وبيتبعها، وبيعلّم بعضه الطريق»",
+    "p": "a mother explaining ants"
+   },
+   {
+    "t": "عرفت إن الحشرات ليها طرق تتواصل بيها من غير كلام.",
+    "p": "a girl smiling at ants"
+   }
+  ]
+ },
+ {
+  "id": "balloon-air-car",
+  "title": "بالون بيمشي",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#f9a825",
+  "moral": "الهوا الطالع بيدفع الحاجة",
+  "chars": "a ten-year-old Egyptian boy named Adel in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عادل لزق بالون في عربية لعبة ونفخه وسابه.",
+    "p": "a toy car with a balloon"
+   },
+   {
+    "t": "الهوا طلع من البالون والعربية مشيت لوحدها.",
+    "p": "a toy car moving"
+   },
+   {
+    "t": "سأل: «العربية مشيت ليه؟»",
+    "p": "a boy looking at a toy car"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي طلع دفع العربية في العكس»",
+    "p": "a father explaining air thrust"
+   },
+   {
+    "t": "عرف إن الهوا لما يطلع بيدفع حاجة تانية.",
+    "p": "a boy smiling with a toy car"
+   }
+  ]
+ }
+]

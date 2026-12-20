@@ -1,0 +1,161 @@
+[
+ {
+  "id": "help-elder-cross",
+  "title": "تعدية الشارع",
+  "cat": "أمان",
+  "emoji": "🚸",
+  "color": "#ef6c00",
+  "moral": "ساعد اللي مش شايف الطريق كويس",
+  "chars": "a nine-year-old Egyptian boy named Rashed in a blue t-shirt, at a street crossing",
+  "pages": [
+   {
+    "t": "راشد شاف راجل كبير واقف على رصيف الشارع بيحاول يعدّي.",
+    "p": "an old man at a busy crossing"
+   },
+   {
+    "t": "العربيات كانت سريعة والراجل مش عارف يعدّي.",
+    "p": "cars passing on a road"
+   },
+   {
+    "t": "راشد قال: «أعدّيك يا عم؟» ومسك إيده.",
+    "b": "أنا معاك",
+    "p": "a boy holding an old man's hand"
+   },
+   {
+    "t": "عدّوا سوا على الخطوط البيضا والراجل كان مطمن.",
+    "p": "a boy and an old man crossing a road"
+   },
+   {
+    "t": "عرف إن مساعدة كبيرة بتبدأ بإيد صغيرة.",
+    "p": "a boy smiling at a crossing"
+   }
+  ]
+ },
+ {
+  "id": "matches-not-toy",
+  "title": "علبة الكبريت",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "الكبريت مش لعبة",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق لقى علبة كبريت على الترابيزة وحب يجرّب يولّعها.",
+    "p": "a matchbox on a table"
+   },
+   {
+    "t": "ولّع عود وقرّبه من ورق، والورق بدأ يدخّن.",
+    "p": "a burning match near paper"
+   },
+   {
+    "t": "ماما شافت وجريت طفّت الورق وقالت: «الكبريت مش لعبة»",
+    "p": "a mother putting out a small fire"
+   },
+   {
+    "t": "طارق اتعلم إن النار الصغيرة بتكبر في ثانية.",
+    "p": "a boy looking at a matchbox"
+   },
+   {
+    "t": "بعدها بقى يبعد أي كبريت عن إيده ويقول لماما لو لقاه.",
+    "p": "a boy giving a matchbox to his mother"
+   }
+  ]
+ },
+ {
+  "id": "return-trolley-shop",
+  "title": "رجّع العربية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#00897b",
+  "moral": "رجّع اللي استعملته في مكانه",
+  "chars": "a nine-year-old Egyptian girl named Manar in a green dress, at a supermarket",
+  "pages": [
+   {
+    "t": "منار خلّصت الشراء وسابت عربية السوبر ماركت في نص الطريق.",
+    "p": "a shopping trolley left in a parking lot"
+   },
+   {
+    "t": "عربية تانية كانت هتخبط فيها وحد زعل.",
+    "p": "a car near an abandoned trolley"
+   },
+   {
+    "t": "منار رجعت زقّت العربية لحد مكانها.",
+    "b": "مكانها",
+    "p": "a girl pushing a trolley back"
+   },
+   {
+    "t": "الراجل اللي كان واقف قال: «شكراً يا بنتي»",
+    "p": "a man thanking a girl"
+   },
+   {
+    "t": "منار عرفت إن رجّع الحاجة مكانها بيحمي غيرها.",
+    "p": "a girl smiling with a trolley"
+   }
+  ]
+ },
+ {
+  "id": "greet-school-guard",
+  "title": "سلام على البواب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "كل واحد في المدرسة بيستاهل سلام",
+  "chars": "a ten-year-old Egyptian boy named Hassan in a white t-shirt, at a school gate",
+  "pages": [
+   {
+    "t": "حسن بيعدّي على بواب المدرسة كل يوم من غير ما يبصله.",
+    "p": "a school guard standing at a gate"
+   },
+   {
+    "t": "البواب كان بيفتح الباب ويقفل ويستنى في الشمس.",
+    "p": "a guard waiting in the sun"
+   },
+   {
+    "t": "حسن قال: «صباح الخير يا عم، شكراً إنك بتفتح لنا»",
+    "b": "شكراً",
+    "p": "a boy greeting a school guard"
+   },
+   {
+    "t": "البواب ابتسم وقال: «أول مرة حد يشكرني»",
+    "p": "a smiling school guard"
+   },
+   {
+    "t": "حسن عرف إن كل واحد في المدرسة ليه فضل عليه.",
+    "p": "a boy waving at a guard"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella-rain",
+  "title": "شمسية المطرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "الشمسية بتوسع على اتنين",
+  "chars": "an eight-year-old Egyptian girl named Basma in a pink dress, at a school gate",
+  "pages": [
+   {
+    "t": "بسمة فتحت شمسيتها في المطرة وطلعت للشارع.",
+    "p": "a girl with an umbrella in the rain"
+   },
+   {
+    "t": "شافت زميلتها ماشية في المطرة من غير شمسية.",
+    "p": "a girl walking in the rain"
+   },
+   {
+    "t": "بسمة نادت عليها: «تعالي تحت الشمسية»",
+    "b": "تعالي",
+    "p": "two girls under one umbrella"
+   },
+   {
+    "t": "مشوا سوا لحد البيت وهما بيتكلموا.",
+    "p": "two girls walking under an umbrella"
+   },
+   {
+    "t": "عرفت إن الشمسية بتوسع على اتنين لو حبيت.",
+    "p": "two girls smiling under an umbrella"
+   }
+  ]
+ }
+]

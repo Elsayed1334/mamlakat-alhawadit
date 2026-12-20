@@ -1,0 +1,157 @@
+[
+ {
+  "id": "shadow-color-cloth",
+  "title": "القماشة والظل",
+  "cat": "علم",
+  "emoji": "🧵",
+  "color": "#5e35b1",
+  "moral": "الشكل بيمنع النور",
+  "chars": "a ten-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت قماشة رقيقة قدام اللمبة.",
+    "p": "a thin cloth in front of a lamp"
+   },
+   {
+    "t": "النور عدى والظل كان خفيف.",
+    "p": "a faint shadow"
+   },
+   {
+    "t": "حطت قماشة تقيلة، الظل بقى غامق.",
+    "p": "a dark shadow"
+   },
+   {
+    "t": "ماما قالت: «اللي بيمنع النور بيغيّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الخامة بتحدد الظل.",
+    "p": "a girl smiling with cloth"
+   }
+  ]
+ },
+ {
+  "id": "water-pour-funnel",
+  "title": "القمع والمية",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#1565c0",
+  "moral": "الفم الضيق بيمرر ببطء",
+  "chars": "a nine-year-old Egyptian boy named Nader in a red t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر صب مية في زجاجة بفم ضيق، واتنطرت بره.",
+    "p": "water spilling at a narrow mouth"
+   },
+   {
+    "t": "حط قمع وصب تاني، المية دخلت بسهولة.",
+    "p": "water pouring through a funnel"
+   },
+   {
+    "t": "سأل: «القمع فرق ليه؟»",
+    "p": "a boy watching water"
+   },
+   {
+    "t": "بابا قال: «القمع بيوسّع الفم فالماية بتدخل أسرع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن شكل الأداة بيغير النتيجة.",
+    "p": "a boy smiling with a funnel"
+   }
+  ]
+ },
+ {
+  "id": "ice-cold-plate-fridge",
+  "title": "الطبق والتلاجة",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الساقع بيسحب الحرارة",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت طبق سخن في التلاجة.",
+    "p": "a warm plate in a fridge"
+   },
+   {
+    "t": "بعد شوية الطبق برد.",
+    "p": "a cold plate"
+   },
+   {
+    "t": "سألت: «الطبق برد ليه؟»",
+    "p": "a girl looking at a plate"
+   },
+   {
+    "t": "ماما قالت: «التلاجة بتسحب الحرارة من الحاجات»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التلاجة بتشيل الحرارة مش بتضيف برودة.",
+    "p": "a girl smiling at a fridge"
+   }
+  ]
+ },
+ {
+  "id": "magnet-wood-iron",
+  "title": "الخشب والحديد",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "المغناطيس بيمسك الحديد بس",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف جرب المغناطيس على مسمار، لزق.",
+    "p": "a magnet picking a nail"
+   },
+   {
+    "t": "جربه على قلم خشب، ملزقش.",
+    "p": "a magnet and a wooden pencil"
+   },
+   {
+    "t": "سأل: «الخشب ملزقش ليه؟»",
+    "p": "a boy trying a magnet"
+   },
+   {
+    "t": "بابا قال: «المغناطيس بيمسك حديد مش خشب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتختلف في استجابتها.",
+    "p": "a boy smiling with a magnet"
+   }
+  ]
+ },
+ {
+  "id": "sound-thread-cups",
+  "title": "الخيط والكوبايتين",
+  "cat": "علم",
+  "emoji": "📞",
+  "color": "#6d4c41",
+  "moral": "الخيط بينقل الصوت",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ربطت خيط بين كوبايتين وشدته.",
+    "p": "two cups joined by a string"
+   },
+   {
+    "t": "تكلمت في واحدة وأخوها سمع في التانية.",
+    "p": "a cup phone"
+   },
+   {
+    "t": "سألت: «الصوت وصل إزاي؟»",
+    "p": "a girl holding a cup"
+   },
+   {
+    "t": "بابا قال: «الخيط المشدود بينقل الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الاهتزاز بيمشي في الخيط.",
+    "p": "two children smiling"
+   }
+  ]
+ }
+]

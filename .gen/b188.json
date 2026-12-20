@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-pick-up-papers",
+  "title": "لم الورق",
+  "cat": "قيم وأخلاق",
+  "emoji": "📄",
+  "color": "#3949ab",
+  "moral": "اللمّ أسرع من الشكوى",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "الهوا طيّر ورق الفصل على الأرض.",
+    "p": "papers on the floor"
+   },
+   {
+    "t": "أمير قال: «تعالوا نلمّه سوا»",
+    "p": "children picking up papers"
+   },
+   {
+    "t": "لمّوا الورق في دقيقة.",
+    "p": "papers gathered"
+   },
+   {
+    "t": "المعلمة شكرتهم.",
+    "p": "a teacher thanking"
+   },
+   {
+    "t": "عرف إن اللمّ أسرع من الشكوى.",
+    "p": "children smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-shout-inside",
+  "title": "متصرخش في البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔇",
+  "color": "#455a64",
+  "moral": "الصوت الواطي بيريح الكل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتصرخ وهي بتلعب.",
+    "p": "a girl shouting"
+   },
+   {
+    "t": "أخوها الصغير صحى من النوم.",
+    "p": "a baby waking"
+   },
+   {
+    "t": "ماما قالت: «جوه البيت بنتكلم بصوت واطي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هنا بقت تلعب بهدوء.",
+    "p": "a girl playing quietly"
+   },
+   {
+    "t": "عرفت إن الصوت الواطي بيريح الكل.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "apologize-to-mother",
+  "title": "اعتذر لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "❤️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيصلّح اليوم",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق رد على ماما بكلام وحش.",
+    "p": "a boy answering back"
+   },
+   {
+    "t": "ماما سكتت وزعلت.",
+    "p": "a sad mother"
+   },
+   {
+    "t": "طارق حس بالغلط وراح قال: «آسف يا ماما»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "ماما حضنته واليوم رجع حلو.",
+    "p": "a mother hugging her son"
+   },
+   {
+    "t": "عرف إن الاعتذار بيصلّح اليوم.",
+    "p": "a boy smiling with his mother"
+   }
+  ]
+ },
+ {
+  "id": "share-water-friend",
+  "title": "شارك ميتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#0277bd",
+  "moral": "المية بتكفي لو اتقسمت",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "رامي كان شايل زجاجة مية في اللعب.",
+    "p": "a boy with a water bottle"
+   },
+   {
+    "t": "صاحبه كان عطشان ومش معاه حاجة.",
+    "p": "a thirsty friend"
+   },
+   {
+    "t": "رامي قال: «خد شربة»",
+    "p": "a boy sharing water"
+   },
+   {
+    "t": "الاتنين شربوا ورجعوا يلعبوا.",
+    "p": "two boys drinking"
+   },
+   {
+    "t": "عرف إن المية بتكفي لو اتقسمت.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "promise-grandma-visit",
+  "title": "وعد الجدة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#ef6c00",
+  "moral": "الوعد بيجمع الناس",
+  "chars": "a nine-year-old Egyptian girl named Salma in a blue dress, at home",
+  "pages": [
+   {
+    "t": "سلمى وعدت جدتها إنها تزورها يوم الخميس.",
+    "p": "a girl promising a visit"
+   },
+   {
+    "t": "يوم الخميس كان فيه لعبة عايزة تلعبها.",
+    "p": "a girl with a game"
+   },
+   {
+    "t": "افتكرت الوعد وراحت لجدتها.",
+    "p": "a girl visiting her grandmother"
+   },
+   {
+    "t": "جدتها كانت مستنياها بضحكة.",
+    "p": "a grandmother smiling"
+   },
+   {
+    "t": "عرفت إن الوعد بيجمع الناس.",
+    "p": "a girl smiling with her grandmother"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-matches",
+  "title": "متلعبش بالكبريت",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "الكبريت مش لعبة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لقى علبة كبريت على الترابيزة.",
+    "p": "matches on a table"
+   },
+   {
+    "t": "كان عايز يولّع واحدة.",
+    "p": "a boy holding matches"
+   },
+   {
+    "t": "ماما شافته وقالت: «الكبريت مش لعبة، سيبها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير سابها وبلغ ماما بيها.",
+    "p": "a boy handing over matches"
+   },
+   {
+    "t": "عرف إن النار بتبدأ من حاجة صغيرة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "look-both-ways",
+  "title": "بص قبل ما تعدي",
+  "cat": "أمان",
+  "emoji": "🚸",
+  "color": "#455a64",
+  "moral": "الطريق بيتأكد قبل الخطوة",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور وقفت على الرصيف عايزة تعدي.",
+    "p": "a girl at a curb"
+   },
+   {
+    "t": "بابا قال: «بصي شمال ويمين الأول»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "نور بصلت الاتجاهين وعدت بأمان.",
+    "p": "a girl crossing safely"
+   },
+   {
+    "t": "عربية كانت جاية من بعيد ووقفت.",
+    "p": "a car stopping"
+   },
+   {
+    "t": "عرفت إن النظر قبل الخطوة بيحميها.",
+    "p": "a girl smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "dont-put-small-things-mouth",
+  "title": "متاكلش حاجات صغيرة",
+  "cat": "صحة",
+  "emoji": "🔘",
+  "color": "#6a1b9a",
+  "moral": "الفم مش مكان للعب",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق حط زرار صغير في بقّه وهو بيلعب.",
+    "p": "a button near a mouth"
+   },
+   {
+    "t": "ماما شافته وخافت.",
+    "p": "a worried mother"
+   },
+   {
+    "t": "ماما قالت: «متحدش حاجة صغيرة في بقّك، ممكن تزنق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق طلعه وحط الحاجات الصغيرة بعيد.",
+    "p": "a boy putting away small things"
+   },
+   {
+    "t": "عرف إن الحاجات الصغيرة خطر في الفم.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "sit-still-in-car",
+  "title": "اقعد ثابت في العربية",
+  "cat": "أمان",
+  "emoji": "🚗",
+  "color": "#0277bd",
+  "moral": "الثبات في العربية أمان",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a car",
+  "pages": [
+   {
+    "t": "رامي كان بيتحرك في العربية ويفتح الباب.",
+    "p": "a boy moving in a car"
+   },
+   {
+    "t": "بابا وقف العربية وقال: «اقعد ثابت ومتفتحش الباب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي قعد وربط الحزام.",
+    "p": "a boy with a seatbelt"
+   },
+   {
+    "t": "العربية كملت بأمان.",
+    "p": "a car driving"
+   },
+   {
+    "t": "عرف إن ثباته أمان للكل.",
+    "p": "a boy smiling in a car"
+   }
+  ]
+ },
+ {
+  "id": "dry-hair-after-bath",
+  "title": "نشّف شعرك",
+  "cat": "صحة",
+  "emoji": "🧴",
+  "color": "#0097a7",
+  "moral": "المبلول بيبرد",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة خرجت من الحمام وشعرها مبلول.",
+    "p": "wet hair after a bath"
+   },
+   {
+    "t": "قعدت قدام المروحة وبردت.",
+    "p": "a girl feeling cold"
+   },
+   {
+    "t": "ماما قالت: «نشّفي شعرك كويس بعد الحمام»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة نشفت شعرها ولبست ودفيت.",
+    "p": "a girl drying hair"
+   },
+   {
+    "t": "عرفت إن المبلول بيبرد الجسم.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ }
+]

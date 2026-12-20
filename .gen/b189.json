@@ -1,0 +1,157 @@
+[
+ {
+  "id": "draw-shape-daily",
+  "title": "ارسم كل يوم",
+  "cat": "تعليمي",
+  "emoji": "🖍️",
+  "color": "#f9a825",
+  "moral": "الرسم بيربي العين",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بترسم بشكل عشوائي.",
+    "p": "random drawing"
+   },
+   {
+    "t": "ماما قالت: «ارسمي دايرة كل يوم وشوفي الفرق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "بعد أسبوع، الدواير بقت مستوية.",
+    "p": "neat circles"
+   },
+   {
+    "t": "نور بقت ترسم أشكال أحسن.",
+    "p": "a girl drawing"
+   },
+   {
+    "t": "عرفت إن التمرين بيربي العين.",
+    "p": "a girl smiling with a crayon"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-street",
+  "title": "اقرا اللافتة",
+  "cat": "تعليمي",
+  "emoji": "🪧",
+  "color": "#1565c0",
+  "moral": "القراية حوالينا في كل مكان",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي كان بيمشي مع بابا في الشارع.",
+    "p": "a boy walking with his father"
+   },
+   {
+    "t": "بابا قال: «اقرا اللافتة دي»",
+    "p": "a street sign"
+   },
+   {
+    "t": "فادي قرأها وعرف اسم الشارع.",
+    "p": "a boy reading a sign"
+   },
+   {
+    "t": "بقى يقرأ لافتات كتير وهو ماشي.",
+    "p": "a boy looking at signs"
+   },
+   {
+    "t": "عرفت إن القراية حوالينا في كل مكان.",
+    "p": "a boy smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "measure-ruler",
+  "title": "المسطرة",
+  "cat": "تعليمي",
+  "emoji": "📏",
+  "color": "#6d4c41",
+  "moral": "القياس بيدّي رقم",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة عايزة تعرف طول كراستها.",
+    "p": "a girl with a notebook"
+   },
+   {
+    "t": "حطت المسطرة وقاست ٢٠ سنتي.",
+    "p": "measuring with a ruler"
+   },
+   {
+    "t": "قاست كراسة تانية وكانت ٣٠.",
+    "p": "comparing two notebooks"
+   },
+   {
+    "t": "عرفت الفرق بالرقم مش بالتخمين.",
+    "p": "a girl writing numbers"
+   },
+   {
+    "t": "عرفت إن القياس بيدّي إجابة دقيقة.",
+    "p": "a girl smiling with a ruler"
+   }
+  ]
+ },
+ {
+  "id": "tell-time-clock",
+  "title": "الساعة",
+  "cat": "تعليمي",
+  "emoji": "🕐",
+  "color": "#00897b",
+  "moral": "الساعة بتنظم اليوم",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيسأل ماما كل شوية: «فاضل قد إيه؟»",
+    "p": "a boy asking time"
+   },
+   {
+    "t": "ماما علمته يقرأ الساعة.",
+    "p": "a clock on a wall"
+   },
+   {
+    "t": "أمير بقى يعرف الوقت بنفسه.",
+    "p": "a boy reading a clock"
+   },
+   {
+    "t": "بقى يجهز نفسه قبل المدرسة.",
+    "p": "a boy getting ready"
+   },
+   {
+    "t": "عرف إن الساعة بتنظم يومه.",
+    "p": "a boy smiling at a clock"
+   }
+  ]
+ },
+ {
+  "id": "write-shopping-list",
+  "title": "اكتب ليستة",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#5e35b1",
+  "moral": "اللي مكتوب مش بيتنسي",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "ماما بعتت هنا تجيب حاجات من السوق.",
+    "p": "a girl going shopping"
+   },
+   {
+    "t": "هنا نسيت نص الحاجات.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "كتبت ليستة المرة الجاية.",
+    "p": "a shopping list"
+   },
+   {
+    "t": "جابت كل حاجة من غير ما تنسى.",
+    "p": "a girl with a bag"
+   },
+   {
+    "t": "عرفت إن اللي مكتوب مش بيتنسي.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-open-door",
+  "title": "افتح الباب للي وراك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#3949ab",
+  "moral": "الباب المفتوح بيسهل الطريق",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان داخل الفصل وقفل الباب وراه.",
+    "p": "a boy closing a door"
+   },
+   {
+    "t": "زميله كان شايل كتب ومش قادر يفتح.",
+    "p": "a classmate with books"
+   },
+   {
+    "t": "أمير فتح الباب تاني ومسكه له.",
+    "p": "a boy holding a door"
+   },
+   {
+    "t": "الزميل دخل وشكره.",
+    "p": "a classmate thanking"
+   },
+   {
+    "t": "عرف إن فتحة باب بتسهّل طريق حد.",
+    "p": "a boy smiling at a door"
+   }
+  ]
+ },
+ {
+  "id": "dont-throw-trash-street",
+  "title": "متزمّتش في الشارع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗑️",
+  "color": "#2e7d32",
+  "moral": "الشارع النضيف بيبدأ منك",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى كانت بتاكل ورققت الغلاف على الأرض.",
+    "p": "a wrapper on the ground"
+   },
+   {
+    "t": "ماما شافته وقالت: «في زبالة قريبة»",
+    "p": "a mother pointing"
+   },
+   {
+    "t": "سلمى شالت الغلاف وحطته في الزبالة.",
+    "p": "a girl using a bin"
+   },
+   {
+    "t": "الشارع فضل نضيف.",
+    "p": "a clean street"
+   },
+   {
+    "t": "عرفت إن الشارع النضيف بيبدأ منها.",
+    "p": "a girl smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-hurt-feelings",
+  "title": "اعتذر لو زعلت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#6a1b9a",
+  "moral": "الكلمة بتحتاج اعتذار",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا قالت كلمة زعلت صاحبتها.",
+    "p": "a girl looking upset"
+   },
+   {
+    "t": "صاحبتها بعدت عنها.",
+    "p": "a friend walking away"
+   },
+   {
+    "t": "هنا راحت وقالت: «آسفة، مش قصدي»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها ورجعوا سوا.",
+    "p": "two friends together"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجع الصحاب.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-sandwich-break",
+  "title": "شارك فطارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "اللقمة بتكفي اتنين",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق فتح سندوتشه في الفسحة.",
+    "p": "a boy with a sandwich"
+   },
+   {
+    "t": "زميله ماجابش أكل.",
+    "p": "a classmate without food"
+   },
+   {
+    "t": "طارق قال: «خد نصه»",
+    "p": "a boy sharing a sandwich"
+   },
+   {
+    "t": "أكلوا سوا وضحكوا.",
+    "p": "two boys eating"
+   },
+   {
+    "t": "عرف إن اللقمة بتكفي اتنين.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-older-first",
+  "title": "خلّي الكبير الأول",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#455a64",
+  "moral": "الأولوية للكبير",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a clinic",
+  "pages": [
+   {
+    "t": "رامي كان مستني في العيادة وجاء راجل كبير.",
+    "p": "an old man arriving"
+   },
+   {
+    "t": "مكانش في مكان للجلوس.",
+    "p": "a full waiting room"
+   },
+   {
+    "t": "رامي قام وقال: «اتفضل اقعد»",
+    "p": "a boy standing up"
+   },
+   {
+    "t": "الراجل قعد وشكره.",
+    "p": "an old man sitting"
+   },
+   {
+    "t": "عرف إن الأولوية للكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

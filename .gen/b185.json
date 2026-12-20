@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-color-mix",
+  "title": "التلج والألوان",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "اللون بيسيح مع التلج",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت نقطة لون على مكعب تلج.",
+    "p": "color on an ice cube"
+   },
+   {
+    "t": "اللون ساح مع التلج على الطبق.",
+    "p": "color spreading on a plate"
+   },
+   {
+    "t": "سألت: «اللون ساح مع التلج ليه؟»",
+    "p": "a girl watching ice"
+   },
+   {
+    "t": "بابا قال: «المية السايحة بتشيل اللون معاها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السيح بينقل الحاجات معاه.",
+    "p": "a girl smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "water-soap-bubble",
+  "title": "الفقاعات",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#0097a7",
+  "moral": "الصابون بيعمل غلاف للهوا",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط صابون في مية وحرّك بقوة.",
+    "p": "soapy water being stirred"
+   },
+   {
+    "t": "طلعت فقاعات كتير.",
+    "p": "soap bubbles"
+   },
+   {
+    "t": "سأل: «الفقاعات دي إيه؟»",
+    "p": "a boy watching bubbles"
+   },
+   {
+    "t": "بابا قال: «الصابون بيعمل غلاف رقيق حوالين الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الفقاعة هوا محبوس.",
+    "p": "a boy smiling at bubbles"
+   }
+  ]
+ },
+ {
+  "id": "paper-airplane-weight",
+  "title": "الورقة والتقل",
+  "cat": "علم",
+  "emoji": "✈️",
+  "color": "#1565c0",
+  "moral": "التقل بيغير الطيران",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف عمل طيارة ورق وطيّرها.",
+    "p": "a paper plane flying"
+   },
+   {
+    "t": "حط مشبك صغير في مقدمتها وطيرها تاني.",
+    "p": "a paper plane with a clip"
+   },
+   {
+    "t": "الطيارة طارت أسرع وبشكل مختلف.",
+    "p": "a plane flying faster"
+   },
+   {
+    "t": "بابا قال: «التقل في المقدمة بيغير التوازن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن التوزيع بيأثر على الحركة.",
+    "p": "a boy smiling with a plane"
+   }
+  ]
+ },
+ {
+  "id": "sound-water-glass-tap",
+  "title": "الطق على الكوباية",
+  "cat": "علم",
+  "emoji": "🥃",
+  "color": "#6d4c41",
+  "moral": "المية بتغير النغمة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة طقت على كوباية فاضية وسمعت نغمة.",
+    "p": "tapping an empty glass"
+   },
+   {
+    "t": "حطت مية وطقت تاني، النغمة اتغيرت.",
+    "p": "tapping a glass with water"
+   },
+   {
+    "t": "سألت: «النغمة اتغيرت ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "ماما قالت: «المية بتبطّأ الاهتزاز فالنغمة بتوطى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغير رنة الكوباية.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "warm-sand-barefoot",
+  "title": "الرمل السخن",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#f9a825",
+  "moral": "السخن بيحرق لو مش حذر",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "فادي مشي على رمل في الشمس بأرض حافية.",
+    "p": "barefoot on hot sand"
+   },
+   {
+    "t": "حس إن رجله بتلسع.",
+    "p": "burning feet"
+   },
+   {
+    "t": "بابا قال: «الرمل في الشمس بيحمى بسرعة، البس شبشب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "فادي لبس شبشبه ومشي مرتاح.",
+    "p": "a boy with sandals"
+   },
+   {
+    "t": "عرفت إن الحماية من الحرارة مهمة.",
+    "p": "a boy smiling at a beach"
+   }
+  ]
+ }
+]

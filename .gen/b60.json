@@ -1,0 +1,163 @@
+[
+ {
+  "id": "weather-check",
+  "title": "بص على الجو",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌦️",
+  "color": "#0277bd",
+  "moral": "دقيقة على الجو بتوفر يوم كامل",
+  "chars": "a seven-year-old Egyptian girl named Noha in a green dress, at home in the morning",
+  "pages": [
+   {
+    "t": "نهى كانت بتخرج من غير ما تبص على الجو.",
+    "p": "a girl walking out of her house in the morning"
+   },
+   {
+    "t": "في يوم نزل مطر وهي لابسة صندل ومفيش جاكيت.",
+    "p": "a girl standing in rain in light clothes"
+   },
+   {
+    "t": "ماما قالت: «قبل ما تنزلي، بصي على الجو دقيقة»",
+    "b": "بصي على الجو",
+    "p": "a mother showing a phone weather app to her daughter"
+   },
+   {
+    "t": "نهى بقت تبص على الجو وتاخد جاكيت أو شمسية.",
+    "p": "a girl checking weather on a phone before leaving"
+   },
+   {
+    "t": "مبقيتش ترجع مبلولة، وعرفت إن الدقيقة دي بتوفر يوم.",
+    "p": "a girl leaving home with an umbrella"
+   }
+  ]
+ },
+ {
+  "id": "learn-home-number",
+  "title": "رقم البيت",
+  "cat": "أمان",
+  "emoji": "📞",
+  "color": "#c62828",
+  "moral": "رقم البيت في دماغك بيوصلك لأهلك",
+  "chars": "a six-year-old Egyptian boy named Aser in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "آسر كان بيلعب في الشارع وضاع شوية عن البيت.",
+    "p": "a boy standing alone on a street"
+   },
+   {
+    "t": "راجل كبير سأله: «رقم ماما إيه؟» فمش عارف.",
+    "p": "a man talking to a boy on a street"
+   },
+   {
+    "t": "بابا قال: «الرقم ده لازم يكون في دماغك مش في الموبايل»",
+    "b": "احفظ الرقم",
+    "p": "a father teaching his son a phone number at home"
+   },
+   {
+    "t": "آسر بقى يردد الرقم كل يوم لحد ما حفظه.",
+    "p": "a boy repeating a phone number at home"
+   },
+   {
+    "t": "عرف إن رقم واحد صغير ممكن يرجّعه لأهله.",
+    "p": "a boy hugging his father at home"
+   }
+  ]
+ },
+ {
+  "id": "sock-pairs",
+  "title": "زوّج الشرابات",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧦",
+  "color": "#6a1b9a",
+  "moral": "كل حاجة ليها زوجها، والترتيب بيلاقيها",
+  "chars": "a seven-year-old Egyptian girl named Joudy in a pink dress, in her bedroom",
+  "pages": [
+   {
+    "t": "جودي كانت بتفتح الدرج كل صبح وتدور على شراب متطابق.",
+    "p": "a girl searching a drawer full of socks"
+   },
+   {
+    "t": "كانت بتاخد واحد وتلاقي التاني مش موجود.",
+    "p": "a girl holding one sock looking annoyed"
+   },
+   {
+    "t": "ماما قالت: «زوّجيهم مرة واحدة وحطيهم في رزم»",
+    "b": "زوّجيهم",
+    "p": "a mother pairing socks with her daughter"
+   },
+   {
+    "t": "جودي قعدت تزوّج الشرابات وتعمل كل زوج في رزمة.",
+    "p": "a girl pairing socks neatly in a drawer"
+   },
+   {
+    "t": "الصبح بقى أسهل، وعرفت إن الترتيب مرة واحدة بيوفر كل يوم.",
+    "p": "a tidy drawer of paired socks"
+   }
+  ]
+ },
+ {
+  "id": "bike-bell",
+  "title": "جرّس قبل ما تعدي",
+  "cat": "أمان",
+  "emoji": "🔔",
+  "color": "#ef6c00",
+  "moral": "صوت صغير قبل الخطر أحسن من حادثة",
+  "chars": "an eight-year-old Egyptian boy named Hamdi in a red t-shirt, riding a bicycle in a quiet street",
+  "pages": [
+   {
+    "t": "حمدي كان بيركب العجلة ورا الناس من غير ما يجرّس.",
+    "p": "a boy riding a bicycle behind pedestrians"
+   },
+   {
+    "t": "مرة حد لفّ قدامه فخبطه وهو بيمشي.",
+    "p": "a bicycle stopping near a pedestrian on a street"
+   },
+   {
+    "t": "بابا قال: «الجرس مش زينة، ده بيقول للناس أنا جاي»",
+    "b": "جرّس الأول",
+    "p": "a father pointing at a bicycle bell"
+   },
+   {
+    "t": "حمدي بقى يجرّس قبل ما يعدي حد أو يلف.",
+    "p": "a boy ringing a bicycle bell on a street"
+   },
+   {
+    "t": "الناس بقت تفسح له، وعرف إن صوت صغير بيمنع خبطة كبيرة.",
+    "p": "a boy riding a bicycle safely on a street"
+   }
+  ]
+ },
+ {
+  "id": "door-stranger",
+  "title": "متفتحش الباب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الباب المقفول أأمن من الكلام مع غريب",
+  "chars": "a seven-year-old Egyptian girl named Nermin in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نرمين كانت لوحدها في البيت وحد خبط الباب.",
+    "p": "a girl standing near a closed apartment door"
+   },
+   {
+    "t": "الصوت قال: «أنا صاحب بابا، افتحلي»",
+    "b": "افتحي",
+    "p": "a door with a peephole seen from inside"
+   },
+   {
+    "t": "نرمين مفتحتش، واتصلت بماما على طول.",
+    "p": "a girl holding a phone near a door"
+   },
+   {
+    "t": "ماما قالت: «إحنا مش مستنيين حد، ومتفتحيش لحد»",
+    "b": "متفتحيش",
+    "p": "a mother talking on a phone at home"
+   },
+   {
+    "t": "الراجل مشي، وعرفت إن الباب المقفول هو الصح.",
+    "p": "a girl sitting calmly inside her home"
+   }
+  ]
+ }
+]

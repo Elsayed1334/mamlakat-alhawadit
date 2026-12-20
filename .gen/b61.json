@@ -1,0 +1,162 @@
+[
+ {
+  "id": "week-plan",
+  "title": "خطة الأسبوع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗓️",
+  "color": "#00838f",
+  "moral": "الخطة المكتوبة بتخفف الحمل من دماغك",
+  "chars": "a nine-year-old Egyptian boy named Amin in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمين كان عنده واجبات ومشروع وامتحان ومش عارف يبدأ بإيه.",
+    "p": "a boy sitting at a desk looking overwhelmed"
+   },
+   {
+    "t": "قعد يفكر كتير لحد ما الوقت عدّ ومعملش حاجة.",
+    "p": "a boy staring at books on a desk"
+   },
+   {
+    "t": "بابا قال: «اكتب كل حاجة، وبعدين قسّمها على الأيام»",
+    "b": "اكتبها",
+    "p": "a father writing a plan with his son"
+   },
+   {
+    "t": "أمين عمل جدول صغير وعلّقه فوق الترابيزة.",
+    "p": "a boy hanging a weekly plan above a desk"
+   },
+   {
+    "t": "خلص كل حاجة في وقتها، وعرف إن الورقة بتشيل الحمل من الدماغ.",
+    "p": "a boy ticking items on a weekly plan"
+   }
+  ]
+ },
+ {
+  "id": "class-plant",
+  "title": "نبات الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#2e7d32",
+  "moral": "الدور الصغير لما كل واحد يعمله، الحاجة بتكبر",
+  "chars": "an eight-year-old Egyptian boy named Hany in a green t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "الفصل جابوا نبات صغير وحطوه جنب الشباك.",
+    "p": "a small plant on a classroom windowsill"
+   },
+   {
+    "t": "كل الأطفال عايزين يسقوه، وفي أيام محدش يفتكره.",
+    "p": "children around a plant in a classroom"
+   },
+   {
+    "t": "المعلمة عملت جدول: كل يوم طفل مسؤول.",
+    "p": "a teacher writing a watering schedule on a board"
+   },
+   {
+    "t": "هاني كان مسؤول يوم الاتنين، وبقى يفتكر ويسقي.",
+    "p": "a boy watering a plant in a classroom"
+   },
+   {
+    "t": "النبات كبر، وعرف إن الدور الصغير لما كل واحد يعمله الحاجة بتكبر.",
+    "p": "a tall plant on a classroom windowsill"
+   }
+  ]
+ },
+ {
+  "id": "photo-consent",
+  "title": "متاخدش صورة من غير إذن",
+  "cat": "قيم وأخلاق",
+  "emoji": "📷",
+  "color": "#5e35b1",
+  "moral": "صورة حد ملكه، ومش بتاخدها من غير ما تسأل",
+  "chars": "a nine-year-old Egyptian girl named Lamar in a blue dress, at school",
+  "pages": [
+   {
+    "t": "لمار صوّرت زميلتها وهي بتاكل وحطتها في جروب الفصل.",
+    "p": "a girl holding a phone taking a photo in a classroom"
+   },
+   {
+    "t": "زميلتها زعلت جدًا وقالت: «إنتِ مأخدتيش رأيي»",
+    "b": "مأخدتيش رأيي",
+    "p": "a girl looking upset at a school desk"
+   },
+   {
+    "t": "المعلمة قالت: «صورة حد ملكه، تسأليه الأول»",
+    "b": "اسأليه الأول",
+    "p": "a teacher talking to a girl with a phone"
+   },
+   {
+    "t": "لمار مسحت الصورة واعتذرت، وبقت تسأل قبل أي صورة.",
+    "p": "a girl deleting a photo on a phone"
+   },
+   {
+    "t": "عرفت إن الصورة مش مجرد صورة، دي حاجة حد تانية.",
+    "p": "two girls smiling together at school"
+   }
+  ]
+ },
+ {
+  "id": "screen-break",
+  "title": "ارتاح من الشاشة",
+  "cat": "صحة",
+  "emoji": "👀",
+  "color": "#0277bd",
+  "moral": "عينك محتاجة تبص بعيد شوية",
+  "chars": "an eight-year-old Egyptian boy named Yehia in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "يحيى كان بيلعب على التابلت ساعتين ورا بعض.",
+    "p": "a boy playing on a tablet for a long time"
+   },
+   {
+    "t": "عينه بدأت تدمع وراسه وجعته.",
+    "p": "a boy rubbing his eyes at home"
+   },
+   {
+    "t": "ماما قالت: «كل نص ساعة ابص من الشباك على حاجة بعيدة»",
+    "b": "ابص بعيد",
+    "p": "a mother talking with her son near a window"
+   },
+   {
+    "t": "يحيى بقى يوقف اللعب ويبص على الشجر شوية.",
+    "p": "a boy looking out of a window at trees"
+   },
+   {
+    "t": "عينه ارتاحت، وعرف إن الراحة الصغيرة بتخليه يكمّل أحسن.",
+    "p": "a boy smiling while looking out of a window"
+   }
+  ]
+ },
+ {
+  "id": "dry-hands",
+  "title": "نشّف إيدك",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#00838f",
+  "moral": "الإيد المبلولة بتلمّ الجراثيم أسرع",
+  "chars": "a six-year-old Egyptian girl named Basant in a pink dress, in a school bathroom",
+  "pages": [
+   {
+    "t": "بسنت كانت بتغسل إيدها وتنشفها في هدومها.",
+    "p": "a girl wiping wet hands on her clothes"
+   },
+   {
+    "t": "هدومها بقت مبلولة، وإيدها لسه فيها مية.",
+    "p": "a girl with wet hands in a bathroom"
+   },
+   {
+    "t": "المعلمة قالت: «نشفي إيدك بالمنديل أو المنشفة»",
+    "b": "نشّفي إيدك",
+    "p": "a teacher showing a paper towel to a girl"
+   },
+   {
+    "t": "بسنت بقت تنشف إيدها كل مرة بعد الغسل.",
+    "p": "a girl drying her hands with a paper towel"
+   },
+   {
+    "t": "عرفت إن النشفان جزء من النضافة مش زيادة.",
+    "p": "a girl smiling with clean dry hands"
+   }
+  ]
+ }
+]

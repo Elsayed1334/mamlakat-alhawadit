@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-put-finger-door",
+  "title": "صوابعك والباب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الباب بيقفل بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حط صوابعه عند كعب الباب.",
+    "p": "fingers near a door hinge"
+   },
+   {
+    "t": "الباب اتحرك وكاد يزنق إيده.",
+    "p": "a door moving"
+   },
+   {
+    "t": "ماما قالت: «ابعد إيدك عن كعب الباب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد إيده ووقف على الجنب.",
+    "p": "a boy standing safely"
+   },
+   {
+    "t": "عرف إن الأبواب بتقفل بسرعة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-carry-hot-tea",
+  "title": "متشيلش شاي سخن",
+  "cat": "أمان",
+  "emoji": "🍵",
+  "color": "#ef6c00",
+  "moral": "السخن بيتكب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى عايزة تشيل كوباية شاي سخنة.",
+    "p": "a hot cup of tea"
+   },
+   {
+    "t": "الكوباية كانت مليانة لآخرها.",
+    "p": "a full cup"
+   },
+   {
+    "t": "ماما قالت: «سيبها لحد كبير، السخن بيتكب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى استنت ماما تشيلها.",
+    "p": "a mother carrying tea"
+   },
+   {
+    "t": "عرفت إن السخن محتاج حذر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "rest-when-tired",
+  "title": "استريح لما تتعب",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#0277bd",
+  "moral": "التعب علامة محتاجة راحة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "طارق لعب كتير وحس إن رجليه تقيلة.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "كان عايز يكمل عشان صحابه بيلعبوا.",
+    "p": "friends still playing"
+   },
+   {
+    "t": "بابا قال: «لو تعبان استريح، مش لازم تكمل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق قعد شوية وشرب مية ورجع قوي.",
+    "p": "a boy resting"
+   },
+   {
+    "t": "عرف إن الراحة جزء من اللعب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-kitchen-drawer",
+  "title": "درج المطبخ",
+  "cat": "أمان",
+  "emoji": "🗄️",
+  "color": "#455a64",
+  "moral": "درج المطبخ فيه حاجات حادة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي فتح درج المطبخ عشان يلعب.",
+    "p": "a boy opening a drawer"
+   },
+   {
+    "t": "كان فيه سكاكين وأدوات حادة.",
+    "p": "sharp tools in a drawer"
+   },
+   {
+    "t": "ماما قالت: «الدرج ده مش للعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي قفل الدرج وراح يلعب في أوضته.",
+    "p": "a boy closing a drawer"
+   },
+   {
+    "t": "عرف إن فيه أدراج مش ليه.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-face-morning-water",
+  "title": "اغسل وشك بالماء",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0097a7",
+  "moral": "الغسل بيصحّي",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة صحيت من النوم ونزلت على طول.",
+    "p": "a girl waking up"
+   },
+   {
+    "t": "ماما قالت: «اغسلي وشك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة غسلت وشها وحسّت إنها صحيت.",
+    "p": "a girl washing her face"
+   },
+   {
+    "t": "بقت تغسل وشها كل صباح.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الغسل بيصحّي.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ }
+]

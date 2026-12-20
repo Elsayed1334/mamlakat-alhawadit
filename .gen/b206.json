@@ -1,0 +1,157 @@
+[
+ {
+  "id": "soap-water-surface",
+  "title": "الصابون وسطح المية",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#0097a7",
+  "moral": "الصابون بيغير سطح المية",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية رشّت بودرة خفيفة على سطح مية.",
+    "p": "powder on water"
+   },
+   {
+    "t": "حطت نقطة صابون في النص، البودرة اتنطرت للحواف.",
+    "p": "powder pushed to edges"
+   },
+   {
+    "t": "سألت: «البودرة جريت ليه؟»",
+    "p": "a girl watching water"
+   },
+   {
+    "t": "ماما قالت: «الصابون بيكسر شد سطح المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن سطح المية فيه شد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "folded-paper-hold",
+  "title": "الورق المطوي بيشيل",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "الطي بيدّي قوة",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط ورقة مفرودة بين كرسيين وقعت.",
+    "p": "a flat paper sagging"
+   },
+   {
+    "t": "طوى الورقة زي مروحة وحطها، شالت وزن.",
+    "p": "a folded paper holding weight"
+   },
+   {
+    "t": "سأل: «الورق بقى أقوى ليه؟»",
+    "p": "a boy looking at paper"
+   },
+   {
+    "t": "بابا قال: «الطي بيوزّع الحمل على شكل أقوى»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيدّي قوة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "straw-blow-air",
+  "title": "الشاليموه والهوا",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#7b1fa2",
+  "moral": "الهوا بيتحرك لما ننفخ",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة نفخت في شاليموه على ورقة صغيرة.",
+    "p": "blowing through a straw"
+   },
+   {
+    "t": "الورقة اتحركت.",
+    "p": "a paper moving"
+   },
+   {
+    "t": "سألت: «الورقة اتحركت إزاي؟»",
+    "p": "a girl with a straw"
+   },
+   {
+    "t": "ماما قالت: «الهوا اللي نفختيه مشي في الشاليموه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيتحرك بالدفع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-window-sun",
+  "title": "الشباك والشمس",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#f9a825",
+  "moral": "النور بيدخل من الفتحة",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف شاف بقعة نور على الأرض جوه الأوضة.",
+    "p": "a light spot on the floor"
+   },
+   {
+    "t": "لقاها جاية من الشباك.",
+    "p": "a window"
+   },
+   {
+    "t": "سأل: «النور دخل إزاي؟»",
+    "p": "a boy looking at light"
+   },
+   {
+    "t": "بابا قال: «الشمس بتبعت نور من الفتحة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الضوء بيمشي في خطوط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bottle-cold-sweat",
+  "title": "الزجاجة الساقعة",
+  "cat": "علم",
+  "emoji": "🧴",
+  "color": "#0277bd",
+  "moral": "الساقع بيسحب بخار الهوا",
+  "chars": "a ten-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا سابت زجاجة مية ساقعة على الترابيزة.",
+    "p": "a cold bottle on a table"
+   },
+   {
+    "t": "بعد شوية، لقيت نقط مية حواليها.",
+    "p": "droplets around a bottle"
+   },
+   {
+    "t": "سألت: «النقط دي جاية منين؟»",
+    "p": "a girl looking at drops"
+   },
+   {
+    "t": "ماما قالت: «بخار الهوا بيتكثف على الساقع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا فيه مية.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

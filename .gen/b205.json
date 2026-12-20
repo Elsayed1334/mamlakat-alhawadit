@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-books-school",
+  "title": "شيل كتب زميلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل مع الزميل عادة حلوة",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "زميل هنا كان شايل كتب كتير.",
+    "p": "a classmate with books"
+   },
+   {
+    "t": "كان بيمشي ببطء على السلالم.",
+    "p": "a boy on stairs"
+   },
+   {
+    "t": "هنا قالت: «هات نصهم»",
+    "p": "a girl carrying books"
+   },
+   {
+    "t": "وصلوا الفصل في الوقت.",
+    "p": "two children in a classroom"
+   },
+   {
+    "t": "عرفت إن الشيل مع الزميل عادة حلوة.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-toy",
+  "title": "متخدش لعبة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "اللعبة بتتاخد بالإذن",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خد لعبة صاحبه من غير ما يسأل.",
+    "p": "a boy taking a toy"
+   },
+   {
+    "t": "صاحبه دوّر عليها وقلق.",
+    "p": "a worried friend"
+   },
+   {
+    "t": "طارق رجّعها وقال: «آسف، كان لازم أسألك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه قال: «خدها بس قوللي»",
+    "p": "two friends agreeing"
+   },
+   {
+    "t": "عرف إن اللعبة بتتاخد بالإذن.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "thank-aunt-visit",
+  "title": "اشكر عمتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎁",
+  "color": "#ef6c00",
+  "moral": "الزيارة نعمة تستاهل شكر",
+  "chars": "a nine-year-old Egyptian girl named Salma in a blue dress, at home",
+  "pages": [
+   {
+    "t": "عمتها زارتها وجابت معاها أكل.",
+    "p": "an aunt visiting with food"
+   },
+   {
+    "t": "سلمى أكلت وقامت تلعب.",
+    "p": "a girl going to play"
+   },
+   {
+    "t": "ماما قالت: «اشكري عمتك على الزيارة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى رجعت وشكرتها وقعدت معاها.",
+    "p": "a girl with her aunt"
+   },
+   {
+    "t": "عرفت إن الزيارة تستاهل شكر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-driver-morning",
+  "title": "صبّح على السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#00897b",
+  "moral": "السلام بيفتح الصبح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "أمير بيركب الباص كل يوم من غير كلمة.",
+    "p": "a boy boarding a bus"
+   },
+   {
+    "t": "السواق كان بيبتسم له كل يوم.",
+    "p": "a smiling driver"
+   },
+   {
+    "t": "أمير قال: «صباح الخير يا أسطى»",
+    "p": "a boy greeting a driver"
+   },
+   {
+    "t": "السواق رد عليه وضحك.",
+    "p": "a driver laughing"
+   },
+   {
+    "t": "عرف إن السلام بيفتح الصبح.",
+    "p": "a boy smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "share-blanket-sister",
+  "title": "شارك البطانية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#455a64",
+  "moral": "الدفا بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "الدنيا كانت ساقعة ومنة عندها بطانية.",
+    "p": "a cold night with a blanket"
+   },
+   {
+    "t": "أختها الصغيرة كانت بترتجف.",
+    "p": "a shivering sister"
+   },
+   {
+    "t": "منة قالت: «تعالي نتغطى بالبطانية سوا»",
+    "p": "two sisters sharing a blanket"
+   },
+   {
+    "t": "اتدفوا الاتنين وناموا.",
+    "p": "two sisters sleeping"
+   },
+   {
+    "t": "عرفت إن الدفا بيتقسم.",
+    "p": "two sisters smiling"
+   }
+  ]
+ }
+]

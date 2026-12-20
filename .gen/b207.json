@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-opposites",
+  "title": "الضد",
+  "cat": "تعليمي",
+  "emoji": "↔️",
+  "color": "#6d4c41",
+  "moral": "الضد بيفتح المعنى",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "المعلمة قالت كلمة «كبير».",
+    "p": "a teacher speaking"
+   },
+   {
+    "t": "أمير قال: «صغير»",
+    "p": "a boy answering"
+   },
+   {
+    "t": "لعبوا لعبة الضد: سخن وبارد، فوق وتحت.",
+    "p": "children playing a word game"
+   },
+   {
+    "t": "أمير بقى يعرف أضداد كتير.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الضد بيفتح المعنى.",
+    "p": "a boy in class"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-road",
+  "title": "الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#1565c0",
+  "moral": "الأشكال حوالينا",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "بابا سأل نور: «شوفي الشكل ده إيه؟»",
+    "p": "a father pointing"
+   },
+   {
+    "t": "نور شافت لافتة مربعة وقالت: «مربع»",
+    "p": "a square sign"
+   },
+   {
+    "t": "شافت عجلة وقالت: «دايرة»",
+    "p": "a wheel"
+   },
+   {
+    "t": "بقيت تلاقي أشكال في كل مكان.",
+    "p": "a girl looking around"
+   },
+   {
+    "t": "عرفت إن الأشكال حوالينا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "tell-story-order",
+  "title": "رتّب الحكاية",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#00897b",
+  "moral": "الترتيب بيمشي القصة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حكت حكاية مبعثرة.",
+    "p": "a girl telling a story"
+   },
+   {
+    "t": "ماما قالت: «ابدئي بالبداية وبعدين اللي حصل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة رتبت الحكاية من الأول للآخر.",
+    "p": "a girl retelling"
+   },
+   {
+    "t": "الحكاية بقت مفهومة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الترتيب بيمشي القصة.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "write-diary-day",
+  "title": "اكتب يومياتك",
+  "cat": "تعليمي",
+  "emoji": "📔",
+  "color": "#5e35b1",
+  "moral": "الكتابة بتحفظ اليوم",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بينسى إيه اللي حصل في يومه.",
+    "p": "a boy forgetting his day"
+   },
+   {
+    "t": "قرر يكتب سطرين كل ليلة.",
+    "p": "a diary"
+   },
+   {
+    "t": "بعد أسبوع، افتكر كل حاجة كتبها.",
+    "p": "a boy reading a diary"
+   },
+   {
+    "t": "بقى يحكي عن أيامه بسهولة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الكتابة بتحفظ اليوم.",
+    "p": "a boy with a diary"
+   }
+  ]
+ },
+ {
+  "id": "count-money-change",
+  "title": "احسب الباقي",
+  "cat": "تعليمي",
+  "emoji": "🪙",
+  "color": "#f9a825",
+  "moral": "الحساب بيحمي الفلوس",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at a shop",
+  "pages": [
+   {
+    "t": "هنا اشترت حاجة بخمسة جنيه.",
+    "p": "a girl buying something"
+   },
+   {
+    "t": "اديته عشرة، والباقي كان خمسة.",
+    "p": "change from a purchase"
+   },
+   {
+    "t": "عدّت الباقي قبل ما تمشي.",
+    "p": "counting change"
+   },
+   {
+    "t": "لقته صح ومشيت مطمنة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الحساب بيحمي الفلوس.",
+    "p": "a girl at a shop"
+   }
+  ]
+ }
+]

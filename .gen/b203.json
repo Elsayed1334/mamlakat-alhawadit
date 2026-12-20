@@ -1,0 +1,157 @@
+[
+ {
+  "id": "bottle-balloon-warm",
+  "title": "الزجاجة والبالون",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الهوا السخن بينفخ البالون",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر لبّس بالون على فوهة زجاجة فاضية.",
+    "p": "a balloon on a bottle"
+   },
+   {
+    "t": "حط الزجاجة في مية سخنة، البالون انتفخ.",
+    "p": "a balloon inflating"
+   },
+   {
+    "t": "سأل: «البالون انتفخ ليه؟»",
+    "p": "a boy watching a bottle"
+   },
+   {
+    "t": "بابا قال: «الهوا جوه سخن واتمدد فطلع في البالون»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتمد الهوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-spin-fall",
+  "title": "الورقة والدوران",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "الشكل بيغير السقوط",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية سابت ورقة مفرودة، وقعت بسرعة.",
+    "p": "a flat paper falling"
+   },
+   {
+    "t": "عملت ورقة مطوية ورفعتها، دارت وهي نازلة.",
+    "p": "a folded paper spinning"
+   },
+   {
+    "t": "سألت: «الشكل فرق ليه؟»",
+    "p": "a girl watching paper"
+   },
+   {
+    "t": "ماما قالت: «الشكل بيغير الهوا اللي حوالين الورقة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيأثر على الحركة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-rubber-band-box",
+  "title": "الأستيك والعلبة",
+  "cat": "علم",
+  "emoji": "🎵",
+  "color": "#6d4c41",
+  "moral": "العلبة بتكبّر الصوت",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة شدّت أستيك على علبة فاضية وضربته.",
+    "p": "a rubber band on a box"
+   },
+   {
+    "t": "الصوت كان أعلى من الأستيك لوحده.",
+    "p": "a louder sound"
+   },
+   {
+    "t": "سألت: «الصوت بقى أعلى ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "ماما قالت: «العلبة الفاضية بتكبّر الاهتزاز»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الفراغ بيكبّر الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-sugar-color",
+  "title": "السكر واللون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#f9a825",
+  "moral": "السكر بيسحب اللون",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط مكعب سكر في مية بلون خفيف.",
+    "p": "sugar in colored water"
+   },
+   {
+    "t": "اللون طلع لفوق في المكعب.",
+    "p": "color climbing the sugar"
+   },
+   {
+    "t": "سأل: «اللون طلع في السكر ليه؟»",
+    "p": "a boy watching sugar"
+   },
+   {
+    "t": "بابا قال: «السكر بيسحب المية واللون معاها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتسحب السوايل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-far",
+  "title": "المغناطيس من بعيد",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "القوة بتضعف بالمسافة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي قرّب مغناطيس من مسمار، اتجذب.",
+    "p": "a magnet pulling a nail"
+   },
+   {
+    "t": "بعّد المغناطيس شوية، المسمار ماجاش.",
+    "p": "a nail not moving"
+   },
+   {
+    "t": "سأل: «المسمار ماجاش ليه؟»",
+    "p": "a boy trying a magnet"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتضعف بالمسافة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة ليها مسافة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

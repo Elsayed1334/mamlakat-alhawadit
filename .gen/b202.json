@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-teacher-books",
+  "title": "ساعد المعلمة بالكتب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "المساعدة بتخفف الشغل",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتشيل كتب كتير للفصل.",
+    "p": "a teacher carrying books"
+   },
+   {
+    "t": "كانت مش قادرة تفتح الباب.",
+    "p": "a teacher at a door"
+   },
+   {
+    "t": "سلمى قالت: «أشيل معاكي»",
+    "p": "a girl helping with books"
+   },
+   {
+    "t": "وصلوا الكتب والفصل بدأ في ميعاده.",
+    "p": "books in a classroom"
+   },
+   {
+    "t": "عرفت إن المساعدة بتخفف الشغل.",
+    "p": "a girl smiling with her teacher"
+   }
+  ]
+ },
+ {
+  "id": "dont-laugh-at-others",
+  "title": "متضحكش على حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "😊",
+  "color": "#c62828",
+  "moral": "الضحك على حد بيوجع",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل أمير غلط في القراية وضحكوا عليه.",
+    "p": "a classmate reading wrong"
+   },
+   {
+    "t": "الزميل سكت وخبّى وشه.",
+    "p": "an embarrassed classmate"
+   },
+   {
+    "t": "أمير قال: «معلش، كلنا بنغلط»",
+    "p": "a boy supporting a classmate"
+   },
+   {
+    "t": "الزميل رجع يقرا بثقة.",
+    "p": "a confident classmate"
+   },
+   {
+    "t": "عرف إن الضحك على حد بيوجع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-pencil",
+  "title": "اعتذر لو كسرت قلم حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#6a1b9a",
+  "moral": "الاعتذار بيعوّض الغلط",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كسر قلم زميله وهو بيلعب.",
+    "p": "a broken pencil"
+   },
+   {
+    "t": "الزميل زعل لأن القلم كان جديد.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "طارق قال: «آسف، خد قلمي مكانه»",
+    "p": "a boy giving his pencil"
+   },
+   {
+    "t": "الزميل خد القلم ورجعوا يذاكروا.",
+    "p": "two boys studying"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض الغلط.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-biscuit-class",
+  "title": "شارك البسكوتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍪",
+  "color": "#ef6c00",
+  "moral": "اللقمة الصغيرة بتفرح",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت بسكوت في شنطتها.",
+    "p": "biscuits in a bag"
+   },
+   {
+    "t": "صاحبتها كانت جعانة شوية.",
+    "p": "a hungry friend"
+   },
+   {
+    "t": "هنا قالت: «خدي واحدة»",
+    "p": "a girl sharing biscuits"
+   },
+   {
+    "t": "أكلوا سوا في الفسحة.",
+    "p": "two girls eating"
+   },
+   {
+    "t": "عرفت إن اللقمة الصغيرة بتفرح.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-guest-grandma",
+  "title": "سلّم على الضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤗",
+  "color": "#00897b",
+  "moral": "السلام بيكرّم الضيف",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ضيف دخل البيت ووقف في الصالة.",
+    "p": "a guest arriving"
+   },
+   {
+    "t": "رامي كان بيلعب ومش مركز.",
+    "p": "a boy playing"
+   },
+   {
+    "t": "ماما قالت: «سلّم على الضيف»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي قام وسلّم وقعد يستمع.",
+    "p": "a boy greeting a guest"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الضيف.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "balloon-many-nails",
+  "title": "البالون والمسامير",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "التوزيع بيقلل الضغط",
+  "chars": "a ten-year-old Egyptian boy named Fares in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فارس حط بالون على مسمار واحد، فرقع.",
+    "p": "a balloon on a single nail"
+   },
+   {
+    "t": "حط بالون على لوح فيه مسامير كتير، ما فرقعش.",
+    "p": "a balloon on many nails"
+   },
+   {
+    "t": "سأل: «البالون ما فرقعش ليه؟»",
+    "p": "a boy looking at a balloon"
+   },
+   {
+    "t": "بابا قال: «الضغط اتوزع على مسامير كتير، فبقى خفيف»",
+    "p": "a father explaining pressure"
+   },
+   {
+    "t": "عرف إن التوزيع بيخلي الحمل أخف.",
+    "p": "a boy smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "paper-plane-shape",
+  "title": "الورقة والطيران",
+  "cat": "علم",
+  "emoji": "✈️",
+  "color": "#1565c0",
+  "moral": "الشكل بيحدد الطيران",
+  "chars": "a nine-year-old Egyptian girl named Nourhan in a purple dress, in a yard",
+  "pages": [
+   {
+    "t": "نورهان عملت طيارة ورق وعملت ورقة تانية مكرمشة.",
+    "p": "a paper plane and a crumpled paper"
+   },
+   {
+    "t": "الطيارة طارت بعيد، والورقة المكرمشة وقعت على طول.",
+    "p": "a paper plane flying"
+   },
+   {
+    "t": "سألت: «الاتنين ورق، واحد طار والتاني لأ ليه؟»",
+    "p": "a girl holding paper"
+   },
+   {
+    "t": "بابا قال: «الشكل بيساعد الهوا يعدي، فالطيارة تطير»",
+    "p": "a father explaining shape"
+   },
+   {
+    "t": "عرفت إن الشكل بيغير النتيجة.",
+    "p": "a girl smiling with a plane"
+   }
+  ]
+ },
+ {
+  "id": "water-drop-lens",
+  "title": "قطرة بتكبّر",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0097a7",
+  "moral": "القطرة بتعمل عدسة صغيرة",
+  "chars": "an eight-year-old Egyptian boy named Sameh in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "سامح حط قطرة مية على ورق وحط فوقها كيس شفاف.",
+    "p": "a water drop on paper"
+   },
+   {
+    "t": "شاف الحروف اللي تحت القطرة أكبر.",
+    "p": "letters magnified under a drop"
+   },
+   {
+    "t": "سأل: «القطرة بتكبّر إزاي؟»",
+    "p": "a boy looking at a drop"
+   },
+   {
+    "t": "بابا قال: «القطرة بتلف الضوء زي العدسة»",
+    "p": "a father explaining a lens"
+   },
+   {
+    "t": "عرف إن المية بتقدر تعمل عدسة لو شكلها صح.",
+    "p": "a boy smiling at a drop"
+   }
+  ]
+ },
+ {
+  "id": "rain-gauge-cup",
+  "title": "كوباية المطر",
+  "cat": "تعليمي",
+  "emoji": "🌧️",
+  "color": "#455a64",
+  "moral": "القياس بيقول الحقيقة",
+  "chars": "a ten-year-old Egyptian girl named Hala in a green dress, on a balcony",
+  "pages": [
+   {
+    "t": "هالة حطّت كوباية فاضية في البلكونة قبل المطرة.",
+    "p": "an empty cup on a balcony"
+   },
+   {
+    "t": "بعد المطرة لقت فيها مية، وعلّمت المستوى بقلم.",
+    "p": "a cup with rain water"
+   },
+   {
+    "t": "كررت ده كل يوم وشافوا المطر بيزيد وينقص.",
+    "p": "a girl checking a cup"
+   },
+   {
+    "t": "بابا قال: «القياس بيريّحنا من التخمين»",
+    "p": "a father explaining measuring"
+   },
+   {
+    "t": "عرفت إن القياس بيحكي الحقيقة أكتر من الإحساس.",
+    "p": "a girl smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "sand-wet-shape",
+  "title": "الرمل المبلول",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#f9a825",
+  "moral": "المية بتمسك الرمل مع بعضه",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "طارق لعب بالرمل الناشف وعمل برج، وقع على طول.",
+    "p": "dry sand falling apart"
+   },
+   {
+    "t": "حط مية على الرمل وعمل برج تاني، وقف.",
+    "p": "wet sand holding a shape"
+   },
+   {
+    "t": "سأل: «الرمل المبلول بيقف ليه؟»",
+    "p": "a boy looking at sand"
+   },
+   {
+    "t": "بابا قال: «المية بتمسك حبيبات الرمل ببعضها»",
+    "p": "a father explaining wet sand"
+   },
+   {
+    "t": "عرفت إن حاجة بسيطة زي المية بتغيّر خواص الحاجة.",
+    "p": "a boy smiling at sand"
+   }
+  ]
+ }
+]

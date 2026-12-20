@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wear-helmet-bike",
+  "title": "الخوذة",
+  "cat": "أمان",
+  "emoji": "🚲",
+  "color": "#c62828",
+  "moral": "الخوذة بتحمي الراس",
+  "chars": "a nine-year-old Egyptian boy named Hany in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "هاني ركب عجلته من غير خوذة عشان يستعجل.",
+    "p": "a boy riding a bicycle without a helmet"
+   },
+   {
+    "t": "في المطبات العجلة اتزحلقت وكاد يقع.",
+    "p": "a bicycle wobbling on a bumpy road"
+   },
+   {
+    "t": "بابا قال: «الخوذة بتحمي راسك، مش بتضايق»",
+    "p": "a father holding a helmet"
+   },
+   {
+    "t": "هاني بقى يلبس الخوذة كل مرة يركب.",
+    "p": "a boy wearing a helmet on a bicycle"
+   },
+   {
+    "t": "عرف إن الحماية مش بتقلل المتعة.",
+    "p": "a boy smiling on a bicycle"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-eating",
+  "title": "إيدك قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#00897b",
+  "moral": "الإيد النضيفة بتحمي صحتك",
+  "chars": "an eight-year-old Egyptian girl named Mona in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة رجعت من اللعب وجريت على الأكل.",
+    "p": "a girl running to the table"
+   },
+   {
+    "t": "إيديها كانت مليانة تراب.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيديك الأول»",
+    "p": "a mother pointing at a sink"
+   },
+   {
+    "t": "منة غسلت إيديها بالصابون وبعدها أكلت.",
+    "p": "a girl washing hands"
+   },
+   {
+    "t": "عرفت إن الإيد النضيفة بتحميها من التعب.",
+    "p": "a girl smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "take-turns-tv",
+  "title": "الدور على التلفزيون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📺",
+  "color": "#5e35b1",
+  "moral": "الدور بيرضي الكل",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف وأخته الاتنين عايزين يشوفوا حاجة مختلفة على التلفزيون.",
+    "p": "two children and a television"
+   },
+   {
+    "t": "كل واحد كان بيغير القناة على التاني.",
+    "p": "children arguing over a remote"
+   },
+   {
+    "t": "ماما قالت: «نص ساعة لكل واحد، وبعدها الدور»",
+    "p": "a mother talking to children"
+   },
+   {
+    "t": "شريف شاف برنامجه، وبعدها ساب الدور لأخته.",
+    "p": "a boy handing over a remote"
+   },
+   {
+    "t": "عرف إن الدور بيرضي الكل أكتر من الخناق.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "close-door-wind",
+  "title": "اقفل الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "الباب المفتوح بيدخّل تراب",
+  "chars": "an eight-year-old Egyptian girl named Rania in a red dress, at home",
+  "pages": [
+   {
+    "t": "رانيا سابت باب البلكونة مفتوح وهي بتلعب.",
+    "p": "an open balcony door"
+   },
+   {
+    "t": "الهوا دخل التراب على السجاد والأرض.",
+    "p": "dust blowing indoors"
+   },
+   {
+    "t": "رانيا قفلت الباب ومسحت اللي وقع.",
+    "p": "a girl closing a door"
+   },
+   {
+    "t": "ماما قالت: «الباب المقفول بيحفظ البيت نضيف»",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة زي قفل الباب بتوفر شغل كبير.",
+    "p": "a girl smiling at a clean floor"
+   }
+  ]
+ },
+ {
+  "id": "carry-plate-careful",
+  "title": "شيل الطبق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الشيل بهدوء بيحمي الأكل",
+  "chars": "a ten-year-old Egyptian boy named Ayman in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أيمن شال طبق الأكل وهو بيجري.",
+    "p": "a boy running with a plate"
+   },
+   {
+    "t": "الطبق اتزحلق والأكل وقع على الأرض.",
+    "p": "food falling off a plate"
+   },
+   {
+    "t": "ماما قالت: «شيل الطبق بإيدك الاتنين وبهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أيمن شال الطبق تاني بهدوء ووصله للترابيزة.",
+    "p": "a boy carrying a plate carefully"
+   },
+   {
+    "t": "عرف إن الشيل الصح بيحمي تعب حد تاني.",
+    "p": "a boy smiling at a table"
+   }
+  ]
+ }
+]

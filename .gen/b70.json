@@ -1,0 +1,162 @@
+[
+ {
+  "id": "say-excuse-me",
+  "title": "لو سمحت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#00838f",
+  "moral": "كلمتين بيفتحوا الطريق",
+  "chars": "a seven-year-old Egyptian boy named Basel in a blue t-shirt, in a crowded shop",
+  "pages": [
+   {
+    "t": "باسل كان بيزق في الزحمة عشان يعدي في الدكان.",
+    "p": "a boy pushing through a crowded shop"
+   },
+   {
+    "t": "الناس اتضايقت منه ومحدش فسح له.",
+    "p": "people in a shop looking annoyed"
+   },
+   {
+    "t": "ماما قالت: «قول لو سمحت، الناس بتفسح للي بيطلب بهدوء»",
+    "b": "لو سمحت",
+    "p": "a mother talking to her son in a shop"
+   },
+   {
+    "t": "باسل قال: «لو سمحت، ممكن أعدي؟» ففسحوا له.",
+    "p": "a boy politely passing in a shop"
+   },
+   {
+    "t": "عرف إن كلمتين بيفتحوا الطريق أحسن من الزق.",
+    "p": "a boy smiling in a shop queue"
+   }
+  ]
+ },
+ {
+  "id": "return-plate",
+  "title": "رجّع الطبق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍛",
+  "color": "#ef6c00",
+  "moral": "الطبق اللي جالك فيه أكل بيرجع نضيف",
+  "chars": "an eight-year-old Egyptian girl named Samah in a green dress, at home",
+  "pages": [
+   {
+    "t": "الجارة بعتت طبق كشري لبيتهم، وسماح سابته عندهم.",
+    "p": "a plate of food delivered to a home"
+   },
+   {
+    "t": "بعد أسبوع الجارة سألت عن طبقها.",
+    "p": "a neighbour asking at a doorway"
+   },
+   {
+    "t": "ماما قالت: «الطبق بيرجع مغسول، ده أدب»",
+    "b": "اغسليه وارجعيه",
+    "p": "a mother washing a plate"
+   },
+   {
+    "t": "سماح غسلت الطبق ورجعته بنفسها.",
+    "p": "a girl returning a clean plate to a neighbour"
+   },
+   {
+    "t": "الجارة فرحت، وعرفت إن رجوع الطبق جزء من اللمة.",
+    "p": "a girl smiling at a neighbour's door"
+   }
+  ]
+ },
+ {
+  "id": "wrap-school-books",
+  "title": "غلّف كتابك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#6a1b9a",
+  "moral": "الكتاب المغلف بيعيش سنين",
+  "chars": "an eight-year-old Egyptian girl named Ghada in a pink dress, at home",
+  "pages": [
+   {
+    "t": "غادة أخدت كتب المدرسة من غير ما تغلفها.",
+    "p": "new school books on a table"
+   },
+   {
+    "t": "بعد شهر الكتب بقت مقطعة ومبلولة من المية.",
+    "p": "worn and damaged school books"
+   },
+   {
+    "t": "ماما قالت: «الغلاف بيحمي الكتاب طول السنة»",
+    "b": "غلّفيه",
+    "p": "a mother covering a book with paper"
+   },
+   {
+    "t": "غادة غلّفت كل كتبها وسمّت كل واحد.",
+    "p": "a girl covering her school books"
+   },
+   {
+    "t": "الكتب فضلت حلوة لآخر السنة، وعرفت إن الحماية بتبدأ من الأول.",
+    "p": "neat covered books on a desk"
+   }
+  ]
+ },
+ {
+  "id": "say-good-night",
+  "title": "تصبح على خير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌙",
+  "color": "#283593",
+  "moral": "كلمة قبل النوم بتخلي البيت أدفى",
+  "chars": "a six-year-old Egyptian boy named Jasser in pyjamas, at home",
+  "pages": [
+   {
+    "t": "جاسر كان بيروح ينام من غير ما يسلم على حد.",
+    "p": "a boy walking to bed without saying anything"
+   },
+   {
+    "t": "بابا كان بيقعد في الصالة لوحده بعد ما الكل ينام.",
+    "p": "a father sitting alone in a living room"
+   },
+   {
+    "t": "ماما قالت: «قول تصبح على خير قبل ما تنام»",
+    "b": "تصبح على خير",
+    "p": "a mother talking to her son at bedtime"
+   },
+   {
+    "t": "جاسر بقى يبوس بابا وماما ويقول تصبح على خير.",
+    "p": "a boy saying goodnight to his parents"
+   },
+   {
+    "t": "بابا بقى يبتسم، وعرف إن كلمة صغيرة بتفرق في يوم حد.",
+    "p": "a father smiling at his son at bedtime"
+   }
+  ]
+ },
+ {
+  "id": "bring-mother-water",
+  "title": "مية لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥤",
+  "color": "#0277bd",
+  "moral": "لما تشوف حد تعبان، اسأله محتاج إيه",
+  "chars": "a seven-year-old Egyptian boy named Nayer in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت تعبانة وقاعدة على الكنبة بعد شغل طويل.",
+    "p": "a tired mother sitting on a sofa"
+   },
+   {
+    "t": "نايف كان بيلعب ومش واخد باله.",
+    "p": "a boy playing in a living room"
+   },
+   {
+    "t": "بابا قال: «شوف مامتك محتاجة إيه»",
+    "b": "اسألها",
+    "p": "a father talking to his son at home"
+   },
+   {
+    "t": "نايف جاب لها كباية مية وقعد جنبها.",
+    "p": "a boy bringing water to his mother"
+   },
+   {
+    "t": "ماما ابتسمت، وعرف إن السؤال لوحده بيريح.",
+    "p": "a boy sitting beside his mother on a sofa"
+   }
+  ]
+ }
+]

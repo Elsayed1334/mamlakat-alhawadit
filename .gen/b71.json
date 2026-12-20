@@ -1,0 +1,162 @@
+[
+ {
+  "id": "water-cycle-bag",
+  "title": "كيس على الشجرة",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "النبات بيطلع مية في الهوا",
+  "chars": "an eight-year-old Egyptian boy named Rayan in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "ريان لف كيس بلاستيك على فرع شجرة في تجربة من المدرسة.",
+    "p": "a plastic bag tied on a tree branch"
+   },
+   {
+    "t": "بعد شوية الكيس بقى فيه نقط مية.",
+    "p": "water drops inside a plastic bag"
+   },
+   {
+    "t": "سأل بابا: «المية دي جاية منين؟»",
+    "b": "منين؟",
+    "p": "a boy pointing at a bag on a tree"
+   },
+   {
+    "t": "بابا قال: «الورق بيطلع بخار، والبخار بيتحول مية في الكيس»",
+    "p": "a father explaining water inside a bag"
+   },
+   {
+    "t": "عرف إن النبات بيطلع مية في الهوا وإحنا مش واخدين بالنا.",
+    "p": "a boy smiling at a bag with water drops"
+   }
+  ]
+ },
+ {
+  "id": "yeast-balloon",
+  "title": "الخميرة بتنفخ",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#ef6c00",
+  "moral": "حاجات صغيرة بتعمل غاز بيكبر",
+  "chars": "a nine-year-old Egyptian boy named Firas in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "فراس حط خميرة وسكر ومية سخنة في زجاجة.",
+    "p": "yeast, sugar and water in a bottle"
+   },
+   {
+    "t": "لبس بالونة على فم الزجاجة وسابها شوية.",
+    "p": "a balloon fitted over a bottle top"
+   },
+   {
+    "t": "البالونة بدأت تنتفخ لوحدها.",
+    "b": "انتفخت!",
+    "p": "a balloon inflating on a bottle"
+   },
+   {
+    "t": "بابا قال: «الخميرة بتاكل السكر وتطلع غاز، والغاز بينفخ البالونة»",
+    "p": "a father explaining a balloon experiment"
+   },
+   {
+    "t": "عرف إن حاجات صغيرة بتعمل شغل كبير وإحنا مش شايفينه.",
+    "p": "a boy smiling at an inflated balloon"
+   }
+  ]
+ },
+ {
+  "id": "string-phone",
+  "title": "تليفون بالخيط",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#00838f",
+  "moral": "الصوت بيمشي في الخيط",
+  "chars": "an eight-year-old Egyptian girl named Siham in a yellow dress, at home with her brother",
+  "pages": [
+   {
+    "t": "سيهام وأخوها عملوا تليفون من كوبايتين وخيط طويل.",
+    "p": "two cups connected by a long string"
+   },
+   {
+    "t": "شدّوا الخيط وسيهام حطت الكوباية على ودنها.",
+    "p": "a girl holding a cup to her ear"
+   },
+   {
+    "t": "أخوها اتكلم من الكوباية التانية وسمعته واضح.",
+    "b": "سمعتك!",
+    "p": "a boy speaking into a cup"
+   },
+   {
+    "t": "بابا قال: «الصوت بيمشي في الخيط المشدود»",
+    "p": "a father explaining a string phone"
+   },
+   {
+    "t": "عرفت إن الصوت محتاج حاجة ينقل عليها.",
+    "p": "two children laughing with their string phone"
+   }
+  ]
+ },
+ {
+  "id": "egg-shell-strong",
+  "title": "قشر البيض القوي",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#c2185b",
+  "moral": "الشكل بيدّي القوة",
+  "chars": "a nine-year-old Egyptian boy named Ramez in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامز كان فاكر إن قشر البيض ضعيف.",
+    "p": "an eggshell on a table"
+   },
+   {
+    "t": "بابا قال: «حط نص قشرة على فوهة الكباية واكسرها بصوابعك»",
+    "b": "جرّب",
+    "p": "a boy pressing an eggshell on a cup"
+   },
+   {
+    "t": "القشرة ما اتكسرتش بسهولة وهو بيضغط من فوق.",
+    "p": "a boy pressing an eggshell"
+   },
+   {
+    "t": "بابا قال: «الشكل المدوّر بيوزّع القوة على كل حتة»",
+    "p": "a father explaining eggshell strength"
+   },
+   {
+    "t": "عرف إن الشكل بيدّي القوة مش الحاجة نفسها.",
+    "p": "a boy smiling at an eggshell"
+   }
+  ]
+ },
+ {
+  "id": "hot-air-spiral",
+  "title": "الحلزون الورقي بيلف",
+  "cat": "علم",
+  "emoji": "🌀",
+  "color": "#0277bd",
+  "moral": "الهوا السخن بيطلع لفوق",
+  "chars": "an eight-year-old Egyptian girl named Sahar in a green dress, at home",
+  "pages": [
+   {
+    "t": "سحر قطعت ورقة على شكل حلزون وعلّقتها بخيط.",
+    "p": "a paper spiral hanging from a string"
+   },
+   {
+    "t": "حطت الحلزون فوق حاجة سخنة في المطبخ.",
+    "b": "فوق السخن",
+    "p": "a paper spiral above a warm stove area"
+   },
+   {
+    "t": "الحلزون بدأ يلف لوحده.",
+    "p": "a paper spiral spinning"
+   },
+   {
+    "t": "بابا قال: «الهوا السخن بيطلع لفوق فبيلف الورق»",
+    "p": "a father explaining a spinning spiral"
+   },
+   {
+    "t": "عرفت إن الهوا السخن بيطلع لفوق، وده اللي بيلف الحلزون.",
+    "p": "a girl smiling at a spinning paper spiral"
+   }
+  ]
+ }
+]

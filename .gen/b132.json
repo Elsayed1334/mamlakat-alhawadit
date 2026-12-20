@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-open-door-stranger",
+  "title": "متفتحش الباب",
+  "cat": "أمان",
+  "emoji": "🔒",
+  "color": "#c62828",
+  "moral": "الباب المقفول أمان",
+  "chars": "a nine-year-old Egyptian girl named Shaimaa in a green dress, at home",
+  "pages": [
+   {
+    "t": "شيماء كانت لوحدها في البيت وحد خبط.",
+    "p": "a girl alone at a door"
+   },
+   {
+    "t": "صوت غريب قال: «افتحي أنا صاحب بابا»",
+    "p": "a voice at a door"
+   },
+   {
+    "t": "شيماء قالت: «استنى، هكلم بابا الأول» واتصلت به.",
+    "p": "a girl calling her father"
+   },
+   {
+    "t": "بابا قال: «متفتحيش لحد، أنا مش بعت حد»",
+    "p": "a father on the phone"
+   },
+   {
+    "t": "عرفت إن السؤال والاتصال بيحميها أكتر من الطيبة.",
+    "p": "a girl smiling safely at home"
+   }
+  ]
+ },
+ {
+  "id": "listen-teacher",
+  "title": "اسمع الدرس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎓",
+  "color": "#3949ab",
+  "moral": "الانتباه بيوفر وقت المذاكرة",
+  "chars": "an eight-year-old Egyptian boy named Amir in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب بالقلم وهو مش سامع الدرس.",
+    "p": "a boy playing with a pen in class"
+   },
+   {
+    "t": "في البيت مكنش فاهم الواجب.",
+    "p": "a boy looking at homework"
+   },
+   {
+    "t": "المعلمة قالت: «اللي يسمع في الفصل مش يحتاج يعيد»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "أمير بقى يركز في الدرس، والواجب بقى أسهل.",
+    "p": "a boy paying attention"
+   },
+   {
+    "t": "عرف إن الانتباه بيوفر وقت كبير.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "clean-desk-end",
+  "title": "نظّف مكتبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#00897b",
+  "moral": "المكان النضيف بيسهل الشغل",
+  "chars": "a nine-year-old Egyptian girl named Menna in a pink dress, at home",
+  "pages": [
+   {
+    "t": "مكتب منة كان مليان ورق وأقلام مكسورة.",
+    "p": "a messy desk"
+   },
+   {
+    "t": "كل مرة تدوّر على حاجة تقعد وقت طويل.",
+    "p": "a girl searching a desk"
+   },
+   {
+    "t": "منة رتبت المكتب وحطت كل حاجة في مكانها.",
+    "p": "a tidy desk"
+   },
+   {
+    "t": "بقت تلاقي اللي محتاجاه بسرعة.",
+    "p": "a girl smiling at a desk"
+   },
+   {
+    "t": "عرفت إن الترتيب بيوفر وقت كل يوم.",
+    "p": "a girl studying at a desk"
+   }
+  ]
+ },
+ {
+  "id": "water-plants-school",
+  "title": "زرع المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#2e7d32",
+  "moral": "الزرع محتاج حد يفتكر",
+  "chars": "a ten-year-old Egyptian boy named Rami in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "زرع المدرسة كان بيدبل في الحر.",
+    "p": "wilted plants at a school"
+   },
+   {
+    "t": "محدش كان بيسقيه في الأجازة.",
+    "p": "dry soil in pots"
+   },
+   {
+    "t": "رامي قال: «أنا هسقي الزرع كل يوم قبل ما أمشي»",
+    "p": "a boy watering plants"
+   },
+   {
+    "t": "الزرع رجع أخضر تاني.",
+    "p": "green plants at a school"
+   },
+   {
+    "t": "عرف إن الشغل الصغير المنتظم بيعمل فرق كبير.",
+    "p": "a boy smiling with a watering can"
+   }
+  ]
+ },
+ {
+  "id": "take-care-books",
+  "title": "حافظ على الكتاب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#5e35b1",
+  "moral": "الكتاب بيتحفظ للأجيال",
+  "chars": "an eight-year-old Egyptian girl named Farida in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "فرحان كانت بتلوّن في الكتاب المدرسي.",
+    "p": "a girl drawing in a school book"
+   },
+   {
+    "t": "الكتاب بقى مش نضيف ومش هينفع لحد تاني.",
+    "p": "a scribbled book"
+   },
+   {
+    "t": "المعلمة قالت: «الكتاب ده هيروح لأخوك السنة الجاية»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "فرحان بقت تحافظ على الكتب وترجعها نضيفة.",
+    "p": "a girl with clean books"
+   },
+   {
+    "t": "عرفت إن الحفاظ على الحاجة بيسيبها لحد بعدها.",
+    "p": "a girl smiling with books"
+   }
+  ]
+ }
+]

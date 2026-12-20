@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-water-plant",
+  "title": "مية مالحة للنبتة",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "المية المالحة بتضر النبتة",
+  "chars": "a nine-year-old Egyptian boy named Fares in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "فارس سقى نبتة بمية عادية ونبتة بمية فيها ملح.",
+    "p": "two plants being watered"
+   },
+   {
+    "t": "بعد أيام، اللي بمية الملح دبلت.",
+    "p": "a wilted plant"
+   },
+   {
+    "t": "سأل: «النبتة دبلت ليه؟»",
+    "p": "a boy looking at a plant"
+   },
+   {
+    "t": "بابا قال: «الملح بيمنع النبتة إنها تشرب صح»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن اللي بينفعنا مش دايمًا بينفع غيرنا.",
+    "p": "a boy smiling at a plant"
+   }
+  ]
+ },
+ {
+  "id": "bread-freezer-cold",
+  "title": "العيش في الفريزر",
+  "cat": "تعليمي",
+  "emoji": "🍞",
+  "color": "#6d4c41",
+  "moral": "البرودة بتحفظ الأكل",
+  "chars": "a ten-year-old Egyptian girl named Aya in a purple dress, in a kitchen",
+  "pages": [
+   {
+    "t": "أية حطّت عيش في الفريزر ونسيته أسبوع.",
+    "p": "bread in a freezer"
+   },
+   {
+    "t": "لما طلّعته كان زي ما هو، ما عفنش.",
+    "p": "fresh-looking bread"
+   },
+   {
+    "t": "سألت: «العيش ما عفنش ليه؟»",
+    "p": "a girl holding bread"
+   },
+   {
+    "t": "ماما قالت: «البرودة بتوقف العفن»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التلاجة بتوقف الوقت للأكل.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "vinegar-clean-coin",
+  "title": "الخل والعملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#f9a825",
+  "moral": "الحمض بينضف المعدن",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق لقى عملة قديمة سودا.",
+    "p": "a dark old coin"
+   },
+   {
+    "t": "حطّها في خل شوية، ورجعت لامعة.",
+    "p": "a shiny coin in vinegar"
+   },
+   {
+    "t": "سأل: «الخل نضّفها إزاي؟»",
+    "p": "a boy looking at a coin"
+   },
+   {
+    "t": "بابا قال: «الحمض بيشيل الطبقة اللي على المعدن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الحمض بيحل حاجات مش بتتشال بالفرشاة.",
+    "p": "a boy smiling with a coin"
+   }
+  ]
+ },
+ {
+  "id": "straw-closed-air",
+  "title": "الشاليموة المقفولة",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#0277bd",
+  "moral": "الهوا بيمنع المية تدخل",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط شاليموة في مية وقفل فوقه بإصبعه.",
+    "p": "a straw in water with a finger on top"
+   },
+   {
+    "t": "شال الشاليموة والمية فضلت جواه.",
+    "p": "water held inside a straw"
+   },
+   {
+    "t": "سأل: «المية ما نزلتش ليه؟»",
+    "p": "a boy looking at a straw"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي فوق بيمنعها تنزل»",
+    "p": "a father explaining air pressure"
+   },
+   {
+    "t": "عرف إن الهوا بيمسك المية من غير ما نلمسها.",
+    "p": "a boy smiling with a straw"
+   }
+  ]
+ },
+ {
+  "id": "hot-tea-cool-fast",
+  "title": "الشاي برد",
+  "cat": "علم",
+  "emoji": "☕",
+  "color": "#6d4c41",
+  "moral": "السطح الواسع بيبرد أسرع",
+  "chars": "a nine-year-old Egyptian girl named Lamia in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "لمياء سكبت شاي في فنجان ضيق وفي طبق واسع.",
+    "p": "tea in a cup and a saucer"
+   },
+   {
+    "t": "اللي في الطبق برد أسرع بكتير.",
+    "p": "tea cooling in a saucer"
+   },
+   {
+    "t": "سألت: «الاتنين نفس الشاي، واحد برد أسرع ليه؟»",
+    "p": "a girl looking at two cups"
+   },
+   {
+    "t": "ماما قالت: «السطح الواسع بيسيب الحرارة تطلع أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيغير سرعة التبريد.",
+    "p": "a girl smiling with tea"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "share-ball-game",
+  "title": "الكورة للكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#2e7d32",
+  "moral": "اللي بيلعب لوحده بيخسر صحابه",
+  "chars": "a nine-year-old Egyptian boy named Mahmoud in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "محمود كان بيشوط الكورة لوحده ومش بيدّيها لحد.",
+    "p": "a boy dribbling alone"
+   },
+   {
+    "t": "أصحابه زهقوا وقعدوا على الجنب.",
+    "p": "children sitting at the side"
+   },
+   {
+    "t": "محمود شافهم وقال: «تعالوا نلعب سوا»",
+    "p": "a boy calling his friends"
+   },
+   {
+    "t": "لعبوا فريقين والضحك زاد.",
+    "p": "children playing football together"
+   },
+   {
+    "t": "عرف إن الكورة بتتحلى لما تبقى للكل.",
+    "p": "children smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "help-carry-books",
+  "title": "شيل الكتب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#00897b",
+  "moral": "شيل مع اللي شايل تقيل",
+  "chars": "an eight-year-old Egyptian girl named Nour in a blue dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتشيل كراتين كتب لوحدها.",
+    "p": "a teacher carrying book boxes"
+   },
+   {
+    "t": "الكراتين كانت تقيلة والسلم بعيد.",
+    "p": "boxes in a corridor"
+   },
+   {
+    "t": "نور قالت: «أشيل معاكي كرتونة؟»",
+    "p": "a girl carrying a box"
+   },
+   {
+    "t": "وصلوا الكتب للمكتبة أسرع.",
+    "p": "books on a shelf"
+   },
+   {
+    "t": "عرفت إن إيد زيادة بتوفر مجهود كبير.",
+    "p": "a girl smiling in a library"
+   }
+  ]
+ },
+ {
+  "id": "say-good-morning-family",
+  "title": "صباح الخير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌅",
+  "color": "#f9a825",
+  "moral": "السلام في البيت بيفتح اليوم",
+  "chars": "a nine-year-old Egyptian boy named Yassin in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ياسين بيصحى وينزل من غير ما يسلم على حد.",
+    "p": "a boy walking past his family"
+   },
+   {
+    "t": "البيت كان هادي ومحدش بيتكلم.",
+    "p": "a quiet living room"
+   },
+   {
+    "t": "ياسين قال: «صباح الخير يا ماما، صباح الخير يا بابا»",
+    "p": "a boy greeting his parents"
+   },
+   {
+    "t": "البيت بقى فيه كلام وضحك.",
+    "p": "a family smiling"
+   },
+   {
+    "t": "عرف إن السلام الصغير بيفتح يوم البيت.",
+    "p": "a boy smiling at breakfast"
+   }
+  ]
+ },
+ {
+  "id": "return-tray-canteen",
+  "title": "رجّع الصينية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "سيب المكان نضيف للي بعدك",
+  "chars": "a ten-year-old Egyptian girl named Rana in a green dress, at a school canteen",
+  "pages": [
+   {
+    "t": "رنا خلّصت أكلها في الكانتين وسابت الصينية على الترابيزة.",
+    "p": "a tray left on a table"
+   },
+   {
+    "t": "الترابيزة بقت مليانة واللي بعدها مش لاقي مكان.",
+    "p": "a messy canteen table"
+   },
+   {
+    "t": "رنا رجعت رفعت الصينية وحطتها في المكان المخصص.",
+    "p": "a girl returning a tray"
+   },
+   {
+    "t": "الترابيزة فضلت نضيفة لحد تاني.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرفت إن رجّع الحاجة مكانها بيسيب مكان نضيف.",
+    "p": "a girl smiling in a canteen"
+   }
+  ]
+ },
+ {
+  "id": "baby-sleeping-quiet",
+  "title": "البيبي نايم",
+  "cat": "قيم وأخلاق",
+  "emoji": "👶",
+  "color": "#6a1b9a",
+  "moral": "الهدوء بيريح الكل",
+  "chars": "an eight-year-old Egyptian girl named Hala in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هالة كانت بتلعب بصوت عالي والبيبي نايم.",
+    "p": "a girl playing loudly"
+   },
+   {
+    "t": "البيبي صح وبدأ يعيط.",
+    "p": "a baby crying"
+   },
+   {
+    "t": "ماما قالت: «البيبي تعبان ومحتاج ينام»",
+    "p": "a mother with a baby"
+   },
+   {
+    "t": "هالة بقت تلعب بهدوء وتقرا لحد ما البيبي نام.",
+    "p": "a girl reading quietly"
+   },
+   {
+    "t": "عرفت إن هدوؤها هدية لأخوها الصغير.",
+    "p": "a girl smiling near a crib"
+   }
+  ]
+ }
+]

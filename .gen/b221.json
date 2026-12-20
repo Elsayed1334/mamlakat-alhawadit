@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-water-plant-wilt",
+  "title": "الملح والنبتة",
+  "cat": "علم",
+  "emoji": "🪴",
+  "color": "#2e7d32",
+  "moral": "الملح الزيادة بيضر النبتة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر سقى نبتة بمية مملحة.",
+    "p": "a plant watered with salt water"
+   },
+   {
+    "t": "بعد يومين، الورق دبل.",
+    "p": "wilted leaves"
+   },
+   {
+    "t": "سأل: «النبتة دبلت ليه؟»",
+    "p": "a boy looking at a plant"
+   },
+   {
+    "t": "بابا قال: «الملح بيمنع النبتة تشرب المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الملوحة بتأثر على الشرب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "warm-cloth-glass-clean",
+  "title": "القماشة السخنة والزجاج",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#0097a7",
+  "moral": "السخونة بتفك الأوساخ",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية مسحت زجاج بقماشة ناشفة، الأوساخ فضلت.",
+    "p": "dirty glass"
+   },
+   {
+    "t": "مسحت بقماشة سخنة، الزجاج بقى أنضف.",
+    "p": "clean glass"
+   },
+   {
+    "t": "سألت: «القماشة السخنة فرقت ليه؟»",
+    "p": "a girl with a cloth"
+   },
+   {
+    "t": "ماما قالت: «السخونة بتفك الأوساخ من السطح»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتساعد التنضيف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cold-spoon-warm-tea",
+  "title": "المعلقة الساقعة والشاي",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "الحرارة بتمشي للساقع",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط معلقة من التلاجة في شاي سخن.",
+    "p": "a cold spoon in hot tea"
+   },
+   {
+    "t": "الشاي برد شوية بسرعة.",
+    "p": "cooled tea"
+   },
+   {
+    "t": "سأل: «الشاي برد بسرعة ليه؟»",
+    "p": "a boy watching tea"
+   },
+   {
+    "t": "بابا قال: «المعلقة الساقعة سحبت حرارة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتمشي من السخن للساقع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-boat-float",
+  "title": "الورقة والطفو",
+  "cat": "علم",
+  "emoji": "⛵",
+  "color": "#1565c0",
+  "moral": "الشكل بيساعد الطفو",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطت ورقة مفرودة على المية، غطست.",
+    "p": "a flat paper sinking"
+   },
+   {
+    "t": "عملت منها مركب ورقية، عايمت.",
+    "p": "a paper boat floating"
+   },
+   {
+    "t": "سألت: «المركب عايم ليه؟»",
+    "p": "a girl with a paper boat"
+   },
+   {
+    "t": "ماما قالت: «الشكل بيدّي مساحة هوا فبتعوم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيفرق في الطفو.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-morning-evening",
+  "title": "الظل الصبح وبالليل",
+  "cat": "علم",
+  "emoji": "🌇",
+  "color": "#ef6c00",
+  "moral": "الظل بيتغير بالوقت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "فادي شاف ظله الصبح طويل.",
+    "p": "a long morning shadow"
+   },
+   {
+    "t": "في نص النهار بقى قصير.",
+    "p": "a short noon shadow"
+   },
+   {
+    "t": "سأل: «الظل بيتغير ليه؟»",
+    "p": "a boy looking at his shadow"
+   },
+   {
+    "t": "بابا قال: «الشمس عالية في النص فالظل بيقصر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن وقت اليوم بيغير الظل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-friend-tie-shoe",
+  "title": "اربط جزمة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#3949ab",
+  "moral": "إيد بتساعد إيد",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "صاحب أمير كان مش قادر يربط جزمته.",
+    "p": "a friend with a shoelace"
+   },
+   {
+    "t": "كان مستعجل والوقت بيعدي.",
+    "p": "a rushed friend"
+   },
+   {
+    "t": "أمير قال: «تعالى أنا أعملك العقدة»",
+    "p": "a boy tying a shoelace"
+   },
+   {
+    "t": "لبس الجزمة وجريوا يلعبوا.",
+    "p": "two boys running"
+   },
+   {
+    "t": "عرف إن إيد بتساعد إيد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-forget-thanks",
+  "title": "متنساش تشكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#6a1b9a",
+  "moral": "الشكر رد بسيط",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "زميل سلمى ساعدها تشيل الكتب.",
+    "p": "a classmate helping"
+   },
+   {
+    "t": "سلمى خدت الكتب ومشيت.",
+    "p": "a girl walking away"
+   },
+   {
+    "t": "افتكرت ورجعت وقالت: «شكراً، ساعدتني»",
+    "p": "a girl thanking"
+   },
+   {
+    "t": "الزميل ابتسم وحس إنه عمل حاجة.",
+    "p": "a classmate smiling"
+   },
+   {
+    "t": "عرفت إن الشكر رد بسيط.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-sat-wrong",
+  "title": "اعتذر لو قعدت مكان حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#c62828",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق قعد على كرسي زميله بالغلط.",
+    "p": "a boy on the wrong chair"
+   },
+   {
+    "t": "الزميل رجع ومكانش يلاقي كرسيه.",
+    "p": "a classmate searching"
+   },
+   {
+    "t": "طارق قال: «آسف، خد مكانك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل قعد ومفيش مشكلة.",
+    "p": "two boys sitting"
+   },
+   {
+    "t": "عرف إن المكان لصاحبه.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-food-trip",
+  "title": "شارك أكلك في الرحلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥙",
+  "color": "#ef6c00",
+  "moral": "الرحلة أحلى بالمشاركة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, on a trip",
+  "pages": [
+   {
+    "t": "في الرحلة رامي كان معاه سندوتشات.",
+    "p": "sandwiches on a trip"
+   },
+   {
+    "t": "صاحبه نسي أكله في البيت.",
+    "p": "a friend without food"
+   },
+   {
+    "t": "رامي قال: «خد واحد، عندي كفاية»",
+    "p": "a boy sharing sandwiches"
+   },
+   {
+    "t": "قعدوا ياكلوا مع بعض.",
+    "p": "two boys eating"
+   },
+   {
+    "t": "عرف إن الرحلة أحلى بالمشاركة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-returning-traveler",
+  "title": "رحّب باللي راجع",
+  "cat": "قيم وأخلاق",
+  "emoji": "✈️",
+  "color": "#00897b",
+  "moral": "الترحيب بيسعد القلب",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "عمها رجع من السفر بعد شهر.",
+    "p": "an uncle returning"
+   },
+   {
+    "t": "هنا كانت مستنياه عند الباب.",
+    "p": "a girl waiting"
+   },
+   {
+    "t": "هنا قالت: «حمد لله على السلامة»",
+    "p": "a girl welcoming"
+   },
+   {
+    "t": "عمها حضنها وفرح.",
+    "p": "an uncle hugging"
+   },
+   {
+    "t": "عرفت إن الترحيب بيسعد القلب.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

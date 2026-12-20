@@ -1,0 +1,157 @@
+[
+ {
+  "id": "vinegar-water-layers",
+  "title": "الخل والمية",
+  "cat": "علم",
+  "emoji": "🫗",
+  "color": "#6d4c41",
+  "moral": "الخل بيتقلب في المية",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت خل ومية في كوباية وحرّكت.",
+    "p": "vinegar and water"
+   },
+   {
+    "t": "الاتنين اختلطوا ولبسوا بعض.",
+    "p": "mixed liquids"
+   },
+   {
+    "t": "سألت: «الخل اختلط والمية ليه؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «الخل بيذوب في المية، عكس الزيت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن فيه سوايل بتختلط وفيه اللي لأ.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-freeze-slow",
+  "title": "الملح والتجمد",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الملح بيصعّب التجمد",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط طبق مية وطبق مية مملحة في الفريزر.",
+    "p": "two plates in a freezer"
+   },
+   {
+    "t": "مية عادية جمدت الأول.",
+    "p": "frozen water"
+   },
+   {
+    "t": "سأل: «المملحة جمدت بعد ليه؟»",
+    "p": "a boy looking at plates"
+   },
+   {
+    "t": "بابا قال: «الملح بيوطّي درجة التجمد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيغيّر درجة التجمد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-wet-ink",
+  "title": "الورق والحبر",
+  "cat": "علم",
+  "emoji": "🖊️",
+  "color": "#c62828",
+  "moral": "الورق بيسحب السايل",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كتبت بالقلم على ورقة وبلّت طرفها.",
+    "p": "wet paper edge"
+   },
+   {
+    "t": "الحبر انتشر في الورقة.",
+    "p": "ink spreading"
+   },
+   {
+    "t": "سألت: «الحبر انتشر ليه؟»",
+    "p": "a girl looking at paper"
+   },
+   {
+    "t": "ماما قالت: «المية بتشيل الحبر في ألياف الورق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتنقل الحاجات.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-color",
+  "title": "الكشاف واللون",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#f9a825",
+  "moral": "اللون بيغير النور",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع كشاف على الحيطة، النور أبيض.",
+    "p": "white light on a wall"
+   },
+   {
+    "t": "حط كيس أحمر قدامه، النور بقى أحمر.",
+    "p": "red light on a wall"
+   },
+   {
+    "t": "سأل: «النور اتغير ليه؟»",
+    "p": "a boy with a torch"
+   },
+   {
+    "t": "بابا قال: «الكيس بيمرر لون واحد بس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشفاف الملوّن بيمرر لونه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-cap-hole",
+  "title": "الغطا المخروم",
+  "cat": "علم",
+  "emoji": "🔘",
+  "color": "#7b1fa2",
+  "moral": "الفتحة الصغيرة بتطلع صوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي عمل فتحة صغيرة في غطا زجاجة.",
+    "p": "a hole in a cap"
+   },
+   {
+    "t": "عصر الزجاجة، طلع صوت صفير.",
+    "p": "a whistling bottle"
+   },
+   {
+    "t": "سأل: «الصوت جاي منين؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الهوا بيطلع من فتحة صغيرة فبيعمل صوت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيتحكم بالفتحة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

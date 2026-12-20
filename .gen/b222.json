@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-iron",
+  "title": "متلمسش المكواة",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "السخن مش باين",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف المكواة على الترابيزة.",
+    "p": "an iron on a table"
+   },
+   {
+    "t": "كان عايز يلمسها وهو مش عارف إنها سخنة.",
+    "p": "a boy reaching for an iron"
+   },
+   {
+    "t": "ماما قالت: «المكواة سخنة ومش باين، متلمسهاش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد إيده وخلّى ماما تفصلها.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن السخن مش دايماً باين.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-bag-head",
+  "title": "الكيس والراس",
+  "cat": "أمان",
+  "emoji": "🛍️",
+  "color": "#455a64",
+  "moral": "الكيس مش لعبة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق حط كيس بلاستيك على راسه وهو بيلعب.",
+    "p": "a bag over a head"
+   },
+   {
+    "t": "كان بيحبس نفسه ومش قادر يتنفس.",
+    "p": "a boy struggling to breathe"
+   },
+   {
+    "t": "ماما شالته بسرعة وقالت: «الكيس مش لعبة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق ساب الكيس خلاص.",
+    "p": "a boy smiling safely"
+   },
+   {
+    "t": "عرف إن التنفس أهم من أي لعبة.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-morning",
+  "title": "مية الصبح",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الجسم محتاج مية بعد النوم",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتصحى وحلقها ناشف.",
+    "p": "a girl waking up thirsty"
+   },
+   {
+    "t": "ماما قالت: «اشربي كوباية مية أول ما تصحي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بقت تشرب مية كل صباح.",
+    "p": "a girl drinking water"
+   },
+   {
+    "t": "حلقها بقى أحسن وصحيت أنشط.",
+    "p": "an awake girl"
+   },
+   {
+    "t": "عرفت إن الجسم محتاج مية بعد النوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-walk-barefoot-street",
+  "title": "متتمشيش حافي في الشارع",
+  "cat": "صحة",
+  "emoji": "🦶",
+  "color": "#6a1b9a",
+  "moral": "الشارع فيه حاجات حادة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي خرج من غير شبشب.",
+    "p": "a barefoot boy"
+   },
+   {
+    "t": "حس بحاجة حادة تحت رجله.",
+    "p": "something sharp on the ground"
+   },
+   {
+    "t": "بابا قال: «في الشارع البس شبشب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي لبس شبشبه ورجع يمشي.",
+    "p": "a boy with sandals"
+   },
+   {
+    "t": "عرفت إن الأرض فيها حاجات حادة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "keep-medicine-away",
+  "title": "سيب الدوا بعيد",
+  "cat": "أمان",
+  "emoji": "💊",
+  "color": "#0097a7",
+  "moral": "الدوا دوا لو صاحبه بياخده",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة لقيت دوا في الدرج وحبت تفتحه.",
+    "p": "a medicine packet"
+   },
+   {
+    "t": "كان شكله زي الحلويات.",
+    "p": "medicine in a packet"
+   },
+   {
+    "t": "ماما قالت: «الدوا مش حلويات، بيتاخد بالوصفة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة سابته وبلغت ماما.",
+    "p": "a girl telling her mother"
+   },
+   {
+    "t": "عرفت إن الدوا لصاحبه بس.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

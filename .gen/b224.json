@@ -1,0 +1,157 @@
+[
+ {
+  "id": "clean-classroom-floor",
+  "title": "نضف أرضية الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#2e7d32",
+  "moral": "النضافة شغل الكل",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "ورق كتير كان مرمي في الفصل.",
+    "p": "paper on the floor"
+   },
+   {
+    "t": "أمير قال: «تعالوا نلمّه سوا»",
+    "p": "a boy picking up paper"
+   },
+   {
+    "t": "لمّوا الورق في دقيقة.",
+    "p": "clean classroom"
+   },
+   {
+    "t": "الفصل بقى نضيف ومريح.",
+    "p": "a tidy classroom"
+   },
+   {
+    "t": "عرف إن النضافة شغل الكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-yell-friend",
+  "title": "متزعقش لصاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "😠",
+  "color": "#c62828",
+  "moral": "الصوت العالي بيبعد الناس",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى زعقت على صاحبتها على حاجة صغيرة.",
+    "p": "a girl yelling"
+   },
+   {
+    "t": "صاحبتها بعدت عنها.",
+    "p": "a friend walking away"
+   },
+   {
+    "t": "سلمى رجعت وقالت: «آسفة، كان لازم أتكلم بهدوء»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "two friends together"
+   },
+   {
+    "t": "عرفت إن الصوت العالي بيبعد الناس.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-practice",
+  "title": "اعتذر على تمرين فاتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#ef6c00",
+  "moral": "الالتزام بيبني الثقة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a club",
+  "pages": [
+   {
+    "t": "طارق فاته تمرين الفريق.",
+    "p": "a missed practice"
+   },
+   {
+    "t": "المدرب زعل عشان مكانش عارف.",
+    "p": "a coach"
+   },
+   {
+    "t": "طارق قال: «آسف، كان لازم أقولك إني مش جاي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "المدرب قال: «المهم تعرفنا المرة الجاية»",
+    "p": "a coach explaining"
+   },
+   {
+    "t": "عرف إن الالتزام بيبني الثقة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-socks-wet",
+  "title": "شارك شراب ناشف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧦",
+  "color": "#00897b",
+  "moral": "الحاجة الصغيرة بتفرق",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, on a trip",
+  "pages": [
+   {
+    "t": "في الرحلة شراب رامي بلّ من المطر.",
+    "p": "wet socks"
+   },
+   {
+    "t": "صاحبه كان معاه شراب زيادة.",
+    "p": "spare socks"
+   },
+   {
+    "t": "صاحبه قال: «خد الشراب الناشف»",
+    "p": "a boy sharing socks"
+   },
+   {
+    "t": "رامي لبسهم ورجع يمشي مرتاح.",
+    "p": "a boy walking comfortably"
+   },
+   {
+    "t": "عرفت إن الحاجة الصغيرة بتفرق.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-new-neighbor",
+  "title": "سلّم على الجار الجديد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#455a64",
+  "moral": "السلام بيعمل جيرة",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "عيلة جديدة سكنت في العمارة.",
+    "p": "a new family moving in"
+   },
+   {
+    "t": "هنا شافت ولد واقف لوحده.",
+    "p": "a boy standing alone"
+   },
+   {
+    "t": "هنا قالت: «أنا هنا من الدور اللي تحت»",
+    "p": "a girl greeting a neighbor"
+   },
+   {
+    "t": "اتعرفوا وبقوا يلعبوا سوا.",
+    "p": "two children playing"
+   },
+   {
+    "t": "عرفت إن السلام بيعمل جيرة.",
+    "p": "two children smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-tens-count",
+  "title": "عد بالعشرات",
+  "cat": "تعليمي",
+  "emoji": "🔟",
+  "color": "#f9a825",
+  "moral": "العد بالعشرات أسرع",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتعد واحدة واحدة لحد ما تتعب.",
+    "p": "a girl counting slowly"
+   },
+   {
+    "t": "ماما علمتها تعد بالعشرات.",
+    "p": "counting by tens"
+   },
+   {
+    "t": "نور عدت لحد مية بسرعة.",
+    "p": "a girl counting fast"
+   },
+   {
+    "t": "بقت تعد أسرع من غير غلط.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن العد بالعشرات أسرع.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "learn-rhyme-word",
+  "title": "كلمات بتتشابه",
+  "cat": "تعليمي",
+  "emoji": "🎵",
+  "color": "#5e35b1",
+  "moral": "الصوت المتشابه بيسهل الحفظ",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "المعلمة قالت كلمات بتتشابه في آخرها.",
+    "p": "a teacher speaking"
+   },
+   {
+    "t": "أمير لاحظ إنها بتتشابه.",
+    "p": "a boy noticing"
+   },
+   {
+    "t": "جمع كلمات تانية بتتشابه.",
+    "p": "a boy collecting words"
+   },
+   {
+    "t": "حفظهم بسهولة بالصوت.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الصوت المتشابه بيسهل الحفظ.",
+    "p": "a boy in class"
+   }
+  ]
+ },
+ {
+  "id": "read-timer",
+  "title": "الساعة والتايمر",
+  "cat": "تعليمي",
+  "emoji": "⏲️",
+  "color": "#1565c0",
+  "moral": "الوقت المحدد بيساعد التركيز",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتذاكر ساعة كاملة وتتعب.",
+    "p": "a girl studying long"
+   },
+   {
+    "t": "ماما قالت: «ذاكري ٢٠ دقيقة واستريحي ٥»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة جربت التقسيم.",
+    "p": "a girl with a timer"
+   },
+   {
+    "t": "خلصت واجبها أسرع ومش تعبانة.",
+    "p": "a girl finished"
+   },
+   {
+    "t": "عرفت إن الوقت المحدد بيساعد التركيز.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-date",
+  "title": "اكتب اسمك والتاريخ",
+  "cat": "تعليمي",
+  "emoji": "🗓️",
+  "color": "#00897b",
+  "moral": "التاريخ بيحفظ الترتيب",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "المعلمة طلبت من التلامذة يكتبوا اسمهم والتاريخ.",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "طارق كتب اسمه بس.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "المعلمة قالت: «اكتب التاريخ كمان»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "طارق بقى يكتب الاتنين كل يوم.",
+    "p": "a boy writing date"
+   },
+   {
+    "t": "عرف إن التاريخ بيحفظ الترتيب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-again-politely",
+  "title": "اطلب بلطف",
+  "cat": "تعليمي",
+  "emoji": "🙂",
+  "color": "#6d4c41",
+  "moral": "الطلب بلطف بيتقبل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "هنا طلبت قلم من زميلها بصوت عالي.",
+    "p": "a girl demanding a pen"
+   },
+   {
+    "t": "الزميل ماردش.",
+    "p": "a classmate ignoring"
+   },
+   {
+    "t": "هنا قالت: «ممكن أعير قلمك شوية؟»",
+    "p": "a girl asking politely"
+   },
+   {
+    "t": "الزميل اداها القلم.",
+    "p": "a classmate sharing"
+   },
+   {
+    "t": "عرفت إن الطلب بلطف بيتقبل.",
+    "p": "two children smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "blow-nose",
+  "title": "المنديل",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#0277bd",
+  "moral": "المنديل بيحميك وبيحمي اللي حواليك",
+  "chars": "a seven-year-old Egyptian girl named Malak in a pink dress, at school",
+  "pages": [
+   {
+    "t": "ملك كانت بتعطس وتمسح إيدها في هدومها.",
+    "p": "a girl sneezing in a classroom"
+   },
+   {
+    "t": "زميلها بعد كده مسك نفس الكرسي وحس إنه مش نضيف.",
+    "p": "a child touching a chair in a classroom"
+   },
+   {
+    "t": "المعلمة ادتها منديل وقالت: «العطسة في المنديل، وبعدها اغسلي إيدك»",
+    "b": "في المنديل",
+    "p": "a teacher handing a tissue to a girl"
+   },
+   {
+    "t": "ملك بقت تحط منديل في جيبها كل يوم قبل المدرسة.",
+    "p": "a girl putting tissues in her pocket"
+   },
+   {
+    "t": "عرفت إن النضافة الصغيرة بتحمي كل اللي حواليك.",
+    "p": "a girl washing her hands at a school sink"
+   }
+  ]
+ },
+ {
+  "id": "wheelchair-friend",
+  "title": "صاحبي على الكرسي",
+  "cat": "قيم وأخلاق",
+  "emoji": "♿",
+  "color": "#5e35b1",
+  "moral": "كل واحد ليه طريقته، والصحبة مش محتاجة شبه",
+  "chars": "a nine-year-old Egyptian boy named Amir in a grey t-shirt, at school with a classmate in a wheelchair",
+  "pages": [
+   {
+    "t": "في الفصل الجديد، أمير شاف زميل على كرسي متحرك ومحبش يقرب.",
+    "p": "a boy looking at a classmate in a wheelchair"
+   },
+   {
+    "t": "في الحصة، الزميل ساعد أمير في مسألة صعبة.",
+    "p": "two boys talking at a school desk"
+   },
+   {
+    "t": "أمير قال: «أنا افتكرتك مش بتفهم، بس أنا اللي مكنتش فاهم»",
+    "b": "أنا اللي مكنتش فاهم",
+    "p": "two boys laughing together in class"
+   },
+   {
+    "t": "بقوا يقعدوا مع بعض في الفسحة، وأمير بقى يسأله لو محتاج حاجة.",
+    "p": "two boys eating together in a schoolyard"
+   },
+   {
+    "t": "عرف إن الحكم على حد من شكله بيضيّع صحبة حلوة.",
+    "p": "a boy walking beside a friend in a wheelchair"
+   }
+  ]
+ },
+ {
+  "id": "recycle-bottle",
+  "title": "الزجاجة البلاستيك",
+  "cat": "بيئة",
+  "emoji": "♻️",
+  "color": "#2e7d32",
+  "moral": "الزجاجة اللي بترميها بتفضل في الأرض سنين",
+  "chars": "an eight-year-old Egyptian girl named Nadine in a green dress, at home and on the street",
+  "pages": [
+   {
+    "t": "نادين كانت بترمي الزجاجات الفاضية في سلة الأكل.",
+    "p": "a girl throwing a plastic bottle into a bin"
+   },
+   {
+    "t": "المعلمة شرحت إن البلاستيك بيقعد في الأرض مية سنة.",
+    "p": "a teacher showing a plastic bottle in class"
+   },
+   {
+    "t": "نادين قالت: «يعني كل زجاجة برميها بتفضل بعدي»",
+    "b": "بتفضل بعدي",
+    "p": "a girl thinking in a classroom"
+   },
+   {
+    "t": "بدأت تجمع الزجاجات في كيس وتحطها في صندوق إعادة التدوير.",
+    "p": "a girl putting plastic bottles in a recycling box"
+   },
+   {
+    "t": "عرفت إن الحاجة الصغيرة اللي بتعملها النهاردة بتفضل في الأرض بعدين.",
+    "p": "a girl carrying a recycling bag with her mother"
+   }
+  ]
+ },
+ {
+  "id": "jacket-cold",
+  "title": "الجاكيت",
+  "cat": "صحة",
+  "emoji": "🧥",
+  "color": "#0277bd",
+  "moral": "اللبس على قد الجو بيوفر عليك تعب",
+  "chars": "a seven-year-old Egyptian boy named Hassan in a light t-shirt, at home on a cold morning",
+  "pages": [
+   {
+    "t": "حسن خرج من البيت في صباح بارد بتيشيرت خفيف.",
+    "p": "a boy in a thin t-shirt leaving home on a cold morning"
+   },
+   {
+    "t": "رجّعوه من المدرسة تاني يوم وهو بيكح.",
+    "p": "a boy coughing at home on a bed"
+   },
+   {
+    "t": "ماما قالت: «الجاكيت مش تقل، ده اللي بيحميك من البرد»",
+    "b": "خد الجاكيت",
+    "p": "a mother holding a jacket"
+   },
+   {
+    "t": "حسن بقى يبص على الجو قبل ما يخرج وياخد جاكيته.",
+    "p": "a boy putting on a jacket at a doorway"
+   },
+   {
+    "t": "مبقاش يغيب، وعرف إن اللبس على قد الجو بيحمي يوم كامل.",
+    "p": "a boy in a jacket walking to school"
+   }
+  ]
+ },
+ {
+  "id": "feelings-talk",
+  "title": "أنا زعلان",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#c2185b",
+  "moral": "لما تقول اللي جواك، اللي حواليك يقدر يساعدك",
+  "chars": "an eight-year-old Egyptian girl named Yasmine in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ياسمين رجعت من المدرسة وساكتة ومحدش عارف ليه.",
+    "p": "a quiet girl sitting on a sofa at home"
+   },
+   {
+    "t": "ماما سألتها: «إيه اللي مزعّلك؟» فقالت: «مفيش حاجة»",
+    "b": "مفيش حاجة",
+    "p": "a mother sitting beside her daughter"
+   },
+   {
+    "t": "بعد شوية قالت: «حد ضحك عليّ في الفصل»",
+    "b": "ضحكوا عليّ",
+    "p": "a girl talking to her mother"
+   },
+   {
+    "t": "ماما سمعتها للآخر، وبعدها قالت لها حاجة خففت عليها.",
+    "p": "a mother hugging her daughter on a sofa"
+   },
+   {
+    "t": "عرفت إن الكلام عن الزعل بيخليه أخف، والسكوت بيخليه أكبر.",
+    "p": "a girl smiling again with her mother"
+   }
+  ]
+ }
+]

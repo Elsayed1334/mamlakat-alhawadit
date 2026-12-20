@@ -1,0 +1,162 @@
+[
+ {
+  "id": "helmet-first",
+  "title": "الخوذة",
+  "cat": "أمان",
+  "emoji": "🚴",
+  "color": "#1565c0",
+  "moral": "الخوذة بتحمي الراس اللي بيفكر",
+  "chars": "an eight-year-old Egyptian boy named Yassin in a red t-shirt, riding a bicycle in a quiet street",
+  "pages": [
+   {
+    "t": "ياسين كان بيركب العجلة من غير خوذة، وقال أنا شاطر.",
+    "p": "a boy riding a bicycle without a helmet"
+   },
+   {
+    "t": "في مرة العجلة زحلقت على الرملة، ووقع على إيده.",
+    "p": "a boy falling off a bicycle on a sandy street"
+   },
+   {
+    "t": "بابا جاب له خوذة وقال: «إيدك هتخف، بس راسك مفيش منها غير واحدة»",
+    "b": "راسك واحدة",
+    "p": "a father handing a helmet to his son"
+   },
+   {
+    "t": "ياسين بقى يلبس الخوذة كل مرة يركب، حتى لو مشوار قصير.",
+    "p": "a boy wearing a helmet while riding a bicycle"
+   },
+   {
+    "t": "عرف إن الخوذة مش بتقلل شطارته، هي بس بتحميه.",
+    "p": "a boy smiling on his bicycle with a helmet"
+   }
+  ]
+ },
+ {
+  "id": "electric-socket",
+  "title": "متلعبش في الكهربا",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#c62828",
+  "moral": "الكهربا مش لعبة، ابعد إيدك عنها",
+  "chars": "a seven-year-old Egyptian boy named Selim in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "سليم كان بيدخّل حاجة في الفيشة وهو بيلعب.",
+    "p": "a boy reaching toward a wall socket"
+   },
+   {
+    "t": "ماما شافته وجرت عليه وشالت إيده بسرعة.",
+    "p": "a mother pulling a boy's hand away from a socket"
+   },
+   {
+    "t": "ماما قالت: «الكهربا بتوجع من غير ما تشوفها، ابعد إيدك»",
+    "b": "ابعد إيدك",
+    "p": "a mother talking seriously to her son"
+   },
+   {
+    "t": "سليم حط لزقة على الفيشة وقال لماما: «قفلتها»",
+    "p": "a boy putting a safety cover on a wall socket"
+   },
+   {
+    "t": "عرف إن الحاجات الخطرة مش بتاعت اللعب، ولازم يبلّغ الكبير.",
+    "p": "a boy and his mother in a safe living room"
+   }
+  ]
+ },
+ {
+  "id": "comb-hair",
+  "title": "مشط شعرك",
+  "cat": "صحة",
+  "emoji": "💈",
+  "color": "#6a1b9a",
+  "moral": "شعر مرتب بيفرق في شكلك ومزاجك",
+  "chars": "a seven-year-old Egyptian girl named Hend in a purple dress, in front of a bathroom mirror",
+  "pages": [
+   {
+    "t": "هند كانت بتخرج من البيت وشعرها ملخبط كل يوم.",
+    "p": "a girl with messy hair at a doorway"
+   },
+   {
+    "t": "صحابها قالوا لها: «شعرك شكله نايم»",
+    "b": "شكله نايم",
+    "p": "children looking at a girl with messy hair"
+   },
+   {
+    "t": "هند زعلت، وماما قالت: «دقيقتين مشط قبل ما تخرجي»",
+    "p": "a mother holding a comb in a bathroom"
+   },
+   {
+    "t": "هند بقت تمشط شعرها كل صباح قدام المراية.",
+    "p": "a girl combing her hair in front of a mirror"
+   },
+   {
+    "t": "شكلها بقى مرتب، وعرفت إن حاجات صغيرة بتعمل فرق كبير.",
+    "p": "a smiling girl with tidy hair leaving home"
+   }
+  ]
+ },
+ {
+  "id": "set-table",
+  "title": "ساعد في السفرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "اللي يجهز السفرة بيبقى جزء من اللمة",
+  "chars": "a nine-year-old Egyptian boy named Ali in a white t-shirt, in a family dining room",
+  "pages": [
+   {
+    "t": "كل يوم ماما كانت بتجهز السفرة لوحدها والباقي قاعد.",
+    "p": "a mother setting a table alone"
+   },
+   {
+    "t": "علي شافها بتجري بين المطبخ والسفرة ومحدش بيساعد.",
+    "p": "a boy watching his mother carry plates"
+   },
+   {
+    "t": "قام حط الأطباق والملاعق من غير ما حد يطلب منه.",
+    "p": "a boy placing plates and spoons on a table"
+   },
+   {
+    "t": "ماما قالت: «خلاص بقى عندي مساعد»",
+    "b": "عندي مساعد",
+    "p": "a mother smiling at her son at the table"
+   },
+   {
+    "t": "عرف إن المساعدة البسيطة بتخلي اللمة أحلى.",
+    "p": "a family sitting together at a set table"
+   }
+  ]
+ },
+ {
+  "id": "friend-moves-away",
+  "title": "صاحبي سافر",
+  "cat": "قيم وأخلاق",
+  "emoji": "✉️",
+  "color": "#00838f",
+  "moral": "الصاحب بيفضل صاحب حتى لو بعيد",
+  "chars": "a nine-year-old Egyptian boy named Marwan in a blue t-shirt, at school and at home",
+  "pages": [
+   {
+    "t": "مروان عرف إن صاحبه كريم هيسافر مدينة تانية.",
+    "p": "two boys sitting together on a school bench"
+   },
+   {
+    "t": "آخر يوم، مروان قعد ساكت ومحبش يتكلم مع حد.",
+    "p": "a sad boy sitting alone in a schoolyard"
+   },
+   {
+    "t": "بابا قال: «البعد مش بيقطع الصحبة، إنت بس لازم تفتكره»",
+    "b": "افتكره",
+    "p": "a father talking with his son at home"
+   },
+   {
+    "t": "مروان كتب له خطاب وبعتله صورة من الفصل.",
+    "p": "a boy writing a letter at a desk"
+   },
+   {
+    "t": "كريم رد عليه، وفضلوا صحاب، وعرف إن الصحبة بتكمل بالكلام.",
+    "p": "a boy smiling while reading a letter"
+   }
+  ]
+ }
+]

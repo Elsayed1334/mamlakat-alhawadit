@@ -1,0 +1,157 @@
+[
+ {
+  "id": "oil-water-layers",
+  "title": "الزيت والمية",
+  "cat": "علم",
+  "emoji": "🫗",
+  "color": "#ef6c00",
+  "moral": "الزيت بيفضل فوق",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت زيت ومية في كوباية وحرّكت.",
+    "p": "oil and water in a glass"
+   },
+   {
+    "t": "بعد شوية، الزيت طلع فوق والمية تحت.",
+    "p": "two layers in a glass"
+   },
+   {
+    "t": "سألت: «الاتنين ما اختلطوش ليه؟»",
+    "p": "a girl watching a glass"
+   },
+   {
+    "t": "ماما قالت: «الزيت أخف ومش بيحب يختلط بالمية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن السوايل ليها أوزان مختلفة.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "warm-water-rise",
+  "title": "المية السخنة بتطلع",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#c62828",
+  "moral": "السخن بيطلع لفوق",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط نقطة لون في مية سخنة في كوباية.",
+    "p": "colored hot water"
+   },
+   {
+    "t": "اللون طلع لفوق بسرعة.",
+    "p": "color rising"
+   },
+   {
+    "t": "سأل: «اللون طلع لفوق ليه؟»",
+    "p": "a boy watching water"
+   },
+   {
+    "t": "بابا قال: «المية السخنة أخف فبتطلع لفوق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتخلي المية تطلع.",
+    "p": "a boy smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "magnet-inside-box",
+  "title": "المغناطيس في العلبة",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من الكرتون",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط مشبك جوه علبة كرتون مقفولة.",
+    "p": "a clip inside a box"
+   },
+   {
+    "t": "قرّب مغناطيس من بره، المشبك اتحرك.",
+    "p": "a clip moving inside a box"
+   },
+   {
+    "t": "سأل: «المشبك اتحرك من غير ما أفتح؟»",
+    "p": "a boy watching a box"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من الكرتون»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a boy smiling with a magnet"
+   }
+  ]
+ },
+ {
+  "id": "light-through-plastic",
+  "title": "الكيس الشفاف",
+  "cat": "علم",
+  "emoji": "🛍️",
+  "color": "#0097a7",
+  "moral": "الشفاف بيعدّي النور",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كيس شفاف قدام اللمبة، النور عدى.",
+    "p": "light through a clear bag"
+   },
+   {
+    "t": "حطت كيس غامق، النور اتمنع.",
+    "p": "a dark bag blocking light"
+   },
+   {
+    "t": "سألت: «الاتنين كيس، الفرق إيه؟»",
+    "p": "a girl comparing bags"
+   },
+   {
+    "t": "ماما قالت: «الشفاف بيعدّي النور والغامق بيمنعه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشفافية بتحدد النور.",
+    "p": "a girl smiling with a bag"
+   }
+  ]
+ },
+ {
+  "id": "sound-big-small-box",
+  "title": "الصندوق والصوت",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#6d4c41",
+  "moral": "الصندوق الكبير بيرن أعمق",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على علبة صغيرة وسمع صوت حاد.",
+    "p": "tapping a small box"
+   },
+   {
+    "t": "طق على كرتونة كبيرة، الصوت كان أعمق.",
+    "p": "tapping a big box"
+   },
+   {
+    "t": "سأل: «الصوت اختلف ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الحجم الكبير بيهتز أبطأ فالصوت أعمق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحجم بيغير النغمة.",
+    "p": "a boy smiling with a box"
+   }
+  ]
+ }
+]

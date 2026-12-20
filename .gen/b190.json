@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-old-neighbor-shop",
+  "title": "ساعد الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧺",
+  "color": "#3949ab",
+  "moral": "الجار القريب بيحتاج إيد",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارهم الكبير كان بيمشي بالسوق لوحده.",
+    "p": "an old neighbor walking"
+   },
+   {
+    "t": "كان شايل كيس تقيل.",
+    "p": "a heavy bag"
+   },
+   {
+    "t": "أمير قال: «أشيله معاك لحد البيت»",
+    "p": "a boy helping a neighbor"
+   },
+   {
+    "t": "وصلوه وارتاح الجار.",
+    "p": "a neighbor at home"
+   },
+   {
+    "t": "عرف إن الجار القريب بيحتاج إيد.",
+    "p": "a boy smiling with his neighbor"
+   }
+  ]
+ },
+ {
+  "id": "dont-blame-others",
+  "title": "متلومش غيرك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙅",
+  "color": "#c62828",
+  "moral": "الغلط بيتصلح بالاعتراف",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "الكوباية وقعت من طارق في الفصل.",
+    "p": "a fallen cup"
+   },
+   {
+    "t": "طارق قال: «زميلي هو اللي خبطني»",
+    "p": "a boy blaming a classmate"
+   },
+   {
+    "t": "المعلمة قالت: «إيه اللي حصل بالظبط؟»",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "طارق قال: «أنا اللي وقعتها، آسف»",
+    "p": "a boy admitting"
+   },
+   {
+    "t": "عرف إن الاعتراف أسرع من اللف والدوران.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-brother",
+  "title": "اعتذر لأخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيصلّح البيت",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا خدت لعبة أخوها من غير ما تسأل.",
+    "p": "a girl taking a toy"
+   },
+   {
+    "t": "أخوها زعل وساب الأوضة.",
+    "p": "a sad brother"
+   },
+   {
+    "t": "هنا رجعت اللعبة وقالت: «آسفة يا أخويا»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "لعبوا سوا تاني.",
+    "p": "two siblings playing"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيصلّح البيت.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-cousin",
+  "title": "شارك ابن عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#6a1b9a",
+  "moral": "اللعب سوا أحلى",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ابن عم رامي زارهم ومكانش معاه لعب.",
+    "p": "a cousin visiting"
+   },
+   {
+    "t": "رامي كان بيلعب لوحده بالليجو.",
+    "p": "a boy with lego"
+   },
+   {
+    "t": "رامي قال: «تعالى نبني سوا»",
+    "p": "two boys building"
+   },
+   {
+    "t": "بنوا بيت كبير سوا.",
+    "p": "a lego house"
+   },
+   {
+    "t": "عرف إن اللعب سوا أحلى.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-turn-line-canteen",
+  "title": "استنى دورك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥙",
+  "color": "#455a64",
+  "moral": "الدور أسرع من الزحمة",
+  "chars": "a nine-year-old Egyptian boy named Fady in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "فادي راح الكانتين في الفسحة.",
+    "p": "a school canteen"
+   },
+   {
+    "t": "كان في طابور طويل وحاول يزحم.",
+    "p": "a long queue"
+   },
+   {
+    "t": "المشرف قال: «الطابور أسرع من الزحمة»",
+    "p": "a supervisor explaining"
+   },
+   {
+    "t": "فادي وقف في الآخر ووصل دوره بسرعة.",
+    "p": "a boy in line"
+   },
+   {
+    "t": "عرف إن الدور أسرع من الزحمة.",
+    "p": "a boy smiling with food"
+   }
+  ]
+ }
+]

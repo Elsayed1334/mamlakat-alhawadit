@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-run-with-scissors",
+  "title": "متجريش بالمقص",
+  "cat": "أمان",
+  "emoji": "✂️",
+  "color": "#c62828",
+  "moral": "المقص بيتشال بهدوء",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بيجري والمقص في إيده.",
+    "p": "a boy running with scissors"
+   },
+   {
+    "t": "كاد يخبط في زميله.",
+    "p": "a classmate nearby"
+   },
+   {
+    "t": "المعلمة قالت: «المقص بيتشال بهدوء وسنانه لتحت»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "أمير مشى بهدوء ومرر المقص صح.",
+    "p": "a boy walking with scissors"
+   },
+   {
+    "t": "عرف إن الأداة الحادة محتاجة هدوء.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-climb-balcony",
+  "title": "متطلعش على البلكونة",
+  "cat": "أمان",
+  "emoji": "🏢",
+  "color": "#455a64",
+  "moral": "البلكونة مش مكان لعب",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق طلع على كرسي عشان يبص من البلكونة.",
+    "p": "a boy climbing for a view"
+   },
+   {
+    "t": "ماما شافته وخافت.",
+    "p": "a worried mother"
+   },
+   {
+    "t": "ماما قالت: «البلكونة مش مكان لعب، نزّل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق نزل وقعد جوه.",
+    "p": "a boy sitting inside"
+   },
+   {
+    "t": "عرف إن الطلوع على حاجة عالية خطر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "sneeze-cover-elbow",
+  "title": "غطي العطسة بكوعك",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#0277bd",
+  "moral": "الغطا بيحمي اللي جنبك",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور عطست من غير ما تغطي بقها.",
+    "p": "a girl sneezing uncovered"
+   },
+   {
+    "t": "زميلها اللي جنبها اتضايق.",
+    "p": "a classmate nearby"
+   },
+   {
+    "t": "المعلمة قالت: «غطي بقك بمنديل أو بإيدك»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "نور بقت تغطي بقها لما تعطس.",
+    "p": "a girl sneezing covered"
+   },
+   {
+    "t": "عرفت إن الغطا بيحمي اللي جنبها.",
+    "p": "a girl smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "dont-share-bottle",
+  "title": "متشربش من زجاجة حد",
+  "cat": "صحة",
+  "emoji": "🚰",
+  "color": "#6a1b9a",
+  "moral": "الزجاجة تبقى لصاحبها",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "رامي كان عطشان وشرب من زجاجة صاحبه.",
+    "p": "a boy drinking from a friend's bottle"
+   },
+   {
+    "t": "صاحبه اتضايق وقال: «دي زجاجتي»",
+    "p": "a friend objecting"
+   },
+   {
+    "t": "بابا قال: «كل واحد ليه زجاجته، الزجاجة مش بتتشارك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي بقى يشيل زجاجته معاه.",
+    "p": "a boy with his own bottle"
+   },
+   {
+    "t": "عرف إن المشاركة ليها حدود.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-slippers-bathroom",
+  "title": "الشبشب في الحمام",
+  "cat": "صحة",
+  "emoji": "🩴",
+  "color": "#0097a7",
+  "moral": "الأرضية المبلولة محتاجة شبشب",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة دخلت الحمام بأرض حافية.",
+    "p": "a girl barefoot in a bathroom"
+   },
+   {
+    "t": "الأرضية كانت مبلولة وزحلقت شوية.",
+    "p": "a wet bathroom floor"
+   },
+   {
+    "t": "ماما قالت: «في الحمام البسي شبشب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تلبس شبشب في الحمام.",
+    "p": "a girl with slippers"
+   },
+   {
+    "t": "عرفت إن الحماية بتبدأ من رجليها.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "plant-water-travel",
+  "title": "المية والنبتة",
+  "cat": "علم",
+  "emoji": "🪴",
+  "color": "#2e7d32",
+  "moral": "المية بتمشي في النبتة",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت نبتة في مية بلون أحمر.",
+    "p": "a plant in colored water"
+   },
+   {
+    "t": "بعد يوم، لقت الورق بقى فيه لون خفيف.",
+    "p": "color in plant leaves"
+   },
+   {
+    "t": "سألت: «اللون وصل للورق إزاي؟»",
+    "p": "a girl looking at leaves"
+   },
+   {
+    "t": "ماما قالت: «المية بتمشي في أنابيب صغيرة جوه النبتة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النبتة بتشرب من تحت.",
+    "p": "a girl smiling at a plant"
+   }
+  ]
+ },
+ {
+  "id": "soil-dry-sun",
+  "title": "التراب والشمس",
+  "cat": "علم",
+  "emoji": "🪴",
+  "color": "#6d4c41",
+  "moral": "الشمس بتنشف التراب",
+  "chars": "a nine-year-old Egyptian boy named Nader in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط طبقين تراب مبلول.",
+    "p": "two plates of wet soil"
+   },
+   {
+    "t": "واحد في الشمس وواحد في الضل.",
+    "p": "soil in sun and shade"
+   },
+   {
+    "t": "اللي في الشمس نشف أسرع.",
+    "p": "dry soil in the sun"
+   },
+   {
+    "t": "بابا قال: «الشمس بتسخن المية فبتطير أسرع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتسرّع النشفان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-makes-cold",
+  "title": "الملح والبرودة",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "الملح بياخد حرارة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط تلج في كيس وحواليه ملح.",
+    "p": "ice with salt in a bag"
+   },
+   {
+    "t": "الكيس بقى ساقع جداً.",
+    "p": "a very cold bag"
+   },
+   {
+    "t": "سأل: «الملح خلاه ساقع أكتر ليه؟»",
+    "p": "a boy touching a bag"
+   },
+   {
+    "t": "بابا قال: «الملح بيسرّع ذوبان التلج ويسحب حرارة أكتر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الذوبان بيسحب حرارة.",
+    "p": "a boy smiling with a bag"
+   }
+  ]
+ },
+ {
+  "id": "paper-cup-hold-water",
+  "title": "كوباية الورق",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#f9a825",
+  "moral": "الورق بيمسك المية شوية",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة عملت كوباية من ورق وصبت فيها مية.",
+    "p": "a paper cup with water"
+   },
+   {
+    "t": "الكوباية مسكت المية فترة.",
+    "p": "water in a paper cup"
+   },
+   {
+    "t": "سألت: «الورق مش بينشف على طول ليه؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «الورق بيمسك المية لفترة قبل ما تلين»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل مادة ليها وقت.",
+    "p": "a girl smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "straw-water-level",
+  "title": "الشاليموه والمستوى",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#1565c0",
+  "moral": "المستوى بيتساوى لوحده",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط شاليموه في كوباية مية.",
+    "p": "a straw in water"
+   },
+   {
+    "t": "المية طلعت جوه الشاليموه لنفس المستوى.",
+    "p": "water level in a straw"
+   },
+   {
+    "t": "سأل: «المية طلعت جوه الشاليموه ليه؟»",
+    "p": "a boy looking at a straw"
+   },
+   {
+    "t": "بابا قال: «المية بتسعى إن مستواها يبقى زي بعضه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السوايل بتوازن نفسها.",
+    "p": "a boy smiling with a straw"
+   }
+  ]
+ }
+]

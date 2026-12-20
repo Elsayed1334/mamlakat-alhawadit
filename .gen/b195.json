@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-phone-number",
+  "title": "احفظ رقم ماما",
+  "cat": "تعليمي",
+  "emoji": "📱",
+  "color": "#1565c0",
+  "moral": "الرقم بيفتح باب المساعدة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتحفظ رقم ماما بالغلط.",
+    "p": "a girl with a phone"
+   },
+   {
+    "t": "ماما قالت: «احفظي الرقم صح، هتحتاجيه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور حفظته وكررته كل يوم.",
+    "p": "a girl repeating numbers"
+   },
+   {
+    "t": "بقيت تقوله من غير ما تفكر.",
+    "p": "a girl saying a number"
+   },
+   {
+    "t": "عرفت إن الرقم بيفتح باب المساعدة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "know-address",
+  "title": "اعرف عنوانك",
+  "cat": "تعليمي",
+  "emoji": "🏠",
+  "color": "#ef6c00",
+  "moral": "العنوان بيرجعك للبيت",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا سأل أمير: «عايز تعرف عنوانك؟»",
+    "p": "a father asking"
+   },
+   {
+    "t": "أمير كان يعرف اسم الشارع بس.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "بابا علمه اسم الشارع والرقم والدور.",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير بقى يقوله من غير ما يغلط.",
+    "p": "a boy saying his address"
+   },
+   {
+    "t": "عرف إن العنوان بيرجّعه للبيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "tie-shoelace",
+  "title": "اربط جزمتك",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#00897b",
+  "moral": "الربطة بتخلي الخطوة ثابتة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيمشي وجزمته مفتوحة.",
+    "p": "an untied shoe"
+   },
+   {
+    "t": "اتعثر كتير وهو بيلعب.",
+    "p": "a boy stumbling"
+   },
+   {
+    "t": "بابا علمه يربط الجزمة بخطوتين.",
+    "p": "a father teaching a shoelace"
+   },
+   {
+    "t": "طارق ربطها وبقى يمشي ثابت.",
+    "p": "a boy tying a shoe"
+   },
+   {
+    "t": "عرف إن الربطة بتخلي الخطوة ثابتة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-steps",
+  "title": "خطوات غسل الإيد",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0277bd",
+  "moral": "الغسل الصح بياخد وقته",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتغسل إيدها بسرعة بالماء بس.",
+    "p": "quick hand washing"
+   },
+   {
+    "t": "ماما قالت: «صابون ومية وفرك بين الصوابع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة غسلت بالصابون وفركت صوابعها.",
+    "p": "soapy hands"
+   },
+   {
+    "t": "إيدها بقت نضيفة فعلاً.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن الغسل الصح بياخد وقته.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "pack-bag-night",
+  "title": "جهز شنطتك بالليل",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#5e35b1",
+  "moral": "التحضير بيوفر الصبح",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتجهز شنطتها الصبح بسرعة.",
+    "p": "a rushed morning"
+   },
+   {
+    "t": "نسيت كراسة مهمة.",
+    "p": "a missing notebook"
+   },
+   {
+    "t": "قررت تجهز الشنطة بالليل.",
+    "p": "a bag packed at night"
+   },
+   {
+    "t": "الصبح بقت تخرج من غير عجلة.",
+    "p": "a calm morning"
+   },
+   {
+    "t": "عرفت إن التحضير بيوفر الصبح.",
+    "p": "a girl smiling with a bag"
+   }
+  ]
+ }
+]

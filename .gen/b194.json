@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-grandpa-glasses",
+  "title": "نضارة جدك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👓",
+  "color": "#3949ab",
+  "moral": "الخدمة الصغيرة بتفرق",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "جد أمير كان بيدور على نضارته.",
+    "p": "a grandfather searching"
+   },
+   {
+    "t": "كانت على الكومودينو بعيد عنه.",
+    "p": "glasses on a nightstand"
+   },
+   {
+    "t": "أمير جابها له وحطها في إيده.",
+    "p": "a boy handing glasses"
+   },
+   {
+    "t": "الجد لبسها وشكر أمير.",
+    "p": "a grandfather smiling"
+   },
+   {
+    "t": "عرف إن الخدمة الصغيرة بتفرق.",
+    "p": "a boy smiling with his grandfather"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-before-others",
+  "title": "متاكلش قبل الكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الأكل بيبدأ لما الكل يقعد",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "الأكل اتحط على الترابيزة وبابا لسه جاي.",
+    "p": "food on a table"
+   },
+   {
+    "t": "سلمى مدت إيدها قبل ما الكل يقعد.",
+    "p": "a girl reaching for food"
+   },
+   {
+    "t": "ماما قالت: «نستنى الكل يقعد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "استنوا بابا وقعدوا كلكم سوا.",
+    "p": "a family at a table"
+   },
+   {
+    "t": "عرفت إن الأكل بيبدأ لما الكل يقعد.",
+    "p": "a girl smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "thank-school-cleaner",
+  "title": "اشكر عامل المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "اللي بينضف بيستاهل شكر",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "عامل النضافة كان بيمسح الفصل.",
+    "p": "a cleaner mopping"
+   },
+   {
+    "t": "التلامذة كانوا بيعدوا من جنبه من غير كلمة.",
+    "p": "children passing by"
+   },
+   {
+    "t": "طارق قال: «شكراً يا عم»",
+    "p": "a boy thanking a cleaner"
+   },
+   {
+    "t": "العامل ابتسم وقال: «ربنا يكرمك»",
+    "p": "a cleaner smiling"
+   },
+   {
+    "t": "عرف إن اللي بينضف بيستاهل شكر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-juice-box",
+  "title": "شارك العصير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#6a1b9a",
+  "moral": "القسمة بتخلي الحاجة أحلى",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت عصير في الفسحة.",
+    "p": "a juice box"
+   },
+   {
+    "t": "صاحبتها مكانش معاها حاجة تشربها.",
+    "p": "a thirsty friend"
+   },
+   {
+    "t": "هنا قالت: «خدي نصه»",
+    "p": "a girl sharing juice"
+   },
+   {
+    "t": "شربوا الاتنين وضحكوا.",
+    "p": "two girls drinking"
+   },
+   {
+    "t": "عرفت إن القسمة بتخلي الحاجة أحلى.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-hospital",
+  "title": "هدوء في المستشفى",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏥",
+  "color": "#455a64",
+  "moral": "الهدوء بيساعد اللي تعبان",
+  "chars": "a nine-year-old Egyptian boy named Rami in a blue t-shirt, at a hospital",
+  "pages": [
+   {
+    "t": "رامي كان في المستشفى مع ماما.",
+    "p": "a hospital corridor"
+   },
+   {
+    "t": "كان بيتكلم بصوت عالي.",
+    "p": "a boy talking loudly"
+   },
+   {
+    "t": "ماما قالت: «هنا ناس تعبانة، بنتكلم بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي خفّض صوته وقعد جنبها.",
+    "p": "a boy sitting quietly"
+   },
+   {
+    "t": "عرف إن هدوءه بيساعد غيره.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

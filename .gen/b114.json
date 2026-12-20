@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-pram",
+  "title": "عربية البيبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍼",
+  "color": "#6a1b9a",
+  "moral": "لما تشوف حد محتاج ساعد",
+  "chars": "a nine-year-old Egyptian boy named Saif in a blue t-shirt, on a building stairway",
+  "pages": [
+   {
+    "t": "سيف شاف أم بتشيل عربية بيبي على السلم لوحدها.",
+    "p": "a mother carrying a pram up stairs"
+   },
+   {
+    "t": "العربية كانت تقيلة والسلم طويل.",
+    "p": "stairs in a building"
+   },
+   {
+    "t": "سيف قال: «أساعدك يا طنط؟» وشال الناحية التانية.",
+    "p": "a boy helping carry a pram"
+   },
+   {
+    "t": "طلعوا العربية سوا لحد الشقة.",
+    "p": "a boy and a mother at a door"
+   },
+   {
+    "t": "الأم شكرته، وعرف إن المساعدة بتبدأ بخطوة.",
+    "p": "a boy smiling on stairs"
+   }
+  ]
+ },
+ {
+  "id": "queue-water-cooler",
+  "title": "الدور على المية",
+  "cat": "قيم وأخلاق",
+  "emoji": "💧",
+  "color": "#0288d1",
+  "moral": "الدور بيخلي الكل يشرب",
+  "chars": "an eight-year-old Egyptian girl named Hanan in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنان راحت تشرب من زمزمية المية في الفسحة.",
+    "p": "a girl at a water cooler"
+   },
+   {
+    "t": "كان في عيال كتير مستنيين وكلهم عطشانين.",
+    "p": "children waiting at a cooler"
+   },
+   {
+    "t": "هنان وقفت آخر الطابور واستنت دورها.",
+    "p": "a girl standing in line"
+   },
+   {
+    "t": "شربت وملأت زمزميتها وسابت المكان لحد تاني.",
+    "p": "a girl drinking water"
+   },
+   {
+    "t": "عرفت إن الدور بيخلي الكل يشرب من غير زحمة.",
+    "p": "a girl smiling at a cooler"
+   }
+  ]
+ },
+ {
+  "id": "donate-books-shelf",
+  "title": "كتب قديمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#00897b",
+  "moral": "كتاب مش بتقراه ينفع غيرك",
+  "chars": "a ten-year-old Egyptian boy named Zaki in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "زكي كان بيرتب مكتبته ولقى كتب صغيرة كبر عليها.",
+    "p": "a boy sorting a bookshelf"
+   },
+   {
+    "t": "الكتب كانت كويسة بس هو مش بيقراها.",
+    "p": "books stacked on a shelf"
+   },
+   {
+    "t": "زكي قال: «أوديهم للمكتبة عشان غيري يقرا»",
+    "p": "a boy holding books"
+   },
+   {
+    "t": "المكتبة خدت الكتب وحطتها للعيال.",
+    "p": "a librarian taking books"
+   },
+   {
+    "t": "زكي عرف إن الكتاب اللي مش بيقراه بيفرح حد تاني.",
+    "p": "a boy smiling at a shelf"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-sneeze",
+  "title": "العطسة",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#00838f",
+  "moral": "العطسة في الكوع بتحمي غيرك",
+  "chars": "an eight-year-old Egyptian boy named Anas in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "أنس عطس في الفصل من غير ما يغطي بقه.",
+    "p": "a boy sneezing in class"
+   },
+   {
+    "t": "الزميل اللي جنبه اتضايق ومسح وشه.",
+    "p": "a boy wiping his face"
+   },
+   {
+    "t": "المعلمة قالت: «العطسة في الكوع أو المنديل»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "أنس بقى يعطس في كوعه أو يجيب منديل.",
+    "p": "a boy sneezing into his elbow"
+   },
+   {
+    "t": "عرف إن حماية غيره جزء من الأدب.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "wait-elder-bus",
+  "title": "استنى الكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#ef6c00",
+  "moral": "الكبير ليه حق الأول",
+  "chars": "a nine-year-old Egyptian girl named Asmaa in a green dress, at a bus stop",
+  "pages": [
+   {
+    "t": "أسماء كانت أول واحدة في الطابور وعايزة تركب.",
+    "p": "a girl first in a bus line"
+   },
+   {
+    "t": "راجل كبير وصل بعدها وبيقف على رجليه بصعوبة.",
+    "p": "an old man at a bus stop"
+   },
+   {
+    "t": "أسماء قالت: «اتفضل اركب أنت الأول»",
+    "p": "a girl stepping back"
+   },
+   {
+    "t": "الراجل ركب وشكرها، والناس كلها ابتسمت.",
+    "p": "an old man boarding a bus"
+   },
+   {
+    "t": "عرفت إن تسييب الدور مرة مش خسارة.",
+    "p": "a girl smiling at a bus stop"
+   }
+  ]
+ }
+]

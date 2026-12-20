@@ -1,0 +1,157 @@
+[
+ {
+  "id": "paper-spiral-rises",
+  "title": "الحلزون الورق",
+  "cat": "علم",
+  "emoji": "🌀",
+  "color": "#f9a825",
+  "moral": "الهوا السخن بيطلع لفوق",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قصّت ورق على شكل حلزون وعلّقته بخيط فوق لمبة.",
+    "p": "a paper spiral above a lamp"
+   },
+   {
+    "t": "الحلزون بدأ يلف لوحده من غير هوا.",
+    "p": "a paper spiral spinning"
+   },
+   {
+    "t": "سألت: «الحلزون بيلف ليه؟»",
+    "p": "a girl watching a spiral"
+   },
+   {
+    "t": "ماما قالت: «الهوا السخن بيطلع لفوق فيلف الورق معاه»",
+    "p": "a mother explaining rising air"
+   },
+   {
+    "t": "عرفت إن الهوا السخن بيروح لفوق دايمًا.",
+    "p": "a girl smiling at a spiral"
+   }
+  ]
+ },
+ {
+  "id": "ice-melt-level",
+  "title": "التلج والمية",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#1565c0",
+  "moral": "التلج بيسيح من غير ما المية تزيد",
+  "chars": "a nine-year-old Egyptian boy named Magdy in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماجدي حط مكعب تلج في كوباية فيها مية وعلّم مستوى المية.",
+    "p": "a glass with ice and a mark"
+   },
+   {
+    "t": "بعد ما التلج ساح، شاف المية ما زادتش.",
+    "p": "a glass with melted ice"
+   },
+   {
+    "t": "سأل: «التلج ساح، والمية زي ما هي ليه؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "بابا قال: «التلج كان في المية أصلاً، فبقى نفس الكمية»",
+    "p": "a father explaining melting"
+   },
+   {
+    "t": "عرف إن التلج مش بيزوّد المية لما يسيح.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "cork-coin-float",
+  "title": "الفلين والعملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#0277bd",
+  "moral": "الخفيف بيعوم والتقيل بيغطس",
+  "chars": "an eight-year-old Egyptian girl named Wafaa in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "وفاء حطّت فلينة وعملة في طبق مية.",
+    "p": "a cork and a coin in water"
+   },
+   {
+    "t": "الفلينة عومت والعملة غطست.",
+    "p": "a cork floating and a coin sunk"
+   },
+   {
+    "t": "سألت: «الاتنين في نفس المية، واحد عوم والتاني غطس ليه؟»",
+    "p": "a girl looking at a plate"
+   },
+   {
+    "t": "ماما قالت: «الفلينة خفيفة، والعملة تقيلة على المية»",
+    "p": "a mother explaining density"
+   },
+   {
+    "t": "عرفت إن الوزن هو اللي بيحدد العوم.",
+    "p": "a girl smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "bubble-shape-frame",
+  "title": "الفقاعة والمثلث",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#7b1fa2",
+  "moral": "الفقاعة بتاخد أقل مساحة",
+  "chars": "a nine-year-old Egyptian boy named Karim in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "كريم عمل فقاعة صابون بمثلث سلك.",
+    "p": "a soap bubble on a triangle frame"
+   },
+   {
+    "t": "الفقاعة طلعت دايرة حتى والسلك مثلث.",
+    "p": "a round bubble"
+   },
+   {
+    "t": "سأل: «الفقاعة دايرة ليه والسلك مثلث؟»",
+    "p": "a boy looking at a bubble"
+   },
+   {
+    "t": "بابا قال: «الفقاعة بتحب تاخد أقل مساحة، وهي الدايرة»",
+    "p": "a father explaining bubbles"
+   },
+   {
+    "t": "عرف إن الشكل بيدور على أسهل طريقة يقف بيها.",
+    "p": "a boy smiling at a bubble"
+   }
+  ]
+ },
+ {
+  "id": "colored-water-mix",
+  "title": "مية ملونة",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#2e7d32",
+  "moral": "الألوان بتختلط لوحدها",
+  "chars": "a ten-year-old Egyptian girl named Yara in a purple dress, at home",
+  "pages": [
+   {
+    "t": "يارا حطّت مية حمرا في كوباية ومية زرقا في كوباية تانية.",
+    "p": "two glasses of colored water"
+   },
+   {
+    "t": "سكبت الأزرق في الأحمر بلطف، واللون بدأ يختلط لوحده.",
+    "p": "colors mixing in a glass"
+   },
+   {
+    "t": "سألت: «الألوان اختلطت ليه من غير تقليب؟»",
+    "p": "a girl watching two colors"
+   },
+   {
+    "t": "ماما قالت: «المية بتتحرك لوحدها، والألوان بتمشي معاها»",
+    "p": "a mother explaining diffusion"
+   },
+   {
+    "t": "عرفت إن السوايل بتختلط بهدوء من غير ما نلاحظ.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ }
+]

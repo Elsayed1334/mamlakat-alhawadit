@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cold-spoon-chocolate",
+  "title": "المعلقة والشوكولاتة",
+  "cat": "علم",
+  "emoji": "🍫",
+  "color": "#6d4c41",
+  "moral": "المعدن بيسحب الحرارة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى حطّت معلقة معدنية في كوباية شوكولاتة سخنة.",
+    "p": "a metal spoon in hot chocolate"
+   },
+   {
+    "t": "بعد شوية لقت الشوكولاتة بردت أسرع من كوباية تانية.",
+    "p": "two cups of hot chocolate"
+   },
+   {
+    "t": "سألت: «الكوباية اللي فيها معلقة بردت أسرع ليه؟»",
+    "p": "a girl looking at two cups"
+   },
+   {
+    "t": "ماما قالت: «المعدن بيسحب الحرارة من السخن»",
+    "p": "a mother explaining conduction"
+   },
+   {
+    "t": "عرفت إن في مواد بتسحب الحرارة أسرع.",
+    "p": "a girl smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "lemon-float-sink",
+  "title": "الليمون بيعوم",
+  "cat": "علم",
+  "emoji": "🍋",
+  "color": "#f9a825",
+  "moral": "القشرة فيها هوا بيخليها تعوم",
+  "chars": "a nine-year-old Egyptian boy named Nabil in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نبيل حط ليمونة كاملة في مية، عومت.",
+    "p": "a lemon floating in water"
+   },
+   {
+    "t": "قطعها نصين وحطها، غطست.",
+    "p": "a cut lemon sinking"
+   },
+   {
+    "t": "سأل: «الليمونة الكاملة عومت ليه؟»",
+    "p": "a boy looking at two lemons"
+   },
+   {
+    "t": "بابا قال: «القشرة فيها هوا، والهوا بيخليها أخف»",
+    "p": "a father explaining floating"
+   },
+   {
+    "t": "عرف إن الهوا اللي جوه الحاجة بيغير وزنها.",
+    "p": "a boy smiling at a lemon"
+   }
+  ]
+ },
+ {
+  "id": "hot-water-cold-cup",
+  "title": "الكوباية والسخونة",
+  "cat": "علم",
+  "emoji": "☕",
+  "color": "#0277bd",
+  "moral": "الكوباية السميكة بتتحمل السخونة أكتر",
+  "chars": "an eight-year-old Egyptian girl named Aisha in a purple dress, in a kitchen",
+  "pages": [
+   {
+    "t": "عائشة حطّت مية سخنة في كوباية رقيقة وكوباية سميكة.",
+    "p": "hot water in two glasses"
+   },
+   {
+    "t": "الكوباية الرقيقة سخنت في إيدها بسرعة.",
+    "p": "a girl holding a hot glass"
+   },
+   {
+    "t": "سألت: «الاتنين فيهم نفس المية، واحدة سخنت أسرع ليه؟»",
+    "p": "a girl looking at two glasses"
+   },
+   {
+    "t": "ماما قالت: «السميك بياخد وقت أطول عشان يسخن»",
+    "p": "a mother explaining thickness"
+   },
+   {
+    "t": "عرفت إن سماكة الحاجة بتغير سرعة سخونتها.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "balloon-air-weight",
+  "title": "البالون فيه هوا",
+  "cat": "علم",
+  "emoji": "⚖️",
+  "color": "#7b1fa2",
+  "moral": "الهوا ليه وزن",
+  "chars": "a ten-year-old Egyptian boy named Wael in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "وائل نفخ بالونين وحطهم على ميزان.",
+    "p": "two balloons on a scale"
+   },
+   {
+    "t": "بالون فاضي وبالون منفوخ، الاتنين قربوا من بعض.",
+    "p": "a scale with balloons"
+   },
+   {
+    "t": "سأل: «الهوا ليه وزن؟»",
+    "p": "a boy looking at a scale"
+   },
+   {
+    "t": "بابا قال: «الهوا حاجة، وكل حاجة ليها وزن»",
+    "p": "a father explaining air weight"
+   },
+   {
+    "t": "عرف إن اللي مش بنشوفهوش مش معناه إنه مفيش.",
+    "p": "a boy smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "shadow-wall-hand",
+  "title": "ظل إيدك",
+  "cat": "علم",
+  "emoji": "🖐️",
+  "color": "#455a64",
+  "moral": "قرب الحاجة من النور بيكبّر ظلها",
+  "chars": "a nine-year-old Egyptian girl named Nour in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "نور حطّت إيدها قدام لمبة وشافت ظلها على الحيطة.",
+    "p": "a hand shadow on a wall"
+   },
+   {
+    "t": "قرّبت إيدها من اللمبة، والظل كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "باعدت إيدها، والظل صغر.",
+    "p": "a smaller shadow"
+   },
+   {
+    "t": "بابا قال: «قرب الحاجة من النور بيكبّر الظل»",
+    "p": "a father explaining shadows"
+   },
+   {
+    "t": "عرفت إن مكان النور هو اللي بيحدد حجم الظل.",
+    "p": "a girl smiling at a wall"
+   }
+  ]
+ }
+]

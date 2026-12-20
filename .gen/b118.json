@@ -1,0 +1,157 @@
+[
+ {
+  "id": "drink-water-hot-day",
+  "title": "اشرب مية",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0288d1",
+  "moral": "المية بتحمي جسمك في الحر",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "رامي لعب كورة في الشمس ساعتين من غير ما يشرب.",
+    "p": "a boy playing football in the sun"
+   },
+   {
+    "t": "حس بدوخة وراسه بيلف.",
+    "p": "a boy feeling dizzy"
+   },
+   {
+    "t": "بابا جاب له مية وقال: «اشرب واقعد في الضل»",
+    "p": "a father giving water"
+   },
+   {
+    "t": "رامي شرب واستراح وبقى أحسن.",
+    "p": "a boy drinking water in the shade"
+   },
+   {
+    "t": "عرف إن المية مش رفاهية، هي اللي بتخلي الجسم شغال.",
+    "p": "a boy smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "say-no-stranger",
+  "title": "متكلمش مع غريب",
+  "cat": "أمان",
+  "emoji": "🚫",
+  "color": "#c62828",
+  "moral": "لو حد غريب طلب منك حاجة قول لأ وارجع لأهلك",
+  "chars": "an eight-year-old Egyptian girl named Lamia in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "لمياء كانت واقفة مستنية ماما جنب البيت.",
+    "p": "a girl waiting on a street"
+   },
+   {
+    "t": "راجل غريب قال لها: «تعالي أوريكي حاجة في العربية»",
+    "p": "a stranger talking to a girl"
+   },
+   {
+    "t": "لمياء قالت: «لأ، أنا مستنية ماما» ورجعت للبيت.",
+    "p": "a girl stepping back"
+   },
+   {
+    "t": "ماما قالت لها: «عملتي صح، قولي لأ وارجعي»",
+    "p": "a mother hugging her daughter"
+   },
+   {
+    "t": "عرفت إن الرفض حقها، وإن أهلها هما الأمان.",
+    "p": "a girl smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-bus",
+  "title": "اقعد مكاني",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#3949ab",
+  "moral": "اللي بيسيب مكانه بيكسب دعوة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "شريف قعد على كرسي في الباص وهو تعبان.",
+    "p": "a boy sitting on a bus"
+   },
+   {
+    "t": "دخلت ست شايلة طفل صغير وواقفة.",
+    "p": "a woman holding a child on a bus"
+   },
+   {
+    "t": "شريف قام وقال: «اقعدي مكاني»",
+    "p": "a boy standing up"
+   },
+   {
+    "t": "الست قعدت وشكرته، والطفل نام في حضنها.",
+    "p": "a woman sitting with a child"
+   },
+   {
+    "t": "شريف وقف بس كان مبسوط، وعرف إن المكان بيرجع لحد محتاجه.",
+    "p": "a boy smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "turn-off-light",
+  "title": "اقفل النور",
+  "cat": "بيئة",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "اللي مش محتاجه اقفله",
+  "chars": "an eight-year-old Egyptian girl named Dina in a green dress, at home",
+  "pages": [
+   {
+    "t": "دينا خرجت من الأوضة وسابت النور شغال.",
+    "p": "a lit empty room"
+   },
+   {
+    "t": "ماما شافت الفاتورة وقالت: «النور شغال على الفاضي»",
+    "p": "a mother looking at a bill"
+   },
+   {
+    "t": "دينا بقت تقفل النور لما تخرج.",
+    "p": "a girl switching off a light"
+   },
+   {
+    "t": "الفاتورة قلت شوية في آخر الشهر.",
+    "p": "a family looking at a bill"
+   },
+   {
+    "t": "عرفت إن قفل حاجة مش محتاجها بيساعد الكل.",
+    "p": "a girl smiling in a room"
+   }
+  ]
+ },
+ {
+  "id": "help-clean-class",
+  "title": "نضف الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "الفصل نضيف لما الكل يساعد",
+  "chars": "a nine-year-old Egyptian boy named Tamer in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "آخر اليوم الفصل كان مليان ورق وقشر.",
+    "p": "a messy classroom"
+   },
+   {
+    "t": "المعلمة كانت بتنضف لوحدها والتلاميذ خارجين.",
+    "p": "a teacher cleaning alone"
+   },
+   {
+    "t": "تامر رجع وقال: «أنا أساعدك»",
+    "p": "a boy holding a bin"
+   },
+   {
+    "t": "شال الورق ورتب الكراسي مع المعلمة.",
+    "p": "a boy and a teacher tidying"
+   },
+   {
+    "t": "المعلمة شكرته، وعرف إن الفصل بيبقى نضيف لما الكل يساعد.",
+    "p": "a boy smiling in a clean classroom"
+   }
+  ]
+ }
+]

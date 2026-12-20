@@ -10190,5 +10190,435 @@ var STORIES=[
    }
   ],
   "audio": "audio/quiet-library.mp3"
+ },
+ {
+  "id": "share-toy",
+  "title": "لعبتي لصاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ef6c00",
+  "moral": "اللعبة بتكبر لما تلعبها مع حد",
+  "cover": "img/share-toy/cover.webp",
+  "thumb": "img/share-toy/thumb.webp",
+  "pages": [
+   {
+    "t": "باسم كان بيلعب بعربيته لوحده، وصاحبه قاعد بيبص.",
+    "b": null,
+    "img": "img/share-toy/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "باسم فكّر: لو لعبنا مع بعض هتبقى أحلى.",
+    "b": "تعالى نلعب",
+    "img": "img/share-toy/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لعبوا مع بعض، وكل واحد كان بيجري بالعربية شوية.",
+    "b": null,
+    "img": "img/share-toy/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الوقت عدّي بسرعة، ومفيش خناق.",
+    "b": "دورك",
+    "img": "img/share-toy/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "باسم عرف إن اللعبة بتكبر لما تلعبها مع حد.",
+    "b": null,
+    "img": "img/share-toy/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-toy.mp3"
+ },
+ {
+  "id": "noise-neighbor",
+  "title": "صوتنا للجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔇",
+  "color": "#546e7a",
+  "moral": "جيرانك بيسمعوك، فخلي صوتك محترم",
+  "cover": "img/noise-neighbor/cover.webp",
+  "thumb": "img/noise-neighbor/thumb.webp",
+  "pages": [
+   {
+    "t": "هاني وأصحابه كانوا بيلعبوا كورة في الصالة بصوت عالي.",
+    "b": null,
+    "img": "img/noise-neighbor/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «الجيران تحتنا بيسمعوا، والبيبي بتاعهم بينام»",
+    "b": "الجيران بيسمعوا",
+    "img": "img/noise-neighbor/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "هاني وأصحابه نزلوا يلعبوا في الشارع.",
+    "b": null,
+    "img": "img/noise-neighbor/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الجار قابله وقاله: «شكرًا يا هاني، البيبي نام»",
+    "b": "شكرًا يا هاني",
+    "img": "img/noise-neighbor/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الاحترام مش كلام، ده صوت واطي ووقت مناسب.",
+    "b": null,
+    "img": "img/noise-neighbor/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/noise-neighbor.mp3"
+ },
+ {
+  "id": "help-dad",
+  "title": "أساعد بابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛠️",
+  "color": "#6d4c41",
+  "moral": "المساعدة مش مخصوصة على حد",
+  "cover": "img/help-dad/cover.webp",
+  "thumb": "img/help-dad/thumb.webp",
+  "pages": [
+   {
+    "t": "بابا كان بيركّب رف في الحيطة لوحده.",
+    "b": null,
+    "img": "img/help-dad/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "شيماء وقفت وقالت: «أنا أقدر أمسك المسمار»",
+    "b": "أقدر أساعد",
+    "img": "img/help-dad/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "شيماء مسكت المسمار، وبابا ثبّت الرف.",
+    "b": null,
+    "img": "img/help-dad/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الرف طلع مستوي، وبابا قال: «عملناها سوا»",
+    "b": "عملناها سوا",
+    "img": "img/help-dad/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن المساعدة مش مخصوصة على حد.",
+    "b": null,
+    "img": "img/help-dad/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-dad.mp3"
+ },
+ {
+  "id": "clean-shoes",
+  "title": "جزمة نضيفة",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#7cb342",
+  "moral": "الاهتمام بالتفاصيل بيدل على شخصيتك",
+  "cover": "img/clean-shoes/cover.webp",
+  "thumb": "img/clean-shoes/thumb.webp",
+  "pages": [
+   {
+    "t": "مجدى كان بيروح المدرسة وجزمته مليانة تراب.",
+    "b": null,
+    "img": "img/clean-shoes/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه قاله: «جزمتك وسخة» وخاف يضحكوا عليه.",
+    "b": "جزمتك وسخة",
+    "img": "img/clean-shoes/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "مجدى بقى ينضّف جزمته كل مسا بفرشاة صغيرة.",
+    "b": null,
+    "img": "img/clean-shoes/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم دخل الفصل وجزمته لامعة.",
+    "b": "شكلها حلو",
+    "img": "img/clean-shoes/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الاهتمام بالتفاصيل بيدل على شخصيتك.",
+    "b": null,
+    "img": "img/clean-shoes/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clean-shoes.mp3"
+ },
+ {
+  "id": "polite-refuse",
+  "title": "لأ من غير زعل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙅",
+  "color": "#00838f",
+  "moral": "الرفض بأدب بيحفظ الصداقة",
+  "cover": "img/polite-refuse/cover.webp",
+  "thumb": "img/polite-refuse/thumb.webp",
+  "pages": [
+   {
+    "t": "صحاب دينا عرضوا عليها يلعبوا في وقت الواجب.",
+    "b": null,
+    "img": "img/polite-refuse/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "دينا كانت عايزة تلعب، بس عندها واجب.",
+    "b": "عندي واجب",
+    "img": "img/polite-refuse/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالت: «مش هينفع دلوقتي، بعد نص ساعة أجي»",
+    "b": "بعد نص ساعة",
+    "img": "img/polite-refuse/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "خلصت واجبها ونزلت، ولعبوا كلهم.",
+    "b": null,
+    "img": "img/polite-refuse/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الرفض بأدب بيحفظ الصداقة.",
+    "b": null,
+    "img": "img/polite-refuse/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/polite-refuse.mp3"
+ },
+ {
+  "id": "sleep-early-school",
+  "title": "نوم بدري",
+  "cat": "تعليمي",
+  "emoji": "😴",
+  "color": "#3949ab",
+  "moral": "النوم بدري بيخلي الصبح سهل",
+  "cover": "img/sleep-early-school/cover.webp",
+  "thumb": "img/sleep-early-school/thumb.webp",
+  "pages": [
+   {
+    "t": "شريف كان بيسهر على التابلت، وبعدين يبقى تعبان الصبح.",
+    "b": null,
+    "img": "img/sleep-early-school/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اقفل التابلت الساعة تسعة، الصبح هيبقى أسهل»",
+    "b": "الساعة تسعة",
+    "img": "img/sleep-early-school/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "شريف جرّب ينام بدري، صحى من نفسه قبل المنبه.",
+    "b": null,
+    "img": "img/sleep-early-school/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "فطر وخرج في وقته، ودخل الفصل صاحي.",
+    "b": "صاحي ونشيط",
+    "img": "img/sleep-early-school/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الليل للراحة، والنهار للشغل واللعب.",
+    "b": null,
+    "img": "img/sleep-early-school/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/sleep-early-school.mp3"
+ },
+ {
+  "id": "honest-grade",
+  "title": "درجة مش من حقي",
+  "cat": "قيم وأخلاق",
+  "emoji": "📊",
+  "color": "#6a1b9a",
+  "moral": "الدرجة اللي مش من حقك مش هتفرحك",
+  "cover": "img/honest-grade/cover.webp",
+  "thumb": "img/honest-grade/thumb.webp",
+  "pages": [
+   {
+    "t": "المعلمة غلطت وحسبت لعادل درجة زيادة.",
+    "b": null,
+    "img": "img/honest-grade/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عادل فرح في الأول، وبعدين حس إنه مش مرتاح.",
+    "b": "مش مرتاح",
+    "img": "img/honest-grade/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "راح للمعلمة وقالها: «الدرجة دي زيادة»",
+    "b": "الدرجة دي زيادة",
+    "img": "img/honest-grade/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة صحّحت الدرجة وشكرته قدام الفصل.",
+    "b": null,
+    "img": "img/honest-grade/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عادل حس بفرحة أكبر من الدرجة نفسها.",
+    "b": null,
+    "img": "img/honest-grade/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/honest-grade.mp3"
+ },
+ {
+  "id": "help-elder-street",
+  "title": "شنطة تقيلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#8e24aa",
+  "moral": "مساعدة الكبار في الشارع واجب صغير",
+  "cover": "img/help-elder-street/cover.webp",
+  "thumb": "img/help-elder-street/thumb.webp",
+  "pages": [
+   {
+    "t": "ياسمين شافت ست كبيرة شايلة شنطة تقيلة على السلم.",
+    "b": null,
+    "img": "img/help-elder-street/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ياسمين قربت وقالت: «أشيلها معاكي؟»",
+    "b": "أشيلها معاكي؟",
+    "img": "img/help-elder-street/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "شالوا الشنطة سوا لحد باب الشقة.",
+    "b": null,
+    "img": "img/help-elder-street/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الست دعتلها وقالت: «ربنا يخليكي»",
+    "b": "ربنا يخليكي",
+    "img": "img/help-elder-street/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ياسمين عرفت إن المساعدة مالهاش سن.",
+    "b": null,
+    "img": "img/help-elder-street/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-elder-street.mp3"
+ },
+ {
+  "id": "keep-secret",
+  "title": "سر صاحبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤐",
+  "color": "#00897b",
+  "moral": "سر صاحبك أمانة",
+  "cover": "img/keep-secret/cover.webp",
+  "thumb": "img/keep-secret/thumb.webp",
+  "pages": [
+   {
+    "t": "صاحب طارق حكاه سر، وقاله: «متقولش لحد»",
+    "b": null,
+    "img": "img/keep-secret/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق حس إنه عايز يحكي لصحابه التانيين.",
+    "b": "أقوله؟",
+    "img": "img/keep-secret/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "افتكر إن صاحبه ائتمنه، وسكت.",
+    "b": null,
+    "img": "img/keep-secret/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه عرف إنه مبيحكيش، وبقى يثق فيه أكتر.",
+    "b": "بثق فيك",
+    "img": "img/keep-secret/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق عرف إن السر أمانة، مش حكاية تتقال.",
+    "b": null,
+    "img": "img/keep-secret/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/keep-secret.mp3"
+ },
+ {
+  "id": "wash-veg",
+  "title": "غسل الخضار",
+  "cat": "تعليمي",
+  "emoji": "🥕",
+  "color": "#ef6c00",
+  "moral": "الخضار محتاج غسل قبل الأكل",
+  "cover": "img/wash-veg/cover.webp",
+  "thumb": "img/wash-veg/thumb.webp",
+  "pages": [
+   {
+    "t": "آية كانت بتاخد طماطم وتاكلها على طول من غير غسل.",
+    "b": null,
+    "img": "img/wash-veg/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «عليها تراب وجراثيم، اغسليها الأول»",
+    "b": "اغسليها الأول",
+    "img": "img/wash-veg/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "آية غسلت الطماطم والخيار في الماية.",
+    "b": null,
+    "img": "img/wash-veg/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى الأكل طعمه أحلى وهي مطمنة.",
+    "b": "نضيفة",
+    "img": "img/wash-veg/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الغسل خطوة صغيرة بتحمي صحة كبيرة.",
+    "b": null,
+    "img": "img/wash-veg/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wash-veg.mp3"
  }
 ];

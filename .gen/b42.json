@@ -1,0 +1,167 @@
+[
+ {
+  "id": "brave-doctor",
+  "title": "الحقنة مش وحشة",
+  "cat": "تعليمي",
+  "emoji": "💉",
+  "color": "#0288d1",
+  "moral": "الخوف قبل الحقنة أكبر من الحقنة",
+  "chars": "a seven-year-old Egyptian girl named Hala in a pink t-shirt, at a clinic",
+  "pages": [
+   {
+    "t": "هالة كانت خايفة من الحقنة وعيطت قبل ما تدخل.",
+    "p": "a girl crying in a clinic waiting room"
+   },
+   {
+    "t": "الدكتور قال: «هعدّ لتلاتة، وخلاص»",
+    "b": "لتلاتة وخلاص",
+    "p": "a doctor preparing a syringe in a clinic"
+   },
+   {
+    "t": "هالة مسكت إيد ماما وقفلت عينها.",
+    "p": "a girl holding her mother's hand at a clinic"
+   },
+   {
+    "t": "خلصت بسرعة، وهالة قالت: «دي مش وحشة خالص»",
+    "b": "مش وحشة!",
+    "p": "the girl smiling after the injection"
+   },
+   {
+    "t": "عرفت إن الخوف قبل الحاجة أكبر من الحاجة نفسها.",
+    "p": "the girl walking out of the clinic happily"
+   }
+  ]
+ },
+ {
+  "id": "help-old-book",
+  "title": "كتاب قديم",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#795548",
+  "moral": "الحاجة القديمة ممكن تفيد حد تاني",
+  "chars": "a nine-year-old Egyptian boy named Nour in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "نور كان عنده كتب قديمة خلصها ومش محتاجها.",
+    "p": "a stack of old books on a shelf in a bedroom"
+   },
+   {
+    "t": "ماما قالت: «فيه مكتبة بتاخد الكتب وتديها لناس محتاجة»",
+    "b": "ناس محتاجة",
+    "p": "a mother talking with her son about books"
+   },
+   {
+    "t": "نور رتّب الكتب في كرتونة وحملها للمكتبة.",
+    "p": "a boy carrying a box of books into a library"
+   },
+   {
+    "t": "أمين المكتبة شكره وقال إن في أطفال هتفرح بيهم.",
+    "b": "هتفرح بيهم",
+    "p": "a librarian receiving books from a boy"
+   },
+   {
+    "t": "عرف إن الحاجة اللي مش محتاجها ممكن تكون كنز لحد تاني.",
+    "p": "the boy smiling and putting an empty box away"
+   }
+  ]
+ },
+ {
+  "id": "polite-bus",
+  "title": "أدب الأتوبيس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚍",
+  "color": "#455a64",
+  "moral": "الأتوبيس مكان مشترك، والذوق بيمشي فيه",
+  "chars": "an eight-year-old Egyptian girl named Mona in a yellow dress, on a bus",
+  "pages": [
+   {
+    "t": "منى كانت بتحط شنطتها على الكرسي اللي جنبها في الأتوبيس.",
+    "p": "a girl with her bag on the seat beside her on a bus"
+   },
+   {
+    "t": "المواصلات بقت زحمة، وست واقفة.",
+    "b": "مفيش مكان",
+    "p": "a crowded bus with a woman standing"
+   },
+   {
+    "t": "منى شالت شنطتها وقالت: «اتفضلي اقعدي»",
+    "b": "اتفضلي",
+    "p": "a girl giving her seat to a woman on a bus"
+   },
+   {
+    "t": "الست شكرتها وقعدت، ومنى وقفت وهي مرتاحة.",
+    "p": "a woman sitting while the girl stands on a bus"
+   },
+   {
+    "t": "عرفت إن الكرسي بيتعب لو قعد عليه حد محتاجه.",
+    "p": "the girl smiling by the bus door"
+   }
+  ]
+ },
+ {
+  "id": "no-argue-price",
+  "title": "السعر الصح",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏷️",
+  "color": "#e64a19",
+  "moral": "الغلط في السعر مش رزق",
+  "chars": "a nine-year-old Egyptian boy named Ashraf in a blue t-shirt, at a kiosk",
+  "pages": [
+   {
+    "t": "أشرف اشترى حاجة، والبياع حسبله سعر أقل بالغلط.",
+    "p": "a boy at a kiosk paying for a snack"
+   },
+   {
+    "t": "أشرف فرح، بس بعدين افتكر إن ده مش عدل.",
+    "b": "ده مش عدل",
+    "p": "the boy holding change and thinking"
+   },
+   {
+    "t": "رجع للبياع وقاله: «انت حسبتلي أقل»",
+    "b": "حسبتلي أقل",
+    "p": "the boy talking to a shopkeeper at a kiosk"
+   },
+   {
+    "t": "البياع شكره وقال: «ربنا يبارك فيك»",
+    "p": "a shopkeeper smiling and thanking the boy"
+   },
+   {
+    "t": "أشرف عرف إن الغلط في السعر مش رزق.",
+    "p": "the boy walking away with his snack"
+   }
+  ]
+ },
+ {
+  "id": "wash-after-toilet",
+  "title": "غسل الإيد بعد الحمام",
+  "cat": "تعليمي",
+  "emoji": "🚻",
+  "color": "#00897b",
+  "moral": "خطوة صغيرة بتحميك إنت وكل البيت",
+  "chars": "a six-year-old Egyptian boy named Zaki in a red t-shirt, and his father",
+  "pages": [
+   {
+    "t": "زكي كان بيطلع من الحمام على طول من غير غسل.",
+    "p": "a boy leaving a bathroom without washing hands"
+   },
+   {
+    "t": "بابا قاله: «اغسل إيديك بالصابون كل مرة»",
+    "b": "كل مرة",
+    "p": "a father showing his son the sink in a bathroom"
+   },
+   {
+    "t": "زكي بقى يغسل إيديه ويعدّ لحد عشرين.",
+    "p": "a boy washing his hands with soap"
+   },
+   {
+    "t": "معدته بقت مرتاحة، ومحدش في البيت مرض.",
+    "b": "محدش مرض",
+    "p": "the boy drying his hands at a towel"
+   },
+   {
+    "t": "عرف إن خطوة صغيرة بتحمي كل البيت.",
+    "p": "the boy smiling at the bathroom door"
+   }
+  ]
+ }
+]

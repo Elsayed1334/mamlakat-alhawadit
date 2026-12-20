@@ -1,0 +1,167 @@
+[
+ {
+  "id": "say-thanks-food",
+  "title": "شكر الأكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "شكر اللي عمل الأكل بيفرحه",
+  "chars": "a seven-year-old Egyptian girl named Nour in a blue dress, at the dinner table",
+  "pages": [
+   {
+    "t": "نور كانت بتاكل وتقوم من غير كلمة.",
+    "p": "a girl leaving a dinner table without speaking"
+   },
+   {
+    "t": "ماما قالت: «ماما تعبت في الأكل، قوليها شكرًا»",
+    "b": "قوليها شكرًا",
+    "p": "a mother talking to her daughter in a kitchen"
+   },
+   {
+    "t": "نور رجعت وقالت: «شكرًا يا ماما، الأكل جميل»",
+    "b": "الأكل جميل",
+    "p": "a girl thanking her mother at the table"
+   },
+   {
+    "t": "ماما ابتسمت وحسّت إن تعبها راح.",
+    "p": "a mother smiling while serving food"
+   },
+   {
+    "t": "نور عرفت إن كلمة شكر بترجع لحد تعب عشانها.",
+    "p": "the girl helping clear the table"
+   }
+  ]
+ },
+ {
+  "id": "no-laugh-fall",
+  "title": "متضحكش على اللي وقع",
+  "cat": "قيم وأخلاق",
+  "emoji": "😔",
+  "color": "#c62828",
+  "moral": "الضحك على حد بيوجعه أكتر من الوقعة",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a green t-shirt, in a school yard",
+  "pages": [
+   {
+    "t": "زميل تارق وقع في الفسحة، والناس ضحكوا.",
+    "p": "a child falling in a school yard while others laugh"
+   },
+   {
+    "t": "تارق كان هيضحك معاهم، بس شاف وشه زعلان.",
+    "b": "وشه زعلان",
+    "p": "a boy sitting on the ground looking hurt"
+   },
+   {
+    "t": "راحله ومد إيده وساعده يقف.",
+    "b": "تعال",
+    "p": "a boy helping a fallen classmate to stand"
+   },
+   {
+    "t": "الزميل شكره، والضحك وقف.",
+    "p": "two boys walking together in the yard"
+   },
+   {
+    "t": "تارق عرف إن الضحك على حد بيوجعه أكتر من الوقعة.",
+    "p": "the boy smiling at his classmate"
+   }
+  ]
+ },
+ {
+  "id": "use-tissue",
+  "title": "منديل في الجيب",
+  "cat": "تعليمي",
+  "emoji": "🤧",
+  "color": "#039be5",
+  "moral": "الجاهزية بتحل نص المشاكل",
+  "chars": "a seven-year-old Egyptian girl named Salma in a purple t-shirt",
+  "pages": [
+   {
+    "t": "سلمى كانت بتحتاج منديل كل مرة ومش بتلاقي.",
+    "p": "a girl with a runny nose searching her pockets"
+   },
+   {
+    "t": "ماما قالت: «حطي منديل في جيبك كل صبح»",
+    "b": "منديل في جيبك",
+    "p": "a mother putting a tissue pack in her daughter's pocket"
+   },
+   {
+    "t": "سلمى بقت تحط منديلين في شنطتها.",
+    "p": "a girl putting tissues into her school bag"
+   },
+   {
+    "t": "في يوم عطس، وطلعت المنديل بسرعة.",
+    "b": "جاهز",
+    "p": "the girl using a tissue in class"
+   },
+   {
+    "t": "عرفت إن الجاهزية بتحل نص المشاكل قبل ما تحصل.",
+    "p": "the girl smiling and putting tissues back in her bag"
+   }
+  ]
+ },
+ {
+  "id": "help-carry-bags",
+  "title": "أساعد في البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#5c6bc0",
+  "moral": "البصيرة الصغيرة بتبني بيت",
+  "chars": "a seven-year-old Egyptian boy named Fady in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيقعد يتفرج على التليفزيون وماما شغالة.",
+    "p": "a boy watching television while his mother cleans"
+   },
+   {
+    "t": "ماما قالت: «شوف إيه اللي محتاج مساعدة»",
+    "b": "شوف اللي محتاج",
+    "p": "a mother talking to her son in a living room"
+   },
+   {
+    "t": "فادي رفع الفرش، ورمى الزبالة، ورتّب الجزمة.",
+    "p": "a boy tidying a room at home"
+   },
+   {
+    "t": "خلصوا مع بعض بسرعة، وقعدوا يستريحوا.",
+    "b": "خلصنا",
+    "p": "a mother and son sitting together resting"
+   },
+   {
+    "t": "عرف إن البصيرة الصغيرة بتبني بيت.",
+    "p": "the boy smiling at his mother"
+   }
+  ]
+ },
+ {
+  "id": "no-litter-window",
+  "title": "متبدش من الشباك",
+  "cat": "تعليمي",
+  "emoji": "🪟",
+  "color": "#6d4c41",
+  "moral": "اللي بيرميه من الشباك بيأذي اللي تحت",
+  "chars": "an eight-year-old Egyptian boy named Ramy in a blue t-shirt, at a window",
+  "pages": [
+   {
+    "t": "رامي كان بيرمي منديل من الشباك على الأرض.",
+    "p": "a boy dropping a tissue from a window"
+   },
+   {
+    "t": "بابا قاله: «اللي تحت هيتوسخ، وده مش أدب»",
+    "b": "اللي تحت",
+    "p": "a father talking to his son by a window"
+   },
+   {
+    "t": "رامي نزل وجاب سلة وحطها جنب الشباك.",
+    "p": "a boy carrying a small bin to a window"
+   },
+   {
+    "t": "بقى يرمي الزبالة في السلة، والأرض تحت بقت نضيفة.",
+    "b": "في السلة",
+    "p": "the boy putting rubbish in a bin"
+   },
+   {
+    "t": "عرف إن اللي بيرميه من فوق بيأذي اللي تحت.",
+    "p": "the boy smiling by the window"
+   }
+  ]
+ }
+]

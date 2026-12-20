@@ -1,0 +1,162 @@
+[
+ {
+  "id": "static-salt-pepper",
+  "title": "الملح والفلفل",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#6d4c41",
+  "moral": "الكهربا الساكنة بتشد الحاجات الخفيفة",
+  "chars": "a nine-year-old Egyptian boy named Bahgat in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "بهجت خلط ملح وفلفل على ورقة.",
+    "p": "salt and pepper mixed on paper"
+   },
+   {
+    "t": "دلك مشط بلاستيك في شعره وقرّبه من الخليط.",
+    "p": "a comb rubbed on hair near pepper"
+   },
+   {
+    "t": "الفلفل طار على المشط، والملح فضل مكانه.",
+    "b": "الفلفل طار!",
+    "p": "pepper jumping to a comb"
+   },
+   {
+    "t": "بابا قال: «الفلفل أخف، فالكهربا الساكنة شالته»",
+    "p": "a father explaining static electricity"
+   },
+   {
+    "t": "عرف إن الكهربا الساكنة بتفرّق بين حاجتين مختلطين.",
+    "p": "a boy smiling with a comb"
+   }
+  ]
+ },
+ {
+  "id": "water-flow-slope",
+  "title": "المية بتمشي",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتمشي من العالي للواطي",
+  "chars": "an eight-year-old Egyptian girl named Nagat in a purple dress, at home",
+  "pages": [
+   {
+    "t": "نجاة حطت لوح خشب مايل وحطت عليه مية.",
+    "p": "water on a tilted wooden board"
+   },
+   {
+    "t": "المية مشيت في اتجاه الميل.",
+    "p": "water flowing down a slope"
+   },
+   {
+    "t": "لما غيّرت الميل، المية غيّرت طريقها.",
+    "b": "غيّر الاتجاه",
+    "p": "water changing direction"
+   },
+   {
+    "t": "بابا قال: «المية دايمًا بتمشي من العالي للواطي»",
+    "p": "a father explaining water flow"
+   },
+   {
+    "t": "عرفت إن الميل هو اللي بيحدد الطريق.",
+    "p": "a girl smiling at her board"
+   }
+  ]
+ },
+ {
+  "id": "paper-towel-absorb",
+  "title": "المنشفة والكيس",
+  "cat": "علم",
+  "emoji": "🧻",
+  "color": "#00838f",
+  "moral": "كل حاجة ليها قدرة مختلفة على الشرب",
+  "chars": "a seven-year-old Egyptian boy named Khamis in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "خميس حط نقطة مية على منشفة ورقية وعلى كيس بلاستيك.",
+    "p": "water drops on paper and plastic"
+   },
+   {
+    "t": "المنشفة شربت النقطة، والبلاستيك سابها مكانها.",
+    "b": "المنشفة شربت",
+    "p": "water absorbed by a paper towel"
+   },
+   {
+    "t": "سأل: «ليه الاتنين مش زي بعض؟»",
+    "p": "a boy looking at two materials"
+   },
+   {
+    "t": "بابا قال: «المنشفة فيها مسام بتسحب المية، والبلاستيك مقفول»",
+    "p": "a father explaining absorption"
+   },
+   {
+    "t": "عرف إن الشكل الداخلي بيفرق في اللي بيحصل.",
+    "p": "a boy smiling at his test"
+   }
+  ]
+ },
+ {
+  "id": "seed-needs-water",
+  "title": "بذرة من غير مية",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "البذرة من غير مية مش بتنبت",
+  "chars": "an eight-year-old Egyptian girl named Alaa in a green dress, at home",
+  "pages": [
+   {
+    "t": "علاء حطت بذرتين، واحدة في قطن مبلول وواحدة في قطن ناشف.",
+    "p": "two seeds, one on wet cotton and one on dry"
+   },
+   {
+    "t": "بعد خمس أيام، بتاعة القطن المبلول طلعت.",
+    "b": "طلعت!",
+    "p": "a sprout on wet cotton"
+   },
+   {
+    "t": "بتاعة القطن الناشف فضلت زي ما هي.",
+    "p": "a seed on dry cotton unchanged"
+   },
+   {
+    "t": "بابا قال: «البذرة بتصحى بالميّة»",
+    "p": "a father explaining seed germination"
+   },
+   {
+    "t": "عرفت إن المية هي اللي بتبدأ الحياة.",
+    "p": "a girl comparing two seeds"
+   }
+  ]
+ },
+ {
+  "id": "cd-rainbow",
+  "title": "قوس قزح على الحيطة",
+  "cat": "علم",
+  "emoji": "💿",
+  "color": "#c2185b",
+  "moral": "السطح اللامع بيفصّل الضوء",
+  "chars": "a nine-year-old Egyptian boy named Momen in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "مؤمن حط سي دي قدام ضوء الشمس ولفّه.",
+    "p": "a CD reflecting sunlight"
+   },
+   {
+    "t": "على الحيطة ظهرت ألوان قوس قزح.",
+    "b": "ألوان!",
+    "p": "rainbow colours on a wall"
+   },
+   {
+    "t": "سأل: «إزاي السي دي بيعمل كده؟»",
+    "p": "a boy holding a CD"
+   },
+   {
+    "t": "بابا قال: «خطوط السي دي بتفصل الضوء لألوانه»",
+    "p": "a father explaining a CD rainbow"
+   },
+   {
+    "t": "عرف إن في أسطح بتفرّق الضوء من غير ما نلمسها.",
+    "p": "a boy smiling at a CD"
+   }
+  ]
+ }
+]

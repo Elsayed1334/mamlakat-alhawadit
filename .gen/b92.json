@@ -1,0 +1,162 @@
+[
+ {
+  "id": "no-food-in-room",
+  "title": "الأكل في المطبخ",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#c62828",
+  "moral": "الأكل في مكانه بيحمي البيت من الحشرات",
+  "chars": "a seven-year-old Egyptian girl named Bisan in a green dress, at home",
+  "pages": [
+   {
+    "t": "بيسان كانت بتاخد الأكل وتاكله على السرير.",
+    "p": "a girl eating on a bed"
+   },
+   {
+    "t": "بقايا الأكل فضلت تحت السرير وجابت نمل.",
+    "p": "crumbs and ants under a bed"
+   },
+   {
+    "t": "ماما قالت: «الأكل في المطبخ أو السفرة بس»",
+    "b": "في المطبخ",
+    "p": "a mother talking in a bedroom"
+   },
+   {
+    "t": "بيسان بقت تاكل في مكان الأكل وتشيل طبقها.",
+    "p": "a girl eating at a kitchen table"
+   },
+   {
+    "t": "الأوضة بقت نضيفة، وعرفت إن لكل حاجة مكان.",
+    "p": "a clean bedroom with no food"
+   }
+  ]
+ },
+ {
+  "id": "share-jacket-cold",
+  "title": "اعير جاكيتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧥",
+  "color": "#0277bd",
+  "moral": "دفء صاحبك أهم من شكل جاكيتك",
+  "chars": "an eight-year-old Egyptian boy named Asem in a blue t-shirt, in a school yard on a cold day",
+  "pages": [
+   {
+    "t": "عاصم كان لابس جاكيت، وصاحبه في الفسحة بيرتعش من البرد.",
+    "p": "two boys in a cold school yard"
+   },
+   {
+    "t": "عاصم فكر: لو عريته جاكيتي هبرد أنا.",
+    "p": "a boy thinking while holding his jacket"
+   },
+   {
+    "t": "قال: «خد الجاكيت لحد ما الحصة تبدأ»",
+    "b": "خد الجاكيت",
+    "p": "a boy giving his jacket to a friend"
+   },
+   {
+    "t": "صاحبه دفي وشكره، وفي الحصة رجّعه له.",
+    "p": "two boys in a classroom"
+   },
+   {
+    "t": "عرف إن الدفء اللي بيديه بيحمي صحبة.",
+    "p": "two boys smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "hold-baby-careful",
+  "title": "شيل البيبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👶",
+  "color": "#6a1b9a",
+  "moral": "الصغير في إيدك أمانة",
+  "chars": "an eight-year-old Egyptian boy named Maged in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماجد شال ابن خالته الصغير وهو بيجري.",
+    "p": "a boy carrying a baby while moving fast"
+   },
+   {
+    "t": "البيبي خاف وبكى، وماما جرت عليه.",
+    "p": "a baby crying in a boy's arms"
+   },
+   {
+    "t": "ماما قالت: «الشيل بقعدة وسند للراس، ومفيش جري»",
+    "b": "بالراحة",
+    "p": "a mother showing how to hold a baby"
+   },
+   {
+    "t": "ماجد قعد وشال البيبي صح، والبيبي ضحك.",
+    "p": "a boy holding a baby while sitting"
+   },
+   {
+    "t": "عرف إن الصغير في إيده أمانة، مش لعبة.",
+    "p": "a boy smiling with a baby"
+   }
+  ]
+ },
+ {
+  "id": "ask-leave-class",
+  "title": "استأذن قبل ما تخرج",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#00838f",
+  "moral": "الاستئذان بيحفظ نظام الحصة",
+  "chars": "an eight-year-old Egyptian girl named Haneen in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "حنين كانت بتقوم من الحصة وتخرج من غير ما تقول حاجة.",
+    "p": "a girl leaving a classroom without asking"
+   },
+   {
+    "t": "المعلمة كانت بتلف تلاقيها مش موجودة وتقلق.",
+    "p": "a teacher looking around a classroom"
+   },
+   {
+    "t": "المعلمة قالت: «لو محتاجة تخرجي، ارفعي إيدك واستأذني»",
+    "b": "استأذني",
+    "p": "a teacher talking to a girl"
+   },
+   {
+    "t": "حنين بقت ترفع إيدها وتستأذن قبل ما تخرج.",
+    "p": "a girl raising her hand in class"
+   },
+   {
+    "t": "الحصة بقت منظمة، وعرفت إن الاستئذان احترام للكل.",
+    "p": "children in an orderly classroom"
+   }
+  ]
+ },
+ {
+  "id": "put-groceries-away",
+  "title": "رتّب المشتريات",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥫",
+  "color": "#ef6c00",
+  "moral": "الترتيب في المطبخ بيخلي الأكل يعيش",
+  "chars": "an eight-year-old Egyptian girl named Mayada in a yellow dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "ميادة سابت شنط السوق على الأرض في المطبخ.",
+    "p": "grocery bags on a kitchen floor"
+   },
+   {
+    "t": "الخضار دبل والحاجة اللي في التلاجة بوظت.",
+    "p": "wilted vegetables and spoiled food"
+   },
+   {
+    "t": "ماما قالت: «الخضار في التلاجة والعلب في الدولاب»",
+    "b": "في مكانها",
+    "p": "a mother putting groceries away"
+   },
+   {
+    "t": "ميادة بقت ترتّب المشتريات أول ما توصل.",
+    "p": "a girl putting groceries in a fridge"
+   },
+   {
+    "t": "الأكل بقى يعيش أطول، وعرفت إن الترتيب بيوفر فلوس.",
+    "p": "a tidy kitchen with stocked shelves"
+   }
+  ]
+ }
+]

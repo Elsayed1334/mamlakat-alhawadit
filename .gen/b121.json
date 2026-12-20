@@ -1,0 +1,126 @@
+[
+ {
+  "id": "sun-melt-chocolate",
+  "title": "الشوكولاتة والشمس",
+  "cat": "علم",
+  "emoji": "🍫",
+  "color": "#6d4c41",
+  "moral": "السخونة بتغيّر شكل الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Huda in a pink dress, at home",
+  "pages": [
+   {
+    "t": "هدى سابت قطعة شوكولاتة في الشمس شوية.",
+    "p": "chocolate in the sun"
+   },
+   {
+    "t": "الشوكولاتة سيحت وبقت سايلة.",
+    "p": "melted chocolate"
+   },
+   {
+    "t": "سألت: «الشوكولاتة ساحت ليه؟»",
+    "p": "a girl looking at chocolate"
+   },
+   {
+    "t": "بابا قال: «السخونة بتحوّل الصلب لسايل»",
+    "p": "a father explaining melting"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغيّر شكل الحاجة من غير ما تختفي.",
+    "p": "a girl smiling at chocolate"
+   }
+  ]
+ },
+ {
+  "id": "paper-holds-water",
+  "title": "الورقة والمية",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#1565c0",
+  "moral": "الهوا بيدفع الورقة لفوق",
+  "chars": "a nine-year-old Egyptian girl named Amira in a purple dress, in a kitchen",
+  "pages": [
+   {
+    "t": "أميرة ملأت كوباية مية وحطّت ورقة فوقها وقلبتها.",
+    "p": "a glass of water with paper on top"
+   },
+   {
+    "t": "المية ما وقعتش والورقة لزقت في الكوباية.",
+    "p": "an upside-down glass of water"
+   },
+   {
+    "t": "سألت: «المية ليه ما وقعتش؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "بابا قال: «الهوا بره بيدفع الورقة لفوق، فبتمسك المية»",
+    "p": "a father explaining air pressure"
+   },
+   {
+    "t": "عرفت إن الهوا ليه قوة حتى لو مش بنشوفه.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "two-mirror-repeat",
+  "title": "مرايتين",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#f9a825",
+  "moral": "الانعكاس بيتكرر بين المرايات",
+  "chars": "a ten-year-old Egyptian boy named Nader in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط مرايتين قدام بعض وشاف صور كتير.",
+    "p": "two mirrors facing each other"
+   },
+   {
+    "t": "الصور كانت بتصغر وتتكرر لآخر المشهد.",
+    "p": "repeated reflections"
+   },
+   {
+    "t": "سأل: «الصور دي كلها جاية منين؟»",
+    "p": "a boy looking in mirrors"
+   },
+   {
+    "t": "بابا قال: «كل مراية بتعكس اللي قدامها، فالانعكاس بيكرر نفسه»",
+    "p": "a father explaining reflection"
+   },
+   {
+    "t": "عرف إن الانعكاس مش صورة واحدة، هو سلسلة.",
+    "p": "a boy smiling at mirrors"
+   }
+  ]
+ },
+ {
+  "id": "seed-light-dark",
+  "title": "بذرة في الضلمة",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "النور بيساعد النبتة تكبر",
+  "chars": "a nine-year-old Egyptian girl named Rana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطّت بذرتين: واحدة على الشباك وواحدة في الدولاب.",
+    "p": "two seeds in different places"
+   },
+   {
+    "t": "بعد أيام، اللي على الشباك طلعت أخضر وقوية.",
+    "p": "a green sprout by a window"
+   },
+   {
+    "t": "اللي في الدولاب طلعت باهتة وضعيفة.",
+    "p": "a pale weak sprout"
+   },
+   {
+    "t": "ماما قالت: «النبتة بتحتاج نور عشان تعمل غذاه»",
+    "p": "a mother explaining light"
+   },
+   {
+    "t": "عرفت إن النور جزء من الأكل عند النبتة.",
+    "p": "a girl smiling at a sprout"
+   }
+  ]
+ }
+]

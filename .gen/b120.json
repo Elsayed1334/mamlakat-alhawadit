@@ -1,0 +1,126 @@
+[
+ {
+  "id": "help-tie-shoes",
+  "title": "اربط جزمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة بتفرق",
+  "chars": "a nine-year-old Egyptian boy named Ziad in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "زياد شاف زميله الصغير مش عارف يربط جزمته.",
+    "p": "a small boy with untied shoes"
+   },
+   {
+    "t": "الزميل كان واقف في الطابور والشوز مفتوح.",
+    "p": "children standing in a school line"
+   },
+   {
+    "t": "زياد قعد على ركبته وربط له الجزمة.",
+    "p": "a boy tying another child's shoes"
+   },
+   {
+    "t": "الزميل شكره وابتسم، وكملوا الطابور سوا.",
+    "p": "two boys walking together"
+   },
+   {
+    "t": "زياد عرف إن مساعدة صغيرة بتفرق في يوم حد.",
+    "p": "a boy smiling in a line"
+   }
+  ]
+ },
+ {
+  "id": "quiet-in-hospital",
+  "title": "هدوء المستشفى",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏥",
+  "color": "#00838f",
+  "moral": "الهدوء في المستشفى جزء من العلاج",
+  "chars": "an eight-year-old Egyptian girl named Shaimaa in a blue dress, at a hospital corridor",
+  "pages": [
+   {
+    "t": "شيماء زارت جدتها في المستشفى وكانت بتتكلم بصوت عالي.",
+    "p": "a girl talking loudly in a hospital"
+   },
+   {
+    "t": "ممرضة قالت بهدوء: «في ناس تعبانة ومحتاجة سكوت»",
+    "p": "a nurse talking quietly"
+   },
+   {
+    "t": "شيماء خفّضت صوتها وقعدت جنب تيتة بهدوء.",
+    "p": "a girl sitting quietly by a bed"
+   },
+   {
+    "t": "تيتة نامت مرتاحة، وشيماء حكت لها بالهمس.",
+    "p": "a girl whispering to her grandmother"
+   },
+   {
+    "t": "عرفت إن الهدوء في المستشفى جزء من العلاج.",
+    "p": "a girl smiling at a hospital bed"
+   }
+  ]
+ },
+ {
+  "id": "dont-waste-bread",
+  "title": "العيش",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍞",
+  "color": "#6d4c41",
+  "moral": "العيش نعمة متكسرهاش",
+  "chars": "a ten-year-old Egyptian boy named Saif in an orange t-shirt, in a street",
+  "pages": [
+   {
+    "t": "سيف لقى نص رغيف عيش في الشارع رماه حد.",
+    "p": "half a loaf of bread on the ground"
+   },
+   {
+    "t": "رفعه وحطه في كيس وقال: «ده أكل»",
+    "p": "a boy picking up bread"
+   },
+   {
+    "t": "ماما قالت: «العيش بيتعب فيه ناس كتير»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سيف بقى ياخد قد أكله ويفضّل الباقي لغيره.",
+    "p": "a boy taking less bread"
+   },
+   {
+    "t": "عرف إن رمي الأكل مش عادي، ده كسر لنعمة.",
+    "p": "a boy smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "listen-before-blame",
+  "title": "اسمع قبل ما تلوم",
+  "cat": "قيم وأخلاق",
+  "emoji": "👂",
+  "color": "#5e35b1",
+  "moral": "اسمع القصة قبل ما تحكم",
+  "chars": "a ten-year-old Egyptian boy named Amir in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لقى كوبايته المكسورة وزعل من أخوه.",
+    "p": "a broken glass on a table"
+   },
+   {
+    "t": "قال له بصوت عالي: «انت كسرتها!»",
+    "p": "a boy pointing at his brother"
+   },
+   {
+    "t": "أخوه قال: «لأ، القطة كسرتها وأنا لميت الشقف»",
+    "p": "a boy explaining"
+   },
+   {
+    "t": "أمير سكت واعتذر لأخوه وقاله: «أسف إني اتسرعت»",
+    "p": "two brothers talking"
+   },
+   {
+    "t": "عرف إن اللوم السريع بيجرح، والسؤال الأول أرحم.",
+    "p": "two brothers smiling"
+   }
+  ]
+ }
+]

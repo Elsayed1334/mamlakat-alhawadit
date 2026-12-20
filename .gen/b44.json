@@ -1,0 +1,167 @@
+[
+ {
+  "id": "share-seat-home",
+  "title": "كرسي لجدو",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6d4c41",
+  "moral": "مكان الكبير بيتحفظ له",
+  "chars": "a seven-year-old Egyptian boy named Amr in a blue t-shirt, at home with his grandfather",
+  "pages": [
+   {
+    "t": "عمرو كان بيقعد على كرسي جدو المريح كل مرة.",
+    "p": "a boy sitting in an armchair while his grandfather stands"
+   },
+   {
+    "t": "جدو كان بيدور على مكان يقعد فيه.",
+    "b": "فين مكاني؟",
+    "p": "an elderly man looking for a place to sit in a living room"
+   },
+   {
+    "t": "عمرو قام بسرعة وقال: «اتفضل يا جدو، ده كرسيك»",
+    "b": "ده كرسيك",
+    "p": "a boy offering his armchair to his grandfather"
+   },
+   {
+    "t": "جدو قعد وضحك وقال: «انت ابن جدع»",
+    "p": "a grandfather smiling as he sits down"
+   },
+   {
+    "t": "عمرو عرف إن مكان الكبير بيتحفظ له من غير ما يطلبه.",
+    "p": "the boy sitting beside his grandfather on a small stool"
+   }
+  ]
+ },
+ {
+  "id": "help-mother-tired",
+  "title": "ماما تعبانة",
+  "cat": "قيم وأخلاق",
+  "emoji": "💗",
+  "color": "#d81b60",
+  "moral": "لما تلاقي حد تعبان، شوف محتاج إيه",
+  "chars": "an eight-year-old Egyptian girl named Heba in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هبة شافت ماما نايمة على الكنبة وشكلها تعبانة.",
+    "p": "a mother resting on a sofa looking tired"
+   },
+   {
+    "t": "هبة ما سألتش، قامت جابت كوباية ماية.",
+    "b": "خدي ماية",
+    "p": "a girl bringing a glass of water to her mother"
+   },
+   {
+    "t": "وقفلت التليفزيون عشان ترتاح.",
+    "p": "a girl switching off a television in a living room"
+   },
+   {
+    "t": "ماما فتحت عينها وقالت: «ربنا يخليكي يا حبيبتي»",
+    "b": "ربنا يخليكي",
+    "p": "a mother smiling at her daughter on the sofa"
+   },
+   {
+    "t": "هبة عرفت إن الاهتمام مش كلام، ده أفعال صغيرة.",
+    "p": "the girl sitting quietly beside her mother"
+   }
+  ]
+ },
+ {
+  "id": "borrow-ask",
+  "title": "قلم أخويا",
+  "cat": "قيم وأخلاق",
+  "emoji": "✒️",
+  "color": "#455a64",
+  "moral": "الاستئذان قبل ما تاخد حاجة",
+  "chars": "a seven-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خد قلم أخوه الكبير من غير ما يستأذن.",
+    "p": "a boy taking a pen from his brother's desk"
+   },
+   {
+    "t": "أخوه دوّر عليه واتضايق.",
+    "b": "فين قلمي؟",
+    "p": "a boy searching his desk looking annoyed"
+   },
+   {
+    "t": "طارق رجّع القلم وقال: «آسف، خدته من غير ما أقول»",
+    "b": "آسف",
+    "p": "a boy returning a pen and apologising"
+   },
+   {
+    "t": "أخوه قاله: «خده بس قوللي الأول»",
+    "p": "a brother talking calmly to his younger brother"
+   },
+   {
+    "t": "طارق عرف إن الاستئذان بيمنع الزعل.",
+    "p": "the two brothers smiling together at a desk"
+   }
+  ]
+ },
+ {
+  "id": "cover-book",
+  "title": "كتابي نضيف",
+  "cat": "تعليمي",
+  "emoji": "📗",
+  "color": "#2e7d32",
+  "moral": "اللي بتحافظ عليه بيفضل معاك",
+  "chars": "an eight-year-old Egyptian girl named Malak in a purple t-shirt, at home",
+  "pages": [
+   {
+    "t": "ملك كانت بتفتح الكتب وهي بتاكل، والصفحات اتوسخت.",
+    "p": "a girl reading a book with food crumbs on the pages"
+   },
+   {
+    "t": "المعلمة قالت: «الكتاب النضيف بيعيش سنين»",
+    "b": "بيعيش سنين",
+    "p": "a teacher showing a clean book to the class"
+   },
+   {
+    "t": "ملك بقت تغسل إيديها قبل ما تقرا، وتحط غلاف.",
+    "p": "a girl covering a book with a paper cover"
+   },
+   {
+    "t": "كتبها فضلت نضيفة لحد آخر السنة.",
+    "b": "زي الجديد",
+    "p": "the girl handing a clean book to her teacher"
+   },
+   {
+    "t": "عرفت إن المحافظة على الحاجة بتخليها معاك أطول.",
+    "p": "the girl putting her books neatly on a shelf"
+   }
+  ]
+ },
+ {
+  "id": "polite-phone-call",
+  "title": "أرد على التليفون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#0288d1",
+  "moral": "أدب التليفون بيوصلك للناس",
+  "chars": "a seven-year-old Egyptian boy named Ziad in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "التليفون رن، وزياد رد وقال: «مين؟»",
+    "p": "a boy answering a phone at home"
+   },
+   {
+    "t": "ماما قالت: «قول السلام عليكم، ومين معايا»",
+    "b": "السلام عليكم",
+    "p": "a mother guiding her son on the phone"
+   },
+   {
+    "t": "زياد بقى يرد بأدب، ويسلّم على اللي بيتكلم.",
+    "p": "a boy talking politely on a phone"
+   },
+   {
+    "t": "خالته اتصلت وقالت: «إيه الأدب ده!»",
+    "b": "إيه الأدب ده",
+    "p": "a woman smiling while talking on a phone"
+   },
+   {
+    "t": "زياد عرف إن التليفون بوصّل صوتك قبل شكلك.",
+    "p": "the boy putting the phone down with a smile"
+   }
+  ]
+ }
+]

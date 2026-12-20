@@ -1,0 +1,157 @@
+[
+ {
+  "id": "bottle-coin-neck",
+  "title": "العملة على الزجاجة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#1565c0",
+  "moral": "الهوا السخن بيتمدد ويدفع",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط عملة على فوهة زجاجة فاضية.",
+    "p": "a coin on a bottle neck"
+   },
+   {
+    "t": "حط إيديه السخنة حوالين الزجاجة، والعملة اتحركت.",
+    "p": "a coin moving on a bottle"
+   },
+   {
+    "t": "سأل: «العملة اتحركت ليه؟»",
+    "p": "a boy looking at a bottle"
+   },
+   {
+    "t": "بابا قال: «الهوا جوه سخن واتمدد ودفع العملة»",
+    "p": "a father explaining warm air"
+   },
+   {
+    "t": "عرف إن الهوا بيتمدد بالسخونة وبيحتاج مكان أكبر.",
+    "p": "a boy smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "ice-thread-salt",
+  "title": "الخيط والتلج",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "الملح بيسيح التلج ويرجع يجمده",
+  "chars": "a nine-year-old Egyptian girl named Aya in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطّت خيط على مكعب تلج ورشّت عليه ملح.",
+    "p": "thread and salt on an ice cube"
+   },
+   {
+    "t": "بعد شوية شالت الخيط، والتلج طلع معاه.",
+    "p": "a thread lifting an ice cube"
+   },
+   {
+    "t": "سألت: «الخيط لزق في التلج إزاي؟»",
+    "p": "a girl looking at an ice cube"
+   },
+   {
+    "t": "ماما قالت: «الملح ساح شوية تلج، وبعدها رجع جمد حوالين الخيط»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن التلج بيسيح ويتجمد تاني في نفس اللحظة.",
+    "p": "a girl smiling with an ice cube"
+   }
+  ]
+ },
+ {
+  "id": "spinning-coin",
+  "title": "العملة بتلف",
+  "cat": "علم",
+  "emoji": "🌀",
+  "color": "#f9a825",
+  "moral": "الدوران بيخلي الحاجة تقف",
+  "chars": "a ten-year-old Egyptian boy named Fady in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي لف عملة على الترابيزة بسرعة.",
+    "p": "a spinning coin"
+   },
+   {
+    "t": "العملة فضلت بتلف وبتلف من غير ما تقع.",
+    "p": "a coin spinning fast"
+   },
+   {
+    "t": "سأل: «العملة ليه مش بتقع وهي بتلف؟»",
+    "p": "a boy watching a coin"
+   },
+   {
+    "t": "بابا قال: «الدوران بيثبتها، ولما يبطأ بتقع»",
+    "p": "a father explaining spinning"
+   },
+   {
+    "t": "عرف إن الحركة بتغيّر توازن الحاجة.",
+    "p": "a boy smiling at a coin"
+   }
+  ]
+ },
+ {
+  "id": "water-bottle-tornado",
+  "title": "الدوامة",
+  "cat": "علم",
+  "emoji": "🌪️",
+  "color": "#0277bd",
+  "moral": "اللف بيعمل شكل في المية",
+  "chars": "a nine-year-old Egyptian girl named Rania in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رانيا ملأت زجاجة مية وسابت فيها هوا وحطتها مقلوبة.",
+    "p": "a bottle of water being turned"
+   },
+   {
+    "t": "لفّت الزجاجة بسرعة، والمية عملت دوامة.",
+    "p": "a whirlpool in a bottle"
+   },
+   {
+    "t": "سألت: «المية عملت شكل حلزوني ليه؟»",
+    "p": "a girl looking at a bottle"
+   },
+   {
+    "t": "ماما قالت: «اللف بيخلي المية تدور، والدوران بيعمل الدوامة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحركة بتعمل أشكال في السوايل.",
+    "p": "a girl smiling at a bottle"
+   }
+  ]
+ },
+ {
+  "id": "puddle-dry",
+  "title": "البركة نشفت",
+  "cat": "تعليمي",
+  "emoji": "💧",
+  "color": "#00838f",
+  "moral": "المية بتطير مع الشمس",
+  "chars": "an eight-year-old Egyptian boy named Amr in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "عمرو شاف بركة مية صغيرة بعد المطرة.",
+    "p": "a puddle in a yard"
+   },
+   {
+    "t": "بعد يوم شمس، البركة اختفت خالص.",
+    "p": "a dry patch on the ground"
+   },
+   {
+    "t": "سأل: «المية راحت فين؟»",
+    "p": "a boy looking at the ground"
+   },
+   {
+    "t": "بابا قال: «المية بتتحول بخار وتطلع في الهوا»",
+    "p": "a father explaining evaporation"
+   },
+   {
+    "t": "عرف إن المية بتطير من غير ما نشوفها.",
+    "p": "a boy smiling in a yard"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-litter-bus",
+  "title": "متكسرش الباص",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "اللي بتوسخه بترجع تلقاه",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, on a bus",
+  "pages": [
+   {
+    "t": "رامي أكل لب في الباص ورمى القشر تحت الكرسي.",
+    "p": "a boy dropping seeds on a bus"
+   },
+   {
+    "t": "اللي جنبه اتضايق ومكانش عارف يحط رجله.",
+    "p": "a passenger looking at a messy floor"
+   },
+   {
+    "t": "السواق قال: «في سلة جنب الباب»",
+    "p": "a bus driver pointing at a bin"
+   },
+   {
+    "t": "رامي لمّ القشر وحطه في السلة.",
+    "p": "a boy picking up litter"
+   },
+   {
+    "t": "عرف إن الباص بيتنضف لما كل واحد يشيل زبالته.",
+    "p": "a boy smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "share-notebook",
+  "title": "كراسة للزميل",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#00897b",
+  "moral": "اللي معاك زيادة ينفع حد محتاج",
+  "chars": "a ten-year-old Egyptian girl named Mona in a blue dress, at school",
+  "pages": [
+   {
+    "t": "منى جابت كراستين في أول السنة.",
+    "p": "two notebooks on a desk"
+   },
+   {
+    "t": "زميلها ما جابش كراسة وكان بيكتب على ورق.",
+    "p": "a boy writing on loose paper"
+   },
+   {
+    "t": "منى قالت: «خد الكراسة دي، أنا معايا تانية»",
+    "p": "a girl giving a notebook"
+   },
+   {
+    "t": "الزميل كتب في كراسة نضيفة وشكرها.",
+    "p": "a boy smiling with a notebook"
+   },
+   {
+    "t": "عرفت إن الحاجة الزيادة بتبقى فرحة عند غيرها.",
+    "p": "a girl smiling at her classmate"
+   }
+  ]
+ },
+ {
+  "id": "wash-vegetables",
+  "title": "اغسل الخضار",
+  "cat": "صحة",
+  "emoji": "🥬",
+  "color": "#2e7d32",
+  "moral": "الغسل بيشيل التراب والجراثيم",
+  "chars": "an eight-year-old Egyptian girl named Nada in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ندى حبت تأكل خيار من غير ما تغسله.",
+    "p": "a cucumber on a table"
+   },
+   {
+    "t": "ماما وقفتها وقالت: «الخضار بيتغسل الأول»",
+    "p": "a mother at a sink"
+   },
+   {
+    "t": "ندى غسلت الخيار بالمية وشوي خل.",
+    "p": "a girl washing vegetables"
+   },
+   {
+    "t": "أكلت بعد الغسل ومعدتها ما تعبتش.",
+    "p": "a girl eating a cucumber"
+   },
+   {
+    "t": "عرفت إن الغسل خطوة صغيرة بتحمي صحتها.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "cross-with-green",
+  "title": "الإشارة",
+  "cat": "أمان",
+  "emoji": "🚦",
+  "color": "#c62828",
+  "moral": "العدّي مع الإشارة بيحميك",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at a crossing",
+  "pages": [
+   {
+    "t": "طارق كان مستعجل وعدّى الشارع والإشارة حمرا.",
+    "p": "a boy crossing on a red light"
+   },
+   {
+    "t": "عربية جت بسرعة وفرملت بصوت عالي.",
+    "p": "a car braking hard"
+   },
+   {
+    "t": "السواق قال: «استنى الإشارة الخضرا»",
+    "p": "a driver talking to a boy"
+   },
+   {
+    "t": "طارق بقى يستنى الإشارة الخضرا كل مرة.",
+    "p": "a boy waiting at a crossing"
+   },
+   {
+    "t": "عرف إن دقيقة استنى بتحمي عمر.",
+    "p": "a boy smiling at a green light"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-bump",
+  "title": "خبطت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#6a1b9a",
+  "moral": "كلمة آسف بتصلح اللي حصل",
+  "chars": "an eight-year-old Egyptian girl named Lamia in a red dress, at school",
+  "pages": [
+   {
+    "t": "لمياء جرت في الممر وخبطت زميلتها والكتب وقعت.",
+    "p": "a girl bumping into a classmate"
+   },
+   {
+    "t": "زميلتها زعلت وبدأت تلم الكتب لوحدها.",
+    "p": "books on a corridor floor"
+   },
+   {
+    "t": "لمياء وقفت وقالت: «آسف، أنا هلم معاكي»",
+    "p": "two girls picking up books"
+   },
+   {
+    "t": "لمّوا الكتب سوا وضحكوا.",
+    "p": "two girls smiling with books"
+   },
+   {
+    "t": "عرفت إن الاعتذار السريع بيمنع الزعل إنه يكبر.",
+    "p": "two girls walking together"
+   }
+  ]
+ }
+]

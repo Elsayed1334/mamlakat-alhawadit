@@ -1,0 +1,161 @@
+[
+ {
+  "id": "share-pencil-class",
+  "title": "قلم زيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#3949ab",
+  "moral": "اللي معاك زيادة ينفع حد محتاجه",
+  "chars": "a nine-year-old Egyptian girl named Amira in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "أميرة كان معاها قلمين في المقلمة.",
+    "p": "two pencils in a pencil case"
+   },
+   {
+    "t": "الزميل اللي جنبها كان بيدوّر على قلم ومش لاقي.",
+    "p": "a boy searching his desk"
+   },
+   {
+    "t": "أميرة قالت: «خد القلم ده، أنا معايا واحد تاني»",
+    "b": "خد",
+    "p": "a girl giving a pencil"
+   },
+   {
+    "t": "الزميل كتب وكمل الواجب وشكرها.",
+    "p": "a boy writing with a pencil"
+   },
+   {
+    "t": "عرفت إن الحاجة الزيادة عندها بتنفع حد محتاجها.",
+    "p": "a girl smiling at her classmate"
+   }
+  ]
+ },
+ {
+  "id": "push-chair-safely",
+  "title": "الكرسي المتحرك",
+  "cat": "أمان",
+  "emoji": "♿",
+  "color": "#1565c0",
+  "moral": "اللي بيساعد بيسأل قبل ما يحرّك",
+  "chars": "a ten-year-old Egyptian boy named Samir in a green t-shirt, at a hospital corridor",
+  "pages": [
+   {
+    "t": "سمير شاف راجل قاعد على كرسي متحرك محتاج يدخل الأسانسير.",
+    "p": "a man in a wheelchair in a corridor"
+   },
+   {
+    "t": "سمير جري يزقّ الكرسي من غير ما يسأل.",
+    "p": "a boy grabbing a wheelchair"
+   },
+   {
+    "t": "الراجل قال: «استنى، اسألني الأول لو محتاج مساعدة»",
+    "p": "a man talking to a boy"
+   },
+   {
+    "t": "سمير سأل: «أقدر أساعدك؟» والراجل قال أه، وزقّه بهدوء.",
+    "p": "a boy pushing a wheelchair"
+   },
+   {
+    "t": "عرف إن المساعدة بتبدأ بسؤال، مش بإيد تتطلع على طول.",
+    "p": "a boy smiling beside an elevator"
+   }
+  ]
+ },
+ {
+  "id": "honest-lost-ball",
+  "title": "الكورة الضايعة",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#2e7d32",
+  "moral": "الصدق بيريّح القلب",
+  "chars": "a nine-year-old Egyptian boy named Mostafa in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "مصطفى لقى كورة في الشارع ومحدش شايفه.",
+    "p": "a football lying in a street"
+   },
+   {
+    "t": "كان نفسه ياخدها، بس افتكر إن حد ممكن يكون بيدوّر عليها.",
+    "p": "a boy holding a ball and thinking"
+   },
+   {
+    "t": "مصطفى سأل العيال في الشارع: «دي كورة مين؟»",
+    "b": "مين صاحبها؟",
+    "p": "a boy asking neighbors"
+   },
+   {
+    "t": "طفل قال: «دي بتاعتي، وقعت مني» وخدها وفرح.",
+    "p": "a child taking back a ball"
+   },
+   {
+    "t": "مصطفى عرف إن الصدق بيريّح القلب أكتر من أي حاجة بياخدها.",
+    "p": "a boy smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "water-plants-neighbor",
+  "title": "زرع الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#00695c",
+  "moral": "اللي بيسقي زرع جاره بيكسب جار",
+  "chars": "an eight-year-old Egyptian girl named Hala in a blue dress, on a balcony",
+  "pages": [
+   {
+    "t": "الجار سافر وقال إن زرعه محتاج مية كل يومين.",
+    "p": "plants on a balcony"
+   },
+   {
+    "t": "هالة شافت الزرع بدأ يدبل بعد يومين.",
+    "p": "wilting plants in pots"
+   },
+   {
+    "t": "هالة قالت: «أنا هسقي الزرع لحد ما يرجع»",
+    "b": "أنا هسقي",
+    "p": "a girl watering plants"
+   },
+   {
+    "t": "الجار رجع ولقى الزرع أخضر وأحلى من الأول.",
+    "p": "green plants on a balcony"
+   },
+   {
+    "t": "شكرها وجاب لها هدية، وعرفت إن خدمة صغيرة بتعمل جار.",
+    "p": "a girl smiling with a neighbor"
+   }
+  ]
+ },
+ {
+  "id": "keep-promise-park",
+  "title": "وعد الحديقة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌳",
+  "color": "#f9a825",
+  "moral": "الوعد بيتقال مرة وبيتعمل",
+  "chars": "a ten-year-old Egyptian boy named Nabil in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "نبيل وعد أخوه الصغير إنهم هيروحوا الحديقة يوم الجمعة.",
+    "p": "two brothers at home"
+   },
+   {
+    "t": "يوم الجمعة صحابه عزموه يلعب كورة في نفس الوقت.",
+    "p": "boys playing football in a street"
+   },
+   {
+    "t": "نبيل افتكر الوعد وقال لصحابه: «أنا وعدت أخويا»",
+    "b": "وعد",
+    "p": "a boy talking to friends"
+   },
+   {
+    "t": "نبيل خد أخوه الحديقة ولعبوا سوا.",
+    "p": "two brothers in a park"
+   },
+   {
+    "t": "أخوه فرح، ونبيل عرف إن الوعد لما بيتنفّذ بيبقى ثقة.",
+    "p": "two brothers smiling in a park"
+   }
+  ]
+ }
+]

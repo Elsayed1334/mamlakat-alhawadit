@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-block-melt-time",
+  "title": "التلج بيسيح إمتى",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "السخونة بتسرّع الذوبان",
+  "chars": "a nine-year-old Egyptian boy named Fares in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فارس حط مكعب تلج في طبق جنب الشباك وحاجة تانية في التلاجة.",
+    "p": "ice cubes in two places"
+   },
+   {
+    "t": "اللي جنب الشباك ساح الأول بكتير.",
+    "p": "ice melting near a window"
+   },
+   {
+    "t": "سأل: «الاتنين نفس التلج، واحد ساح أسرع ليه؟»",
+    "p": "a boy looking at two plates"
+   },
+   {
+    "t": "بابا قال: «الشباك سخن، والسخونة بتسرّع الذوبان»",
+    "p": "a father explaining melting"
+   },
+   {
+    "t": "عرف إن درجة الحرارة بتحدد سرعة التغيير.",
+    "p": "a boy smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-string",
+  "title": "الكوبايات والخيط",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#6a1b9a",
+  "moral": "الاهتزاز بيمشي في الخيط",
+  "chars": "a ten-year-old Egyptian girl named Nashwa in a green dress, at home",
+  "pages": [
+   {
+    "t": "نشوى ربطت كوبايتين بخيط وشدّت الخيط بينهم.",
+    "p": "two cups connected by a string"
+   },
+   {
+    "t": "تكلمت في كوباية، وأخوها سمع صوتها في الكوباية التانية.",
+    "p": "a girl talking into a cup"
+   },
+   {
+    "t": "سألت: «الصوت وصل إزاي من غير ما نكون جنب بعض؟»",
+    "p": "a girl holding a cup"
+   },
+   {
+    "t": "بابا قال: «صوتك بيهز الكوباية، والاهتزاز بيمشي في الخيط»",
+    "p": "a father explaining sound travel"
+   },
+   {
+    "t": "عرفت إن الصوت محتاج حاجة يهزها عشان يوصل.",
+    "p": "a girl smiling with cups"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-evaporate",
+  "title": "الملح والمية",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "المية بتطير والملح بيفضل",
+  "chars": "an eight-year-old Egyptian boy named Galal in a red t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "جلال حط ملح في مية وقلّب لحد ما سيح.",
+    "p": "salt dissolving in a glass"
+   },
+   {
+    "t": "حط الطبق في الشمس يوم كامل.",
+    "p": "a plate of salt water in the sun"
+   },
+   {
+    "t": "المية نشفت وبقى في الطبق ملح أبيض.",
+    "p": "white salt left on a plate"
+   },
+   {
+    "t": "ماما قالت: «المية بتطير مع الشمس، والملح بيفضل مكانه»",
+    "p": "a mother explaining evaporation"
+   },
+   {
+    "t": "عرف إن المية بتطير واللي فيها بيفضل.",
+    "p": "a boy smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "floating-orange-skin",
+  "title": "قشرة البرتقالة",
+  "cat": "علم",
+  "emoji": "🍊",
+  "color": "#ef6c00",
+  "moral": "الهوا اللي جوه بيخلي الحاجة تعوم",
+  "chars": "a nine-year-old Egyptian girl named Sahar in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سحر حطّت برتقالة كاملة في طبق مية، عومت.",
+    "p": "an orange floating in water"
+   },
+   {
+    "t": "شالت القشرة وحطّت البرتقالة من غير قشرة، غطست.",
+    "p": "a peeled orange sinking"
+   },
+   {
+    "t": "سألت: «القشرة بتخليها تعوم إزاي؟»",
+    "p": "a girl looking at two oranges"
+   },
+   {
+    "t": "ماما قالت: «القشرة فيها هوا كتير، والهوا بيخليها خفيفة»",
+    "p": "a mother explaining floating"
+   },
+   {
+    "t": "عرفت إن الهوا اللي جوه الحاجة بيغير وزنها في المية.",
+    "p": "a girl smiling at an orange"
+   }
+  ]
+ },
+ {
+  "id": "rain-window-drops",
+  "title": "نقط الشباك",
+  "cat": "تعليمي",
+  "emoji": "🌧️",
+  "color": "#455a64",
+  "moral": "المية بتتجمع في نقط صغيرة",
+  "chars": "an eight-year-old Egyptian boy named Taha in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "طاهر شاف نقط المية على الشباك بعد المطرة.",
+    "p": "raindrops on a window"
+   },
+   {
+    "t": "النقط الصغيرة كانت بتتجمع وتكبر وتنزل لوحدها.",
+    "p": "drops joining on glass"
+   },
+   {
+    "t": "سأل: «النقط بتكبر إزاي؟»",
+    "p": "a boy watching a window"
+   },
+   {
+    "t": "بابا قال: «النقط بتلم بعضها، ولما تتقل بتنزل»",
+    "p": "a father explaining drops"
+   },
+   {
+    "t": "عرف إن المية بتحب تتجمع في نقط.",
+    "p": "a boy smiling at a window"
+   }
+  ]
+ }
+]

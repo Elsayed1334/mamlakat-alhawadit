@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-objects2",
+  "title": "عد الحاجات",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "العد بيرتب الدنيا",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما قالت لأمير: «عد الأطباق»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "أمير عدهم واحد واحد.",
+    "p": "counting plates"
+   },
+   {
+    "t": "لقى ٦ أطباق.",
+    "p": "six plates"
+   },
+   {
+    "t": "عرف كام واحد هيتغدى.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن العد بيرتب الدنيا.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-label-water",
+  "title": "اقرا لافتة الزجاجة",
+  "cat": "تعليمي",
+  "emoji": "🧴",
+  "color": "#00897b",
+  "moral": "القراية بتحمي",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور لقيت زجاجة على الترابيزة.",
+    "p": "a bottle"
+   },
+   {
+    "t": "قرأت اللافتة ولقت مكتوب «منضف»",
+    "p": "a label"
+   },
+   {
+    "t": "عرفت إنها مش للشرب.",
+    "p": "a girl putting it down"
+   },
+   {
+    "t": "قالت لماما.",
+    "p": "a girl telling her mother"
+   },
+   {
+    "t": "عرفت إن القراية بتحميها.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "write-name-books2",
+  "title": "اكتب اسمك على كتبك",
+  "cat": "تعليمي",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "الاسم بيحفظ الحاجة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "كتب طارق اتلخبطت.",
+    "p": "mixed up books"
+   },
+   {
+    "t": "مكانش مكتوب عليها اسم.",
+    "p": "blank covers"
+   },
+   {
+    "t": "طارق كتب اسمه على كتبه.",
+    "p": "a boy writing his name"
+   },
+   {
+    "t": "بقى يلاقيهم بسرعة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيحفظ الحاجة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-parent-help",
+  "title": "اطلب مساعدة بابا",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل الفهم",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت واقفة في مسألة.",
+    "p": "a stuck girl"
+   },
+   {
+    "t": "خافت تسأل.",
+    "p": "a shy girl"
+   },
+   {
+    "t": "منة قالت: «ممكن تشرحلي؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "بابا شرح وفهمت.",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السؤال بيسهّل الفهم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-count2",
+  "title": "عد الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "العد بيرتب النظر",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رسم أشكال على ورقة.",
+    "p": "shapes on paper"
+   },
+   {
+    "t": "فادي عد الدواير.",
+    "p": "counting circles"
+   },
+   {
+    "t": "لقى ٥ دواير.",
+    "p": "five circles"
+   },
+   {
+    "t": "بقى يعد الأشكال بسرعة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن العد بيرتب النظر.",
+    "p": "a boy at home"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-shoes-brother",
+  "title": "هات جزمة أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة بتفرح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخو أمير كان مستعجل للمدرسة.",
+    "p": "a rushed brother"
+   },
+   {
+    "t": "جزمته كانت في الأوضة التانية.",
+    "p": "a shoe in another room"
+   },
+   {
+    "t": "أمير قال: «أنا أجيبها»",
+    "p": "a boy bringing a shoe"
+   },
+   {
+    "t": "خرج في الميعاد.",
+    "p": "a brother on time"
+   },
+   {
+    "t": "عرف إن خدمة صغيرة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-pen2",
+  "title": "متاخدش قلم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن صاحبها",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت قلم صاحبتها من غير ما تسأل.",
+    "p": "a girl taking a pen"
+   },
+   {
+    "t": "صاحبتها كانت محتاجاه.",
+    "p": "a friend needing it"
+   },
+   {
+    "t": "سلمى رجّعته وقالت: «آسف»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "two girls smiling"
+   },
+   {
+    "t": "عرفت إن الحاجة بإذن صاحبها.",
+    "p": "two girls together"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-library",
+  "title": "اعتذر لو اتأخرت على المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#c62828",
+  "moral": "الوقت بيتحترم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at a library",
+  "pages": [
+   {
+    "t": "طارق اتأخر على ميعاد المكتبة.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "صاحبه استناه.",
+    "p": "a waiting friend"
+   },
+   {
+    "t": "طارق قال: «آسف على التأخير»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "دخلوا واختاروا الكتب.",
+    "p": "two boys with books"
+   },
+   {
+    "t": "عرف إن الوقت بيتحترم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-book-friend2",
+  "title": "شارك كتابك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#ef6c00",
+  "moral": "الكتاب بيتقري أحسن مع صاحب",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيقرا كتاب حكايات.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "صاحبه كان عايز يقرا.",
+    "p": "a friend asking"
+   },
+   {
+    "t": "رامي قال: «خده واقراه»",
+    "p": "a boy sharing a book"
+   },
+   {
+    "t": "صاحبه قرأ ورجّعه.",
+    "p": "a friend returning a book"
+   },
+   {
+    "t": "عرف إن الكتاب أحلى مع صاحب.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-uncle-morning",
+  "title": "صبّح على عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح اليوم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "عمها كان قاعد في الصالة الصبح.",
+    "p": "an uncle in a living room"
+   },
+   {
+    "t": "هنا نزلت من أوضتها.",
+    "p": "a girl coming down"
+   },
+   {
+    "t": "هنا قالت: «صباح الخير يا عمي»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "عمها رد وضحك.",
+    "p": "an uncle smiling"
+   },
+   {
+    "t": "عرفت إن السلام بيفتح اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

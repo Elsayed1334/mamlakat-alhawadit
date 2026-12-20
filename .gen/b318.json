@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-oven2",
+  "title": "متفتحش الفرن",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "الفرن سخن ومش باين",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حاول يفتح الفرن وهو شغال.",
+    "p": "an oven door"
+   },
+   {
+    "t": "السخونة طلعت في وشه.",
+    "p": "hot air"
+   },
+   {
+    "t": "ماما قالت: «الفرن ليا أنا»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد وقعد بعيد.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرفت إن الفرن سخن ومش باين.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-keys",
+  "title": "متلعبش بالمفاتيح",
+  "cat": "أمان",
+  "emoji": "🔑",
+  "color": "#455a64",
+  "moral": "المفاتيح مش لعبة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتلعب بمفاتيح البيت.",
+    "p": "house keys"
+   },
+   {
+    "t": "خدت مفتاح ونسيته في أوضتها.",
+    "p": "a key left behind"
+   },
+   {
+    "t": "ماما قالت: «المفاتيح بتتحط في مكانها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى رجّعتهم في الدرج.",
+    "p": "keys in a drawer"
+   },
+   {
+    "t": "عرفت إن المفاتيح مش لعبة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-head-cold2",
+  "title": "غطي راسك في البرد",
+  "cat": "صحة",
+  "emoji": "🧣",
+  "color": "#6a1b9a",
+  "moral": "الدفا بيبدأ من الراس",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق خرج في برد من غير طاقية.",
+    "p": "a boy without a hat"
+   },
+   {
+    "t": "ودنيه وجعته.",
+    "p": "earache"
+   },
+   {
+    "t": "ماما قالت: «غطي راسك في البرد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق لبس الطاقية ودفا.",
+    "p": "a boy with a hat"
+   },
+   {
+    "t": "عرفت إن الدفا بيبدأ من الراس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-toilet2",
+  "title": "اغسل إيدك بعد الحمام",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0277bd",
+  "moral": "الغسل بيحمي",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور خرجت من الحمام وراحت تاكل.",
+    "p": "a girl going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها بالصابون.",
+    "p": "soapy hands"
+   },
+   {
+    "t": "أكلت وهي مطمنة.",
+    "p": "a girl eating"
+   },
+   {
+    "t": "عرفت إن الغسل بيحميها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-kitchen2",
+  "title": "متجريش في المطبخ",
+  "cat": "أمان",
+  "emoji": "🍳",
+  "color": "#0097a7",
+  "moral": "المطبخ فيه حاجات سخنة",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتجري في المطبخ.",
+    "p": "a girl running in a kitchen"
+   },
+   {
+    "t": "كادت تخبط في حاجة سخنة.",
+    "p": "hot food nearby"
+   },
+   {
+    "t": "ماما قالت: «المطبخ مش ملعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تمشي بهدوء.",
+    "p": "a girl walking calmly"
+   },
+   {
+    "t": "عرفت إن المطبخ فيه حاجات سخنة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-spoon-magnify2",
+  "title": "المعلقة والمية",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#0277bd",
+  "moral": "المية بتكبّر",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط معلقة ورا كوباية مية.",
+    "p": "a spoon behind a glass"
+   },
+   {
+    "t": "شافها أكبر.",
+    "p": "a bigger spoon"
+   },
+   {
+    "t": "سأل: «المعلقة كبرت ليه؟»",
+    "p": "a boy looking"
+   },
+   {
+    "t": "بابا قال: «المية بشكلها بتكبّر اللي وراها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيكبّر الصورة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-paper-slide2",
+  "title": "المغناطيس والمشبك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتزحزح",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشبك على ورق وقرّبت مغناطيس من تحت.",
+    "p": "a clip on paper"
+   },
+   {
+    "t": "المشبك اتزحزح ناحية المغناطيس.",
+    "p": "a clip sliding"
+   },
+   {
+    "t": "سألت: «المشبك اتحرك إزاي؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من الورق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-plastic-bag",
+  "title": "الكيس الشفاف والنور",
+  "cat": "علم",
+  "emoji": "🛍️",
+  "color": "#7b1fa2",
+  "moral": "الشفاف بيعدّي النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كيس شفاف قدام اللمبة.",
+    "p": "a clear bag"
+   },
+   {
+    "t": "النور عدى.",
+    "p": "light passing"
+   },
+   {
+    "t": "حطت كيس غامق، النور اتمنع.",
+    "p": "light blocked"
+   },
+   {
+    "t": "ماما قالت: «الشفاف بيعدّي النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشفافية بتحدد النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-water-spoon2",
+  "title": "الكوباية والمعلقة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "المعدن بينقل الصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق معلقة على كوباية.",
+    "p": "tapping a cup"
+   },
+   {
+    "t": "حط المعلقة على الترابيزة، الصوت وصل أقوى.",
+    "p": "sound through a spoon"
+   },
+   {
+    "t": "سأل: «الصوت وصل أقوى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المعدن بينقل الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بينقل الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cup-light2",
+  "title": "الكوباية والظل",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#f9a825",
+  "moral": "الشفاف ظله خفيف",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت كوباية شفافة قدام اللمبة.",
+    "p": "a clear glass"
+   },
+   {
+    "t": "الظل كان خفيف.",
+    "p": "a faint shadow"
+   },
+   {
+    "t": "حطت كوباية غامقة، الظل غامق.",
+    "p": "a dark shadow"
+   },
+   {
+    "t": "ماما قالت: «الشفاف بيعدّي نور أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشفافية بتحدد الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

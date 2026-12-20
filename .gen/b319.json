@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-cold-warm2",
+  "title": "المية والحرارة",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#0277bd",
+  "moral": "السخن بيتمدد",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية في كوباية لحد علامة.",
+    "p": "water at a mark"
+   },
+   {
+    "t": "سخّنها، المستوى طلع.",
+    "p": "level rising"
+   },
+   {
+    "t": "سأل: «المستوى طلع ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «السخونة بتخلي المية تتمدد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغير الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-paper2",
+  "title": "المغناطيس والورق والمسمار",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من الرقايق",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مسمار على ورقة وقرّبت مغناطيس من تحت.",
+    "p": "a nail on paper"
+   },
+   {
+    "t": "المسمار اتحرك.",
+    "p": "a nail moving"
+   },
+   {
+    "t": "سألت: «المسمار اتحرك إزاي؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من الورقة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-two-bottles",
+  "title": "زجاجتين والنور",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#7b1fa2",
+  "moral": "كل جسم بيمنع نوره",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت زجاجتين قدام اللمبة.",
+    "p": "two bottles"
+   },
+   {
+    "t": "شافت ظلين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "سألت: «ظلين ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «كل زجاجة بتمنع نورها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-tap-water2",
+  "title": "الزجاجة والمية",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "المية بتغير النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على زجاجة فاضية.",
+    "p": "tapping an empty bottle"
+   },
+   {
+    "t": "حط مية وطق تاني، النغمة اتغيرت.",
+    "p": "tapping a full bottle"
+   },
+   {
+    "t": "سأل: «النغمة اتغيرت ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتغير حجم الهوا اللي بيرن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المستوى بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-hand-lamp2",
+  "title": "الإيد والظل",
+  "cat": "علم",
+  "emoji": "✋",
+  "color": "#f9a825",
+  "moral": "الظل بياخد شكل الإيد",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا ولّعت كشاف على الحيطة.",
+    "p": "a torch on a wall"
+   },
+   {
+    "t": "حرّكت إيدها، الظل اتحرك.",
+    "p": "a hand shadow"
+   },
+   {
+    "t": "عملت شكل طير بإيدها.",
+    "p": "a bird shape"
+   },
+   {
+    "t": "ماما قالت: «الإيد بتمنع النور فبتعمل ظلها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل صورة للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

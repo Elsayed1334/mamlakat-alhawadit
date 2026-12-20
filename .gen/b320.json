@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-books-friend",
+  "title": "شيل كتب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أسهل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب أمير كان شايل كتب كتير.",
+    "p": "a friend with books"
+   },
+   {
+    "t": "كان بيمشي ببطء.",
+    "p": "a slow walk"
+   },
+   {
+    "t": "أمير قال: «هات نصهم»",
+    "p": "a boy carrying books"
+   },
+   {
+    "t": "وصلوا الفصل بسرعة.",
+    "p": "two boys in class"
+   },
+   {
+    "t": "عرف إن الشيل سوا أسهل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-place2",
+  "title": "متاخدش مكان حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى قعدت في مكان زميلتها.",
+    "p": "a girl on a friend's seat"
+   },
+   {
+    "t": "زميلتها رجعت ومكانش تقعد.",
+    "p": "a classmate returning"
+   },
+   {
+    "t": "سلمى قامت وقالت: «آسف، خدي مكانك»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "زميلتها قعدت.",
+    "p": "a classmate sitting"
+   },
+   {
+    "t": "عرفت إن المكان لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-toy2",
+  "title": "اعتذر لو كسرت لعبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كسر لعبة أخوه.",
+    "p": "a broken toy"
+   },
+   {
+    "t": "أخوه زعل جداً.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "طارق قال: «آسف، هحاول أصلّحها»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "حاول يصلّحها وساعدوه.",
+    "p": "two brothers fixing a toy"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-juice-friend2",
+  "title": "شارك العصير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت عصير في الفسحة.",
+    "p": "a juice box"
+   },
+   {
+    "t": "زميلها ماجابش حاجة.",
+    "p": "a classmate without a drink"
+   },
+   {
+    "t": "هنا قالت: «خد نصه»",
+    "p": "a girl sharing juice"
+   },
+   {
+    "t": "شربوا الاتنين.",
+    "p": "two children drinking"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-morning2",
+  "title": "صبّح على جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيعمل جيرة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارهم كان واقف على الباب.",
+    "p": "a neighbor at a door"
+   },
+   {
+    "t": "رامي عدى من جنبه من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي قال: «صباح الخير يا عم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد وابتسم.",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيعمل جيرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "balloon-cold-shrink",
+  "title": "البالون في التلج",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#0277bd",
+  "moral": "الهوا بيصغر لما يبرد",
+  "chars": "an eight-year-old Egyptian girl named Noreen in a purple dress, at home",
+  "pages": [
+   {
+    "t": "نورين نفخت بالونة وحطتها في طبق فيه تلج.",
+    "p": "a balloon placed in a bowl of ice"
+   },
+   {
+    "t": "بعد شوية البالونة صغرت شوية.",
+    "b": "صغرت!",
+    "p": "a smaller balloon in ice"
+   },
+   {
+    "t": "سألت: «ليه؟ مش هي هي؟»",
+    "p": "a girl looking at a balloon"
+   },
+   {
+    "t": "بابا قال: «الهوا لما يبرد بيصغر حجمه»",
+    "p": "a father explaining cold air"
+   },
+   {
+    "t": "عرفت إن الهوا بيتغير حجمه مع الحرارة.",
+    "p": "a girl smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "glass-water-music",
+  "title": "كبايات بتغني",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#6a1b9a",
+  "moral": "المية بتغيّر نغمة الكباية",
+  "chars": "a nine-year-old Egyptian boy named Zain in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "زين حط كبايات فيها مية بمستويات مختلفة.",
+    "p": "glasses with different water levels"
+   },
+   {
+    "t": "خبط على كل واحدة بملعقة، وكل واحدة صوتها مختلف.",
+    "b": "صوت مختلف",
+    "p": "a boy tapping glasses with a spoon"
+   },
+   {
+    "t": "الكباية اللي فيها مية أكتر صوتها أوطى.",
+    "p": "tapping a full glass"
+   },
+   {
+    "t": "بابا قال: «المية بتغيّر سرعة اهتزاز الكباية»",
+    "p": "a father explaining glass sounds"
+   },
+   {
+    "t": "زين عمل نغمة بسيطة، وعرف إن الصوت بيتحكم فيه بالحاجة اللي جوه.",
+    "p": "a boy smiling at his glasses"
+   }
+  ]
+ },
+ {
+  "id": "cornstarch-mix",
+  "title": "النشا والمية",
+  "cat": "علم",
+  "emoji": "🥣",
+  "color": "#ef6c00",
+  "moral": "خليط ساعات بيبقى صلب وساعات سايل",
+  "chars": "a nine-year-old Egyptian girl named Sila in a green dress, at home",
+  "pages": [
+   {
+    "t": "سيلا خلطت نشا ومية في طبق.",
+    "p": "cornstarch and water in a bowl"
+   },
+   {
+    "t": "لما ضربت عليه بسرعة، حسّته صلب.",
+    "p": "a hand hitting a cornstarch mix"
+   },
+   {
+    "t": "لما غطست صباعها بهدوء، دخل جوه.",
+    "b": "سايل!",
+    "p": "a finger sinking slowly into the mix"
+   },
+   {
+    "t": "بابا قال: «الضغط السريع بيخلي الحبيبات تتمسك»",
+    "p": "a father explaining a cornstarch mix"
+   },
+   {
+    "t": "عرفت إن نفس الحاجة بتتصرف بشكل مختلف حسب طريقة التعامل.",
+    "p": "a girl smiling at her bowl"
+   }
+  ]
+ },
+ {
+  "id": "cap-boat",
+  "title": "غطا الكباية",
+  "cat": "علم",
+  "emoji": "⛵",
+  "color": "#00838f",
+  "moral": "الشكل بيساعد الحاجة تعوم",
+  "chars": "a seven-year-old Egyptian boy named Raed in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "رائد حط غطا كباية بلاستيك على المية فعام.",
+    "p": "a plastic cap floating on water"
+   },
+   {
+    "t": "حط عليه دبوس، فغرق.",
+    "p": "a pin sinking a plastic cap"
+   },
+   {
+    "t": "جرّب يوزع الدبابيس على الأطراف، ففضل عايم.",
+    "b": "عايم!",
+    "p": "pins balanced on a floating cap"
+   },
+   {
+    "t": "بابا قال: «التوزيع بيمنع الميلان»",
+    "p": "a father explaining balance"
+   },
+   {
+    "t": "عرف إن الشكل والتوزيع بيخلوا الحاجة تعوم.",
+    "p": "a boy smiling at a floating cap"
+   }
+  ]
+ },
+ {
+  "id": "plant-needs-air",
+  "title": "النبات محتاج هوا",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "حتى النبات بيتنفس",
+  "chars": "an eight-year-old Egyptian girl named Wafaa in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "وفاء حطت نبتة في كيس بلاستيك مقفول.",
+    "p": "a plant inside a sealed plastic bag"
+   },
+   {
+    "t": "بعد يومين، الورق بقى ضعيف وأصفر.",
+    "p": "yellowing leaves in a sealed bag"
+   },
+   {
+    "t": "شالت الكيس، والنبتة رجعت أحسن بعد أيام.",
+    "b": "رجعت!",
+    "p": "a plant recovering in fresh air"
+   },
+   {
+    "t": "بابا قال: «النبات بياخد هوا من الورق، والكيس منعه»",
+    "p": "a father explaining plant air"
+   },
+   {
+    "t": "عرفت إن النبات بيتنفس زي إحنا.",
+    "p": "a girl smiling at a healthy plant"
+   }
+  ]
+ }
+]

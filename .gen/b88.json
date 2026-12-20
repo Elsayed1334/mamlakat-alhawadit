@@ -1,0 +1,162 @@
+[
+ {
+  "id": "give-way-older",
+  "title": "افسح الطريق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#00838f",
+  "moral": "الطريق بيوسع لما نفسح لبعض",
+  "chars": "an eight-year-old Egyptian boy named Talaat in a blue t-shirt, on a narrow pavement",
+  "pages": [
+   {
+    "t": "طلعت كان بيمشي في رصيف ضيق وراجل كبير جاي في المقابل.",
+    "p": "a boy and an elderly man on a narrow pavement"
+   },
+   {
+    "t": "طلعت كمل في طريقه وخلّى الراجل ينزل للشارع.",
+    "p": "a boy walking past an elderly man"
+   },
+   {
+    "t": "ماما قالت: «افسح للكبير، الطريق يكفي الاتنين»",
+    "b": "افسح",
+    "p": "a mother talking to her son"
+   },
+   {
+    "t": "طلعت بقى يقف شوية ويفسح للكبير والحاجات التقيلة.",
+    "p": "a boy stepping aside on a pavement"
+   },
+   {
+    "t": "الراجل شكره، وعرف إن الطريق بيوسع لما نفسح لبعض.",
+    "p": "a boy smiling at an elderly man"
+   }
+  ]
+ },
+ {
+  "id": "keep-books-dry",
+  "title": "الكتب والمطر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "دقيقة حرص بتحمي شغل سنة",
+  "chars": "an eight-year-old Egyptian girl named Reham in a yellow dress, on a rainy street",
+  "pages": [
+   {
+    "t": "ريهام خرجت في مطر وكتبها في شنطة مفتوحة.",
+    "p": "a girl walking in rain with an open bag"
+   },
+   {
+    "t": "الكتب اتغطّت مية وبقت متلخبطة.",
+    "p": "wet school books in a bag"
+   },
+   {
+    "t": "بابا قال: «حطي الكتب في كيس قبل ما تنزلي في مطر»",
+    "b": "كيس للكتب",
+    "p": "a father putting books in a plastic bag"
+   },
+   {
+    "t": "ريهام بقت تحمي كتبها في الأيام المطيرة.",
+    "p": "a girl with books protected in a bag"
+   },
+   {
+    "t": "الكتب فضلت سليمة، وعرفت إن دقيقة حرص بتحمي شغل سنة.",
+    "p": "dry books on a desk"
+   }
+  ]
+ },
+ {
+  "id": "apologize-borrow-late",
+  "title": "رجّعت متأخر",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏳",
+  "color": "#ef6c00",
+  "moral": "الاعتذار عن التأخير بيرجّع الثقة",
+  "chars": "a nine-year-old Egyptian boy named Bashar in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "بشار استعار كتاب من صاحبه وقال هيرجعه تاني يوم.",
+    "p": "a boy borrowing a book at school"
+   },
+   {
+    "t": "بشار نسيه عنده أسبوع، وصاحبه محتاجه.",
+    "p": "a boy looking for his book at school"
+   },
+   {
+    "t": "بشار رجع الكتاب وقال: «آسف، اتأخرت»",
+    "b": "آسف",
+    "p": "a boy returning a book to a friend"
+   },
+   {
+    "t": "صاحبه قال: «معلش، المرة الجاية قول لي»",
+    "p": "two boys talking at school"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الثقة، والوعد بالوقت جزء من الاستعارة.",
+    "p": "two boys smiling with a book"
+   }
+  ]
+ },
+ {
+  "id": "clean-building-yard",
+  "title": "نضافة العمارة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#558b2f",
+  "moral": "البيت الكبير نضافته مسؤولية الكل",
+  "chars": "an eight-year-old Egyptian girl named Omnia in a pink dress, in her building's yard",
+  "pages": [
+   {
+    "t": "عمنية شافت ورا سلم العمارة ورق وزبالة.",
+    "p": "rubbish in a building yard"
+   },
+   {
+    "t": "الناس بتعدي ومحدش بيساعد في التنضيف.",
+    "p": "people walking past rubbish"
+   },
+   {
+    "t": "ماما قالت: «نازلين ننضف مع الجيران، إحنا ساكنين هنا»",
+    "b": "إحنا ساكنين هنا",
+    "p": "a mother with a broom in a building yard"
+   },
+   {
+    "t": "عمنية ساعدت تجمع الورق مع ولاد الجيران.",
+    "p": "children cleaning a building yard"
+   },
+   {
+    "t": "العمارة بقت أحلى، وعرفت إن المكان نضافته مسؤولية الكل.",
+    "p": "a clean building yard"
+   }
+  ]
+ },
+ {
+  "id": "no-jump-sofa",
+  "title": "الكنبة مش مرجيحة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛋️",
+  "color": "#c62828",
+  "moral": "اللعب في مكانه بيحمي البيت",
+  "chars": "a six-year-old Egyptian boy named Omran in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "عمران كان بينط على الكنبة ويقف عليها.",
+    "p": "a boy jumping on a sofa"
+   },
+   {
+    "t": "الكنبة اتهتكت والقاعدة بقت ضعيفة.",
+    "p": "a torn sofa cushion"
+   },
+   {
+    "t": "بابا قال: «الكنبة للقعد، والنط في الشارع أو النادي»",
+    "b": "للقعد بس",
+    "p": "a father pointing at a sofa"
+   },
+   {
+    "t": "عمران بقى يلعب في المكان الصح.",
+    "p": "a boy playing on the floor"
+   },
+   {
+    "t": "الكنبة فضلت سليمة، وعرف إن لكل حاجة استخدامها.",
+    "p": "a neat living room with a sofa"
+   }
+  ]
+ }
+]

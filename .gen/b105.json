@@ -1,0 +1,157 @@
+[
+ {
+  "id": "soda-balloon-bottle",
+  "title": "البالون والصودا",
+  "cat": "علم",
+  "emoji": "🧪",
+  "color": "#7b1fa2",
+  "moral": "الغاز بيطلع وياخد مكان",
+  "chars": "a ten-year-old Egyptian boy named Amer in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عامر حط صودا خبز وخل في زجاجة ولبّس بالون على الفوهة.",
+    "p": "a bottle with balloon and baking soda"
+   },
+   {
+    "t": "الخليط فقّع والبالون انتفخ فوق الزجاجة.",
+    "p": "a balloon inflating on a bottle"
+   },
+   {
+    "t": "سأل: «البالون انتفخ من إيه؟»",
+    "p": "a boy watching a balloon"
+   },
+   {
+    "t": "بابا قال: «التفاعل طلّع غاز، والغاز راح في البالون»",
+    "p": "a father explaining gas"
+   },
+   {
+    "t": "عرف إن الغاز اللي مبنشوفهوش بياخد مكان.",
+    "p": "a boy smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "bent-pencil-water",
+  "title": "القلم المكسور في المية",
+  "cat": "علم",
+  "emoji": "🖊️",
+  "color": "#1565c0",
+  "moral": "الضوء بيتكسر في المية",
+  "chars": "a nine-year-old Egyptian girl named Marwa in a purple dress, at home",
+  "pages": [
+   {
+    "t": "مروة حطت قلم في كوباية مية وشافت القلم شكله مكسور.",
+    "p": "a pencil in a glass of water"
+   },
+   {
+    "t": "طلّعت القلم، لقته سليم مش مكسور.",
+    "p": "a whole pencil out of a glass"
+   },
+   {
+    "t": "سألت: «القلم باين مكسور ليه تحت المية؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «الضوء بيتغير اتجاهه لما يعدي من المية للهوا»",
+    "p": "a mother explaining light bending"
+   },
+   {
+    "t": "عرفت إن عينها بتشوف حاجة غير اللي هي موجودة.",
+    "p": "a girl smiling at a pencil"
+   }
+  ]
+ },
+ {
+  "id": "cold-window-sweat",
+  "title": "الكوباية بتعرق",
+  "cat": "علم",
+  "emoji": "💦",
+  "color": "#00838f",
+  "moral": "البخار بيتحول مية على الساقع",
+  "chars": "an eight-year-old Egyptian boy named Yasser in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "ياسر حط مية ساقعة في كوباية وسابها شوية.",
+    "p": "a cold glass of water"
+   },
+   {
+    "t": "بره الكوباية بان نقط مية كتير.",
+    "p": "drops of water on a cold glass"
+   },
+   {
+    "t": "سأل: «الكوباية بتعرق ليه؟»",
+    "p": "a boy touching a wet glass"
+   },
+   {
+    "t": "بابا قال: «بخار المية في الهوا بيتقابل مع الساقع فيبقى نقط»",
+    "p": "a father explaining condensation"
+   },
+   {
+    "t": "عرف إن المية اللي بره جاية من الهوا مش من الكوباية.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "float-egg-salt",
+  "title": "البيضة والملح",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#0277bd",
+  "moral": "الملح بيخلي المية تشيل أكتر",
+  "chars": "a nine-year-old Egyptian girl named Nourhan in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نورهان حطّت بيضة في كوباية مية، والبيضة غطست.",
+    "p": "an egg sinking in a glass"
+   },
+   {
+    "t": "حطّت ملح وقلّبت، والبيضة طلعت عومت.",
+    "p": "an egg floating in salty water"
+   },
+   {
+    "t": "سألت: «البيضة عومت ليه بعد الملح؟»",
+    "p": "a girl looking at two glasses"
+   },
+   {
+    "t": "ماما قالت: «الملح بيخلي المية أتقل، فبتشيل البيضة»",
+    "p": "a mother explaining salt water"
+   },
+   {
+    "t": "عرفت إن المية المالحة أقوى في الشيل من العادية.",
+    "p": "a girl smiling at a floating egg"
+   }
+  ]
+ },
+ {
+  "id": "wind-vane-paper",
+  "title": "الورقة والهوا",
+  "cat": "علم",
+  "emoji": "🍃",
+  "color": "#2e7d32",
+  "moral": "الهوا بيمشي من مكان لمكان",
+  "chars": "a ten-year-old Egyptian boy named Ashraf in a white t-shirt, on a balcony",
+  "pages": [
+   {
+    "t": "أشرف علّق شريط ورق في البلكونة وساب بابه مفتوح.",
+    "p": "a paper strip hanging on a balcony"
+   },
+   {
+    "t": "الورق اتحرك ناحية الباب، والباب كان بيسحب الهوا.",
+    "p": "a paper strip moving toward a door"
+   },
+   {
+    "t": "سأل: «الورق بيتحرك ليه؟»",
+    "p": "a boy watching a paper strip"
+   },
+   {
+    "t": "بابا قال: «الهوا بيدخل من الشباك ويطلع من الباب، فالحركة بتعمله»",
+    "p": "a father explaining air movement"
+   },
+   {
+    "t": "عرف إن الهوا بيمشي في البيت من مكان لمكان.",
+    "p": "a boy smiling on a balcony"
+   }
+  ]
+ }
+]

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "carry-neighbor-bags",
+  "title": "أشيل معاك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛍️",
+  "color": "#00695c",
+  "moral": "مساعدة صغيرة بتفرق في يوم حد",
+  "chars": "a nine-year-old Egyptian boy named Kareem in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كريم شاف جارته بتحمل أكياس تقيلة وهي طالعة السلم.",
+    "p": "an older woman carrying heavy bags"
+   },
+   {
+    "t": "الأكياس كانت بتوقع منها وبتتعب.",
+    "p": "bags slipping from a woman's hands"
+   },
+   {
+    "t": "كريم قال: «أشيل معاكي يا طنط؟»",
+    "b": "أشيل معاكي",
+    "p": "a boy taking a bag from an older woman"
+   },
+   {
+    "t": "كريم شال كيسين وطلع معاها لحد الباب.",
+    "p": "a boy carrying bags up stairs"
+   },
+   {
+    "t": "الجارة شكرته ودعت له، وعرف إن مساعدة صغيرة بتفرق.",
+    "p": "a boy smiling at a doorway"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-talk",
+  "title": "ما تقطعش كلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#5e35b1",
+  "moral": "الاستماع للأكبر أدب",
+  "chars": "an eight-year-old Egyptian girl named Rania in an orange dress, at home",
+  "pages": [
+   {
+    "t": "رانيا كانت بتقطع كلام ماما وهي بتتكلم مع ضيف.",
+    "p": "a girl interrupting adults talking"
+   },
+   {
+    "t": "ماما سكتت واستنت، والضيف حس إن الكلام اتقطع.",
+    "p": "a woman waiting quietly"
+   },
+   {
+    "t": "ماما قالت: «لما أخلص كلامي ناديني وأنا أسمعك»",
+    "p": "a mother talking to her daughter"
+   },
+   {
+    "t": "رانيا بقت تستنى لحد ما ماما تخلص وبعدها تحكي.",
+    "p": "a girl waiting patiently"
+   },
+   {
+    "t": "عرفت إن الاستماع مش سكوت، هو احترام.",
+    "p": "a girl talking with her mother"
+   }
+  ]
+ },
+ {
+  "id": "tidy-shoes-door",
+  "title": "رص الجزمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#455a64",
+  "moral": "الترتيب بيخلي البيت أوسع",
+  "chars": "a nine-year-old Egyptian boy named Hassan in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "حسن بيرمي جزمته عند الباب ويدخل.",
+    "p": "shoes scattered at a door"
+   },
+   {
+    "t": "الباب بقى زحمة والكل بيتعثر في الجزمة.",
+    "p": "shoes blocking a doorway"
+   },
+   {
+    "t": "حسن رص الجزمة في الرف ونظّم مكانها.",
+    "p": "a boy arranging shoes on a rack"
+   },
+   {
+    "t": "بابا قال: «كده البيت بقى أوسع وكل حاجة في مكانها»",
+    "p": "a father smiling at a tidy entrance"
+   },
+   {
+    "t": "حسن عرف إن الترتيب مش شغل زيادة، هو راحة للكل.",
+    "p": "a boy smiling beside a shoe rack"
+   }
+  ]
+ },
+ {
+  "id": "apologize-break-pencil",
+  "title": "كسّرت قلمه",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيرجّع الصاحب",
+  "chars": "a ten-year-old Egyptian boy named Waleed in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "وليد كسّر قلم زميله وهو بيلعب بيه.",
+    "p": "a broken pencil on a desk"
+   },
+   {
+    "t": "الزميل زعل لأنه كان بيحب القلم ده.",
+    "p": "a boy looking sad at a broken pencil"
+   },
+   {
+    "t": "وليد قال: «أنا آسف، وهجيب لك قلم تاني»",
+    "b": "أنا آسف",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "تاني يوم جاب له قلم جديد وقاله: «أنا صاحبي»",
+    "p": "a boy giving a new pencil"
+   },
+   {
+    "t": "الزميل ضحك، ووليد عرف إن الاعتذار بيرجّع الصاحب.",
+    "p": "two boys smiling together"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-touch-dog",
+  "title": "استأذن قبل ما تلمس",
+  "cat": "أمان",
+  "emoji": "🐕",
+  "color": "#6d4c41",
+  "moral": "الاستئذان بيحميك ويحمي الكلب",
+  "chars": "an eight-year-old Egyptian girl named Malak in a red dress, in a street",
+  "pages": [
+   {
+    "t": "ملك شافت كلب صغير في الشارع وحبت تلمسه على طول.",
+    "p": "a girl reaching toward a small dog"
+   },
+   {
+    "t": "الكلب خاف وشدّ نفسه ورجع لورا.",
+    "p": "a dog stepping back nervously"
+   },
+   {
+    "t": "صاحبه قال: «استأذني الأول قبل ما تلمسي»",
+    "p": "a man standing beside a dog"
+   },
+   {
+    "t": "ملك سألت: «أقدر ألمسه؟» وبعد الإذن مدت إيدها بهدوء.",
+    "p": "a girl petting a calm dog"
+   },
+   {
+    "t": "عرفت إن الاستئذان بيحميها ويحمي الكلب.",
+    "p": "a girl smiling beside a dog"
+   }
+  ]
+ }
+]

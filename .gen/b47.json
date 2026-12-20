@@ -1,0 +1,166 @@
+[
+ {
+  "id": "clean-board",
+  "title": "أمسح السبورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#00838f",
+  "moral": "المساعدة في الفصل بتسهّل على الكل",
+  "chars": "a nine-year-old Egyptian boy named Nader in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتكتب على السبورة، وفي آخر الحصة كانت مليانة.",
+    "p": "a full blackboard at the end of a lesson"
+   },
+   {
+    "t": "نادر قام ومسح السبورة من غير ما حد يطلب.",
+    "p": "a boy wiping a blackboard with a cloth"
+   },
+   {
+    "t": "المعلمة شكرته، والحصة اللي بعدها بدأت نضيفة.",
+    "b": "شكرًا يا نادر",
+    "p": "a teacher smiling at a boy in a classroom"
+   },
+   {
+    "t": "بقى يساعد كل يوم من غير ما حد يقوله.",
+    "p": "the boy wiping a blackboard again the next day"
+   },
+   {
+    "t": "عرف إن المساعدة في الفصل بتسهّل على الكل.",
+    "p": "the boy sitting at his desk with a clean board"
+   }
+  ]
+ },
+ {
+  "id": "no-push-crowd",
+  "title": "متزقش في الزحمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚸",
+  "color": "#c62828",
+  "moral": "الزحمة محتاجة صبر مش زق",
+  "chars": "an eight-year-old Egyptian girl named Mona in a yellow t-shirt, in a crowded corridor",
+  "pages": [
+   {
+    "t": "منى كانت بتزق عشان تعدي في الزحمة.",
+    "p": "a girl pushing through a crowded corridor"
+   },
+   {
+    "t": "ست كبيرة كادت تقع بسبب الزق.",
+    "b": "بالراحة",
+    "p": "an elderly woman stumbling in a crowd"
+   },
+   {
+    "t": "منى وقفت وقالت: «آسفة، خدي وقتك»",
+    "b": "آسفة",
+    "p": "a girl helping an elderly woman in a corridor"
+   },
+   {
+    "t": "الزحمة عدّت، ومنى مشيت وراها بهدوء.",
+    "p": "people walking calmly in a corridor"
+   },
+   {
+    "t": "عرفت إن الزحمة محتاجة صبر مش زق.",
+    "p": "the girl smiling and walking slowly"
+   }
+  ]
+ },
+ {
+  "id": "help-sis-dress",
+  "title": "أساعد أختي تلبس",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#d81b60",
+  "moral": "الصغير بيحتاج وقت وصبر",
+  "chars": "a nine-year-old Egyptian girl named Nesma in a green dress, and her little sister",
+  "pages": [
+   {
+    "t": "أخت نسمة الصغيرة كانت بتتأخر في لبس الجزمة.",
+    "p": "a small girl struggling to put on her shoes"
+   },
+   {
+    "t": "نسمة كانت مستعجلة، وبعدين قالت: «تعالي أساعدك»",
+    "b": "تعالي أساعدك",
+    "p": "an older sister kneeling to help with shoes"
+   },
+   {
+    "t": "ساعدتها لحد ما لبست، وخرجوا مع بعض.",
+    "p": "two sisters walking out of a doorway together"
+   },
+   {
+    "t": "أختها بقت تلبس لوحدها بعد كام يوم.",
+    "b": "عملتها لوحدي",
+    "p": "the little girl putting on her shoes alone"
+   },
+   {
+    "t": "نسمة عرفت إن الصغير بيحتاج وقت وصبر.",
+    "p": "the sisters holding hands"
+   }
+  ]
+ },
+ {
+  "id": "give-back-pen",
+  "title": "قلم مش بتاعي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#5e35b1",
+  "moral": "الحاجة اللي مش بتاعتك بترجع لصاحبها",
+  "chars": "an eight-year-old Egyptian boy named Sobhy in a grey t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "سبحي لقى قلم حلو على الأرض في الفصل.",
+    "p": "a boy picking up a nice pen from a classroom floor"
+   },
+   {
+    "t": "حبه وخبّاه في مقلمته.",
+    "b": "هي بتاعتي؟",
+    "p": "a boy putting a pen into his pencil case"
+   },
+   {
+    "t": "بعد شوية شاف زميله بيدور على قلمه وحزين.",
+    "p": "a classmate searching for a pen looking sad"
+   },
+   {
+    "t": "سبحي رجّعهوله وقال: «لقيته على الأرض»",
+    "b": "خده، لقيته",
+    "p": "a boy returning a pen to his classmate"
+   },
+   {
+    "t": "عرف إن الحاجة اللي مش بتاعتك بترجع لصاحبها.",
+    "p": "the two classmates smiling at each other"
+   }
+  ]
+ },
+ {
+  "id": "quiet-test",
+  "title": "هدوء في الامتحان",
+  "cat": "تعليمي",
+  "emoji": "📝",
+  "color": "#455a64",
+  "moral": "الهدوء بيساعد اللي بيركز",
+  "chars": "a nine-year-old Egyptian girl named Rania in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "في الامتحان، رانيا كانت بتسأل صاحبتها بصوت عالي.",
+    "p": "a girl talking loudly during an exam"
+   },
+   {
+    "t": "المعلمة قالت: «الهدوء للكل، لو محتاجة اسأليني إنتِ»",
+    "b": "الهدوء للكل",
+    "p": "a teacher speaking quietly to a student"
+   },
+   {
+    "t": "رانيا بقت تسأل بصوت واطي أو ترفع إيدها.",
+    "p": "a girl raising her hand during an exam"
+   },
+   {
+    "t": "الكل ركّز، وهي خلّصت امتحانها في وقتها.",
+    "b": "خلصت",
+    "p": "the girl writing calmly at her desk"
+   },
+   {
+    "t": "عرفت إن الهدوء بيساعد اللي بيركز.",
+    "p": "the girl handing her paper to the teacher"
+   }
+  ]
+ }
+]

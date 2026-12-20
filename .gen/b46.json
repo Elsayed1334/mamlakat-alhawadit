@@ -1,0 +1,167 @@
+[
+ {
+  "id": "no-phone-walk",
+  "title": "موبايل وانت ماشي",
+  "cat": "تعليمي",
+  "emoji": "🚶",
+  "color": "#455a64",
+  "moral": "عينك على الطريق تحميك",
+  "chars": "an eight-year-old Egyptian boy named Fares in a blue t-shirt, on a street",
+  "pages": [
+   {
+    "t": "فارس كان بيمشي وهو بيبص على الموبايل، ومرة قرب يخبط في عمود.",
+    "p": "a boy walking while looking at a phone near a street pole"
+   },
+   {
+    "t": "بابا قاله: «الموبايل في جيبك لحد ما تقف»",
+    "b": "لحد ما تقف",
+    "p": "a father talking to his son on a pavement"
+   },
+   {
+    "t": "فارس بقى يمشي وعينه على الطريق، ويبص على الموبايل وهو واقف.",
+    "p": "a boy walking on a pavement looking ahead"
+   },
+   {
+    "t": "مبقاش يخبط في حد، وعدّى الشارع بأمان.",
+    "b": "أمان",
+    "p": "the boy crossing a street safely"
+   },
+   {
+    "t": "عرف إن عينك على الطريق بتحميك من حاجات مش متوقعة.",
+    "p": "the boy smiling and putting his phone in his pocket"
+   }
+  ]
+ },
+ {
+  "id": "share-book-school",
+  "title": "كتاب مشترك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#6a1b9a",
+  "moral": "الحاجة المشتركة بتحتاج اتفاق",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "آية وزميلتها كانوا بيتشاركوا كتاب واحد في الحصة.",
+    "p": "two girls sharing one book at a desk"
+   },
+   {
+    "t": "كل واحدة كانت بتشد الكتاب ناحيتها.",
+    "b": "أنا بقرا",
+    "p": "two girls pulling a book toward themselves"
+   },
+   {
+    "t": "آية قالت: «كل واحدة صفحة، وبعدين نبدّل»",
+    "b": "صفحة لكل واحدة",
+    "p": "two girls agreeing over a book"
+   },
+   {
+    "t": "بقوا يقرأوا مع بعض من غير شد.",
+    "p": "two girls reading together calmly"
+   },
+   {
+    "t": "عرفت إن الحاجة المشتركة بتحتاج اتفاق.",
+    "p": "the girls smiling at their book"
+   }
+  ]
+ },
+ {
+  "id": "hang-clothes",
+  "title": "هدومي في مكانها",
+  "cat": "تعليمي",
+  "emoji": "👕",
+  "color": "#00897b",
+  "moral": "كل حاجة ليها مكان",
+  "chars": "a seven-year-old Egyptian boy named Tamer in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "تامر كان بيرمي هدومه على السرير والكرسي.",
+    "p": "clothes thrown over a bed and a chair"
+   },
+   {
+    "t": "ماما قالت: «الهدوم النضيفة في الدولاب، والوسخة في السلة»",
+    "b": "كل حاجة مكانها",
+    "p": "a mother pointing at a wardrobe and a laundry basket"
+   },
+   {
+    "t": "تامر رتّب هدومه في الدولاب.",
+    "p": "a boy hanging clothes in a wardrobe"
+   },
+   {
+    "t": "أوضته بقت نضيفة، وبقى يلاقي هدومه بسرعة.",
+    "b": "لقيتها",
+    "p": "the boy smiling in a tidy bedroom"
+   },
+   {
+    "t": "عرف إن كل حاجة ليها مكان، والمكان بيوفر وقت.",
+    "p": "the boy closing a wardrobe door"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor",
+  "title": "السلام على الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙋",
+  "color": "#8e24aa",
+  "moral": "السلام بيفتح باب المحبة",
+  "chars": "an eight-year-old Egyptian girl named Heba in a pink dress, at a building entrance",
+  "pages": [
+   {
+    "t": "هبة كانت بتعدي على جارتها من غير سلام.",
+    "p": "a girl walking past a neighbour without greeting"
+   },
+   {
+    "t": "ماما قالت: «سلّمي على الجيران، ده أدب»",
+    "b": "سلّمي عليهم",
+    "p": "a mother guiding her daughter in a building corridor"
+   },
+   {
+    "t": "هبة بقت تقول «السلام عليكم» كل مرة تشوفهم.",
+    "p": "a girl greeting neighbours at a doorway"
+   },
+   {
+    "t": "الجيران بقوا يسألوا عليها، وبقوا صحاب.",
+    "b": "إزيك يا هبة",
+    "p": "neighbours smiling at a girl"
+   },
+   {
+    "t": "عرفت إن السلام بيفتح باب المحبة.",
+    "p": "the girl smiling while carrying a small bag"
+   }
+  ]
+ },
+ {
+  "id": "cover-food",
+  "title": "غطي الأكل",
+  "cat": "تعليمي",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "الغطا بيحمي الأكل",
+  "chars": "a seven-year-old Egyptian boy named Ziad in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "زياد ساب الأكل مكشوف على السفرة، وجاله تراب.",
+    "p": "food left uncovered on a table"
+   },
+   {
+    "t": "ماما قالت: «غطي الأكل، الذبان والتراب بيوقعوا فيه»",
+    "b": "غطي الأكل",
+    "p": "a mother showing her son a food cover"
+   },
+   {
+    "t": "زياد بقى يغطي الأكل بعد ما ياكل.",
+    "p": "a boy covering a dish on a table"
+   },
+   {
+    "t": "الأكل بقى نضيف، ومحدش اتعب.",
+    "b": "نضيف",
+    "p": "the boy putting a covered dish in a fridge"
+   },
+   {
+    "t": "عرف إن الغطا الصغير بيحمي الأكل كله.",
+    "p": "the boy smiling in a clean kitchen"
+   }
+  ]
+ }
+]

@@ -11480,5 +11480,220 @@ var STORIES=[
    }
   ],
   "audio": "audio/no-litter-window.mp3"
+ },
+ {
+  "id": "share-seat-home",
+  "title": "كرسي لجدو",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6d4c41",
+  "moral": "مكان الكبير بيتحفظ له",
+  "cover": "img/share-seat-home/cover.webp",
+  "thumb": "img/share-seat-home/thumb.webp",
+  "pages": [
+   {
+    "t": "عمرو كان بيقعد على كرسي جدو المريح كل مرة.",
+    "b": null,
+    "img": "img/share-seat-home/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "جدو كان بيدور على مكان يقعد فيه.",
+    "b": "فين مكاني؟",
+    "img": "img/share-seat-home/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمرو قام بسرعة وقال: «اتفضل يا جدو، ده كرسيك»",
+    "b": "ده كرسيك",
+    "img": "img/share-seat-home/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جدو قعد وضحك وقال: «انت ابن جدع»",
+    "b": null,
+    "img": "img/share-seat-home/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عمرو عرف إن مكان الكبير بيتحفظ له من غير ما يطلبه.",
+    "b": null,
+    "img": "img/share-seat-home/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-seat-home.mp3"
+ },
+ {
+  "id": "help-mother-tired",
+  "title": "ماما تعبانة",
+  "cat": "قيم وأخلاق",
+  "emoji": "💗",
+  "color": "#d81b60",
+  "moral": "لما تلاقي حد تعبان، شوف محتاج إيه",
+  "cover": "img/help-mother-tired/cover.webp",
+  "thumb": "img/help-mother-tired/thumb.webp",
+  "pages": [
+   {
+    "t": "هبة شافت ماما نايمة على الكنبة وشكلها تعبانة.",
+    "b": null,
+    "img": "img/help-mother-tired/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "هبة ما سألتش، قامت جابت كوباية ماية.",
+    "b": "خدي ماية",
+    "img": "img/help-mother-tired/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "وقفلت التليفزيون عشان ترتاح.",
+    "b": null,
+    "img": "img/help-mother-tired/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما فتحت عينها وقالت: «ربنا يخليكي يا حبيبتي»",
+    "b": "ربنا يخليكي",
+    "img": "img/help-mother-tired/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "هبة عرفت إن الاهتمام مش كلام، ده أفعال صغيرة.",
+    "b": null,
+    "img": "img/help-mother-tired/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-mother-tired.mp3"
+ },
+ {
+  "id": "borrow-ask",
+  "title": "قلم أخويا",
+  "cat": "قيم وأخلاق",
+  "emoji": "✒️",
+  "color": "#455a64",
+  "moral": "الاستئذان قبل ما تاخد حاجة",
+  "cover": "img/borrow-ask/cover.webp",
+  "thumb": "img/borrow-ask/thumb.webp",
+  "pages": [
+   {
+    "t": "طارق خد قلم أخوه الكبير من غير ما يستأذن.",
+    "b": null,
+    "img": "img/borrow-ask/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخوه دوّر عليه واتضايق.",
+    "b": "فين قلمي؟",
+    "img": "img/borrow-ask/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق رجّع القلم وقال: «آسف، خدته من غير ما أقول»",
+    "b": "آسف",
+    "img": "img/borrow-ask/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخوه قاله: «خده بس قوللي الأول»",
+    "b": null,
+    "img": "img/borrow-ask/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "طارق عرف إن الاستئذان بيمنع الزعل.",
+    "b": null,
+    "img": "img/borrow-ask/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/borrow-ask.mp3"
+ },
+ {
+  "id": "cover-book",
+  "title": "كتابي نضيف",
+  "cat": "تعليمي",
+  "emoji": "📗",
+  "color": "#2e7d32",
+  "moral": "اللي بتحافظ عليه بيفضل معاك",
+  "cover": "img/cover-book/cover.webp",
+  "thumb": "img/cover-book/thumb.webp",
+  "pages": [
+   {
+    "t": "ملك كانت بتفتح الكتب وهي بتاكل، والصفحات اتوسخت.",
+    "b": null,
+    "img": "img/cover-book/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «الكتاب النضيف بيعيش سنين»",
+    "b": "بيعيش سنين",
+    "img": "img/cover-book/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ملك بقت تغسل إيديها قبل ما تقرا، وتحط غلاف.",
+    "b": null,
+    "img": "img/cover-book/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "كتبها فضلت نضيفة لحد آخر السنة.",
+    "b": "زي الجديد",
+    "img": "img/cover-book/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن المحافظة على الحاجة بتخليها معاك أطول.",
+    "b": null,
+    "img": "img/cover-book/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/cover-book.mp3"
+ },
+ {
+  "id": "polite-phone-call",
+  "title": "أرد على التليفون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#0288d1",
+  "moral": "أدب التليفون بيوصلك للناس",
+  "cover": "img/polite-phone-call/cover.webp",
+  "thumb": "img/polite-phone-call/thumb.webp",
+  "pages": [
+   {
+    "t": "التليفون رن، وزياد رد وقال: «مين؟»",
+    "b": null,
+    "img": "img/polite-phone-call/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «قول السلام عليكم، ومين معايا»",
+    "b": "السلام عليكم",
+    "img": "img/polite-phone-call/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "زياد بقى يرد بأدب، ويسلّم على اللي بيتكلم.",
+    "b": null,
+    "img": "img/polite-phone-call/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "خالته اتصلت وقالت: «إيه الأدب ده!»",
+    "b": "إيه الأدب ده",
+    "img": "img/polite-phone-call/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "زياد عرف إن التليفون بوصّل صوتك قبل شكلك.",
+    "b": null,
+    "img": "img/polite-phone-call/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/polite-phone-call.mp3"
  }
 ];

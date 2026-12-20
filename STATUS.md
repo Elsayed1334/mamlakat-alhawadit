@@ -23,8 +23,9 @@
 - الموقع اللايف بيتأخر ١–٤ دقايق بعد الـpush؛ اتأكد من GitHub raw قبل ما تقلق.
 - سطر واحد لمين بعد كل نشر: العدد اللايف + الصور المستهلكة النهاردة.
 
-## مكتوب ومستني صور
-b38 (share-toy, noise-neighbor, help-dad, polite-refuse, clean-shoes) · b39 (sleep-early-school, honest-grade, help-elder-street, keep-secret, wash-veg) — **١٠ حدوتات / ٥٠ صورة**، نصوصهم اتبعتت لمين والصوت جاي.
+## جاهز لليلة ٢١ ديسمبر (٣٠ حدوتة / ١٥٠ صورة)
+b38 (share-toy, noise-neighbor, help-dad, polite-refuse, clean-shoes) — **صوتهم جاهز** · b39 (sleep-early-school, honest-grade, help-elder-street, keep-secret, wash-veg) — **صوتهم جاهز** · b40 (help-clean-yard, share-umbrella-2, ask-teacher, save-money-toy, help-dishes) · b41 (lost-money, no-phone-night, help-sick-friend, clean-bag, help-neighbor-key) · b42 (brave-doctor, help-old-book, polite-bus, no-argue-price, wash-after-toilet) · b43 (say-thanks-food, no-laugh-fall, use-tissue, help-carry-bags, no-litter-window).
+كل النصوص اتبعتت لمين للصوت.
 
 ## الواك
 - `wakeschedule-01MA5JKFW5NV2SBDDJCJ3GXBY6` قديم — بيتجدد كل يوم ١٢:١٠ص.

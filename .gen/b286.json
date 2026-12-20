@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-water-bottles",
+  "title": "شيل زجاجات المية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أسهل",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "المعلمة كانت بتشيل زجاجات مية للفصل.",
+    "p": "a teacher with water bottles"
+   },
+   {
+    "t": "الزجاجات تقيلة.",
+    "p": "heavy bottles"
+   },
+   {
+    "t": "أمير قال: «أشيل معاكي»",
+    "p": "a boy helping"
+   },
+   {
+    "t": "وصلت الزجاجات والفصل شرب.",
+    "p": "water in a classroom"
+   },
+   {
+    "t": "عرف إن الشيل سوا أسهل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-snack",
+  "title": "متاخدش سناك حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍪",
+  "color": "#6a1b9a",
+  "moral": "الأكل بتاع صاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت سناك زميلها من غير ما تسأل.",
+    "p": "a girl taking a snack"
+   },
+   {
+    "t": "الزميل زعل.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "سلمى رجّعته وقالت: «آسف»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "الزميل سامحها وقسم معاها.",
+    "p": "two children eating"
+   },
+   {
+    "t": "عرفت إن الأكل بتاع صاحبه.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-meeting",
+  "title": "اعتذر لو اتأخرت على جمع",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#c62828",
+  "moral": "الوقت بيتحترم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق اتأخر على مجموعته في المشروع.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "المجموعة استنته.",
+    "p": "a waiting group"
+   },
+   {
+    "t": "طارق قال: «آسف، كان لازم أقولكم»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "كملوا الشغل سوا.",
+    "p": "a group working"
+   },
+   {
+    "t": "عرف إن الوقت بيتحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-book-brother",
+  "title": "شارك كتابك مع أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#ef6c00",
+  "moral": "الكتاب بيتقري أحسن مع حد",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيقرا كتاب حكايات.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "أخوه كان عايز يقرا معاه.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "رامي قال: «تعالى نقراه سوا»",
+    "p": "two brothers reading"
+   },
+   {
+    "t": "قرأوا وضحكوا.",
+    "p": "two brothers laughing"
+   },
+   {
+    "t": "عرف إن الكتاب أحلى مع حد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-classmate-morning",
+  "title": "صبّح على زميلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#00897b",
+  "moral": "السلام بيفتح اليوم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا دخلت الفصل وقعدت من غير كلمة.",
+    "p": "a girl sitting down"
+   },
+   {
+    "t": "زميلها كان قاعد جنبها.",
+    "p": "a classmate nearby"
+   },
+   {
+    "t": "هنا قالت: «صباح الخير»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "الزميل رد واتكلموا.",
+    "p": "two children talking"
+   },
+   {
+    "t": "عرفت إن السلام بيفتح اليوم.",
+    "p": "two children smiling"
+   }
+  ]
+ }
+]

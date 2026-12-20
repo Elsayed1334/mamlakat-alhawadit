@@ -1,0 +1,157 @@
+[
+ {
+  "id": "paper-blow-air",
+  "title": "النفخ والورقة",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "الهوا بيمشي في خط",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر نفخ على ورقة صغيرة على الترابيزة.",
+    "p": "blowing on paper"
+   },
+   {
+    "t": "الورقة مشيت في اتجاه النفخ.",
+    "p": "paper sliding"
+   },
+   {
+    "t": "سأل: «الورقة مشيت ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي نفخته زق الورقة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيتحرك بالدفع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "balloon-squeeze-air",
+  "title": "البالون والضغط",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الهوا بيتوزع في البالون",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية عصرت بالون من ناحية، انتفخ من الناحية التانية.",
+    "p": "squeezing a balloon"
+   },
+   {
+    "t": "سألت: «انتفخ من الناحية التانية ليه؟»",
+    "p": "a girl with a balloon"
+   },
+   {
+    "t": "ماما قالت: «الهوا بيتحرك جوه البالون»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "آية جربت على بالونين.",
+    "p": "two balloons"
+   },
+   {
+    "t": "عرفت إن الهوا بيتوزع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "mirror-fog-steam",
+  "title": "المراية والبخار",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#0097a7",
+  "moral": "البخار بيتكثف على الساقع",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط مراية قدام بخار سخن.",
+    "p": "a mirror in steam"
+   },
+   {
+    "t": "المراية اتغطت بنقط مية.",
+    "p": "foggy mirror"
+   },
+   {
+    "t": "سأل: «النقط دي جت إزاي؟»",
+    "p": "a boy looking at a mirror"
+   },
+   {
+    "t": "بابا قال: «البخار بيتكثف على السطح الساقع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن البخار بيرجع مية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-two-objects",
+  "title": "جسمين وظلين",
+  "cat": "علم",
+  "emoji": "🧸",
+  "color": "#c62828",
+  "moral": "كل جسم ليه ظله",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت لعبة وقلم قدام اللمبة.",
+    "p": "a toy and a pencil"
+   },
+   {
+    "t": "شافت ظلين مختلفين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "سألت: «ظلين ليه؟»",
+    "p": "a girl watching shadows"
+   },
+   {
+    "t": "ماما قالت: «كل جسم بيمنع نوره ويعمل ظله»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "spoon-tap-cup",
+  "title": "المعلقة والكوباية",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "الطق بيرن حسب الحجم",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق بمعلقة على كوباية صغيرة.",
+    "p": "tapping a small cup"
+   },
+   {
+    "t": "طق على كوباية كبيرة، النغمة وطيت.",
+    "p": "a deeper note"
+   },
+   {
+    "t": "سأل: «النغمة وطيت ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الحجم الكبير بيرن أبطأ»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحجم بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

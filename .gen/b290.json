@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-chairs-class",
+  "title": "رتّب كراسي الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "الترتيب شغل جماعي",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "الفصل محتاج ترتيب بعد اليوم.",
+    "p": "a messy classroom"
+   },
+   {
+    "t": "المعلمة كانت بترتب لوحدها.",
+    "p": "a teacher arranging"
+   },
+   {
+    "t": "سلمى قالت: «أنا أساعد في الناحية دي»",
+    "p": "a girl arranging chairs"
+   },
+   {
+    "t": "الفصل بقى مرتب بسرعة.",
+    "p": "a tidy classroom"
+   },
+   {
+    "t": "عرفت إن الترتيب شغل جماعي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-push-friend",
+  "title": "متزقش صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙅",
+  "color": "#c62828",
+  "moral": "الزق بيزعل",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "طارق زق صاحبه وهو بيلعب.",
+    "p": "a boy pushing a friend"
+   },
+   {
+    "t": "صاحبه وقع وزعل.",
+    "p": "a friend falling"
+   },
+   {
+    "t": "طارق قال: «آسف، مش قصدي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "ساعده يقوم وكمّلوا اللعب.",
+    "p": "two boys playing"
+   },
+   {
+    "t": "عرف إن الزق بيزعل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-book",
+  "title": "اعتذر لو بليت كتاب حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#ef6c00",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا بليت كتاب أخوها بالميه.",
+    "p": "a wet book"
+   },
+   {
+    "t": "أخوها زعل لأن الكتاب كان جديد.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "هنا قالت: «آسف، هجففه وأعتذر»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "جففت الكتاب وحطت عليه حاجة تقيلة.",
+    "p": "a drying book"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيعوّض.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-crayon-brother",
+  "title": "شارك ألوانك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#00897b",
+  "moral": "المشاركة بتفرح",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيرسم بألوانه.",
+    "p": "a boy drawing"
+   },
+   {
+    "t": "أخوه كان عايز يلون معاه.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "رامي قال: «خد الألوان دي»",
+    "p": "a boy sharing crayons"
+   },
+   {
+    "t": "رسم الاتنين سوا.",
+    "p": "two brothers drawing"
+   },
+   {
+    "t": "عرف إن المشاركة بتفرح.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-librarian",
+  "title": "سلّم على أمين المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#455a64",
+  "moral": "السلام بيسهّل الطلب",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at a library",
+  "pages": [
+   {
+    "t": "فادي دخل المكتبة ووقف قدام أمين المكتبة.",
+    "p": "a boy at a library"
+   },
+   {
+    "t": "وقف من غير كلمة.",
+    "p": "a boy waiting"
+   },
+   {
+    "t": "فادي قال: «صباح الخير، عايز كتاب»",
+    "p": "a boy asking"
+   },
+   {
+    "t": "الأمين ساعده بسرعة.",
+    "p": "a librarian helping"
+   },
+   {
+    "t": "عرف إن السلام بيسهّل الطلب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

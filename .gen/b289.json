@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-spoon-sink",
+  "title": "المعلقة والغطس",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#0277bd",
+  "moral": "الشكل بيساعد الطفو",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط معلقة معدن في مية، غطست.",
+    "p": "a metal spoon sinking"
+   },
+   {
+    "t": "حط معلقة بلاستيك، عايمت.",
+    "p": "a plastic spoon floating"
+   },
+   {
+    "t": "سأل: «الاتنين معلقة، الفرق إيه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «المعدن أتقل من المية فبيغطس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الوزن بيحدد الطفو.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-fold-float",
+  "title": "الورق المطوي والطفو",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "الشكل بيساعد الطفو",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت ورقة مفرودة على المية، غطست.",
+    "p": "a flat paper sinking"
+   },
+   {
+    "t": "طوتها زي قارب، عايمت.",
+    "p": "a folded paper floating"
+   },
+   {
+    "t": "سألت: «الطي فرق ليه؟»",
+    "p": "a girl with paper"
+   },
+   {
+    "t": "ماما قالت: «الشكل بيدّي مساحة هوا بتسندها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيفرق في الطفو.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cup-lid-float",
+  "title": "الغطا والطفو",
+  "cat": "علم",
+  "emoji": "🔘",
+  "color": "#7b1fa2",
+  "moral": "الوضع بيفرق",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف حط غطا زجاجة بوشه لفوق، عايم.",
+    "p": "a floating cap"
+   },
+   {
+    "t": "قلبه على الجنب، غطس.",
+    "p": "a sinking cap"
+   },
+   {
+    "t": "سأل: «مرة عايم ومرة غطس ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الوضع بيغير كمية المية اللي بتزيحها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الوضع بيفرق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sponge-water",
+  "title": "السفنجة والمية",
+  "cat": "علم",
+  "emoji": "🧽",
+  "color": "#0097a7",
+  "moral": "السفنجة بتشيل مية كتير",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطت سفنجة في مية، شالت مية كتير.",
+    "p": "a sponge soaking water"
+   },
+   {
+    "t": "عصرتها ورجعت شالت تاني.",
+    "p": "a squeezed sponge"
+   },
+   {
+    "t": "سألت: «السفنجة بتشيل مية كتير ليه؟»",
+    "p": "a girl with a sponge"
+   },
+   {
+    "t": "ماما قالت: «فيها فراغات صغيرة بتخزن المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الفراغات بتخزن السوايل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cloth-shadow-light",
+  "title": "القماشة والظل",
+  "cat": "علم",
+  "emoji": "🧵",
+  "color": "#6d4c41",
+  "moral": "التخين بيعمل ظل غامق",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط قماشة رقيقة قدام اللمبة، الظل خفيف.",
+    "p": "a faint shadow"
+   },
+   {
+    "t": "حط قماشة تخينة، الظل غامق.",
+    "p": "a dark shadow"
+   },
+   {
+    "t": "سأل: «الفرق إيه؟»",
+    "p": "a boy comparing"
+   },
+   {
+    "t": "بابا قال: «التخين بيمنع نور أكتر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الخامة بتحدد الظل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

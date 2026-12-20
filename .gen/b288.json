@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-sit-wet-floor",
+  "title": "مقعدش على أرض مبلولة",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المبلول بيبرد",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير قعد على أرض مبلولة وهو بيلعب.",
+    "p": "a boy sitting on a wet floor"
+   },
+   {
+    "t": "هدومه بليت وحس ببرد.",
+    "p": "wet clothes"
+   },
+   {
+    "t": "ماما قالت: «متقعدش على أرض مبلولة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير قام وغيّر هدومه.",
+    "p": "a boy with dry clothes"
+   },
+   {
+    "t": "عرف إن المبلول بيبرد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-with-icecream",
+  "title": "متجريش والآيس كريم في إيدك",
+  "cat": "أمان",
+  "emoji": "🍦",
+  "color": "#ef6c00",
+  "moral": "الآيس كريم بيقع",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري والآيس كريم في إيدها.",
+    "p": "a girl running with ice cream"
+   },
+   {
+    "t": "الآيس كريم وقع على الأرض.",
+    "p": "dropped ice cream"
+   },
+   {
+    "t": "ماما قالت: «كل واقفة أو امشي بشويش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بقت تاكل واقفة.",
+    "p": "a girl eating calmly"
+   },
+   {
+    "t": "عرفت إن الآيس كريم بيقع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-head-sun",
+  "title": "غطي راسك في الشمس",
+  "cat": "صحة",
+  "emoji": "☀️",
+  "color": "#f9a825",
+  "moral": "الشمس القوية بتتعب",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at a park",
+  "pages": [
+   {
+    "t": "طارق لعب في الشمس من غير قبعة.",
+    "p": "a boy playing in the sun"
+   },
+   {
+    "t": "راسه سخنت وحس بتعب.",
+    "p": "a headache"
+   },
+   {
+    "t": "بابا قال: «في الشمس القوية البس قبعة واشرب مية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق لبس قبعة وشرب مية.",
+    "p": "a boy with a hat"
+   },
+   {
+    "t": "عرفت إن الشمس القوية بتتعب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-garden",
+  "title": "اغسل إيدك بعد الجنينة",
+  "cat": "صحة",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "التراب فيه جراثيم",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور لعبت في الجنينة وإيدها مليانة تراب.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "راحت تاكل على طول.",
+    "p": "a girl going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها بالصابون.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن التراب فيه جراثيم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-gloves-cold",
+  "title": "البس جوانتي في البرد",
+  "cat": "صحة",
+  "emoji": "🧤",
+  "color": "#6a1b9a",
+  "moral": "الصوابع بتبرد بسرعة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "منة خرجت في برد من غير جوانتي.",
+    "p": "a girl without gloves"
+   },
+   {
+    "t": "صوابعها بقت حمرا ووجعتها.",
+    "p": "cold fingers"
+   },
+   {
+    "t": "ماما قالت: «البسي الجوانتي في البرد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة لبست الجوانتي ودفيت.",
+    "p": "a girl with gloves"
+   },
+   {
+    "t": "عرفت إن الصوابع بتبرد بسرعة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-word-meaning",
+  "title": "معنى الكلمة",
+  "cat": "تعليمي",
+  "emoji": "📗",
+  "color": "#5e35b1",
+  "moral": "الفهم بيكبر بالكلمات",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور قرأت كلمة مش فاهماها.",
+    "p": "an unknown word"
+   },
+   {
+    "t": "ماما شرحت معناها.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور استخدمتها في جملة.",
+    "p": "a girl using a word"
+   },
+   {
+    "t": "بقت تعرف كلمات أكتر.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الفهم بيكبر بالكلمات.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "learn-days-order",
+  "title": "ترتيب الأيام",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#1565c0",
+  "moral": "الترتيب بيرتب الأسبوع",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلخبط الأيام.",
+    "p": "a boy mixing days"
+   },
+   {
+    "t": "بابا كتب الأيام بالترتيب.",
+    "p": "days in order"
+   },
+   {
+    "t": "أمير حفظهم بالترتيب.",
+    "p": "a boy naming days"
+   },
+   {
+    "t": "بقى يعرف بكرة إيه.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الترتيب بيرتب الأسبوع.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-clock-quarter",
+  "title": "الساعة والربع",
+  "cat": "تعليمي",
+  "emoji": "🕒",
+  "color": "#00897b",
+  "moral": "الوقت بيتقرأ بالتدريب",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت تعرف الساعة الكاملة بس.",
+    "p": "a girl reading time"
+   },
+   {
+    "t": "ماما علمتها الربع والنص.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تقرا ٣ وربع و٤ والنص.",
+    "p": "a girl reading a clock"
+   },
+   {
+    "t": "بقت تعرف مواعيدها.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الوقت بيتقرأ بالتدريب.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "write-sentence",
+  "title": "اكتب جملة",
+  "cat": "تعليمي",
+  "emoji": "✍️",
+  "color": "#ef6c00",
+  "moral": "الجملة بتكمل الفكرة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان بيكتب كلمات بس.",
+    "p": "a boy writing words"
+   },
+   {
+    "t": "المعلمة قالت: «اكتب جملة كاملة»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "طارق كتب: «الطفل بيقرا الكتاب»",
+    "p": "a written sentence"
+   },
+   {
+    "t": "بقى يكتب جمل كل يوم.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "عرف إن الجملة بتكمل الفكرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-touch",
+  "title": "اسأل قبل ما تلمس",
+  "cat": "تعليمي",
+  "emoji": "🙂",
+  "color": "#6d4c41",
+  "moral": "الاستئذان احترام",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت هتلمس زينة العيد على الدولاب.",
+    "p": "decorations on a shelf"
+   },
+   {
+    "t": "كانت هتشدها من غير ما تسأل.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "هنا قالت: «ممكن أشوفها؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "ماما قالت: «أيوه بس بحذر»",
+    "p": "a mother agreeing"
+   },
+   {
+    "t": "عرفت إن الاستئذان احترام.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

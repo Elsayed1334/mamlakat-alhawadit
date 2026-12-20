@@ -1,0 +1,162 @@
+[
+ {
+  "id": "moon-craters",
+  "title": "وش القمر",
+  "cat": "علم",
+  "emoji": "🌕",
+  "color": "#283593",
+  "moral": "النقط على القمر جبال وفوهات",
+  "chars": "an eight-year-old Egyptian girl named Yara in a purple dress, on a rooftop",
+  "pages": [
+   {
+    "t": "يارا شافت القمر مضوّي وفيه نقط غامقة.",
+    "p": "a full moon with dark spots"
+   },
+   {
+    "t": "سألت: «النقط دي إيه؟»",
+    "b": "دي إيه؟",
+    "p": "a girl looking at the moon"
+   },
+   {
+    "t": "بابا قال: «دي جبال وفوهات، زي اللي في الأرض بس كبيرة»",
+    "p": "a father explaining the moon surface"
+   },
+   {
+    "t": "يارا بصت في كتاب وشافت صور للفوهات.",
+    "p": "a book with moon crater pictures"
+   },
+   {
+    "t": "عرفت إن القمر مش قرص لامع، ده عالم ليه شكل.",
+    "p": "a girl smiling at the moon"
+   }
+  ]
+ },
+ {
+  "id": "cloud-types",
+  "title": "أشكال السحب",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#0277bd",
+  "moral": "شكل السحابة بيقول حاجة عن الجو",
+  "chars": "a seven-year-old Egyptian boy named Jawad in a blue t-shirt, on a balcony",
+  "pages": [
+   {
+    "t": "جواد قعد على البلكونة يبص على السحب.",
+    "p": "a boy looking at clouds from a balcony"
+   },
+   {
+    "t": "شاف سحب بيضا مقطعة وسحب رمادية تقيلة.",
+    "p": "white and grey clouds in the sky"
+   },
+   {
+    "t": "بابا قال: «البيضا خفيفة، والرمادية فيها مية وممكن تمطر»",
+    "b": "الرمادية مطر",
+    "p": "a father pointing at clouds"
+   },
+   {
+    "t": "بعد شوية نزل مطر من السحابة الرمادية.",
+    "p": "rain falling from grey clouds"
+   },
+   {
+    "t": "عرف إن شكل السحابة بيقول حاجة عن الجو.",
+    "p": "a boy smiling at the rain"
+   }
+  ]
+ },
+ {
+  "id": "water-vs-oil",
+  "title": "المية والزيت",
+  "cat": "علم",
+  "emoji": "🫗",
+  "color": "#ef6c00",
+  "moral": "في حاجات مابيتخلطوش مهما حرّكت",
+  "chars": "a nine-year-old Egyptian girl named Saja in a green dress, at home",
+  "pages": [
+   {
+    "t": "سجى حطت مية وزيت في كباية وحرّكتهم.",
+    "p": "water and oil in a glass"
+   },
+   {
+    "t": "الزيت طلع فوق المية وفضل منفصل.",
+    "p": "oil floating above water"
+   },
+   {
+    "t": "سألت: «ليه مابيتخلطوش؟»",
+    "b": "ليه؟",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "بابا قال: «الزيت أخف ومابيحبش يمتزج بالميّة»",
+    "p": "a father explaining oil and water"
+   },
+   {
+    "t": "عرفت إن في حاجات بتفضل منفصلة مهما حرّكتها.",
+    "p": "a girl smiling at her glass"
+   }
+  ]
+ },
+ {
+  "id": "salt-crystal",
+  "title": "بلورات الملح",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#00838f",
+  "moral": "المية لما تنشف، الملح بيرجع بلورات",
+  "chars": "a nine-year-old Egyptian boy named Qasem in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "قاسم حل ملح كتير في مية سخنة.",
+    "p": "salt dissolving in warm water"
+   },
+   {
+    "t": "ساب الكباية في الشمس يومين.",
+    "p": "a glass of salty water in the sun"
+   },
+   {
+    "t": "المية نشفت وفضل ملح على شكل حبيبات كبيرة.",
+    "b": "بلورات!",
+    "p": "salt crystals in a glass"
+   },
+   {
+    "t": "بابا قال: «الملح كان مذاب في المية، ولما نشفت رجع بلورات»",
+    "p": "a father explaining salt crystals"
+   },
+   {
+    "t": "عرف إن المية بتشيل الحاجة وترجّعها لما تنشف.",
+    "p": "a boy smiling at salt crystals"
+   }
+  ]
+ },
+ {
+  "id": "thermometer-read",
+  "title": "الترمومتر",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#c62828",
+  "moral": "الرقم بيقول الحقيقة أكتر من الإحساس",
+  "chars": "a seven-year-old Egyptian girl named Bashayer in a pink dress, at home",
+  "pages": [
+   {
+    "t": "بشاير كانت تعبانة وماما حطت الترمومتر.",
+    "p": "a mother checking a child's temperature"
+   },
+   {
+    "t": "بشاير قالت: «أنا كويسة» بس الرقم كان ٣٨٫٥",
+    "b": "٣٨٫٥",
+    "p": "a thermometer showing a high reading"
+   },
+   {
+    "t": "ماما قالت: «الترمومتر بيقيس بدقة، إحساسنا بيغلط»",
+    "p": "a mother reading a thermometer"
+   },
+   {
+    "t": "خدوا الدوا وارتاحت بعد يوم.",
+    "p": "a girl resting in bed with a glass of water"
+   },
+   {
+    "t": "عرفت إن الأداة بتقول الحقيقة أكتر من الإحساس.",
+    "p": "a girl smiling in bed"
+   }
+  ]
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "jealous-friend-toy",
+  "title": "غيران من صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "💚",
+  "color": "#2e7d32",
+  "moral": "الغيرة طبيعية، بس متخليهاش تكسر الصحبة",
+  "chars": "an eight-year-old Egyptian girl named Reem in a yellow dress, at a friend's home",
+  "pages": [
+   {
+    "t": "ريم راحت بيت صاحبتها وشافت عندها لعبة جديدة حلوة.",
+    "p": "two girls in a room with a new toy"
+   },
+   {
+    "t": "حست بضيق وقالت: «إنتِ عندك كل حاجة وأنا لأ»",
+    "b": "أنا مش عندي",
+    "p": "a girl looking upset at a friend's home"
+   },
+   {
+    "t": "صاحبتها سكتت وزعلت من الكلام.",
+    "p": "a girl looking sad on a bed"
+   },
+   {
+    "t": "ريم قالت: «معلش، أنا بس عجبني اللعبة، ممكن نلعب سوا؟»",
+    "b": "نلعب سوا؟",
+    "p": "two girls playing with a toy"
+   },
+   {
+    "t": "عرفت إن الغيرة طبيعية، بس الكلام عنها أحسن من الزعل.",
+    "p": "two girls laughing together at home"
+   }
+  ]
+ },
+ {
+  "id": "miss-father-trip",
+  "title": "بابا مسافر",
+  "cat": "قيم وأخلاق",
+  "emoji": "✈️",
+  "color": "#0277bd",
+  "moral": "الشوق بيتحمل بالمكالمة والانتظار",
+  "chars": "a seven-year-old Egyptian girl named Hala in a pink dress, at home",
+  "pages": [
+   {
+    "t": "بابا حلا سافر شغل أسبوع، وهي بقت ساكتة ومش بتلعب.",
+    "p": "a girl sitting quietly at home"
+   },
+   {
+    "t": "كانت بتعد الأيام على التقويم.",
+    "p": "a girl counting days on a calendar"
+   },
+   {
+    "t": "ماما قالت: «كلميه كل يوم، وقولي له اللي عملتيه»",
+    "b": "كلميه",
+    "p": "a mother talking with her daughter"
+   },
+   {
+    "t": "حلا بقت تحكي له كل يوم عن المدرسة.",
+    "p": "a girl talking on a video call"
+   },
+   {
+    "t": "لما رجع، جريت عليه، وعرفت إن الشوق بيتحمل بالكلام.",
+    "p": "a girl hugging her father at a door"
+   }
+  ]
+ },
+ {
+  "id": "proud-of-sister",
+  "title": "افتخر بأختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌟",
+  "color": "#f9a825",
+  "moral": "فرحك لغيرك مش بياخد منك حاجة",
+  "chars": "an eight-year-old Egyptian boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أخت فادي كسبت في مسابقة الرسم في المدرسة.",
+    "p": "a girl holding a drawing prize at school"
+   },
+   {
+    "t": "الناس بتهنّيها، وفادي واقف ساكت ومش مبسوط.",
+    "p": "a boy standing apart at school"
+   },
+   {
+    "t": "ماما قالت: «إنت زعلان إنها كسبت؟ فرحك ليها مش بياخد منك»",
+    "b": "فرحك ليها",
+    "p": "a mother talking with her son"
+   },
+   {
+    "t": "فادي راح قال: «مبروك يا أختي، رسمتك حلوة»",
+    "p": "a boy congratulating his sister"
+   },
+   {
+    "t": "أخته فرحت أكتر، وعرف إن الفرح لغيرك بيكبر.",
+    "p": "a brother and sister smiling together"
+   }
+  ]
+ },
+ {
+  "id": "lonely-recess",
+  "title": "فسحة لوحدي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#5e35b1",
+  "moral": "الصحبة بتبدأ بخطوة واحدة",
+  "chars": "an eight-year-old Egyptian girl named Rahaf in a green dress, in a schoolyard",
+  "pages": [
+   {
+    "t": "رهف كانت بتقعد لوحدها في الفسحة كل يوم.",
+    "p": "a girl sitting alone in a schoolyard"
+   },
+   {
+    "t": "كانت عايزة تلعب بس خايفة تطلب.",
+    "p": "a girl watching other children play"
+   },
+   {
+    "t": "المعلمة قالت: «روحي قولي: ممكن ألعب معاكم؟»",
+    "b": "ممكن ألعب؟",
+    "p": "a teacher talking to a girl in a schoolyard"
+   },
+   {
+    "t": "رهف راحت وسألت، والولاد رحبوا بيها.",
+    "p": "children welcoming a girl to play"
+   },
+   {
+    "t": "بقى ليها صحاب، وعرفت إن الخطوة الأولى هي الأصعب والأهم.",
+    "p": "children playing together in a schoolyard"
+   }
+  ]
+ },
+ {
+  "id": "say-no-friend",
+  "title": "لأ لصاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✋",
+  "color": "#c62828",
+  "moral": "قول لأ لصاحبك وقت الغلط صداقة مش خصام",
+  "chars": "a nine-year-old Egyptian boy named Islam in a red t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب إسلام كان بياخد قلم زميل من غير إذن.",
+    "p": "a boy taking a pen from a desk"
+   },
+   {
+    "t": "إسلام ضحك وقال: «خد واحد كمان»",
+    "b": "خد واحد",
+    "p": "two boys laughing in a classroom"
+   },
+   {
+    "t": "الزميل زعل والموضوع كبر عند المعلمة.",
+    "p": "a teacher talking to children in class"
+   },
+   {
+    "t": "إسلام راح قال لصاحبه: «أنا مش هساعدك في ده، ده غلط»",
+    "b": "ده غلط",
+    "p": "two boys talking seriously"
+   },
+   {
+    "t": "رجّعوا القلم واعتذروا، وعرف إن قول «لأ» وقت الغلط صداقة.",
+    "p": "two boys returning a pen in class"
+   }
+  ]
+ }
+]

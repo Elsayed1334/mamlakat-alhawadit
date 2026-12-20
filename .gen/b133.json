@@ -1,0 +1,157 @@
+[
+ {
+  "id": "warm-air-dry-clothes",
+  "title": "الغسيل في الشمس",
+  "cat": "تعليمي",
+  "emoji": "👕",
+  "color": "#f9a825",
+  "moral": "الشمس والهوا بينشفوا الهدوم",
+  "chars": "a nine-year-old Egyptian girl named Mona in a blue dress, on a balcony",
+  "pages": [
+   {
+    "t": "منى علّقت تيشيرت مبلول في الشمس وتيشيرت في الضل.",
+    "p": "two wet shirts hanging"
+   },
+   {
+    "t": "اللي في الشمس نشف أسرع.",
+    "p": "a dry shirt in the sun"
+   },
+   {
+    "t": "سألت: «الاتنين نفس القماش، واحد نشف أسرع ليه؟»",
+    "p": "a girl looking at two shirts"
+   },
+   {
+    "t": "ماما قالت: «الشمس بتسخّن المية فيها، فبتطير أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشمس بتساعد في النشف.",
+    "p": "a girl smiling on a balcony"
+   }
+  ]
+ },
+ {
+  "id": "magnifier-leaf",
+  "title": "العدسة والورقة",
+  "cat": "علم",
+  "emoji": "🔍",
+  "color": "#6d4c41",
+  "moral": "العدسة بتجمع الضوء",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "طارق حط عدسة مكبرة على ورقة في الشمس.",
+    "p": "a magnifying glass over paper"
+   },
+   {
+    "t": "الضوء اتجمع في نقطة صغيرة والورقة بدأت تدخّن.",
+    "p": "a burning spot on paper"
+   },
+   {
+    "t": "سأل: «العدسة عملت كده إزاي؟»",
+    "p": "a boy holding a lens"
+   },
+   {
+    "t": "بابا قال: «العدسة بتحمع الضوء في نقطة، والحرارة بتزيد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن العدسة مش لعبة في الشمس.",
+    "p": "a boy smiling with a lens"
+   }
+  ]
+ },
+ {
+  "id": "rain-water-clean",
+  "title": "مية المطر",
+  "cat": "تعليمي",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "مية المطر نعمة نستخدمها",
+  "chars": "an eight-year-old Egyptian girl named Nada in a red dress, at home",
+  "pages": [
+   {
+    "t": "بعد المطرة، شافت ندى مية كتير بتجري في الشارع.",
+    "p": "rain water running down a street"
+   },
+   {
+    "t": "ماما حطّت طبق كبير تحت المزراب.",
+    "p": "a bowl under a downspout"
+   },
+   {
+    "t": "جمعوا مية واستخدموها في سقي الزرع.",
+    "p": "watering plants with collected water"
+   },
+   {
+    "t": "ندى شافت الزرع بيشرب المية اللي جمعوها.",
+    "p": "a girl smiling with a bowl"
+   },
+   {
+    "t": "عرفت إن كل نقطة مية ليها فايدة.",
+    "p": "a girl watering a plant"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cloud",
+  "title": "الشمس والسحاب",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#455a64",
+  "moral": "السحاب بيمنع الشمس",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "رامي كان بيلعب في الشمس، فجأة الظل بقى أبرد.",
+    "p": "a cloud over a yard"
+   },
+   {
+    "t": "بص فوق لقى سحابة غطّت الشمس.",
+    "p": "a cloud covering the sun"
+   },
+   {
+    "t": "سأل: «الجو برد ليه؟»",
+    "p": "a boy looking up"
+   },
+   {
+    "t": "بابا قال: «السحابة بتمنع ضوء الشمس، فمكانها بيبرد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الظل بييجي من حاجة بتمنع النور.",
+    "p": "a boy smiling at the sky"
+   }
+  ]
+ },
+ {
+  "id": "salt-dough-hard",
+  "title": "العجين بينشف",
+  "cat": "تعليمي",
+  "emoji": "🥖",
+  "color": "#ef6c00",
+  "moral": "النشف بيخلي الطري صلب",
+  "chars": "a ten-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "أية عملت عجين ملح وعملت منه أشكال.",
+    "p": "salt dough shapes"
+   },
+   {
+    "t": "سابتهم في الشمس يومين.",
+    "p": "shapes drying in the sun"
+   },
+   {
+    "t": "الأشكال نشفت وبقت صلبة زي الحجر.",
+    "p": "hard dried shapes"
+   },
+   {
+    "t": "ماما قالت: «المية طارت من العجين، فبقى صلب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النشف بيغير شكل الحاجة وقوتها.",
+    "p": "a girl smiling at her shapes"
+   }
+  ]
+ }
+]

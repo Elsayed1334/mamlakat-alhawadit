@@ -1,0 +1,157 @@
+[
+ {
+  "id": "say-sorry-late",
+  "title": "اعتذر عن التأخير",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#3949ab",
+  "moral": "الاعتذار عن التأخير احترام",
+  "chars": "a nine-year-old Egyptian boy named Youssef in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "يوسف وصل المدرسة متأخر وكان الدرس بدأ.",
+    "p": "a boy entering a class late"
+   },
+   {
+    "t": "دخل من غير ما يقول حاجة وقعد.",
+    "p": "a boy sitting quietly"
+   },
+   {
+    "t": "المعلمة قالت: «الاعتذار عن التأخير جزء من الأدب»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "يوسف بقى يقول «آسف على التأخير» كل مرة.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيحفظ وقت الناس.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "wait-turn-bathroom",
+  "title": "الدور على الحمام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚿",
+  "color": "#00897b",
+  "moral": "الدور بيخلي الكل يخلص",
+  "chars": "an eight-year-old Egyptian girl named Hana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "هنا خبطت باب الحمام وأخوها جوه.",
+    "p": "a girl knocking on a bathroom door"
+   },
+   {
+    "t": "كانت مستعجلة عشان تلحق المدرسة.",
+    "p": "a girl waiting"
+   },
+   {
+    "t": "أخوها قال: «دقيقتين وأطلع»",
+    "p": "a boy inside a bathroom"
+   },
+   {
+    "t": "هنا استنت ومرمتش الباب بالقوة.",
+    "p": "a girl waiting patiently"
+   },
+   {
+    "t": "عرفت إن الاستنى دقيقتين أحسن من خناق.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-little",
+  "title": "شارك لعبتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "اللعبة بتبقى أحلى مع حد",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب بلعبة جديدة ومش عايز حد يلمسها.",
+    "p": "a boy holding a new toy"
+   },
+   {
+    "t": "أخته الصغيرة كانت بتتفرج وبتزعل.",
+    "p": "a little girl watching"
+   },
+   {
+    "t": "أمير قال: «تعالي نلعب بيها سوا»",
+    "p": "two children playing"
+   },
+   {
+    "t": "اللعبة بقت أحلى وهما بيلعبوا.",
+    "p": "two children smiling"
+   },
+   {
+    "t": "عرف إن اللعبة بتبقى أحلى مع حد.",
+    "p": "a boy smiling with his sister"
+   }
+  ]
+ },
+ {
+  "id": "help-mother-kitchen",
+  "title": "ساعد في المطبخ",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "المساعدة بتخفف التعب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ماما كانت بتطبخ لوحدها ومتأخرة.",
+    "p": "a mother cooking alone"
+   },
+   {
+    "t": "كان لسه في حاجات كتير.",
+    "p": "vegetables on a counter"
+   },
+   {
+    "t": "سلمى قالت: «أنا أغسل الخضار»",
+    "p": "a girl washing vegetables"
+   },
+   {
+    "t": "الأكل خلص أسرع وقعدوا سوا.",
+    "p": "a family at a table"
+   },
+   {
+    "t": "عرفت إن المساعدة بتخفف التعب.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "dont-slam-door",
+  "title": "اقفل الباب بهدوء",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "الباب الهادي بيحفظ الهدوء",
+  "chars": "an eight-year-old Egyptian boy named Fady in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيقفل الباب بقوة كل مرة.",
+    "p": "a door slamming"
+   },
+   {
+    "t": "الصوت كان بيصحّي البيبي ويضايق الكل.",
+    "p": "a baby waking up"
+   },
+   {
+    "t": "بابا قال: «اقفل الباب بإيدك بهدوء»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "فادي بقى يقفل الباب بهدوء.",
+    "p": "a boy closing a door quietly"
+   },
+   {
+    "t": "عرف إن الصوت الهادي بيفرق في البيت.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ }
+]

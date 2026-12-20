@@ -1,0 +1,157 @@
+[
+ {
+  "id": "plant-too-much-water",
+  "title": "مية كتير",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "الزيادة بتضر زي النقص",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف سقى نبتته مية كل يوم مرتين.",
+    "p": "a plant being overwatered"
+   },
+   {
+    "t": "النبتة بدأت تذبل والتراب بقى طين.",
+    "p": "soggy soil"
+   },
+   {
+    "t": "سأل: «أنا بسقيها أكتر، بتذبل ليه؟»",
+    "p": "a boy looking at a plant"
+   },
+   {
+    "t": "بابا قال: «الجذور محتاجة هوا، والمية الكتير بتمنعه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الزيادة بتضر زي النقص.",
+    "p": "a boy smiling at a plant"
+   }
+  ]
+ },
+ {
+  "id": "mirror-bathroom-steam",
+  "title": "المراية والبخار",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#0097a7",
+  "moral": "البخار بيتجمع على الساقع",
+  "chars": "a ten-year-old Egyptian girl named Nour in a purple dress, at home",
+  "pages": [
+   {
+    "t": "نور استحمت بمية سخنة، والمراية اتغطت ببخار.",
+    "p": "a foggy bathroom mirror"
+   },
+   {
+    "t": "مسحت جزء صغير وشافت وشها.",
+    "p": "a clear spot on a mirror"
+   },
+   {
+    "t": "سألت: «البخار ده جاي منين؟»",
+    "p": "a girl looking at a mirror"
+   },
+   {
+    "t": "ماما قالت: «المية السخنة بتطلع بخار، والساقع بيمسكه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن البخار مية في الهوا.",
+    "p": "a girl smiling at a mirror"
+   }
+  ]
+ },
+ {
+  "id": "paper-fold-strength",
+  "title": "الورق المطوي",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#1565c0",
+  "moral": "الشكل بيقوّي المادة",
+  "chars": "a nine-year-old Egyptian boy named Nader in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط ورقة على كوبايتين وحط عليها عملة، الورقة نزلت.",
+    "p": "a flat paper with a coin"
+   },
+   {
+    "t": "طوى الورقة زي المسطرة وحطها تاني، شالت العملة.",
+    "p": "a folded paper holding a coin"
+   },
+   {
+    "t": "سأل: «الورق بقى أقوى إزاي؟»",
+    "p": "a boy looking at paper"
+   },
+   {
+    "t": "بابا قال: «الشكل بيوزع الحمل، فبقى أقوى»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الشكل بيفرق في القوة.",
+    "p": "a boy smiling with paper"
+   }
+  ]
+ },
+ {
+  "id": "drum-vibrate-seeds",
+  "title": "الطبل والحبوب",
+  "cat": "علم",
+  "emoji": "🥁",
+  "color": "#7b1fa2",
+  "moral": "الاهتزاز بيمشي في الحاجة",
+  "chars": "a ten-year-old Egyptian girl named Rana in a red dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطّت حبوب صغيرة على ورق مشدود على علبة.",
+    "p": "seeds on a paper drum"
+   },
+   {
+    "t": "ضربت جنب العلبة، والحبوب اتنططت.",
+    "p": "seeds jumping on a drum"
+   },
+   {
+    "t": "سألت: «الحبوب اتنططت ليه؟»",
+    "p": "a girl looking at a drum"
+   },
+   {
+    "t": "ماما قالت: «الصوت اهتزاز بيمشي في الورق ويحرك الحبوب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الصوت حركة بتنتقل.",
+    "p": "a girl smiling at a drum"
+   }
+  ]
+ },
+ {
+  "id": "oil-water-separate",
+  "title": "الزيت والمية",
+  "cat": "علم",
+  "emoji": "🫒",
+  "color": "#6d4c41",
+  "moral": "الزيت مش بيختلط بالميّة",
+  "chars": "a nine-year-old Egyptian boy named Magdy in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "ماجدي حط زيت ومية في كوباية وقلّب.",
+    "p": "oil and water in a glass"
+   },
+   {
+    "t": "الزيت طلع فوق والمية تحت، ومش اختلطوا.",
+    "p": "layers of oil and water"
+   },
+   {
+    "t": "سأل: «الاتنين سوا ومش اختلطوا ليه؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «الزيت مش بيحب المية، فبيفضل لوحده»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن مش كل السوايل بتختلط.",
+    "p": "a boy smiling with a glass"
+   }
+  ]
+ }
+]

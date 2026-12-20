@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-pan2",
+  "title": "متلمسش الحلة السخنة",
+  "cat": "أمان",
+  "emoji": "🍲",
+  "color": "#c62828",
+  "moral": "السخن مش باين",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "الحلة كانت لسه على النار.",
+    "p": "a hot pot"
+   },
+   {
+    "t": "سلمى مدت إيدها.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "ماما قالت: «الحلة سخنة، استخدمي فوطة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى استنت لحد ما بردت.",
+    "p": "a cooled pot"
+   },
+   {
+    "t": "عرفت إن السخن مش باين.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-pins",
+  "title": "متلعبش بالدبابيس",
+  "cat": "أمان",
+  "emoji": "📌",
+  "color": "#455a64",
+  "moral": "الدبوس بيجرح",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق لقى دبابيس في الدرج.",
+    "p": "pins in a drawer"
+   },
+   {
+    "t": "كان بيلعب بيهم.",
+    "p": "a boy playing with pins"
+   },
+   {
+    "t": "ماما قالت: «الدبوس بيجرح، سيبه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق رجّعهم للدرج.",
+    "p": "a boy closing a drawer"
+   },
+   {
+    "t": "عرفت إن الدبوس بيجرح.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-sick",
+  "title": "غطي بقك لو تعبان",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "الغطا بيحمي اللي جنبك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت تعبانة وبتكح.",
+    "p": "a sick girl coughing"
+   },
+   {
+    "t": "كانت بتتكلم قريب من أخوها.",
+    "p": "a sister near her brother"
+   },
+   {
+    "t": "ماما قالت: «غطي بقك لو تعبانة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بقت تغطي بقها وتبعد شوية.",
+    "p": "a girl covering her mouth"
+   },
+   {
+    "t": "عرفت إن الغطا بيحمي اللي جنبها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-animal",
+  "title": "اغسل إيدك بعد الحيوان",
+  "cat": "صحة",
+  "emoji": "🐈",
+  "color": "#0277bd",
+  "moral": "الحيوان محتاج نضافة بعد اللمس",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي لعب مع القطة.",
+    "p": "a boy playing with a cat"
+   },
+   {
+    "t": "راح ياكل على طول.",
+    "p": "a boy going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسل إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي غسل إيده بالصابون.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن الحيوان محتاج نضافة بعد اللمس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-with-scissors2",
+  "title": "متجريش بالمقص",
+  "cat": "أمان",
+  "emoji": "✂️",
+  "color": "#0097a7",
+  "moral": "المقص بيتشال بهدوء",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "منة كانت بتجري والمقص في إيدها.",
+    "p": "a girl running with scissors"
+   },
+   {
+    "t": "كادت تخبط في زميلتها.",
+    "p": "a near miss"
+   },
+   {
+    "t": "المعلمة قالت: «المقص بيتشال بهدوء»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "منة مشت بهدوء.",
+    "p": "a girl walking calmly"
+   },
+   {
+    "t": "عرفت إن المقص بيتشال بهدوء.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

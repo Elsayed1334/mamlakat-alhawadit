@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-fingers2",
+  "title": "عد بصوابعك",
+  "cat": "تعليمي",
+  "emoji": "✋",
+  "color": "#5e35b1",
+  "moral": "العد بيبدأ من الحس",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتعد غلط.",
+    "p": "a girl counting wrong"
+   },
+   {
+    "t": "ماما قالت: «استخدمي صوابعك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور عدت على صوابعها وصححت.",
+    "p": "a girl counting on fingers"
+   },
+   {
+    "t": "بقت تعد صح لوحدها.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن العد بيبدأ من الحس.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "read-shop-name",
+  "title": "اقرا اسم المحل",
+  "cat": "تعليمي",
+  "emoji": "🏪",
+  "color": "#1565c0",
+  "moral": "القراية بتوفر وقت",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على محل معين.",
+    "p": "looking for a shop"
+   },
+   {
+    "t": "قرأ اسم المحل على اللافتة.",
+    "p": "a shop sign"
+   },
+   {
+    "t": "دخل على طول.",
+    "p": "a boy entering"
+   },
+   {
+    "t": "لقى اللي عايزه.",
+    "p": "a boy with a purchase"
+   },
+   {
+    "t": "عرف إن القراية بتوفر وقت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-notebook",
+  "title": "اكتب اسمك على كراستك",
+  "cat": "تعليمي",
+  "emoji": "📓",
+  "color": "#00897b",
+  "moral": "الاسم بيحفظ الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "كراسة منة اتلخبطت مع كراسة زميلتها.",
+    "p": "mixed up notebooks"
+   },
+   {
+    "t": "مكانش مكتوب عليها اسم.",
+    "p": "blank cover"
+   },
+   {
+    "t": "منة كتبت اسمها.",
+    "p": "a girl writing her name"
+   },
+   {
+    "t": "بقت تلاقي كراستها بسرعة.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيحفظ الحاجة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-question-friend",
+  "title": "اسأل صاحبك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#ef6c00",
+  "moral": "السؤال بيسهّل الفهم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق مش فاهم جزء.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "صاحبه كان فاهم.",
+    "p": "a friend who understood"
+   },
+   {
+    "t": "طارق سأله وشرح له.",
+    "p": "two boys talking"
+   },
+   {
+    "t": "فهم الجزء.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل الفهم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-colors-name2",
+  "title": "أسماء الألوان",
+  "cat": "تعليمي",
+  "emoji": "🎨",
+  "color": "#6d4c41",
+  "moral": "الاسم بيثبت اللون",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان يعرف الألوان بس مش أسمائها.",
+    "p": "a boy pointing at colors"
+   },
+   {
+    "t": "ماما سمّت كل لون.",
+    "p": "a mother naming colors"
+   },
+   {
+    "t": "فادي بقي يقول اللون باسمه.",
+    "p": "a boy naming colors"
+   },
+   {
+    "t": "ساعد ماما ترتب الهدوم.",
+    "p": "sorting clothes"
+   },
+   {
+    "t": "عرف إن الاسم بيثبت اللون.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

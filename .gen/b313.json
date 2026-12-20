@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-cold-condense2",
+  "title": "الكوباية الساقعة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الساقع بيسحب بخار الهوا",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط كوباية مية ساقعة على الترابيزة.",
+    "p": "a cold glass"
+   },
+   {
+    "t": "بعد شوية، لقى نقط على براها.",
+    "p": "drops on a glass"
+   },
+   {
+    "t": "سأل: «النقط دي جت منين؟»",
+    "p": "a boy looking"
+   },
+   {
+    "t": "بابا قال: «بخار الهوا بيتكثف على الساقع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا فيه مية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-glass2",
+  "title": "المغناطيس والكوباية",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من الزجاج",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشبك في كوباية.",
+    "p": "a clip in a glass"
+   },
+   {
+    "t": "حرّكت مغناطيس على برا، المشبك اتحرك.",
+    "p": "a clip moving"
+   },
+   {
+    "t": "سألت: «المشبك اتحرك إزاي؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من الزجاج»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-book2",
+  "title": "الكتاب والنور",
+  "cat": "علم",
+  "emoji": "📖",
+  "color": "#7b1fa2",
+  "moral": "الورق بيمرر نور خفيف",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على صفحة كتاب.",
+    "p": "a torch on a page"
+   },
+   {
+    "t": "النور عدى من الورقة خفيف.",
+    "p": "faint light"
+   },
+   {
+    "t": "سألت: «النور عدى ليه؟»",
+    "p": "a girl looking"
+   },
+   {
+    "t": "ماما قالت: «الورق الرقيق بيمرر نور خفيف»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن بعض المواد بتمرر نور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-tap2",
+  "title": "الزجاجة والطق",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "المادة بتحدد الصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق على زجاجة زجاج.",
+    "p": "tapping a glass bottle"
+   },
+   {
+    "t": "طق على زجاجة بلاستيك.",
+    "p": "tapping a plastic bottle"
+   },
+   {
+    "t": "الصوتين مختلفين.",
+    "p": "two sounds"
+   },
+   {
+    "t": "بابا قال: «الزجاج بيرن أطول من البلاستيك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المادة بتحدد الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-pen-wall2",
+  "title": "القلم والظل",
+  "cat": "علم",
+  "emoji": "✏️",
+  "color": "#f9a825",
+  "moral": "القرب من الحيطة بيصغّر الظل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت قلم بعيد عن الحيطة، الظل كبير.",
+    "p": "a big shadow"
+   },
+   {
+    "t": "قرّبته، الظل صغر.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "سألت: «الظل صغر ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «القرب من الحيطة بيصغّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

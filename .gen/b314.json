@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-grandma",
+  "title": "شيل الطبق لتيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة بتفرح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "تيتة كانت عايزة طبق في أوضتها.",
+    "p": "a grandmother asking"
+   },
+   {
+    "t": "أمير قال: «أنا أشيله لك»",
+    "p": "a boy carrying a plate"
+   },
+   {
+    "t": "وصل الطبق سليم.",
+    "p": "a plate delivered"
+   },
+   {
+    "t": "تيتة شكرته وفرحت.",
+    "p": "a grandmother smiling"
+   },
+   {
+    "t": "عرف إن خدمة صغيرة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-food2",
+  "title": "متاخدش أكل صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍞",
+  "color": "#6a1b9a",
+  "moral": "الأكل بتاع صاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت سندوتش زميلها.",
+    "p": "a girl taking a sandwich"
+   },
+   {
+    "t": "الزميل زعل.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "سلمى رجّعته وقالت: «آسف»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "الزميل سامحها وقسم معاها.",
+    "p": "two children eating"
+   },
+   {
+    "t": "عرفت إن الأكل بتاع صاحبه.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-hurt-sister",
+  "title": "اعتذر لأختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#c62828",
+  "moral": "الاعتذار بيصلّح البيت",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق قال كلمة زعلت أخته.",
+    "p": "a boy saying something hurtful"
+   },
+   {
+    "t": "أخته قعدت لوحدها.",
+    "p": "a lonely sister"
+   },
+   {
+    "t": "طارق راح قال: «آسفة يا أختي، مش قصدي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا سوا تاني.",
+    "p": "two siblings playing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيصلّح البيت.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pencil-brother",
+  "title": "شارك قلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "أداة صغيرة بتنجّي",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيرسم بقلمه.",
+    "p": "a boy drawing"
+   },
+   {
+    "t": "أخوه محتاج قلم.",
+    "p": "a brother needing a pen"
+   },
+   {
+    "t": "رامي قال: «خد القلم التاني»",
+    "p": "a boy sharing a pen"
+   },
+   {
+    "t": "رسم الاتنين سوا.",
+    "p": "two brothers drawing"
+   },
+   {
+    "t": "عرف إن أداة صغيرة بتنجّي.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-aunt-visit2",
+  "title": "سلّم على خالتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيكرّم القريب",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "خالتها زارتهم.",
+    "p": "an aunt visiting"
+   },
+   {
+    "t": "هنا كانت بتلعب.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "ماما نادت: «تعالي سلّمي على خالتك»",
+    "p": "a mother calling"
+   },
+   {
+    "t": "هنا خرجت وسلّمت وقعدت معاها.",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "عرفت إن السلام بيكرّم القريب.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

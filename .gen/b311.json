@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-spoon-shadow2",
+  "title": "المعلقة والظل",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#f9a825",
+  "moral": "القرب بيكبّر الظل",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط معلقة قدام لمبة.",
+    "p": "a spoon in front of a lamp"
+   },
+   {
+    "t": "قرّبها، الظل كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "سأل: «الظل كبر ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «القرب من النور بيكبّر الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-stack",
+  "title": "المغناطيس ومسامير متلزقة",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#c62828",
+  "moral": "القوة بتنتقل",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق مسمار في مغناطيس.",
+    "p": "a nail on a magnet"
+   },
+   {
+    "t": "لزق مسمار تاني في الأول.",
+    "p": "a second nail"
+   },
+   {
+    "t": "سأل: «التاني لزق إزاي؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «المسمار الأول بقى مغناطيس صغير»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتنتقل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-glass-water2",
+  "title": "الكوباية والمية والنور",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "المية بتحني النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على كوباية مية من الجنب.",
+    "p": "a torch on a glass"
+   },
+   {
+    "t": "الضوء اللي جوه بان مايل.",
+    "p": "bent light"
+   },
+   {
+    "t": "سألت: «الضوء اتني ليه؟»",
+    "p": "a girl looking"
+   },
+   {
+    "t": "ماما قالت: «الضوء بيتني لما يعدي من هوا لمية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الضوء بيتغير بين المواد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-different2",
+  "title": "كوبايات مختلفة",
+  "cat": "علم",
+  "emoji": "🥃",
+  "color": "#6d4c41",
+  "moral": "الحجم بيغير الصوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على كوباية صغيرة.",
+    "p": "tapping a small cup"
+   },
+   {
+    "t": "طق على كوباية كبيرة، الصوت وطى.",
+    "p": "a deeper sound"
+   },
+   {
+    "t": "سأل: «الصوت وطى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الكبيرة بتهتز أبطأ»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحجم بيحدد النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-toy-move2",
+  "title": "اللعبة والظل",
+  "cat": "علم",
+  "emoji": "🧸",
+  "color": "#f9a825",
+  "moral": "الظل بيتبع الحركة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حرّكت لعبة قدام اللمبة.",
+    "p": "a toy moving"
+   },
+   {
+    "t": "الظل اتحرك معاها.",
+    "p": "a moving shadow"
+   },
+   {
+    "t": "سألت: «الظل بيتحرك معاها ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتبع الجسم اللي بيمنع النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

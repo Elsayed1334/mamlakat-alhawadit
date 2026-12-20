@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cup-steam-warm",
+  "title": "البخار من الكوباية",
+  "cat": "علم",
+  "emoji": "☕",
+  "color": "#6d4c41",
+  "moral": "السخن بيطلع بخار",
+  "chars": "a nine-year-old Egyptian girl named Hala in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "هالة شافت بخار طالع من كوباية شاي سخنة.",
+    "p": "steam from a hot cup"
+   },
+   {
+    "t": "لما الكوباية بردت، البخار وقف.",
+    "p": "a cup without steam"
+   },
+   {
+    "t": "سألت: «البخار وقف ليه؟»",
+    "p": "a girl looking at a cup"
+   },
+   {
+    "t": "ماما قالت: «المية بتتحول بخار لما تسخن، ولما تبرد بيقل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن البخار دليل على السخونة.",
+    "p": "a girl smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "paper-soak-color",
+  "title": "الورق واللون",
+  "cat": "علم",
+  "emoji": "🖍️",
+  "color": "#f9a825",
+  "moral": "الورق بيمتص اللون",
+  "chars": "a ten-year-old Egyptian boy named Magdy in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماجدي حط طرف ورقة في مية ملونة.",
+    "p": "paper edge in colored water"
+   },
+   {
+    "t": "اللون طلع في الورقة لفوق.",
+    "p": "color climbing the paper"
+   },
+   {
+    "t": "سأل: «اللون طلع لفوق إزاي؟»",
+    "p": "a boy looking at paper"
+   },
+   {
+    "t": "بابا قال: «الورق بيمتص المية، واللون بيمشي معاها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الورق بيسحب السوايل جواه.",
+    "p": "a boy smiling at paper"
+   }
+  ]
+ },
+ {
+  "id": "balloon-fly-out",
+  "title": "البالون طار",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#0277bd",
+  "moral": "الهوا الأخف بيطلع لفوق",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق ساب بالون منفوخ بالهوا، طار لفوق.",
+    "p": "a balloon flying up"
+   },
+   {
+    "t": "بالون تاني كان مليان مية وقع على الأرض.",
+    "p": "a water balloon falling"
+   },
+   {
+    "t": "سأل: «واحد طار والتاني وقع ليه؟»",
+    "p": "a boy looking at balloons"
+   },
+   {
+    "t": "بابا قال: «الهوا أخف من الهوا اللي بره، والمية أتقل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الوزن هو اللي بيحدد الطلوع والنزول.",
+    "p": "a boy smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-chain",
+  "title": "المغناطيس والمسامير",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "المغناطيس بينقل قوته",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق مسمار في مغناطيس، وبعدها لزق مسمار تاني في الأول.",
+    "p": "nails sticking in a chain"
+   },
+   {
+    "t": "المسمار التاني اتعلق من غير ما يلمس المغناطيس.",
+    "p": "a chain of nails"
+   },
+   {
+    "t": "سأل: «ده بيحصل إزاي؟»",
+    "p": "a boy looking at nails"
+   },
+   {
+    "t": "بابا قال: «المغناطيس بينقل قوته للمسمار الأول»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتنتقل من حاجة لحاجة.",
+    "p": "a boy smiling with a magnet"
+   }
+  ]
+ },
+ {
+  "id": "sun-light-morning",
+  "title": "الشمس والنور",
+  "cat": "علم",
+  "emoji": "🌤️",
+  "color": "#f9a825",
+  "moral": "الشمس أقوى في نص النهار",
+  "chars": "a nine-year-old Egyptian girl named Menna in a purple dress, on a balcony",
+  "pages": [
+   {
+    "t": "منة شافت ظلها طويل الصبح.",
+    "p": "a long shadow in the morning"
+   },
+   {
+    "t": "في نص النهار، ظلها بقى قصير جدًا.",
+    "p": "a short shadow at noon"
+   },
+   {
+    "t": "سألت: «ظلي بيقصر ليه؟»",
+    "p": "a girl looking at her shadow"
+   },
+   {
+    "t": "ماما قالت: «الشمس بتبقى فوق راسنا في النص، فالظل بيقصر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن مكان الشمس بيحدد طول الظل.",
+    "p": "a girl smiling on a balcony"
+   }
+  ]
+ }
+]

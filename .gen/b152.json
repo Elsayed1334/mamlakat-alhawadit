@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wash-hands-toilet",
+  "title": "اغسل إيدك",
+  "cat": "صحة",
+  "emoji": "🚻",
+  "color": "#00897b",
+  "moral": "النضافة بعد الحمام واجب",
+  "chars": "an eight-year-old Egyptian boy named Rami in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي خرج من الحمام وجري على اللعب.",
+    "p": "a boy running from a bathroom"
+   },
+   {
+    "t": "إيديه كانت مش نضيفة.",
+    "p": "hands not washed"
+   },
+   {
+    "t": "ماما قالت: «اغسل إيديك بالصابون»",
+    "p": "a mother at a sink"
+   },
+   {
+    "t": "رامي غسل إيديه ورجع يلعب.",
+    "p": "a boy washing hands"
+   },
+   {
+    "t": "عرف إن النضافة بعد الحمام بتحميه.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "cover-cough",
+  "title": "غطّي كحّتك",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#3949ab",
+  "moral": "الكحة في الكوع بتحمي غيرك",
+  "chars": "a nine-year-old Egyptian girl named Nour in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "نور كانت بتكحّ من غير ما تغطي بقهها.",
+    "p": "a girl coughing"
+   },
+   {
+    "t": "الزميل اللي جنبها بعدّي بعيد.",
+    "p": "a classmate moving away"
+   },
+   {
+    "t": "المعلمة قالت: «الكحة في الكوع»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "نور بقت تكح في كوعها.",
+    "p": "a girl coughing into her elbow"
+   },
+   {
+    "t": "عرفت إن حماية غيرها جزء من الأدب.",
+    "p": "a girl smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-play",
+  "title": "اشرب وانت بتلعب",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0288d1",
+  "moral": "المية بتخليك تكمل",
+  "chars": "a ten-year-old Egyptian boy named Amir in an orange t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "أمير لعب كورة ساعة من غير مية.",
+    "p": "a boy playing football"
+   },
+   {
+    "t": "حس بتعب شديد وعطش.",
+    "p": "a thirsty boy"
+   },
+   {
+    "t": "بابا جاب له مية وقال: «اشرب كل شوية»",
+    "p": "a father giving water"
+   },
+   {
+    "t": "أمير شرب ورجع يلعب وهو أحسن.",
+    "p": "a boy drinking water"
+   },
+   {
+    "t": "عرف إن المية جزء من اللعب.",
+    "p": "a boy smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "eat-vegetables",
+  "title": "الخضار",
+  "cat": "صحة",
+  "emoji": "🥗",
+  "color": "#2e7d32",
+  "moral": "الخضار بتقوّي الجسم",
+  "chars": "an eight-year-old Egyptian girl named Hana in a red dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتبعد الخضار من طبقها.",
+    "p": "a girl pushing vegetables away"
+   },
+   {
+    "t": "كانت بتتعب بسرعة في اللعب.",
+    "p": "a tired girl"
+   },
+   {
+    "t": "ماما قالت: «الخضار بتقوّي جسمك»",
+    "p": "a mother at a table"
+   },
+   {
+    "t": "هنا بقت تاكل شوية خضار كل يوم.",
+    "p": "a girl eating vegetables"
+   },
+   {
+    "t": "عرفت إن الأكل الصح بيقوّيها.",
+    "p": "a girl smiling at a table"
+   }
+  ]
+ },
+ {
+  "id": "rest-eyes-screen",
+  "title": "ريّح عينك",
+  "cat": "صحة",
+  "emoji": "👀",
+  "color": "#5e35b1",
+  "moral": "العين محتاجة راحة",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي قعد على التابلت ساعتين من غير راحة.",
+    "p": "a boy on a tablet"
+   },
+   {
+    "t": "عينيه بدأت توجعه وتدمع.",
+    "p": "sore eyes"
+   },
+   {
+    "t": "ماما قالت: «بصّ بعيد كل شوية وريّح عينك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "فادي بقى يريّح عينه كل نص ساعة.",
+    "p": "a boy looking out of a window"
+   },
+   {
+    "t": "عرف إن عينه محتاجة راحة زي أي حاجة.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ }
+]

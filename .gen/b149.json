@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-cup-spin",
+  "title": "الكوباية بتلف",
+  "cat": "علم",
+  "emoji": "🌀",
+  "color": "#1565c0",
+  "moral": "الدوران بيعمل شكل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "هنا حرّكت كوباية مية بحركة دايرة.",
+    "p": "a glass of water swirled"
+   },
+   {
+    "t": "المية عملت دوامة في النص.",
+    "p": "a whirlpool in a glass"
+   },
+   {
+    "t": "سألت: «المية عملت الشكل ده إزاي؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «الحركة الدايرية بتخلي المية تدور وتعمل دوامة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحركة بتعمل أشكال في السوايل.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "salt-paint",
+  "title": "الملح واللون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#f9a825",
+  "moral": "الملح بيمسك اللون",
+  "chars": "a nine-year-old Egyptian boy named Fady in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي رشّ ملح على لون مبلول.",
+    "p": "salt on wet paint"
+   },
+   {
+    "t": "اللون اتجمع حوالين حبيبات الملح.",
+    "p": "paint gathering around salt"
+   },
+   {
+    "t": "سأل: «اللون اتلمّ حوالين الملح ليه؟»",
+    "p": "a boy looking at paint"
+   },
+   {
+    "t": "بابا قال: «الملح بيمتص المية، واللون بيمشي معاها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيغير شكل اللون.",
+    "p": "a boy smiling at a drawing"
+   }
+  ]
+ },
+ {
+  "id": "balloon-static-paper",
+  "title": "البالون والورق",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#7b1fa2",
+  "moral": "الكهربا الساكنة بتشد الورق",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف فرك بالون في شعره وقرّبه من ورق صغير.",
+    "p": "a balloon near paper bits"
+   },
+   {
+    "t": "الورق طار ولزق في البالون.",
+    "p": "paper sticking to a balloon"
+   },
+   {
+    "t": "سأل: «الورق طار ليه؟»",
+    "p": "a boy holding a balloon"
+   },
+   {
+    "t": "بابا قال: «الفرك بيعمل كهربا ساكنة بتشد الورق الخفيف»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الكهربا الساكنة بتشد الحاجات الخفيفة.",
+    "p": "a boy smiling with a balloon"
+   }
+  ]
+ },
+ {
+  "id": "light-shadow-morning",
+  "title": "الظل في اليوم",
+  "cat": "علم",
+  "emoji": "☀️",
+  "color": "#ef6c00",
+  "moral": "الظل بيتحرك مع الشمس",
+  "chars": "a nine-year-old Egyptian girl named Aya in a blue dress, in a yard",
+  "pages": [
+   {
+    "t": "آية رسمت ظل الشجرة الصبح.",
+    "p": "a tree shadow in the morning"
+   },
+   {
+    "t": "بعد الظهر، الظل كان في مكان تاني.",
+    "p": "a tree shadow at noon"
+   },
+   {
+    "t": "سألت: «الظل اتحرك ليه؟»",
+    "p": "a girl looking at a shadow"
+   },
+   {
+    "t": "ماما قالت: «الشمس بتتحرك في السما، فالظل بيتحرك معاها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيلف مع الشمس طول اليوم.",
+    "p": "a girl smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-water",
+  "title": "الزجاجة والمية",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#0097a7",
+  "moral": "المية بتغير نغمة الزجاجة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر ضرب زجاجة فاضية بقلم وسمع الصوت.",
+    "p": "a bottle being tapped"
+   },
+   {
+    "t": "حط فيها مية وضرب تاني، الصوت بقى مختلف.",
+    "p": "a bottle with water tapped"
+   },
+   {
+    "t": "سأل: «الصوت اتغير ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتغير سرعة اهتزاز الزجاجة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن كمية المية بتعمل نغمات مختلفة.",
+    "p": "a boy smiling with a bottle"
+   }
+  ]
+ }
+]

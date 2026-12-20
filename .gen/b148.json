@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wait-for-friend",
+  "title": "استنى صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#3949ab",
+  "moral": "الاستنى بيبني صحبة",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير خلّص شغله وطلع يجري على البيت.",
+    "p": "a boy running out of school"
+   },
+   {
+    "t": "صاحبه كان لسه بيلبس شنطته.",
+    "p": "a boy packing his bag"
+   },
+   {
+    "t": "أمير وقف واستناه عند الباب.",
+    "p": "a boy waiting at a gate"
+   },
+   {
+    "t": "خرجوا سوا وهما بيتكلموا.",
+    "p": "two boys walking together"
+   },
+   {
+    "t": "عرف إن الاستنى دقيقتين بيبني صحبة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-tissue-pocket",
+  "title": "منديلك في جيبك",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#00897b",
+  "moral": "المنديل بيحمي اللي حواليك",
+  "chars": "an eight-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور كانت بتعطس ومفيش معاها منديل.",
+    "p": "a girl sneezing"
+   },
+   {
+    "t": "مسحت إيديها في هدومها ورجعت تكتب.",
+    "p": "a girl wiping her hands"
+   },
+   {
+    "t": "المعلمة قالت: «خلي معاك منديل دايمًا»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "نور بقت تحط منديل في جيبها كل يوم.",
+    "p": "a girl with tissues"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة بتحميها وتحمي غيرها.",
+    "p": "a girl smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "give-way-door",
+  "title": "سيب الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "سيب الطريق للي مستعجل",
+  "chars": "a nine-year-old Egyptian boy named Rami in a green t-shirt, in a building",
+  "pages": [
+   {
+    "t": "رامي كان واقف في باب ضيق بيتكلم مع صاحبه.",
+    "p": "two boys blocking a doorway"
+   },
+   {
+    "t": "ست شايلة بيبي كانت عايزة تعدّي.",
+    "p": "a woman with a baby"
+   },
+   {
+    "t": "رامي اتنحّى وقال: «اتفضلي»",
+    "p": "a boy stepping aside"
+   },
+   {
+    "t": "الست عدّت وشكرته.",
+    "p": "a woman nodding"
+   },
+   {
+    "t": "عرف إن التنحي خطوة صغيرة بس بتفرق.",
+    "p": "a boy smiling at a door"
+   }
+  ]
+ },
+ {
+  "id": "return-cup-kitchen",
+  "title": "رجّع الكوباية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#ef6c00",
+  "moral": "اللي استعملته رجّعه مكانه",
+  "chars": "a ten-year-old Egyptian girl named Salma in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "سلمى شربت مية وسابت الكوباية على الكنبة.",
+    "p": "a cup left on a sofa"
+   },
+   {
+    "t": "ماما لقيتها وهي بترتب.",
+    "p": "a mother tidying a room"
+   },
+   {
+    "t": "سلمى رجعت خدت الكوباية وحطتها في المطبخ.",
+    "p": "a girl carrying a cup"
+   },
+   {
+    "t": "ماما قالت: «شكراً يا حبيبتي»",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرفت إن رجّع الحاجة مكانها بيريح غيرك.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "dont-shout-mother",
+  "title": "متزعقش لمامتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#c62828",
+  "moral": "الصوت العالي بيجرح أكتر من الكلام",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق زعق لماما لأنه مش لاقي جزمة.",
+    "p": "a boy shouting at his mother"
+   },
+   {
+    "t": "ماما سكتت وساعدته تدوّر.",
+    "p": "a mother looking for shoes"
+   },
+   {
+    "t": "طارق حس إنه غلط وقال: «آسف يا ماما»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "ماما حضنته وقالت: «معلش»",
+    "p": "a mother hugging her son"
+   },
+   {
+    "t": "عرف إن الزعيق بيجرح، والسؤال بيريّح.",
+    "p": "a boy smiling with his mother"
+   }
+  ]
+ }
+]

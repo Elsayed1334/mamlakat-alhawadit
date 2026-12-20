@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cross-bridge-careful",
+  "title": "الكوبري",
+  "cat": "أمان",
+  "emoji": "🌉",
+  "color": "#455a64",
+  "moral": "امشي بهدوء على الكوبري",
+  "chars": "a nine-year-old Egyptian girl named Nada in a yellow dress, on a footbridge",
+  "pages": [
+   {
+    "t": "ندى كانت بتجري على كوبري المشاة.",
+    "p": "a girl running on a footbridge"
+   },
+   {
+    "t": "الكوبري كان مزدحم والدرج زلق.",
+    "p": "a crowded footbridge"
+   },
+   {
+    "t": "ماما قالت: «امشي بهدوء وامسكي السور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "ندى مشيت بهدوء وعدّت بأمان.",
+    "p": "a girl walking carefully"
+   },
+   {
+    "t": "عرفت إن الجري في الأماكن العالية خطر.",
+    "p": "a girl smiling on a bridge"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-plug",
+  "title": "الكهربا",
+  "cat": "أمان",
+  "emoji": "⚡",
+  "color": "#c62828",
+  "moral": "الكهربا مش لعبة",
+  "chars": "an eight-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حب يدخل سلك في الفيشة بإيده.",
+    "p": "a boy near a socket"
+   },
+   {
+    "t": "ماما شافته وجريت بعّدت إيده.",
+    "p": "a mother pulling his hand"
+   },
+   {
+    "t": "ماما قالت: «الكهربا خطر، متلمسهاش بإيد مبلولة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بقى ينادي حد كبير لأي حاجة في الكهربا.",
+    "p": "a boy calling an adult"
+   },
+   {
+    "t": "عرف إن الكهربا مش لعبة.",
+    "p": "a boy smiling safely at home"
+   }
+  ]
+ },
+ {
+  "id": "help-lost-glasses",
+  "title": "النضارة الضايعة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👓",
+  "color": "#3949ab",
+  "moral": "ساعد اللي مش شايف",
+  "chars": "a ten-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "تيتة كانت بتدوّر على نضارتها ومش شايفة.",
+    "p": "a grandmother searching"
+   },
+   {
+    "t": "كانت قاعدة على الكنبة ومحتاجاها.",
+    "p": "a grandmother on a sofa"
+   },
+   {
+    "t": "رنا قالت: «أنا هدوّر معاكي»",
+    "p": "a girl searching"
+   },
+   {
+    "t": "لقوها تحت الكرسي وحطتها على عينها.",
+    "p": "a girl handing glasses"
+   },
+   {
+    "t": "عرفت إن المساعدة الصغيرة بتفرح كبير.",
+    "p": "a girl smiling with her grandmother"
+   }
+  ]
+ },
+ {
+  "id": "carry-lunch-bag",
+  "title": "شنطة الأكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍱",
+  "color": "#00897b",
+  "moral": "شيل مع اللي شايل",
+  "chars": "a nine-year-old Egyptian boy named Youssef in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل كان شايل شنطة أكل تقيلة للرحلة.",
+    "p": "a boy carrying a heavy bag"
+   },
+   {
+    "t": "كان بيمشي ورا الكل ومتعب.",
+    "p": "a boy walking slowly"
+   },
+   {
+    "t": "يوسف قال: «أشيل معاك نص الطريق»",
+    "p": "two boys carrying a bag"
+   },
+   {
+    "t": "وصلوا سوا والرحلة بدأت في وقتها.",
+    "p": "children on a trip"
+   },
+   {
+    "t": "عرف إن الشيل مع بعض بيخلي الطريق أقصر.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-clinic",
+  "title": "هدوء العيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏥",
+  "color": "#0277bd",
+  "moral": "الهدوء في العيادة راحة للمرضى",
+  "chars": "an eight-year-old Egyptian girl named Mona in a red dress, at a clinic",
+  "pages": [
+   {
+    "t": "منة كانت بتلعب بالموبايل بصوت عالي في العيادة.",
+    "p": "a girl playing loudly at a clinic"
+   },
+   {
+    "t": "راجل تعبان كان قاعد مستني.",
+    "p": "a sick man waiting"
+   },
+   {
+    "t": "الممرضة قالت: «خلي الصوت واطي»",
+    "p": "a nurse explaining"
+   },
+   {
+    "t": "منة خفّضت الصوت وقعدت بهدوء.",
+    "p": "a girl sitting quietly"
+   },
+   {
+    "t": "عرفت إن الهدوء في العيادة راحة للمرضى.",
+    "p": "a girl smiling at a clinic"
+   }
+  ]
+ }
+]

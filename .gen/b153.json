@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-boil-steam",
+  "title": "المية بتغلي",
+  "cat": "علم",
+  "emoji": "🫖",
+  "color": "#ef6c00",
+  "moral": "السخونة بتحول المية بخار",
+  "chars": "a ten-year-old Egyptian girl named Rana in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رنا شافت ماما بتغلي مية في الكوباية.",
+    "p": "water boiling in a pot"
+   },
+   {
+    "t": "البخار طلع بكثافة والمية قلت شوية.",
+    "p": "steam rising from a pot"
+   },
+   {
+    "t": "سألت: «المية قلت ليه؟»",
+    "p": "a girl looking at a pot"
+   },
+   {
+    "t": "ماما قالت: «جزء منها اتحول بخار وطلع في الهوا»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الغليان بيحول المية لبخار.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "ice-freeze-shape",
+  "title": "التلج بياخد الشكل",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "المية بتاخد شكل الإناء لما تتجمد",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "طارق حط مية في كيس وحطها في الفريزر.",
+    "p": "water freezing in a bag"
+   },
+   {
+    "t": "بعد ساعات، التلج خد شكل الكيس.",
+    "p": "ice in a bag shape"
+   },
+   {
+    "t": "سأل: «التلج خد شكل الكيس ليه؟»",
+    "p": "a boy holding ice"
+   },
+   {
+    "t": "ماما قالت: «المية بتاخد شكل الإناء وهي بتتجمد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتتحول صلبة بشكل الإناء.",
+    "p": "a boy smiling with ice"
+   }
+  ]
+ },
+ {
+  "id": "sound-clap-echo",
+  "title": "الصدى",
+  "cat": "علم",
+  "emoji": "👏",
+  "color": "#455a64",
+  "moral": "الصوت بيرجع لما يخبط في حاجة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a white t-shirt, in a hallway",
+  "pages": [
+   {
+    "t": "نادر سقّف في ممر طويل وسمع صوته رجع.",
+    "p": "a boy clapping in a hallway"
+   },
+   {
+    "t": "الصوت رجع تاني بعد لحظة.",
+    "p": "an echo in a corridor"
+   },
+   {
+    "t": "سأل: «الصوت رجع ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الصوت بيخبط في الحيطة ويرجع تاني»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصدى صوت راجع.",
+    "p": "a boy smiling in a hallway"
+   }
+  ]
+ },
+ {
+  "id": "paper-bridge-load",
+  "title": "كوبري الورق",
+  "cat": "علم",
+  "emoji": "🌉",
+  "color": "#1565c0",
+  "moral": "الشكل بيقوي الورق",
+  "chars": "a nine-year-old Egyptian girl named Salma in a blue dress, at home",
+  "pages": [
+   {
+    "t": "سلمى حطت ورقة بين كوبايتين وحطت عليها حاجة، الورقة نزلت.",
+    "p": "a flat paper bending"
+   },
+   {
+    "t": "طوت الورقة زي الكوبري وحطت نفس الحاجة، شالتها.",
+    "p": "a folded paper bridge"
+   },
+   {
+    "t": "سألت: «الورق بقى أقوى إزاي؟»",
+    "p": "a girl looking at paper"
+   },
+   {
+    "t": "ماما قالت: «الطي بيوزع الوزن على مساحة أكبر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيغير قوة الحاجة.",
+    "p": "a girl smiling with paper"
+   }
+  ]
+ },
+ {
+  "id": "plant-root-water",
+  "title": "جذور النبتة",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "الجذور بتشرب المية",
+  "chars": "a ten-year-old Egyptian boy named Fady in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي سقى نبتة من فوق بشويش.",
+    "p": "water poured on a plant"
+   },
+   {
+    "t": "بعد شوية، النبتة وقفت قوية والتراب بقى رطب.",
+    "p": "wet soil around a plant"
+   },
+   {
+    "t": "سأل: «المية وصلت للنبتة إزاي؟»",
+    "p": "a boy looking at a plant"
+   },
+   {
+    "t": "بابا قال: «الجذور تحت الأرض بتشرب المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن النبتة بتشرب من تحت مش من فوق.",
+    "p": "a boy smiling at a plant"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-cups",
+  "title": "شيل الكوبايات",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#3949ab",
+  "moral": "المساعدة بتحمي الشغل",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتشيل كوبايات شاي للضيوف.",
+    "p": "a mother carrying cups"
+   },
+   {
+    "t": "الكوبايات كتير والباب بعيد.",
+    "p": "many cups"
+   },
+   {
+    "t": "سلمى قالت: «أشيل اتنين معاكي»",
+    "p": "a girl helping"
+   },
+   {
+    "t": "وصل الشاي كله من غير ما يقع.",
+    "p": "tea served"
+   },
+   {
+    "t": "عرفت إن المساعدة بتحمي الشغل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-use-friend-things",
+  "title": "متستعملش حاجات صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن صاحبها",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق فتح شنطة زميله وخد منه مقص.",
+    "p": "a boy opening a bag"
+   },
+   {
+    "t": "الزميل زعل.",
+    "p": "an upset classmate"
+   },
+   {
+    "t": "طارق رجّع المقص وقال: «آسف، كان لازم أسألك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل سامحه.",
+    "p": "two boys smiling"
+   },
+   {
+    "t": "عرف إن الحاجة بإذن صاحبها.",
+    "p": "two boys together"
+   }
+  ]
+ },
+ {
+  "id": "apologize-hurt-brother",
+  "title": "اعتذر لأخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#c62828",
+  "moral": "الاعتذار بيصلّح البيت",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي قال كلمة زعلت أخوه.",
+    "p": "a boy saying something hurtful"
+   },
+   {
+    "t": "أخوه قعد لوحده.",
+    "p": "a lonely brother"
+   },
+   {
+    "t": "رامي راح قال: «آسفة يا أخويا، مش قصدي»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا سوا تاني.",
+    "p": "two brothers playing"
+   },
+   {
+    "t": "عرف إن الاعتذار بيصلّح البيت.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-sandwich-class",
+  "title": "شارك سندوتشك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "اللقمة بتكفي اتنين",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا فتحت سندوتشها في الفسحة.",
+    "p": "a sandwich"
+   },
+   {
+    "t": "زميلها ماجابش أكل.",
+    "p": "a classmate without food"
+   },
+   {
+    "t": "هنا قالت: «خد نصه»",
+    "p": "two children sharing"
+   },
+   {
+    "t": "أكلوا سوا.",
+    "p": "two children eating"
+   },
+   {
+    "t": "عرفت إن اللقمة بتكفي اتنين.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-postman",
+  "title": "سلّم على عامل البريد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📮",
+  "color": "#455a64",
+  "moral": "السلام بيسهّل الشغل",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عامل البريد جه يوصّل خطاب.",
+    "p": "a postman"
+   },
+   {
+    "t": "فادي خد الخطاب من غير كلمة.",
+    "p": "a boy taking a letter"
+   },
+   {
+    "t": "فادي قال: «شكراً يا عم، تعبت نفسك»",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "العامل ابتسم وقال: «العفو»",
+    "p": "a postman smiling"
+   },
+   {
+    "t": "عرف إن السلام بيسهّل الشغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

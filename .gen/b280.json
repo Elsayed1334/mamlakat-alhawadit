@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-father-garden",
+  "title": "ساعد بابا في الجنينة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "الشغل سوا بيخلص",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان بيقص الزرع في الجنينة.",
+    "p": "a father trimming plants"
+   },
+   {
+    "t": "كان محتاج حد يجمع القصاصات.",
+    "p": "cuttings on the ground"
+   },
+   {
+    "t": "أمير قال: «أنا أجمعها»",
+    "p": "a boy collecting cuttings"
+   },
+   {
+    "t": "خلصت الجنينة بسرعة.",
+    "p": "a tidy garden"
+   },
+   {
+    "t": "عرف إن الشغل سوا بيخلص.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-book",
+  "title": "متاخدش كتاب حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#6a1b9a",
+  "moral": "الكتاب بتاع صاحبه",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت كتاب صاحبتها من غير ما تسأل.",
+    "p": "a girl taking a book"
+   },
+   {
+    "t": "صاحبتها دوّرت عليه.",
+    "p": "a friend searching"
+   },
+   {
+    "t": "سلمى رجّعته وقالت: «آسف، كان لازم أسألك»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "two girls smiling"
+   },
+   {
+    "t": "عرفت إن الكتاب بتاع صاحبه.",
+    "p": "two girls together"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-call",
+  "title": "اعتذر لو نسيت ترد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#c62828",
+  "moral": "الرد بيمنع القلق",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا اتصل بطارق ومردش.",
+    "p": "a missed call"
+   },
+   {
+    "t": "بابا قلق عليه.",
+    "p": "a worried father"
+   },
+   {
+    "t": "طارق رن تاني وقال: «آسف يا بابا، كنت بلعب»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بابا اطمن.",
+    "p": "a relieved father"
+   },
+   {
+    "t": "عرف إن الرد بيمنع القلق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-snack-brother",
+  "title": "شارك أخوك السناك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍪",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كان معاها بسكوت.",
+    "p": "biscuits"
+   },
+   {
+    "t": "أخوها كان عايز حتة.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "هنا قالت: «خد حتة»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا سوا.",
+    "p": "two siblings eating"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-doorman",
+  "title": "سلّم على البواب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏢",
+  "color": "#455a64",
+  "moral": "الكل بيستاهل سلام",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at a building",
+  "pages": [
+   {
+    "t": "البواب بيفتح الباب لكل الناس.",
+    "p": "a doorman"
+   },
+   {
+    "t": "منة بتعدي من جنبه من غير كلمة.",
+    "p": "a girl passing"
+   },
+   {
+    "t": "منة قالت: «صباح الخير يا عم»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "البواب رد وابتسم.",
+    "p": "a doorman smiling"
+   },
+   {
+    "t": "عرفت إن الكل بيستاهل سلام.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

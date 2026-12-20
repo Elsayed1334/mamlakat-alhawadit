@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-numbers-big",
+  "title": "أرقام كبيرة",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "التقسيم بيسهل الأرقام",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيخاف من الأرقام الكبيرة.",
+    "p": "a boy afraid of big numbers"
+   },
+   {
+    "t": "بابا قسّمها لمجموعات.",
+    "p": "numbers in groups"
+   },
+   {
+    "t": "أمير بقى يقراها بسهولة.",
+    "p": "a boy reading numbers"
+   },
+   {
+    "t": "بقى يعد لحد ١٠٠.",
+    "p": "a boy counting"
+   },
+   {
+    "t": "عرف إن التقسيم بيسهل الأرقام.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-build",
+  "title": "ابني بالأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الأشكال بتبني",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كان عندها مكعبات.",
+    "p": "building blocks"
+   },
+   {
+    "t": "بنت بيت بالمربعات.",
+    "p": "a block house"
+   },
+   {
+    "t": "استخدمت مثلث للسقف.",
+    "p": "a triangle roof"
+   },
+   {
+    "t": "بقيت تبني أشكال مختلفة.",
+    "p": "a girl building"
+   },
+   {
+    "t": "عرفت إن الأشكال بتبني.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-bus-number",
+  "title": "اقرا رقم الباص",
+  "cat": "تعليمي",
+  "emoji": "🚌",
+  "color": "#00897b",
+  "moral": "القراية بتوصل مكانك",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at a bus stop",
+  "pages": [
+   {
+    "t": "طارق كان مستني باص معين.",
+    "p": "waiting for a bus"
+   },
+   {
+    "t": "قرأ الرقم على الباص.",
+    "p": "a bus number"
+   },
+   {
+    "t": "عرف إنه الباص الصح وركب.",
+    "p": "a boy on a bus"
+   },
+   {
+    "t": "وصل في الوقت.",
+    "p": "a boy arriving"
+   },
+   {
+    "t": "عرف إن القراية بتوصل مكانه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-thank-neighbor",
+  "title": "اكتب شكر لجارك",
+  "cat": "تعليمي",
+  "emoji": "✉️",
+  "color": "#ef6c00",
+  "moral": "الشكر بيفرح",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "جارهم ساعدهم في نقل حاجة.",
+    "p": "a neighbor helping"
+   },
+   {
+    "t": "منة كتبت ورقة شكر.",
+    "p": "a thank-you note"
+   },
+   {
+    "t": "اديتهاله.",
+    "p": "a note delivered"
+   },
+   {
+    "t": "الجار فرح بيها.",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرفت إن الشكر بيفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-help-friend",
+  "title": "اطلب مساعدة صاحبك",
+  "cat": "تعليمي",
+  "emoji": "🤝",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل الشغل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at school",
+  "pages": [
+   {
+    "t": "هنا كانت واقفة في مسألة.",
+    "p": "a stuck girl"
+   },
+   {
+    "t": "صاحبتها كانت فاهمة.",
+    "p": "a friend who understood"
+   },
+   {
+    "t": "هنا قالت: «ممكن تشرحيلي؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "صاحبتها شرحت وفهمت.",
+    "p": "two girls studying"
+   },
+   {
+    "t": "عرفت إن السؤال بيسهّل الشغل.",
+    "p": "two girls smiling"
+   }
+  ]
+ }
+]

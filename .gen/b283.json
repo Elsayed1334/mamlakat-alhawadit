@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-paper-soak",
+  "title": "الورق والمية",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#0277bd",
+  "moral": "الورق بيسحب المية",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط طرف ورقة في مية.",
+    "p": "a paper edge in water"
+   },
+   {
+    "t": "المية طلعت في الورقة.",
+    "p": "water climbing paper"
+   },
+   {
+    "t": "سأل: «المية طلعت ليه؟»",
+    "p": "a boy watching paper"
+   },
+   {
+    "t": "بابا قال: «الورق بيسحب المية في مسامه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الورق بيسحب السوايل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-slide",
+  "title": "المغناطيس والمشبك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتزحزح الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشبك على ورقة وقرّبت مغناطيس من تحت.",
+    "p": "a clip on paper"
+   },
+   {
+    "t": "المشبك اتزحزح ناحية المغناطيس.",
+    "p": "a clip sliding"
+   },
+   {
+    "t": "سألت: «المشبك اتحرك إزاي؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من الورق وتحركه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتسبب حركة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-glass-shadow",
+  "title": "الكوباية والظل",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "الشفاف بيعمل ظل خفيف",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط كوباية زجاج قدام اللمبة، الظل كان خفيف.",
+    "p": "a faint glass shadow"
+   },
+   {
+    "t": "حط كوباية غامقة، الظل بقى غامق.",
+    "p": "a dark shadow"
+   },
+   {
+    "t": "سأل: «الفرق إيه؟»",
+    "p": "a boy comparing"
+   },
+   {
+    "t": "بابا قال: «الشفاف بيعدّي نور أكتر فالظل بيبقى أخف»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشفافية بتحدد الظل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-fork-cup-tap",
+  "title": "الشوكة والكوباية",
+  "cat": "علم",
+  "emoji": "🍴",
+  "color": "#6d4c41",
+  "moral": "المعدن بيرن في الزجاج",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة طقت شوكة على كوباية.",
+    "p": "tapping a cup with a fork"
+   },
+   {
+    "t": "الصوت كان رنة طويلة.",
+    "p": "a long ringing sound"
+   },
+   {
+    "t": "سألت: «الرنة طولت ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "ماما قالت: «الزجاج والمعدن بيرنوا لفترة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتحدد الرنة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-pen-wall",
+  "title": "القلم والحيطة",
+  "cat": "علم",
+  "emoji": "✏️",
+  "color": "#f9a825",
+  "moral": "القرب من الحيطة بيصغّر الظل",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط قلم بعيد عن الحيطة، الظل كان كبير.",
+    "p": "a big shadow"
+   },
+   {
+    "t": "قرّبه من الحيطة، الظل صغر.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "سأل: «الظل صغر ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «القرب من الحيطة بيصغّر الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

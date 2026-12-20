@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-iron-plug",
+  "title": "متلمسش فيشة سخنة",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#c62828",
+  "moral": "السخن مش باين",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الفيشة كانت سخنة بعد الاستخدام.",
+    "p": "a warm plug"
+   },
+   {
+    "t": "أمير مد إيده عشان يشيلها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "بابا قال: «استنى تبرد أو استخدم فوطة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير استنى لحد ما بردت.",
+    "p": "a cooled plug"
+   },
+   {
+    "t": "عرف إن السخن مش باين.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-ball-indoor",
+  "title": "متلعبش كورة جوه البيت",
+  "cat": "أمان",
+  "emoji": "⚽",
+  "color": "#455a64",
+  "moral": "الكورة بتكسر",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيلعب كورة في الصالة.",
+    "p": "a boy playing ball indoors"
+   },
+   {
+    "t": "الكورة خبطت في فازة.",
+    "p": "a ball hitting a vase"
+   },
+   {
+    "t": "ماما قالت: «الكورة بره البيت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق راح يلعب في الساحة.",
+    "p": "a boy playing outside"
+   },
+   {
+    "t": "عرف إن الكورة بتكسر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-cat",
+  "title": "اغسل إيدك بعد القطة",
+  "cat": "صحة",
+  "emoji": "🐈",
+  "color": "#6a1b9a",
+  "moral": "الحيوان محتاج نضافة بعد اللمس",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى لمست القطة وسابت إيدها.",
+    "p": "a girl petting a cat"
+   },
+   {
+    "t": "راحت تاكل على طول.",
+    "p": "a girl going to eat"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك بعد الحيوان»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى غسلت إيدها بالصابون.",
+    "p": "soapy hands"
+   },
+   {
+    "t": "عرفت إن الحيوان محتاج نضافة بعد اللمس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-clean-cup",
+  "title": "اشرب في كوباية نضيفة",
+  "cat": "صحة",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "الكوباية النضيفة أأمن",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شربت من كوباية كانت مستخدمة.",
+    "p": "a used cup"
+   },
+   {
+    "t": "ماما قالت: «خدي كوباية نضيفة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور بقت تشرب من كوباية نضيفة كل مرة.",
+    "p": "a clean cup"
+   },
+   {
+    "t": "عرفت إن الكوباية النضيفة أأمن.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الكوباية النضيفة أأمن.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "dont-climb-furniture",
+  "title": "متطلعش على الأثاث",
+  "cat": "أمان",
+  "emoji": "🛋️",
+  "color": "#0097a7",
+  "moral": "الأثاث مش سلم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي طلع على الكنبة عشان يوصل حاجة عالية.",
+    "p": "a boy climbing furniture"
+   },
+   {
+    "t": "الكنبة اتزحلقت وكاد يقع.",
+    "p": "a boy slipping"
+   },
+   {
+    "t": "ماما قالت: «اطلب من حد كبير يجيبهالك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي نزل وطلب المساعدة.",
+    "p": "a boy asking for help"
+   },
+   {
+    "t": "عرفت إن الأثاث مش سلم.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

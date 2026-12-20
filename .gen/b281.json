@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-water-dough",
+  "title": "الملح والعجين",
+  "cat": "علم",
+  "emoji": "🥖",
+  "color": "#f9a825",
+  "moral": "الملح بيقوي العجين",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "ماما عملت عجينة من غير ملح وعجينة بملح.",
+    "p": "dough with and without salt"
+   },
+   {
+    "t": "العجينة اللي فيها ملح كانت أتماسك.",
+    "p": "a firmer dough"
+   },
+   {
+    "t": "نادر سأل: «الملح فرق ليه؟»",
+    "p": "a boy watching dough"
+   },
+   {
+    "t": "ماما قالت: «الملح بيساعد العجين يتماسك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيغير خواص المادة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "vinegar-water-clean",
+  "title": "الخل والمية",
+  "cat": "علم",
+  "emoji": "🫗",
+  "color": "#0097a7",
+  "moral": "الخل بيساعد التنضيف",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية مسحت طبق بمية لوحدها، الأوساخ فضلت.",
+    "p": "dirty plate"
+   },
+   {
+    "t": "مسحت بمية وخل، الطبق بقى أنضف.",
+    "p": "clean plate"
+   },
+   {
+    "t": "سألت: «الخل فرق ليه؟»",
+    "p": "a girl with a cloth"
+   },
+   {
+    "t": "ماما قالت: «الخل بيفك الأوساخ والدهون»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الخل بيساعد التنضيف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-toy-far",
+  "title": "اللعبة البعيدة",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#1565c0",
+  "moral": "البعد بيغير حجم الظل",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط لعبة قريبة من اللمبة، الظل كبير.",
+    "p": "a big shadow"
+   },
+   {
+    "t": "بعّد اللعبة، الظل صغير.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "سأل: «الظل صغر ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «البعد عن النور بيصغّر الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-hole-tap",
+  "title": "الصندوق المخروم",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#7b1fa2",
+  "moral": "الفتحة بتغير الرنة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة طقت على صندوق مقفول.",
+    "p": "tapping a closed box"
+   },
+   {
+    "t": "عملت فتحة وطقت تاني، الصوت اختلف.",
+    "p": "tapping a box with a hole"
+   },
+   {
+    "t": "سألت: «الصوت اتغير ليه؟»",
+    "p": "a girl listening"
+   },
+   {
+    "t": "ماما قالت: «الفتحة بتخلي الهوا يطلع فالصوت يتغير»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الفتحات بتغير الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sand-wet-dry-color",
+  "title": "الرمل المبلول والناشف",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#6d4c41",
+  "moral": "المبلول بيبان أغمق",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "فادي شاف رمل ناشف ورمل مبلول.",
+    "p": "dry and wet sand"
+   },
+   {
+    "t": "المبلول كان لونه أغمق.",
+    "p": "darker wet sand"
+   },
+   {
+    "t": "سأل: «اللون اتغير ليه؟»",
+    "p": "a boy looking at sand"
+   },
+   {
+    "t": "بابا قال: «المية بتقلل النور اللي بيرجع من الرمل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتغير لون السطح.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

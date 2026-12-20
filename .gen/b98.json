@@ -1,0 +1,161 @@
+[
+ {
+  "id": "share-water-bottle",
+  "title": "ميّتك معاك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧴",
+  "color": "#0288d1",
+  "moral": "اللي بيشرب مي بيقدر يكمل",
+  "chars": "a nine-year-old Egyptian boy named Hany in a white t-shirt, in a school yard",
+  "pages": [
+   {
+    "t": "هاني شاف زميله قاعد في الفسحة من غير أكل ولا مية.",
+    "p": "a boy sitting alone in a school yard"
+   },
+   {
+    "t": "الزميل كان عطشان والشمس قوية.",
+    "p": "a boy looking at a water fountain far away"
+   },
+   {
+    "t": "هاني فتح شنطته وطلّع زجاجة مية وقال: «اشرب»",
+    "b": "اشرب",
+    "p": "a boy giving a water bottle to a classmate"
+   },
+   {
+    "t": "الزميل شرب وشكر، ورجعوا يلعبوا مع بعض.",
+    "p": "two boys drinking water together"
+   },
+   {
+    "t": "هاني عرف إن حاجة صغيرة زي شربة مية بتغيّر يوم حد.",
+    "p": "two boys smiling in the yard"
+   }
+  ]
+ },
+ {
+  "id": "knock-before-enter",
+  "title": "خبطة الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#5d4037",
+  "moral": "الخبط قبل الدخول بيحفظ الخصوصية",
+  "chars": "an eight-year-old Egyptian girl named Menna in a purple dress, at home",
+  "pages": [
+   {
+    "t": "منة دخلت أوضة أخوها من غير ما تخبط.",
+    "p": "a girl opening a bedroom door"
+   },
+   {
+    "t": "أخوها كان بيغيّر هدومه وزعل وغطى نفسه.",
+    "p": "a boy surprised behind a door"
+   },
+   {
+    "t": "أخوها قال: «خبّطي واستني رد»",
+    "b": "خبّط",
+    "p": "a boy talking at a door"
+   },
+   {
+    "t": "منة بقت تخبّط وتستنى «اتفضل»، وبعدها تدخل.",
+    "p": "a girl knocking on a door"
+   },
+   {
+    "t": "عرفت إن الخبطة البسيطة بتحفظ خصوصية اللي جوه.",
+    "p": "a girl smiling at a closed door"
+   }
+  ]
+ },
+ {
+  "id": "return-change",
+  "title": "الباقي",
+  "cat": "قيم وأخلاق",
+  "emoji": "💰",
+  "color": "#f9a825",
+  "moral": "الفلوس اللي مش بتاعتك ترجّعها",
+  "chars": "a ten-year-old Egyptian boy named Ziad in a blue t-shirt, at a small shop",
+  "pages": [
+   {
+    "t": "زياد اشترى حاجة من البقال ورجع له الباقي زيادة.",
+    "p": "a boy at a small shop counter"
+   },
+   {
+    "t": "زياد عدّ الفلوس ولقى جنيه زيادة.",
+    "p": "a boy counting coins in his hand"
+   },
+   {
+    "t": "زياد رجع للبقال وقال: «الباقي زيادة»",
+    "b": "الباقي",
+    "p": "a boy handing money back at a shop"
+   },
+   {
+    "t": "البقال شكره وقال: «ربنا يكتر من أمثالك»",
+    "p": "a shopkeeper smiling"
+   },
+   {
+    "t": "زياد عرف إن الفلوس اللي مش بتاعته لازم ترجع، حتى لو حد ما خدش باله.",
+    "p": "a boy walking home happy"
+   }
+  ]
+ },
+ {
+  "id": "help-blind-neighbor",
+  "title": "جارتنا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🦯",
+  "color": "#00695c",
+  "moral": "لما تساعد حد، بتخليه يقدر يعمل حاجته",
+  "chars": "a nine-year-old Egyptian girl named Reem in an orange dress, in a building stairway",
+  "pages": [
+   {
+    "t": "ريم شافت جارتهم بتطلع السلم لوحدها وحاجاتها في إيديها.",
+    "p": "an older woman climbing stairs with bags"
+   },
+   {
+    "t": "الجارة ما بتشوفش كويس، وكل خطوة كانت محتاجة حرص.",
+    "p": "an older woman holding a stair rail"
+   },
+   {
+    "t": "ريم قالت: «أشيل معاكي الكيس يا طنط؟»",
+    "b": "أنا أساعد",
+    "p": "a girl carrying a bag beside an older woman"
+   },
+   {
+    "t": "ريم شالت الكيس وطلعت معاها لحد الباب.",
+    "p": "a girl and an older woman at a door"
+   },
+   {
+    "t": "عرفت إن المساعدة مش شفقة، هي إنك تخلي حد يقدر يكمل.",
+    "p": "a girl waving at a doorway"
+   }
+  ]
+ },
+ {
+  "id": "quiet-mosque-shoes",
+  "title": "الجزمة بره",
+  "cat": "قيم وأخلاق",
+  "emoji": "🕌",
+  "color": "#283593",
+  "moral": "المكان ليه أدبه",
+  "chars": "an eight-year-old Egyptian boy named Ammar in a white shirt, at a mosque entrance",
+  "pages": [
+   {
+    "t": "عمار دخل الجامع بجزمته وهو مستعجل.",
+    "p": "a boy walking into a mosque entrance"
+   },
+   {
+    "t": "المؤذن قال بهدوء: «يا ابني، الجزمة بره والسجادة نضيفة»",
+    "p": "a man pointing at a shoe rack"
+   },
+   {
+    "t": "عمار طلع جزمته وحطها في الرف ورجع دخل.",
+    "p": "a boy placing shoes on a rack"
+   },
+   {
+    "t": "عمار قعد هادي وسمع الدرس مع الناس.",
+    "p": "a boy sitting quietly inside a mosque"
+   },
+   {
+    "t": "عرف إن المكان ليه أدبه، والأدب بيمشي مع الناس مش عليهم.",
+    "p": "a boy smiling at a mosque door"
+   }
+  ]
+ }
+]

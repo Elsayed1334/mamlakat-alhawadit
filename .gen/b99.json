@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-candle-jar",
+  "title": "مية بتبطّي النار",
+  "cat": "علم",
+  "emoji": "🫙",
+  "color": "#1565c0",
+  "moral": "مية على بالون نار بتاخد الحرارة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف نفخ بالونة وحطّت ماما فوقها شمعة.",
+    "p": "a balloon with a candle under it"
+   },
+   {
+    "t": "البالون ما فرقعش، بس بقى فيه سواد في مكان النار.",
+    "p": "a balloon with a black spot"
+   },
+   {
+    "t": "سأل: «البالون فرقع ليه ما دام المية جواه؟»",
+    "p": "a boy looking at a balloon with water"
+   },
+   {
+    "t": "بابا قال: «المية بتاخد الحرارة، فالبالون ما بيسخنش بسرعة»",
+    "p": "a father explaining heat"
+   },
+   {
+    "t": "عرف إن المية بتمتص الحرارة قبل ما الحاجة تحترق.",
+    "p": "a boy smiling at a balloon"
+   }
+  ]
+ },
+ {
+  "id": "spoon-mirror-face",
+  "title": "وشك في المعلقة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#455a64",
+  "moral": "السطح المقوّس بيلخبط الصورة",
+  "chars": "a nine-year-old Egyptian girl named Dalia in a pink dress, at home",
+  "pages": [
+   {
+    "t": "داليا شافت وشها في المعلقة من جوه اللمعة.",
+    "p": "a spoon close to a girl's face"
+   },
+   {
+    "t": "لما قرّبت المعلقة، وشها بان مقلوب.",
+    "p": "a spoon reflecting an upside-down face"
+   },
+   {
+    "t": "سألت: «وشي اتقلب ليه؟»",
+    "p": "a girl holding a spoon"
+   },
+   {
+    "t": "بابا قال: «المعلقة مقوّسة، والانعكاس بيتقلب في النص»",
+    "p": "a father explaining a curved mirror"
+   },
+   {
+    "t": "عرفت إن شكل السطح بيغيّر شكل الصورة.",
+    "p": "a girl smiling at a spoon"
+   }
+  ]
+ },
+ {
+  "id": "paper-fall-flat",
+  "title": "الورقة والكتاب",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#00838f",
+  "moral": "الهوا بيمسك الحاجة الخفيفة",
+  "chars": "an eight-year-old Egyptian boy named Ihab in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "إيهاب حط ورقة على كتاب ونزلهم من نفس الارتفاع.",
+    "p": "a paper on a book being dropped"
+   },
+   {
+    "t": "الكتاب وقع الأول والورقة طارت شوية ووقعت بعده.",
+    "p": "a paper floating down"
+   },
+   {
+    "t": "سأل: «الورقة بتقع ليه على راحتها؟»",
+    "p": "a boy looking at a fallen paper"
+   },
+   {
+    "t": "بابا قال: «الورقة خفيفة ومساحة كبيرة، فالهوا بيمسكها»",
+    "p": "a father explaining air resistance"
+   },
+   {
+    "t": "عرف إن الهوا بيأثر في الحاجات الخفيفة أكتر.",
+    "p": "a boy smiling holding a paper"
+   }
+  ]
+ },
+ {
+  "id": "salt-ice-melt",
+  "title": "الملح بيسيح التلج",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "الملح بيخلي التلج يسيح بسرعة",
+  "chars": "a nine-year-old Egyptian girl named Mona in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطّت تلج في طبقين وحطّت على واحد ملح.",
+    "p": "two bowls of ice, one with salt"
+   },
+   {
+    "t": "التلج اللي عليه ملح ساح أسرع من التاني.",
+    "p": "ice melting quickly in a bowl"
+   },
+   {
+    "t": "سألت: «الملح بيسيح التلج ليه؟»",
+    "p": "a girl looking at two bowls"
+   },
+   {
+    "t": "ماما قالت: «الملح بينزل درجة التجميد، فالتلج بيسيح أسرع»",
+    "p": "a mother explaining salt and ice"
+   },
+   {
+    "t": "عرفت إن الملح بيغيّر درجة حرارة التلج.",
+    "p": "a girl smiling at two bowls"
+   }
+  ]
+ },
+ {
+  "id": "soap-germs",
+  "title": "الصابون والزيت",
+  "cat": "تعليمي",
+  "emoji": "🧼",
+  "color": "#6a1b9a",
+  "moral": "الصابون بيمسك الوسخ والدهن",
+  "chars": "an eight-year-old Egyptian boy named Bassem in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسم غسل إيده بالمية لوحدها والدهن فضل عليها.",
+    "p": "a boy rinsing hands under water"
+   },
+   {
+    "t": "حط صابون وفرك، والدهن بان بيطلع مع الرغوة.",
+    "p": "hands with soap foam"
+   },
+   {
+    "t": "سأل: «الصابون بيمسك الدهن إزاي؟»",
+    "p": "a boy looking at his hands"
+   },
+   {
+    "t": "ماما قالت: «الصابون بيربط المية بالدهن، فالمية تشيله»",
+    "p": "a mother explaining soap"
+   },
+   {
+    "t": "عرف إن الصابون هو اللي بيمسك الوسخ مش المية لوحدها.",
+    "p": "a boy drying clean hands"
+   }
+  ]
+ }
+]

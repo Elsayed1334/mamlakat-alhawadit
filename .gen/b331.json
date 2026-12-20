@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-salt-dissolve2",
+  "title": "الملح في المية",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "الملح بيدوب أسرع",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط ملح في مية وحرّك.",
+    "p": "salt in water"
+   },
+   {
+    "t": "الملح داب بسرعة.",
+    "p": "salt dissolving"
+   },
+   {
+    "t": "حط ملح في مية ساقعة، داب أبطأ.",
+    "p": "slow dissolving"
+   },
+   {
+    "t": "بابا قال: «السخونة بتسرّع الدوبان»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الحرارة بتسرّع الدوبان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-hammer2",
+  "title": "المغناطيس والمسمار",
+  "cat": "علم",
+  "emoji": "🔨",
+  "color": "#1565c0",
+  "moral": "المعدن بيتجذب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مسمار.",
+    "p": "a nail and a magnet"
+   },
+   {
+    "t": "المسمار التصق.",
+    "p": "a nail sticking"
+   },
+   {
+    "t": "جرّبت على قلم خشب، مفيش حاجة.",
+    "p": "a wooden pencil"
+   },
+   {
+    "t": "ماما قالت: «المعدن بيتجذب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن فيه حاجات بتتجذب وحاجات لأ.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-cd2",
+  "title": "السي دي والنور",
+  "cat": "علم",
+  "emoji": "💿",
+  "color": "#7b1fa2",
+  "moral": "السطح اللامع بيفرّق النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على سي دي.",
+    "p": "a torch on a disc"
+   },
+   {
+    "t": "شافت ألوان على الحيطة.",
+    "p": "colours on a wall"
+   },
+   {
+    "t": "سألت: «الألوان دي منين؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «السطح اللامع بيفرّق النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النور فيه ألوان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-table-knock2",
+  "title": "طق على الترابيزة",
+  "cat": "علم",
+  "emoji": "🪵",
+  "color": "#6d4c41",
+  "moral": "الطق بيسمّع الصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق على الترابيزة.",
+    "p": "knocking on a table"
+   },
+   {
+    "t": "حس بالاهتزاز في إيده.",
+    "p": "vibration"
+   },
+   {
+    "t": "سأل: «إحساس الإيد ده إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الصوت اهتزاز بيوصل للإيد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الصوت اهتزاز.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-window-light2",
+  "title": "شباك والنور",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#f9a825",
+  "moral": "الظل بيرسم الشكل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت ورقة مشققة قدام اللمبة.",
+    "p": "a cut paper"
+   },
+   {
+    "t": "الظل طلع مشقق.",
+    "p": "a patterned shadow"
+   },
+   {
+    "t": "سألت: «الظل بقى مشقق ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بياخد شكل الحاجة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيرسم الشكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-tray-uncle",
+  "title": "شيل الصينية عن عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أخف",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عم أمير كان شايل صينية تقيلة.",
+    "p": "an uncle with a tray"
+   },
+   {
+    "t": "كان بيمشي بحرص.",
+    "p": "a careful walk"
+   },
+   {
+    "t": "أمير قال: «هات أنا أشيلها»",
+    "p": "a boy helping"
+   },
+   {
+    "t": "وصلوا السفرة بأمان.",
+    "p": "a table with food"
+   },
+   {
+    "t": "عرف إن الشيل سوا أخف.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-turn2",
+  "title": "متاخدش دور صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎮",
+  "color": "#6a1b9a",
+  "moral": "الدور حق",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى وأخوها بيلعبوا بالدور.",
+    "p": "two children playing"
+   },
+   {
+    "t": "سلمى خدت دور أخوها.",
+    "p": "a girl taking a turn"
+   },
+   {
+    "t": "أخوها زعل.",
+    "p": "an upset brother"
+   },
+   {
+    "t": "سلمى رجّعتله الدور.",
+    "p": "a girl giving the turn back"
+   },
+   {
+    "t": "عرفت إن الدور حق.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-friend2",
+  "title": "اعتذر لو اتأخرت على صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#c62828",
+  "moral": "الاعتذار بيصلّح",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق اتأخر على صاحبه نص ساعة.",
+    "p": "a late boy"
+   },
+   {
+    "t": "صاحبه كان مستني في الشمس.",
+    "p": "a waiting friend"
+   },
+   {
+    "t": "طارق قال: «آسف، اتأخرت»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه قال: «معلش»",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرف إن الاعتذار بيصلّح.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-sandwich-friend2",
+  "title": "شارك سندوتشك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "النص بيشبع اتنين",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت سندوتش واحد.",
+    "p": "one sandwich"
+   },
+   {
+    "t": "زميلها ماجابش حاجة.",
+    "p": "a classmate with nothing"
+   },
+   {
+    "t": "هنا قالت: «خد نصه»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "two children eating"
+   },
+   {
+    "t": "عرفت إن النص بيشبع اتنين.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-grandpa-hand2",
+  "title": "سلّم على جدك بإيدك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#00897b",
+  "moral": "السلام بيقوّي الصلة",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "جده كان قاعد في الصالة.",
+    "p": "a grandfather sitting"
+   },
+   {
+    "t": "رامي دخل من غير ما يسلّم.",
+    "p": "a boy walking past"
+   },
+   {
+    "t": "رامي رجع وسلّم عليه بإيده.",
+    "p": "a boy shaking hands"
+   },
+   {
+    "t": "جده فرح جداً.",
+    "p": "a grandfather smiling"
+   },
+   {
+    "t": "عرف إن السلام بيقوّي الصلة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

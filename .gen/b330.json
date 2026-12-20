@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-iron2",
+  "title": "متلمسش المكواة",
+  "cat": "أمان",
+  "emoji": "🧺",
+  "color": "#c62828",
+  "moral": "المكواة سخنة",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لمس المكواة وهي سخنة.",
+    "p": "a hot iron"
+   },
+   {
+    "t": "صباعه اتلسع.",
+    "p": "a burned finger"
+   },
+   {
+    "t": "ماما حطتله تلج.",
+    "p": "ice on a finger"
+   },
+   {
+    "t": "أمير بعد عن المكواة.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن المكواة سخنة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-open-door-stranger2",
+  "title": "متفتحش الباب لغريب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "الباب بيفضل مقفول",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "حد خبط على الباب وسلمى لوحدها.",
+    "p": "a knock at the door"
+   },
+   {
+    "t": "فضلت واقفة مكانها.",
+    "p": "a girl standing still"
+   },
+   {
+    "t": "كلمت ماما وقالتلها.",
+    "p": "a girl calling her mother"
+   },
+   {
+    "t": "ماما قالت: «متفتحيش لغريب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الباب بيفضل مقفول.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-dust2",
+  "title": "غطي نفسك من التراب",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي النفس",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كان فيه تراب كتير في الشارع.",
+    "p": "dusty street"
+   },
+   {
+    "t": "طارق نفس التراب.",
+    "p": "a boy coughing"
+   },
+   {
+    "t": "غطى بقّه وأنفه بإيده.",
+    "p": "a boy covering his face"
+   },
+   {
+    "t": "بعد عن التراب.",
+    "p": "a boy stepping away"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي النفس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-face-morning2",
+  "title": "اغسل وشك الصبح",
+  "cat": "صحة",
+  "emoji": "🚿",
+  "color": "#0277bd",
+  "moral": "النضافة بتبدأ الصبح",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور صحيت وراحت تفطر.",
+    "p": "a girl waking up"
+   },
+   {
+    "t": "ماما قالت: «اغسلي وشك»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "نور غسلت وشها.",
+    "p": "washing a face"
+   },
+   {
+    "t": "حسّت بنشاط.",
+    "p": "a fresh girl"
+   },
+   {
+    "t": "عرفت إن النضافة بتبدأ الصبح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-jump-sofa2",
+  "title": "متنططش على الكنبة",
+  "cat": "أمان",
+  "emoji": "🛋️",
+  "color": "#0097a7",
+  "moral": "الكنبة مش ملعب",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتنطط على الكنبة.",
+    "p": "a girl jumping on a sofa"
+   },
+   {
+    "t": "وقعت وخبطت راسها.",
+    "p": "a fall"
+   },
+   {
+    "t": "ماما قالت: «الكنبة مش ملعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة قعدت بهدوء.",
+    "p": "a girl sitting calmly"
+   },
+   {
+    "t": "عرفت إن الكنبة مش ملعب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ }
+]

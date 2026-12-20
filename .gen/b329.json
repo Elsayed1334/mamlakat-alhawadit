@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-ice-melt2",
+  "title": "التلج بيدوب",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الحرارة بتحوّل",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط تلج في كوباية.",
+    "p": "ice in a glass"
+   },
+   {
+    "t": "بعد شوية التلج قلّ.",
+    "p": "melting ice"
+   },
+   {
+    "t": "سأل: «التلج راح فين؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «داب وبقى مية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الحرارة بتحوّل الحالة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-paperclip-box2",
+  "title": "المغناطيس جوّه العلبة",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من البلاستيك",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشابك في علبة بلاستيك.",
+    "p": "clips in a box"
+   },
+   {
+    "t": "قرّبت مغناطيس من برّه.",
+    "p": "a magnet outside"
+   },
+   {
+    "t": "المشابك اتحركت جوّه.",
+    "p": "clips moving inside"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من البلاستيك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من الرقايق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-water-bottle2",
+  "title": "الزجاجة المليانة والنور",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#7b1fa2",
+  "moral": "المية بتحني النور",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على زجاجة مية.",
+    "p": "a torch on a bottle"
+   },
+   {
+    "t": "النور اتكسر جوّه.",
+    "p": "bent light"
+   },
+   {
+    "t": "سألت: «النور اتكسر ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «المية بتحني النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتحني الضوء.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-paper-tube2",
+  "title": "الورق والأنبوبة",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#6d4c41",
+  "moral": "الشكل بيغيّر الصوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي لف ورقة على شكل أنبوبة.",
+    "p": "a paper tube"
+   },
+   {
+    "t": "تكلم من خلالها.",
+    "p": "speaking through a tube"
+   },
+   {
+    "t": "صوته بقى مختلف.",
+    "p": "a different voice"
+   },
+   {
+    "t": "بابا قال: «الشكل بيغيّر الصوت»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الشكل بيأثر في الصوت.",
+    "p": "two people smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-two-lamps2",
+  "title": "ظلين بلمبتين",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "كل لمبة بتعمل ظل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا ولّعت لمبتين.",
+    "p": "two lamps on"
+   },
+   {
+    "t": "حطت كوباية في النص.",
+    "p": "a cup between"
+   },
+   {
+    "t": "شافت ظلين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "ماما قالت: «كل لمبة بتمنع نورها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الضوء بيتوزع.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

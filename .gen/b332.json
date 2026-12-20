@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-water-bottle",
+  "title": "شيل مية لأمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "💧",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة بترتاح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت عايزة مية.",
+    "p": "a mother asking for water"
+   },
+   {
+    "t": "أمير جابلها كوباية.",
+    "p": "a boy bringing water"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "أمير فرح إنه ساعد.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن مساعدة صغيرة بترتاح.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-last-piece2",
+  "title": "متاخدش آخر حتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#6a1b9a",
+  "moral": "الآخر للي محتاج",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "كانت فاضلة حتة كيكة.",
+    "p": "one piece of cake"
+   },
+   {
+    "t": "سلمى خدتها بسرعة.",
+    "p": "a girl taking it"
+   },
+   {
+    "t": "أخوها كان لسه ماخدش.",
+    "p": "a brother without cake"
+   },
+   {
+    "t": "سلمى قسمتها نصين.",
+    "p": "two halves"
+   },
+   {
+    "t": "عرفت إن الآخر للي محتاج.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-pushed-friend2",
+  "title": "اعتذر لو زقيت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الود",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق زق صاحبه وهو مستعجل.",
+    "p": "a boy pushed"
+   },
+   {
+    "t": "صاحبه وقع.",
+    "p": "a friend falling"
+   },
+   {
+    "t": "طارق ساعده وقال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه سامحه.",
+    "p": "two friends smiling"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الود.",
+    "p": "two boys together"
+   }
+  ]
+ },
+ {
+  "id": "share-cap-friend2",
+  "title": "شارك الكاب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧢",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتتشارك",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "هنا كانت لابسة كاب في الشمس.",
+    "p": "a girl with a cap"
+   },
+   {
+    "t": "زميلها كان في الشمس.",
+    "p": "a friend in the sun"
+   },
+   {
+    "t": "هنا قالت: «خده شوية»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "لبسه وارتاح.",
+    "p": "a friend wearing a cap"
+   },
+   {
+    "t": "عرفت إن الحاجة بتتشارك.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-doorman2",
+  "title": "سلّم على بواب العمارة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏢",
+  "color": "#00897b",
+  "moral": "السلام بيحترم كل واحد",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "البواب كان قاعد على الباب.",
+    "p": "a doorman sitting"
+   },
+   {
+    "t": "رامي عدى من جنبه.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "البواب رد وفرح.",
+    "p": "a doorman smiling"
+   },
+   {
+    "t": "عرف إن السلام بيحترم كل واحد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

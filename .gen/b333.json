@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-plates2",
+  "title": "عد الأطباق للسفرة",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#1565c0",
+  "moral": "العد بيجهز السفرة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتجهز السفرة.",
+    "p": "a mother setting the table"
+   },
+   {
+    "t": "نور عدّت اللي هيتغدوا.",
+    "p": "counting people"
+   },
+   {
+    "t": "حطّت نفس العدد أطباق.",
+    "p": "plates on a table"
+   },
+   {
+    "t": "السفرة بقت جاهزة.",
+    "p": "a ready table"
+   },
+   {
+    "t": "عرفت إن العد بيجهز السفرة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-street-number2",
+  "title": "اقرا رقم العمارة",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#00897b",
+  "moral": "الرقم بيوصلك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على عمارة.",
+    "p": "a boy searching"
+   },
+   {
+    "t": "قرأ الأرقام على الأبواب.",
+    "p": "door numbers"
+   },
+   {
+    "t": "لقى الرقم اللي عايزه.",
+    "p": "a number on a door"
+   },
+   {
+    "t": "دخل على طول.",
+    "p": "a boy entering"
+   },
+   {
+    "t": "عرف إن الرقم بيوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-schoolbag2",
+  "title": "اكتب اسمك على شنطتك",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "شنطة طارق اتلخبطت مع شنطة زميله.",
+    "p": "two school bags"
+   },
+   {
+    "t": "مكانش فيه اسم.",
+    "p": "blank bags"
+   },
+   {
+    "t": "طارق كتب اسمه على شنطته.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف شنطته بسرعة.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-sister-help2",
+  "title": "اطلب مساعدة أختك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل الشغل",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتعمل واجب صعب.",
+    "p": "a hard homework"
+   },
+   {
+    "t": "سألت أختها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أختها شرحتلها.",
+    "p": "a sister explaining"
+   },
+   {
+    "t": "منة خلّصت الواجب.",
+    "p": "a girl finishing"
+   },
+   {
+    "t": "عرفت إن السؤال بيسهّل الشغل.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-bigger-smaller2",
+  "title": "الكبير والصغير",
+  "cat": "تعليمي",
+  "emoji": "📏",
+  "color": "#5e35b1",
+  "moral": "المقارنة بترتب",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا حط كوبايتين قدام فادي.",
+    "p": "two glasses"
+   },
+   {
+    "t": "فادي قال: «دي أكبر»",
+    "p": "a boy comparing"
+   },
+   {
+    "t": "حط تلاتة ورتبهم.",
+    "p": "three glasses in order"
+   },
+   {
+    "t": "عرف يختار الكبير.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن المقارنة بترتب.",
+    "p": "a boy at home"
+   }
+  ]
+ }
+]

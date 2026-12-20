@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-spoon",
+  "title": "متلمسش معلقة سخنة",
+  "cat": "أمان",
+  "emoji": "🥄",
+  "color": "#c62828",
+  "moral": "السخن مش باين",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "المعلقة كانت في شاي سخن.",
+    "p": "a spoon in hot tea"
+   },
+   {
+    "t": "أمير مد إيده ياخدها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «المعلقة سخنة، استنى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير استنى لحد ما بردت.",
+    "p": "a cooled spoon"
+   },
+   {
+    "t": "عرف إن السخن مش باين.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-buttons",
+  "title": "متلعبش بالأزرار",
+  "cat": "أمان",
+  "emoji": "🔘",
+  "color": "#455a64",
+  "moral": "الأزرار الصغيرة خطر",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى لقيت أزرار في الدرج.",
+    "p": "buttons in a drawer"
+   },
+   {
+    "t": "كانت بتلعب بيهم وتحطهم في بقها.",
+    "p": "a girl putting buttons near her mouth"
+   },
+   {
+    "t": "ماما قالت: «الأزرار الصغيرة خطر في البق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى رجّعتهم للدرج.",
+    "p": "a girl closing a drawer"
+   },
+   {
+    "t": "عرفت إن الأزرار الصغيرة خطر.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-dust-walk",
+  "title": "غطي بقك في التراب",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التراب بيدخل الفم",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "في يوم ترابي طار تراب كتير.",
+    "p": "a dusty day"
+   },
+   {
+    "t": "طارق كان بيتنفس التراب.",
+    "p": "a boy in dust"
+   },
+   {
+    "t": "بابا قال: «غطي بقك ومناخيرك بقماشة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق غطى وشه لحد ما وصلوا.",
+    "p": "a boy covering his face"
+   },
+   {
+    "t": "عرفت إن التراب بيدخل الفم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-school",
+  "title": "اغسل إيدك بعد المدرسة",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0277bd",
+  "moral": "الإيد بتنقل الجراثيم",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور رجعت من المدرسة وراحت تاكل.",
+    "p": "a girl back from school"
+   },
+   {
+    "t": "إيدها كانت مش نضيفة.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غسلت إيدها بالصابون.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن الإيد بتنقل الجراثيم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-milk-morning",
+  "title": "اشرب لبن الصبح",
+  "cat": "صحة",
+  "emoji": "🥛",
+  "color": "#0097a7",
+  "moral": "اللبن بيبني العضم",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيخرج من غير لبن.",
+    "p": "a boy skipping milk"
+   },
+   {
+    "t": "حس إنه مش قوي في اللعب.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "ماما قالت: «اللبن بيبني العضم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي بقى يشرب لبن كل صباح.",
+    "p": "a boy drinking milk"
+   },
+   {
+    "t": "عرف إن اللبن بيبني العضم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "vinegar-soda-cap",
+  "title": "الخل والصودا والغطا",
+  "cat": "علم",
+  "emoji": "🫙",
+  "color": "#0097a7",
+  "moral": "الهوا محتاج مكان",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط خل وصودا في زجاجة وقفلها بسرعة.",
+    "p": "vinegar and soda in a bottle"
+   },
+   {
+    "t": "الغطا اتنطر من الضغط.",
+    "p": "a cap popping off"
+   },
+   {
+    "t": "سأل: «الغطا اتنطر ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي اتكون محتاج مكان فزق الغطا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيدفع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-egg-shell",
+  "title": "الملح وقشرة البيض",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#f9a825",
+  "moral": "الملح بيسحب المية",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت قشرة بيض في مية مملحة.",
+    "p": "an eggshell in salt water"
+   },
+   {
+    "t": "بعد يوم، القشرة بقت أطرى.",
+    "p": "a soft shell"
+   },
+   {
+    "t": "سألت: «القشرة بقت طريه ليه؟»",
+    "p": "a girl looking at a shell"
+   },
+   {
+    "t": "ماما قالت: «الملح بيسحب مية من القشرة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيسحب المية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-book-shadow",
+  "title": "الكتاب والظل",
+  "cat": "علم",
+  "emoji": "📖",
+  "color": "#1565c0",
+  "moral": "الشكل بيبان في الظل",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كتاب قدام اللمبة.",
+    "p": "a book in front of a lamp"
+   },
+   {
+    "t": "الظل بان مستطيل.",
+    "p": "a rectangular shadow"
+   },
+   {
+    "t": "سألت: «الظل مستطيل ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بياخد شكل الجسم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل صورة للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-nail-tap",
+  "title": "الصندوق والمسمار",
+  "cat": "علم",
+  "emoji": "🔨",
+  "color": "#6d4c41",
+  "moral": "المسمار بينقل الاهتزاز",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على مسمار في صندوق.",
+    "p": "tapping a nail in a box"
+   },
+   {
+    "t": "الصوت كان أعلى من الطق على الخشب.",
+    "p": "a louder sound"
+   },
+   {
+    "t": "سأل: «الصوت أعلى ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المعدن بينقل الاهتزاز أسرع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بينقل الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-ball-wall",
+  "title": "الكورة والظل",
+  "cat": "علم",
+  "emoji": "⚽",
+  "color": "#7b1fa2",
+  "moral": "الظل بيتبع الحركة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حرّكت كورة قدام اللمبة.",
+    "p": "a ball in front of a lamp"
+   },
+   {
+    "t": "الظل اتحرك معاها.",
+    "p": "a moving shadow"
+   },
+   {
+    "t": "سألت: «الظل بيتحرك معاها ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتبع الجسم اللي بيمنع النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل تابع للجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

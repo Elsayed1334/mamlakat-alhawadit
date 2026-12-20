@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-glass-finger-magnify",
+  "title": "الصباع والمية",
+  "cat": "علم",
+  "emoji": "🔍",
+  "color": "#0277bd",
+  "moral": "المية بتكبّر",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط صباعه ورا كوباية مية.",
+    "p": "a finger behind a glass"
+   },
+   {
+    "t": "الصباع بان أكبر.",
+    "p": "a bigger finger"
+   },
+   {
+    "t": "سأل: «الصباع كبر ليه؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "بابا قال: «المية بشكلها بتكبّر اللي وراها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيكبّر الصورة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-pick",
+  "title": "المغناطيس والمشابك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتجذب الحديد",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشابك في طبق.",
+    "p": "clips on a plate"
+   },
+   {
+    "t": "قرّبت مغناطيس، المشابك لزقت فيه.",
+    "p": "clips sticking"
+   },
+   {
+    "t": "سألت: «المشابك لزقت ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «المغناطيس بيجذب الحديد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-color-paper-shadow",
+  "title": "الورق الملون والظل",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#7b1fa2",
+  "moral": "اللون مايغيرش شكل الظل",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت ورق أبيض قدام اللمبة، شافت ظل.",
+    "p": "a shadow"
+   },
+   {
+    "t": "حطت ورق أحمر، الظل فضل بنفس الشكل.",
+    "p": "same shadow"
+   },
+   {
+    "t": "سألت: «الظل مش اتغير ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتكون من المنع مش من اللون»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيعتمد على الجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-tap-sides",
+  "title": "الصندوق من ناحيتين",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#6d4c41",
+  "moral": "المكان بيغير الصوت",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طق على صندوق من النص.",
+    "p": "tapping a box middle"
+   },
+   {
+    "t": "طق من الطرف، الصوت اختلف.",
+    "p": "tapping a box edge"
+   },
+   {
+    "t": "سأل: «الصوت اختلف ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «كل مكان بيهتز بطريقة مختلفة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المكان بيغير الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sand-wet-weight",
+  "title": "الرمل المبلول والتقل",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#f9a825",
+  "moral": "المبلول أتقل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at a beach",
+  "pages": [
+   {
+    "t": "رنا شالت كيس رمل ناشف، كان خفيف.",
+    "p": "a bag of dry sand"
+   },
+   {
+    "t": "شالت كيس فيه رمل مبلول، كان أتقل.",
+    "p": "a bag of wet sand"
+   },
+   {
+    "t": "سألت: «المبلول أتقل ليه؟»",
+    "p": "a girl holding bags"
+   },
+   {
+    "t": "بابا قال: «المية زودت الوزن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المية بتزود الوزن.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

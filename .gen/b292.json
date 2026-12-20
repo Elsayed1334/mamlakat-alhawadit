@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-water-bottle-friend",
+  "title": "شيل زجاجة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#3949ab",
+  "moral": "الشيل سوا أسهل",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "صاحب أمير كان شايل كتب وزجاجة مية.",
+    "p": "a classmate with books and a bottle"
+   },
+   {
+    "t": "كان مش قادر يفتح الباب.",
+    "p": "a classmate at a door"
+   },
+   {
+    "t": "أمير قال: «أشيل الزجاجة»",
+    "p": "a boy carrying a bottle"
+   },
+   {
+    "t": "دخلوا الفصل بسهولة.",
+    "p": "two boys in class"
+   },
+   {
+    "t": "عرف إن الشيل سوا أسهل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-place-queue",
+  "title": "متاخدش مكان صاحبك في الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧍",
+  "color": "#6a1b9a",
+  "moral": "المكان بيسيب لصاحبه",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق وقف في مكان زميله في الطابور.",
+    "p": "a boy in a friend's place"
+   },
+   {
+    "t": "الزميل رجع ومكانش يلاقي مكانه.",
+    "p": "a classmate returning"
+   },
+   {
+    "t": "طارق قال: «آسف، خد مكانك»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل وقف في مكانه.",
+    "p": "a boy in line"
+   },
+   {
+    "t": "عرف إن المكان بيسيب لصاحبه.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-broke-friend-toy",
+  "title": "اعتذر لو كسرت لعبة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كسرت لعبة صاحبها وهي بتشيلها.",
+    "p": "a broken toy"
+   },
+   {
+    "t": "صاحبها زعل جداً.",
+    "p": "an upset friend"
+   },
+   {
+    "t": "سلمى قالت: «آسف، هحاول أصلّحها»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "حاولت تصلّحها واعتذرت تاني.",
+    "p": "two children together"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيعوّض.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-glue-class",
+  "title": "شارك الصمغ",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧴",
+  "color": "#ef6c00",
+  "moral": "أداة صغيرة بتنفع الكل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت صمغ للفصل.",
+    "p": "a glue stick"
+   },
+   {
+    "t": "زميلها محتاج يلزق ورق.",
+    "p": "a classmate with paper"
+   },
+   {
+    "t": "هنا قالت: «خد الصمغ»",
+    "p": "a girl sharing glue"
+   },
+   {
+    "t": "الزميل لزق شغله وشكرها.",
+    "p": "a classmate working"
+   },
+   {
+    "t": "عرفت إن أداة صغيرة بتنفع الكل.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-cleaner-morning",
+  "title": "صبّح على عامل النضافة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "الكل بيستاهل سلام",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "عامل النضافة بيمسح الممر الصبح.",
+    "p": "a cleaner mopping"
+   },
+   {
+    "t": "رامي عدى من جنبه من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "رامي قال: «صباح الخير يا عم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "العامل ابتسم وقال: «صباح النور»",
+    "p": "a cleaner smiling"
+   },
+   {
+    "t": "عرف إن الكل بيستاهل سلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

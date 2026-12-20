@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-books-sister",
+  "title": "شيل كتب أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل مع الأصغر",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخت أمير كانت شايلة كتب من المكتبة.",
+    "p": "a sister with books"
+   },
+   {
+    "t": "كانت بتمشي ببطء على السلالم.",
+    "p": "a sister on stairs"
+   },
+   {
+    "t": "أمير قال: «هاتي نصهم»",
+    "p": "a boy carrying books"
+   },
+   {
+    "t": "وصلوا الفصل فوق بسرعة.",
+    "p": "two siblings at home"
+   },
+   {
+    "t": "عرف إن الشيل مع الأصغر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-others-eraser",
+  "title": "متاخدش أستيكة حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بتتاخد بالإذن",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد أستيكة زميله من غير ما يسأل.",
+    "p": "a boy taking an eraser"
+   },
+   {
+    "t": "الزميل كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "طارق رجّعها وقال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزميل سامحه.",
+    "p": "two boys smiling"
+   },
+   {
+    "t": "عرف إن الحاجة بتتاخد بالإذن.",
+    "p": "two boys together"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-cleanup",
+  "title": "اعتذر لو اتأخرت في الترتيب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#ef6c00",
+  "moral": "الترتيب شغل جماعي",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى اتأخرت على مساعدة الفصل في الترتيب.",
+    "p": "a late girl"
+   },
+   {
+    "t": "الفصل استناها.",
+    "p": "a waiting class"
+   },
+   {
+    "t": "سلمى قالت: «آسف على التأخير»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "ساعدت بسرعة وخلصوا.",
+    "p": "a tidy classroom"
+   },
+   {
+    "t": "عرفت إن الترتيب شغل جماعي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-juice-brother",
+  "title": "شارك العصير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#00897b",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان معاه عصير.",
+    "p": "a juice box"
+   },
+   {
+    "t": "أخوه كان عايز يشرب.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "رامي قال: «نقسمه»",
+    "p": "two brothers sharing"
+   },
+   {
+    "t": "شربوا الاتنين.",
+    "p": "two brothers drinking"
+   },
+   {
+    "t": "عرف إن القليل بيتقسم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-parent",
+  "title": "سلّم على والد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#455a64",
+  "moral": "السلام بيكرّم الكبير",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at a door",
+  "pages": [
+   {
+    "t": "بابا صاحبه فتح الباب.",
+    "p": "a friend's father"
+   },
+   {
+    "t": "فادي وقف من غير كلمة.",
+    "p": "a boy waiting"
+   },
+   {
+    "t": "فادي قال: «السلام عليكم يا عم»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الراجل رحب بيه ودخّله.",
+    "p": "a father welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

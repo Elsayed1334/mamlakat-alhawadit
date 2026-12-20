@@ -122,5 +122,36 @@
     "p": "two brothers smiling"
    }
   ]
+ },
+ {
+  "id": "keep-money-safe",
+  "title": "فلوسك فين",
+  "cat": "أمان",
+  "emoji": "💰",
+  "color": "#f9a825",
+  "moral": "الفلوس في مكان أمين",
+  "chars": "a nine-year-old Egyptian girl named Yasmin in a red dress, at school",
+  "pages": [
+   {
+    "t": "ياسمين جابت فلوس المدرسة وحطتها في جيب مفتوح.",
+    "p": "a girl with money in a pocket"
+   },
+   {
+    "t": "وهي بتلعب، الفلوس وقعت ومش لقتها.",
+    "p": "money falling on the ground"
+   },
+   {
+    "t": "المعلمة قالت: «الفلوس تتحط في مكان مقفول»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "ياسمين بقت تحط الفلوس في المقلمة المقفولة.",
+    "p": "a girl putting money in a pencil case"
+   },
+   {
+    "t": "عرفت إن الفلوس محتاجة مكان أمين من أول لحظة.",
+    "p": "a girl smiling in class"
+   }
+  ]
  }
 ]

@@ -122,5 +122,36 @@
     "p": "a girl smiling at a sprout"
    }
   ]
+ },
+ {
+  "id": "rubber-band-sound",
+  "title": "الأستيك بيطن",
+  "cat": "علم",
+  "emoji": "🎸",
+  "color": "#7b1fa2",
+  "moral": "الشد بيمشي في الحاجة",
+  "chars": "a ten-year-old Egyptian boy named Bassem in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسم شدّ أستيك بين إيديه وضربه.",
+    "p": "a stretched rubber band"
+   },
+   {
+    "t": "الأستيك طنّ وصوته كان رفيع.",
+    "p": "a vibrating rubber band"
+   },
+   {
+    "t": "شدّه أكتر، والصوت بقى أرفع.",
+    "p": "a tighter rubber band"
+   },
+   {
+    "t": "بابا قال: «الشد بيغيّر سرعة الاهتزاز، فالصوت بيتغير»",
+    "p": "a father explaining pitch"
+   },
+   {
+    "t": "عرف إن الصوت بيتحكم فيه بالشد مش بالقوة.",
+    "p": "a boy smiling with a rubber band"
+   }
+  ]
  }
 ]

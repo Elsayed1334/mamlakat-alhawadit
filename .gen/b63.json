@@ -1,0 +1,163 @@
+[
+ {
+  "id": "sibling-makeup",
+  "title": "اتصالح مع أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤗",
+  "color": "#c2185b",
+  "moral": "الخناقة بتخلص، والأخ بيفضل أخ",
+  "chars": "an eight-year-old Egyptian boy named Moaz in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "معاذ وأخوه اتخانقوا على الريموت، وكل واحد قعد في أوضة.",
+    "p": "two brothers sitting apart at home"
+   },
+   {
+    "t": "معاذ حس إنه لوحده وإن الوقت طويل.",
+    "p": "a boy sitting alone in a room"
+   },
+   {
+    "t": "بعد ساعة راح قال: «أنا آسف، نلعب سوا؟»",
+    "b": "نلعب سوا؟",
+    "p": "a boy talking to his brother at a doorway"
+   },
+   {
+    "t": "أخوه وافق، وقعدوا يلعبوا ويضحكوا.",
+    "p": "two brothers playing together at home"
+   },
+   {
+    "t": "عرف إن قول «آسف» أسهل من قعدة الزعل.",
+    "p": "two brothers laughing on a sofa"
+   }
+  ]
+ },
+ {
+  "id": "bake-with-grandma",
+  "title": "اخبز مع تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍪",
+  "color": "#ef6c00",
+  "moral": "اللي بيتعلم من الكبير بيكسب حاجة تفضل معاه",
+  "chars": "a seven-year-old Egyptian girl named Rana in a pink dress, in her grandmother's kitchen",
+  "pages": [
+   {
+    "t": "رنا كانت بتقعد جنب تيتة وهي بتخبز من غير ما تساعد.",
+    "p": "a girl sitting beside her grandmother in a kitchen"
+   },
+   {
+    "t": "تيتة قالت: «تعالي أوريكي إزاي نعجن»",
+    "b": "تعالي أوريكي",
+    "p": "a grandmother and girl at a kitchen table"
+   },
+   {
+    "t": "رنا عجنت وشكلت الكحك بإيديها.",
+    "p": "a girl shaping dough with her grandmother"
+   },
+   {
+    "t": "لما خرج من الفرن، رنا قالت: «أنا عملت ده»",
+    "b": "أنا عملت ده",
+    "p": "a girl holding fresh baked cookies"
+   },
+   {
+    "t": "عرفت إن الوقت مع تيتة بيتعلمها حاجات المدرسة مش بتعلمها.",
+    "p": "a girl hugging her grandmother in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "serve-elders-first",
+  "title": "ابدأ بالكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#558b2f",
+  "moral": "الأكل بيبدأ بالكبير، والبركة في الترتيب",
+  "chars": "a nine-year-old Egyptian boy named Mansour in a white t-shirt, in a family dining room",
+  "pages": [
+   {
+    "t": "منصور كان بياخد أكبر طبق قبل ما حد يبدأ.",
+    "p": "a boy taking a plate first at a table"
+   },
+   {
+    "t": "جده قعد على السفرة ولسه محدش حط له أكل.",
+    "p": "an elderly man sitting at a table with an empty plate"
+   },
+   {
+    "t": "بابا قال: «نبدأ بجدي، وبعدين الكل»",
+    "b": "نبدأ بجدي",
+    "p": "a father serving food to an elderly man"
+   },
+   {
+    "t": "منصور بقى يحط لجده الأول وبعدين لنفسه.",
+    "p": "a boy serving food to his grandfather"
+   },
+   {
+    "t": "اللمة بقت أحلى، وعرف إن الترتيب الصغير ده أدب كبير.",
+    "p": "a family eating together at a table"
+   }
+  ]
+ },
+ {
+  "id": "dog-bark-calm",
+  "title": "متخافش من النباح",
+  "cat": "قيم وأخلاق",
+  "emoji": "🐕",
+  "color": "#6d4c41",
+  "moral": "الحيوان بينبح لما يخاف، والهدوء بيريحه",
+  "chars": "a six-year-old Egyptian girl named Iman in a blue dress, on a street with a barking dog behind a gate",
+  "pages": [
+   {
+    "t": "إيمان كانت بتمر من قدام بيت فيه كلب بينبح.",
+    "p": "a girl walking past a gate with a barking dog"
+   },
+   {
+    "t": "مرة جرت وهو بينبح، والكلب جري ورا السور.",
+    "p": "a girl running past a barking dog"
+   },
+   {
+    "t": "بابا قال: «امشي بهدوء ومتبصش في عينه، هو خايف منك»",
+    "b": "امشي بهدوء",
+    "p": "a father walking with his daughter past a dog"
+   },
+   {
+    "t": "إيمان مشيت بهدوء والكلب سكت.",
+    "p": "a girl walking calmly past a gate"
+   },
+   {
+    "t": "عرفت إن الجري بيخلي الحيوان يجري وراها، والهدوء بيهدّيه.",
+    "p": "a girl smiling while walking calmly on a street"
+   }
+  ]
+ },
+ {
+  "id": "video-grandma",
+  "title": "كلّم تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#00838f",
+  "moral": "مكالمة قصيرة بتفرّح حد بعيد",
+  "chars": "an eight-year-old Egyptian boy named Tarek in a blue t-shirt, at home with a phone",
+  "pages": [
+   {
+    "t": "طارق كان بيلعب على الموبايل ومش بيرد على تيتة.",
+    "p": "a boy playing on a phone at home"
+   },
+   {
+    "t": "تيتة بقت تتصل وهو يقول «بعدين».",
+    "p": "an elderly woman calling on a phone"
+   },
+   {
+    "t": "ماما قالت: «دقيقتين بس، هي مش عايزة غير تطمن عليك»",
+    "b": "دقيقتين",
+    "p": "a mother talking with her son about a call"
+   },
+   {
+    "t": "طارق اتصل بيها فيديو وحكالها عن المدرسة.",
+    "p": "a boy on a video call smiling"
+   },
+   {
+    "t": "تيتة ضحكت، وعرف إن دقيقتين بيفرقوا في يوم حد.",
+    "p": "a boy smiling at a phone screen"
+   }
+  ]
+ }
+]

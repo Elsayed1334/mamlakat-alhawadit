@@ -1,0 +1,162 @@
+[
+ {
+  "id": "music-off-study",
+  "title": "ذاكر من غير أغاني",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎧",
+  "color": "#5e35b1",
+  "moral": "دماغك بتشتغل أحسن في هدوء",
+  "chars": "a nine-year-old Egyptian boy named Zaid in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "زيد كان بيذاكر وهو لابس سماعات وأغاني شغالة.",
+    "p": "a boy studying with headphones on at a desk"
+   },
+   {
+    "t": "كان بيقرأ الصفحة تلات مرات ومش فاهم حاجة.",
+    "p": "a boy looking at a book with headphones"
+   },
+   {
+    "t": "بابا قال: «جرّب تقفل الصوت نص ساعة وشوف الفرق»",
+    "b": "نص ساعة هدوء",
+    "p": "a father talking with his son at a desk"
+   },
+   {
+    "t": "زيد قفل السماعات وذاكر في هدوء.",
+    "p": "a boy studying quietly at a desk"
+   },
+   {
+    "t": "خلص صفحتين في نص الوقت، وعرف إن دماغه بتحب الهدوء.",
+    "p": "a boy smiling with finished homework"
+   }
+  ]
+ },
+ {
+  "id": "hang-towel",
+  "title": "علّق الفوطة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧺",
+  "color": "#00838f",
+  "moral": "الفوطة المرمية بتفضل مبلولة وبتشم ريحة",
+  "chars": "a seven-year-old Egyptian boy named Morad in a green t-shirt, in a home bathroom",
+  "pages": [
+   {
+    "t": "مراد كان بيرمي الفوطة على الأرض بعد الحمام.",
+    "p": "a towel on a bathroom floor"
+   },
+   {
+    "t": "الفوطة بقت مبلولة وريحتها وحشة.",
+    "p": "a wet towel in a bathroom"
+   },
+   {
+    "t": "ماما قالت: «الفوطة بتتعلق على الشماعة عشان تنشف»",
+    "b": "علّقها",
+    "p": "a mother hanging a towel on a hook"
+   },
+   {
+    "t": "مراد بقى يعلق فوطته كل مرة.",
+    "p": "a boy hanging a towel on a hook"
+   },
+   {
+    "t": "الفوطة بقت تنشف بسرعة، وعرف إن التعليق بيوفر الغسيل.",
+    "p": "a dry towel hanging in a clean bathroom"
+   }
+  ]
+ },
+ {
+  "id": "line-up-calm",
+  "title": "الطابور بهدوء",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#f9a825",
+  "moral": "الطابور بيمشي أسرع لما محدش يزق",
+  "chars": "a seven-year-old Egyptian boy named Riad in a red t-shirt, in a school yard",
+  "pages": [
+   {
+    "t": "في طابور المدرسة، رياض كان بيزق عشان يبقى الأول.",
+    "p": "children pushing in a school line"
+   },
+   {
+    "t": "الطابور بقى ملخبط والمدرّس زعق.",
+    "p": "a teacher standing in front of a messy line"
+   },
+   {
+    "t": "المدرّس قال: «الطابور بيمشي بالترتيب، الكل هيوصل»",
+    "b": "بالترتيب",
+    "p": "a teacher talking to children in a line"
+   },
+   {
+    "t": "رياض وقف في مكانه ومشى مع الطابور.",
+    "p": "children walking in an orderly line"
+   },
+   {
+    "t": "الطابور خلص بسرعة، وعرف إن الزق بيأخّر الكل.",
+    "p": "children standing calmly in a school line"
+   }
+  ]
+ },
+ {
+  "id": "tidy-desk",
+  "title": "رتب درجك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗄️",
+  "color": "#ef6c00",
+  "moral": "الدرج المرتب بيسلّمك حاجتك في ثانية",
+  "chars": "an eight-year-old Egyptian girl named Sawsan in a yellow dress, in her bedroom",
+  "pages": [
+   {
+    "t": "درج سوسن كان مليان أقلام وممحاة وورق مكركب.",
+    "p": "a messy desk drawer full of pens and papers"
+   },
+   {
+    "t": "كل يوم الصبح كانت تقلب الدرج عشان تلاقي قلم.",
+    "p": "a girl searching a messy drawer"
+   },
+   {
+    "t": "ماما قالت: «افصلي كل حاجة في مكان، الأقلام لوحدها»",
+    "b": "كل حاجة مكانها",
+    "p": "a mother helping sort a drawer"
+   },
+   {
+    "t": "سوسن رتبت الدرج وحطت كل حاجة في علبة.",
+    "p": "a tidy drawer with boxes of pens"
+   },
+   {
+    "t": "بقت تلاقي حاجتها في ثانية، وعرفت إن الترتيب بيوفر وقت.",
+    "p": "a girl taking a pen from a tidy drawer"
+   }
+  ]
+ },
+ {
+  "id": "rain-window",
+  "title": "اقفل الشباك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "حاجة صغيرة تسيبها مفتوحة تعمل مشكلة كبيرة",
+  "chars": "an eight-year-old Egyptian boy named Bassam in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "بسام فتح الشباك وهو بيلعب، ونزل مطر وهو بره.",
+    "p": "an open window with rain outside"
+   },
+   {
+    "t": "المية دخلت على السجادة والكتب.",
+    "p": "rain water on a carpet and books"
+   },
+   {
+    "t": "ماما قالت: «لو الشباك كان مقفول، مكنش حصل ده»",
+    "b": "اقفل الشباك",
+    "p": "a mother closing a window"
+   },
+   {
+    "t": "بسام ساعد ينضف ونشف الكتب.",
+    "p": "a boy drying books with a cloth"
+   },
+   {
+    "t": "بقى يقفل الشباك قبل ما ينزل، وعرف إن العادة الصغيرة بتحمي البيت.",
+    "p": "a boy closing a window at home"
+   }
+  ]
+ }
+]

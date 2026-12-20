@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wait-turn-swing",
+  "title": "الدور في المرجيحة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛝",
+  "color": "#3949ab",
+  "moral": "الدور بيخلي اللعب للكل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a pink dress, in a playground",
+  "pages": [
+   {
+    "t": "هنا كانت بتلعب في المرجيحة وقت طويل.",
+    "p": "a girl on a swing"
+   },
+   {
+    "t": "عيال تانية كانت واقفة مستنية دورها.",
+    "p": "children waiting near a swing"
+   },
+   {
+    "t": "هنا نزلت وقالت: «خدوا دوركم»",
+    "p": "a girl stepping off a swing"
+   },
+   {
+    "t": "كل واحد لعب شوية، والكل كان مبسوط.",
+    "p": "children taking turns on a swing"
+   },
+   {
+    "t": "عرفت إن الدور مش خسارة وقت، هو اللي بيخلي اللعب للكل.",
+    "p": "a girl smiling in a playground"
+   }
+  ]
+ },
+ {
+  "id": "help-elder-stairs",
+  "title": "سلم العمارة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪜",
+  "color": "#00897b",
+  "moral": "الكبير محتاج إيدك على السلم",
+  "chars": "a ten-year-old Egyptian boy named Youssef in a green t-shirt, on a stairway",
+  "pages": [
+   {
+    "t": "يوسف شاف جاره الكبير واقف على السلم بيتنفس بصعوبة.",
+    "p": "an old man resting on stairs"
+   },
+   {
+    "t": "الجار كان شايل شنطة تقيلة.",
+    "p": "a heavy bag beside an old man"
+   },
+   {
+    "t": "يوسف قال: «أساعدك يا عم؟» وشال الشنطة.",
+    "p": "a boy carrying a bag up stairs"
+   },
+   {
+    "t": "طلعوا سوا لحد الشقة، والجار كان مرتاح.",
+    "p": "a boy and an old man at a door"
+   },
+   {
+    "t": "عرف إن السلم بيبقى أسهل لما حد يشيل معاك.",
+    "p": "a boy smiling on stairs"
+   }
+  ]
+ },
+ {
+  "id": "donate-water-neighbor",
+  "title": "مية للجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#0288d1",
+  "moral": "اللي بيدي مية بيدي حياة",
+  "chars": "an eight-year-old Egyptian girl named Salma in a blue dress, in a building",
+  "pages": [
+   {
+    "t": "المية قطعت عن العمارة يوم كامل.",
+    "p": "taps without water"
+   },
+   {
+    "t": "الجار اللي جنبهم كان عنده تنك مية.",
+    "p": "a water tank in a building"
+   },
+   {
+    "t": "سلمى قالت لماما: «نوديهم مية؟»",
+    "p": "a girl talking to her mother"
+   },
+   {
+    "t": "خدوا جركن مية للجار، وشكروا بعض.",
+    "p": "neighbors sharing water"
+   },
+   {
+    "t": "عرفت إن الجار وقت الحاجة بيبان.",
+    "p": "a girl smiling at a doorway"
+   }
+  ]
+ },
+ {
+  "id": "say-thanks-teacher",
+  "title": "شكراً يا أبلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍎",
+  "color": "#ef6c00",
+  "moral": "الشكر بيفرح اللي بيعلمك",
+  "chars": "a nine-year-old Egyptian boy named Hany in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "هاني خلّص السنة وكانت المعلمة ساعدته كتير.",
+    "p": "a boy at the end of a school year"
+   },
+   {
+    "t": "كان نفسه يقولها حاجة بس اتكسف.",
+    "p": "a shy boy near a teacher"
+   },
+   {
+    "t": "هاني قال: «شكراً يا أبلة، أنا اتعلمت منك كتير»",
+    "p": "a boy thanking his teacher"
+   },
+   {
+    "t": "المعلمة ابتسمت وقالت: «ده أحلى كلام سمعته»",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرف إن كلمة شكر بتبقى هدية للمعلم.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-library",
+  "title": "سكوت المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📖",
+  "color": "#5e35b1",
+  "moral": "المكتبة مكان للقراية مش للكلام",
+  "chars": "an eight-year-old Egyptian girl named Menna in a yellow dress, in a library",
+  "pages": [
+   {
+    "t": "منة دخلت المكتبة وبدأت تحكي لصاحبتها بصوت عالي.",
+    "p": "a girl talking loudly in a library"
+   },
+   {
+    "t": "الناس كانت بتقرا ورفعت عينها.",
+    "p": "people reading at tables"
+   },
+   {
+    "t": "أمين المكتبة قال بهدوء: «الكلام بالهمس»",
+    "p": "a librarian whispering"
+   },
+   {
+    "t": "منة بقت تتكلم بالهمس وقرأت كتاب.",
+    "p": "a girl reading quietly"
+   },
+   {
+    "t": "عرفت إن السكوت في المكتبة احترام للقراية.",
+    "p": "a girl smiling with a book"
+   }
+  ]
+ }
+]

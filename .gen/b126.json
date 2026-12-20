@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-sweep-shop",
+  "title": "امسك المقشة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "مساعدة صغيرة بتوفر وقت كبير",
+  "chars": "a nine-year-old Egyptian girl named Rania in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "رانيا شافت ماما بتكنس البيت لوحدها.",
+    "p": "a mother sweeping a room"
+   },
+   {
+    "t": "كان لسه في حاجات كتير.",
+    "p": "a big room to clean"
+   },
+   {
+    "t": "رانيا قالت: «أنا أكنس الأوضة بتاعتي»",
+    "p": "a girl holding a broom"
+   },
+   {
+    "t": "خلصوا سوا بسرعة وقعدوا يرتاحوا.",
+    "p": "two smiling after cleaning"
+   },
+   {
+    "t": "عرفت إن المساعدة الصغيرة بتوفر وقت كبير.",
+    "p": "a girl smiling in a clean room"
+   }
+  ]
+ },
+ {
+  "id": "dont-gossip",
+  "title": "متحكيش على حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#5d4037",
+  "moral": "الكلام على الناس بيجرح",
+  "chars": "a ten-year-old Egyptian girl named Shaimaa in a red dress, at school",
+  "pages": [
+   {
+    "t": "شيماء وصحابها كانوا بيتكلموا على زميلة مش موجودة.",
+    "p": "girls talking in a corner"
+   },
+   {
+    "t": "الزميلة سمعتهم وهي ماشية وزعلت.",
+    "p": "a girl walking away sad"
+   },
+   {
+    "t": "المعلمة قالت: «الكلام على حد مش موجود بيجرح»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "شيماء اعتذرت للزميلة وقالت لها حاجة حلوة.",
+    "p": "two girls talking"
+   },
+   {
+    "t": "عرفت إن الكلام بيبان في وش صاحبه في الآخر.",
+    "p": "a girl smiling at a friend"
+   }
+  ]
+ },
+ {
+  "id": "return-seat-library",
+  "title": "رجّع الكرسي",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "سيب المكان زي ما لقيته",
+  "chars": "an eight-year-old Egyptian boy named Ihab in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "إيهاب قام من على الكرسي في المكتبة وسابه بعيد.",
+    "p": "a chair left out of place"
+   },
+   {
+    "t": "الناس كانت بتتعثر فيه.",
+    "p": "people walking around a chair"
+   },
+   {
+    "t": "إيهاب رجع وحط الكرسي مكانه.",
+    "p": "a boy pushing a chair back"
+   },
+   {
+    "t": "أمين المكتبة شكره.",
+    "p": "a librarian nodding"
+   },
+   {
+    "t": "عرف إن سيب المكان زي ما لقيته أدب بسيط.",
+    "p": "a boy smiling in a library"
+   }
+  ]
+ },
+ {
+  "id": "wait-until-dry",
+  "title": "استنى ينشف",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#ef6c00",
+  "moral": "الاستعجال بيفسد الشغل",
+  "chars": "a nine-year-old Egyptian boy named Rami in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي لبس تيشيرت لسه مبلول ونزل بيه.",
+    "p": "a boy wearing a wet t-shirt"
+   },
+   {
+    "t": "التيشيرت نشف على جسمه بشكل وحش.",
+    "p": "a wrinkled wet t-shirt"
+   },
+   {
+    "t": "ماما قالت: «استنى ينشف الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي بقى يستنى لما هدومه تنشف.",
+    "p": "a boy waiting with folded clothes"
+   },
+   {
+    "t": "عرف إن الاستعجال بيفسد اللي بتعمله.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ },
+ {
+  "id": "share-food-class",
+  "title": "قسم السندوتش",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥙",
+  "color": "#6a1b9a",
+  "moral": "القسمة بتخلي الأكل يكفي",
+  "chars": "a ten-year-old Egyptian boy named Fady in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "فادي كان عنده سندوتش واحد وصاحبه جعان.",
+    "p": "two boys with one sandwich"
+   },
+   {
+    "t": "فادي قسمه نصين وقال: «خد نص»",
+    "p": "a boy sharing half a sandwich"
+   },
+   {
+    "t": "أكلوا الاتنين وضحكوا.",
+    "p": "two boys eating together"
+   },
+   {
+    "t": "صاحبه قال: «انت صاحبي بجد»",
+    "p": "two boys smiling"
+   },
+   {
+    "t": "عرف إن القسمة بتخلي القليل يكفي اتنين.",
+    "p": "two boys in a school yard"
+   }
+  ]
+ }
+]

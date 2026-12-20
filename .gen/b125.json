@@ -1,0 +1,157 @@
+[
+ {
+  "id": "shadow-torch-puppet",
+  "title": "عرايس الظل",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#455a64",
+  "moral": "الضوء القريب بيكبّر الظل",
+  "chars": "a nine-year-old Egyptian boy named Adel in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عادل ولّع كشاف على الحيطة وعمل شكل بإيده.",
+    "p": "a torch shining on a wall"
+   },
+   {
+    "t": "الظل بان كبير وواضح.",
+    "p": "a hand shadow on a wall"
+   },
+   {
+    "t": "قرّب إيده من الكشاف، والظل كبر أكتر.",
+    "p": "a bigger hand shadow"
+   },
+   {
+    "t": "بابا قال: «كل ما تقرب من النور، الظل يكبر»",
+    "p": "a father explaining shadows"
+   },
+   {
+    "t": "عرف إنه يقدر يعمل عرايس ظل من غير ألعاب.",
+    "p": "a boy smiling at a wall"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-taste",
+  "title": "الملح والمية",
+  "cat": "تعليمي",
+  "emoji": "🧂",
+  "color": "#0277bd",
+  "moral": "المية بتحمل الطعم",
+  "chars": "a ten-year-old Egyptian girl named Reem in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ريم حطّت شوية ملح في مية وقلّبت.",
+    "p": "salt stirred into water"
+   },
+   {
+    "t": "المية بقت مالحة والملح اختفى.",
+    "p": "a glass of salty water"
+   },
+   {
+    "t": "سألت: «الملح راح فين؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «الملح سيح في المية، بس طعمه فضل»",
+    "p": "a mother explaining dissolving"
+   },
+   {
+    "t": "عرفت إن الحاجة ممكن تختفي من عينك وتفضل موجودة.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "bottle-air-squeeze",
+  "title": "الزجاجة بتتكرمش",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#7b1fa2",
+  "moral": "ضغط الهوا بيلف الحاجة",
+  "chars": "an eight-year-old Egyptian boy named Tamer in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "تامر شرب مية من زجاجة بلاستيك وقفلها وحطها في التلاجة.",
+    "p": "a plastic bottle in a fridge"
+   },
+   {
+    "t": "بعد شوية لقى الزجاجة اتكرمشت شوية.",
+    "p": "a dented plastic bottle"
+   },
+   {
+    "t": "سأل: «الزجاجة اتكرمشت ليه؟»",
+    "p": "a boy looking at a bottle"
+   },
+   {
+    "t": "بابا قال: «الهوا جوه برد وانكمش، والهوا بره ضغطها»",
+    "p": "a father explaining pressure"
+   },
+   {
+    "t": "عرف إن الهوا بيتغير مع البرد والسخونة.",
+    "p": "a boy smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "paper-water-soak",
+  "title": "الورقة والمية",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#00838f",
+  "moral": "الورق بيمتص المية",
+  "chars": "a nine-year-old Egyptian girl named Nour in a purple dress, at home",
+  "pages": [
+   {
+    "t": "نور حطّت ورقة في طبق مية وسابتها دقيقة.",
+    "p": "paper soaking in water"
+   },
+   {
+    "t": "الورقة اتقلت وبدأت تتقطع.",
+    "p": "a wet piece of paper"
+   },
+   {
+    "t": "سألت: «الورقة بقت ضعيفة ليه؟»",
+    "p": "a girl holding wet paper"
+   },
+   {
+    "t": "ماما قالت: «الورق بيمتص المية، فبيرخى»",
+    "p": "a mother explaining absorption"
+   },
+   {
+    "t": "عرفت إن المواد المختلفة بتتصرف بشكل مختلف مع المية.",
+    "p": "a girl smiling with paper"
+   }
+  ]
+ },
+ {
+  "id": "wind-candle-blow",
+  "title": "الشمع والهوا",
+  "cat": "علم",
+  "emoji": "🕯️",
+  "color": "#f9a825",
+  "moral": "الهوا بيطفي النار",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع شمعة وقرّبها من الباب المفتوح.",
+    "p": "a lit candle near an open door"
+   },
+   {
+    "t": "الهوا دخل وطفي الشمعة.",
+    "p": "a candle blown out"
+   },
+   {
+    "t": "سأل: «الهوا بيطفي النار ليه؟»",
+    "p": "a boy looking at a candle"
+   },
+   {
+    "t": "بابا قال: «الهوا القوي بيشيل الحرارة، والنار بتحتاجها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا لما يزيد عن حده بيطفي النار.",
+    "p": "a boy smiling at a candle"
+   }
+  ]
+ }
+]

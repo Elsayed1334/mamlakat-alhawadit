@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-scissors",
+  "title": "المقص",
+  "cat": "أمان",
+  "emoji": "✂️",
+  "color": "#c62828",
+  "moral": "المقص أداة مش لعبة",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بيجري وماسك مقص في إيده.",
+    "p": "a boy running with scissors"
+   },
+   {
+    "t": "المقص كان قريب من وشه.",
+    "p": "scissors near a face"
+   },
+   {
+    "t": "المعلمة قالت: «المقص بيتستخدم قاعد، ومش بيجري بيه»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "أمير قعد على الكرسي وقطع الورق.",
+    "p": "a boy cutting paper"
+   },
+   {
+    "t": "عرف إن الأدوات ليها أصول.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "help-find-way",
+  "title": "ورّي الطريق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗺️",
+  "color": "#3949ab",
+  "moral": "اللي بيدل حد بيكسب دعوة",
+  "chars": "a ten-year-old Egyptian boy named Youssef in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "راجل غريب وقف يسأل على شارع.",
+    "p": "a stranger asking directions"
+   },
+   {
+    "t": "محدش كان عارف المكان.",
+    "p": "people on a street"
+   },
+   {
+    "t": "يوسف قال: «أنا أعرف، أنا أمشي معاك شوية»",
+    "p": "a boy pointing"
+   },
+   {
+    "t": "وصّله لحد ناصية الشارع.",
+    "p": "two people at a corner"
+   },
+   {
+    "t": "عرف إن الدلالة دقيقة بتحل مشكلة.",
+    "p": "a boy smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "lend-eraser",
+  "title": "الأستيكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#00897b",
+  "moral": "اللي معاك زيادة ينفع حد",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "زميل هنا كان بيمسح بالقلم ومش لاقي أستيكة.",
+    "p": "a boy with a pencil"
+   },
+   {
+    "t": "كان الورق بقى مليان أغلاط.",
+    "p": "a messy paper"
+   },
+   {
+    "t": "هنا قالت: «خد الأستيكة بتاعتي»",
+    "p": "a girl giving an eraser"
+   },
+   {
+    "t": "الزميل مسح وكتب من جديد.",
+    "p": "a boy erasing"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة بتنقذ شغل حد.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-after-play",
+  "title": "اغسل إيدك بعد اللعب",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0288d1",
+  "moral": "التراب مش بيفيد",
+  "chars": "an eight-year-old Egyptian girl named Nour in a pink dress, in a yard",
+  "pages": [
+   {
+    "t": "نور لعبت في التراب ورجعت تعبانة.",
+    "p": "a girl playing in dirt"
+   },
+   {
+    "t": "إيديها كانت سودا من التراب.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "ماما قالت: «اغسل إيديك قبل ما تلمسي حاجة»",
+    "p": "a mother at a sink"
+   },
+   {
+    "t": "نور غسلت إيديها بالصابون.",
+    "p": "a girl washing hands"
+   },
+   {
+    "t": "عرفت إن الغسل بيمنع التعب.",
+    "p": "a girl smiling at a sink"
+   }
+  ]
+ },
+ {
+  "id": "quiet-in-elevator",
+  "title": "هدوء الأسانسير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛗",
+  "color": "#455a64",
+  "moral": "المكان الصغير محتاج هدوء",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, in a building",
+  "pages": [
+   {
+    "t": "طارق كان بيتكلم بصوت عالي في الأسانسير.",
+    "p": "a boy talking in a lift"
+   },
+   {
+    "t": "الناس كانت مضايقة في مكان ضيق.",
+    "p": "crowded lift"
+   },
+   {
+    "t": "ماما قالت: «في الأسانسير خلي صوتك واطي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق بقت يتكلم بالهمس.",
+    "p": "a boy whispering in a lift"
+   },
+   {
+    "t": "عرف إن المكان الضيق محتاج هدوء.",
+    "p": "a boy smiling in a lift"
+   }
+  ]
+ }
+]

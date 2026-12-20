@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cold-spoon-butter",
+  "title": "المعلقة والزبد",
+  "cat": "علم",
+  "emoji": "🧈",
+  "color": "#f9a825",
+  "moral": "المعدن بينقل الحرارة",
+  "chars": "a ten-year-old Egyptian girl named Nour in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور حطّت معلقة معدن في زبد سخن.",
+    "p": "a metal spoon in warm butter"
+   },
+   {
+    "t": "المعلقة سخنت بسرعة والمعلقة الخشب لأ.",
+    "p": "a metal and a wooden spoon"
+   },
+   {
+    "t": "سألت: «الاتنين في نفس الزبد، واحد سخن ليه؟»",
+    "p": "a girl looking at spoons"
+   },
+   {
+    "t": "ماما قالت: «المعدن بينقل الحرارة أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن اختيار المادة بيفرق.",
+    "p": "a girl smiling with spoons"
+   }
+  ]
+ },
+ {
+  "id": "water-drop-leaf",
+  "title": "المية على الورقة",
+  "cat": "علم",
+  "emoji": "🍃",
+  "color": "#2e7d32",
+  "moral": "الورقة بتمسك المية",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "طارق رشّ مية على ورقة شجرة.",
+    "p": "water on a leaf"
+   },
+   {
+    "t": "المية اتلمّت في نقط وما نزلتش على طول.",
+    "p": "drops on a leaf"
+   },
+   {
+    "t": "سأل: «المية ما نزلتش ليه؟»",
+    "p": "a boy looking at a leaf"
+   },
+   {
+    "t": "بابا قال: «الورقة ليها سطح بيمسك المية في نقط»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن سطح الورقة ليه خصائص.",
+    "p": "a boy smiling at a leaf"
+   }
+  ]
+ },
+ {
+  "id": "air-bottle-weight",
+  "title": "الزجاجة والهوا",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#1565c0",
+  "moral": "الهوا ليه وزن",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف وزن زجاجة فاضية على الميزان.",
+    "p": "an empty bottle on a scale"
+   },
+   {
+    "t": "نفخ فيها هوا وقفلها ووزنها تاني.",
+    "p": "a bottle with air on a scale"
+   },
+   {
+    "t": "سأل: «الوزن زاد ليه؟»",
+    "p": "a boy looking at a scale"
+   },
+   {
+    "t": "بابا قال: «الهوا اللي دخل ليه وزن، حتى لو صغير»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن اللي مش بنشوفه ليه وزن.",
+    "p": "a boy smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "shadow-body-sun",
+  "title": "ظل جسمك",
+  "cat": "علم",
+  "emoji": "🧍",
+  "color": "#ef6c00",
+  "moral": "الظل بيكبر ويصغر مع الشمس",
+  "chars": "a nine-year-old Egyptian girl named Menna in a purple dress, in a yard",
+  "pages": [
+   {
+    "t": "منة وقفت في الشمس الصبح، وظلها كان طويل.",
+    "p": "a long shadow in the morning"
+   },
+   {
+    "t": "وقفت في نص النهار، وظلها بقى قصير.",
+    "p": "a short shadow at noon"
+   },
+   {
+    "t": "سألت: «ظلي بيتغير ليه؟»",
+    "p": "a girl looking at her shadow"
+   },
+   {
+    "t": "بابا قال: «مكان الشمس في السما بيحدد طول الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن ظلها ساعة طبيعية.",
+    "p": "a girl smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "plant-water-color",
+  "title": "النبتة والمية الملونة",
+  "cat": "تعليمي",
+  "emoji": "🌱",
+  "color": "#00897b",
+  "moral": "الجذور بترفع المية لفوق",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطّت نبتة في كوباية مية فيها لون.",
+    "p": "a plant in colored water"
+   },
+   {
+    "t": "بعد يوم، الورق بقى فيه لون خفيف.",
+    "p": "colored veins in a leaf"
+   },
+   {
+    "t": "سألت: «اللون وصل للورق إزاي؟»",
+    "p": "a girl looking at a plant"
+   },
+   {
+    "t": "ماما قالت: «الجذور شربت المية، والمية طلعت في الساق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النبتة بتشرب من تحت لفوق.",
+    "p": "a girl smiling at a plant"
+   }
+  ]
+ }
+]

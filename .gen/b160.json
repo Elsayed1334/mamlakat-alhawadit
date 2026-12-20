@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-water-elder",
+  "title": "جركن المية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#0288d1",
+  "moral": "مساعدة الجار وقت الحاجة",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, in a building",
+  "pages": [
+   {
+    "t": "مفيش مية في العمارة والجار الكبير محتاج مية.",
+    "p": "an old neighbor without water"
+   },
+   {
+    "t": "الجركن تقيل عليه وهو لوحده.",
+    "p": "a heavy water jerrycan"
+   },
+   {
+    "t": "أمير قال: «أنا أطلعلك الجركن»",
+    "p": "a boy carrying a jerrycan"
+   },
+   {
+    "t": "طلّعه لحد بابه والجار شكره.",
+    "p": "a boy at a door with water"
+   },
+   {
+    "t": "عرف إن جاره بقى قريب منه أكتر.",
+    "p": "a boy smiling in a corridor"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-broken-toy",
+  "title": "لعبة مكسورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#c62828",
+  "moral": "لو كسرت حاجة حد اعتذر",
+  "chars": "a ten-year-old Egyptian girl named Salma in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كسرت لعبة أخوها وهي بتشيلها.",
+    "p": "a broken toy on the floor"
+   },
+   {
+    "t": "أخوها زعل وساب الأوضة.",
+    "p": "a sad boy leaving a room"
+   },
+   {
+    "t": "سلمى راحت له وقالت: «آسف، أنا كسرتها»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "أخوها قال: «معلش» وحضنها.",
+    "p": "two siblings hugging"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجّع الود.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-others-food",
+  "title": "أكل غيرك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍱",
+  "color": "#ef6c00",
+  "moral": "أكل حد تاني أمانة",
+  "chars": "an eight-year-old Egyptian boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "فادي أكل السندوتش اللي في شنطة زميله.",
+    "p": "a boy taking food from a bag"
+   },
+   {
+    "t": "الزميل رجع جعان ومفيش أكل.",
+    "p": "a hungry boy"
+   },
+   {
+    "t": "فادي حس بالذنب وقال: «أنا أكلته، آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "فادي جاب له سندوتش تاني من البيت.",
+    "p": "a boy giving a sandwich"
+   },
+   {
+    "t": "عرف إن أكل حد تاني أمانة مش فرصة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-turn-phone",
+  "title": "الدور في التليفون",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#3949ab",
+  "moral": "الدور بيمنع الخناق",
+  "chars": "a nine-year-old Egyptian girl named Hana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "هنا وأخوها عايزين يتكلموا في التليفون في نفس الوقت.",
+    "p": "two children and a phone"
+   },
+   {
+    "t": "كل واحد كان بيشد التليفون من التاني.",
+    "p": "children pulling a phone"
+   },
+   {
+    "t": "ماما قالت: «خمس دقايق لكل واحد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "هنا اتكلمت الأول، وبعدها سابت الدور.",
+    "p": "a girl handing a phone"
+   },
+   {
+    "t": "عرفت إن الدور بيريح الكل.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-morning",
+  "title": "هدوء الصبح",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌅",
+  "color": "#f9a825",
+  "moral": "الصبح هدوء للي نايم",
+  "chars": "an eight-year-old Egyptian boy named Rami in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي بيصحى بدري وبيلعب بصوت عالي.",
+    "p": "a boy playing early"
+   },
+   {
+    "t": "أخوه وأبوه لسه نايمين.",
+    "p": "sleeping family"
+   },
+   {
+    "t": "ماما قالت: «الصبح خلي صوتك واطي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي بقى يلعب بهدوء لحد ما الكل يصحى.",
+    "p": "a boy playing quietly"
+   },
+   {
+    "t": "عرف إن هدوءه راحة لغيره.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ }
+]

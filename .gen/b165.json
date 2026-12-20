@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cold-window-fog",
+  "title": "الشباك والبخار",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#0277bd",
+  "moral": "البره والساقع بيعملوا بخار",
+  "chars": "a nine-year-old Egyptian girl named Menna in a green dress, at home",
+  "pages": [
+   {
+    "t": "منة نفخت على الشباك البارد وشافت بخار.",
+    "p": "breath on a cold window"
+   },
+   {
+    "t": "رسمت بإيدها على البخار.",
+    "p": "drawing on a window"
+   },
+   {
+    "t": "سألت: «البخار ده جاي منين؟»",
+    "p": "a girl looking at a window"
+   },
+   {
+    "t": "بابا قال: «بخار نفسك بيتكثف على الشباك البارد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن البخار بيبان لما يلمس ساقع.",
+    "p": "a girl smiling at a window"
+   }
+  ]
+ },
+ {
+  "id": "water-soil-absorb",
+  "title": "التراب والمية",
+  "cat": "تعليمي",
+  "emoji": "🪴",
+  "color": "#6d4c41",
+  "moral": "التراب بيحتفظ بالميّة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a blue t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "شريف سكب مية على تراب ناشف.",
+    "p": "water poured on dry soil"
+   },
+   {
+    "t": "المية اتمتصت والتراب بقى غامق.",
+    "p": "wet soil"
+   },
+   {
+    "t": "سأل: «المية راحت فين؟»",
+    "p": "a boy looking at soil"
+   },
+   {
+    "t": "بابا قال: «التراب بيحتفظ بالميّة للنبات»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن التراب مخزن للميّة.",
+    "p": "a boy smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "sun-heat-metal",
+  "title": "المعدن في الشمس",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#455a64",
+  "moral": "المعدن بيسخن بسرعة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a red dress, in a yard",
+  "pages": [
+   {
+    "t": "رنا لمست حديدة في الشمس وحسّت إنها سخنة.",
+    "p": "a metal bar in the sun"
+   },
+   {
+    "t": "لمست خشب جنبها، كان أقل سخونة.",
+    "p": "wood next to metal"
+   },
+   {
+    "t": "سألت: «الاتنين في الشمس، الحديدة سخنة أكتر ليه؟»",
+    "p": "a girl looking at both"
+   },
+   {
+    "t": "بابا قال: «المعدن بيسخن أسرع من الخشب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المواد بتسخن بسرعات مختلفة.",
+    "p": "a girl smiling in a yard"
+   }
+  ]
+ },
+ {
+  "id": "plant-need-air",
+  "title": "النبتة والهوا",
+  "cat": "تعليمي",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "النبتة محتاجة هوا كمان",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط نبتة في كيس مقفول شوية أيام.",
+    "p": "a plant in a closed bag"
+   },
+   {
+    "t": "النبتة بدأت تضعف.",
+    "p": "a weak plant"
+   },
+   {
+    "t": "سأل: «النبتة ضعفت ليه وهي مسقية؟»",
+    "p": "a boy looking at a plant"
+   },
+   {
+    "t": "بابا قال: «النبتة محتاجة هوا زي ما محتاجة مية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الكيس المقفول بيمنع الهوا.",
+    "p": "a boy smiling at a plant"
+   }
+  ]
+ },
+ {
+  "id": "water-hot-cold-mix",
+  "title": "سخن وساقع",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#1565c0",
+  "moral": "السخن والساقع بيتعادلوا",
+  "chars": "a nine-year-old Egyptian girl named Aya in a purple dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطّت مية سخنة ومية ساقعة في كوباية واحدة.",
+    "p": "hot and cold water mixed"
+   },
+   {
+    "t": "المية بقت دافية في النص.",
+    "p": "warm water"
+   },
+   {
+    "t": "سألت: «المية بقت دافية ليه؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «الحرارة بتتوزع بينهم بالتساوي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتنتقل من السخن للساقع.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ }
+]

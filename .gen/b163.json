@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sound-clap-hands",
+  "title": "التصفيق",
+  "cat": "علم",
+  "emoji": "👏",
+  "color": "#5e35b1",
+  "moral": "التصفيق اهتزاز بيسمعه الكل",
+  "chars": "a ten-year-old Egyptian boy named Fady in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "فادي صفّق بإيديه وسمع الصوت.",
+    "p": "a boy clapping"
+   },
+   {
+    "t": "صفّق أسرع، والصوت بقى مختلف.",
+    "p": "fast clapping"
+   },
+   {
+    "t": "سأل: «الصوت بيتغير ليه؟»",
+    "p": "a boy looking at his hands"
+   },
+   {
+    "t": "المعلمة قالت: «كل خبطة بتهز الهوا، والسرعة بتغير الصوت»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرفت إن الصوت جاي من الحركة.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "light-shadow-toy",
+  "title": "ظل اللعبة",
+  "cat": "علم",
+  "emoji": "🧸",
+  "color": "#f9a825",
+  "moral": "الظل شكل الحاجة",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى حطّت لعبة قدام لمبة وشافت ظلها.",
+    "p": "a toy shadow on a wall"
+   },
+   {
+    "t": "الظل كان شبه اللعبة بس مقلوب.",
+    "p": "an upside-down shadow"
+   },
+   {
+    "t": "سألت: «الظل مقلوب ليه؟»",
+    "p": "a girl looking at a wall"
+   },
+   {
+    "t": "بابا قال: «النور بيمشي في خط مستقيم، فبيعدي ويقلب الصورة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الظل صورة بيعملها النور.",
+    "p": "a girl smiling at a toy"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-float-cork",
+  "title": "الفلين والمية المالحة",
+  "cat": "علم",
+  "emoji": "🪵",
+  "color": "#0277bd",
+  "moral": "المية المالحة بتشيل أتقل",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط فلينة في مية عادية، عومت شوية.",
+    "p": "a cork in fresh water"
+   },
+   {
+    "t": "حط ملح في كوباية تانية، والفلينة عومت أعلى.",
+    "p": "a cork in salt water"
+   },
+   {
+    "t": "سأل: «الفلينة عومت أعلى ليه؟»",
+    "p": "a boy looking at two glasses"
+   },
+   {
+    "t": "ماما قالت: «الملح بيخلي المية أتقل، فبتشيل أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الملح بيغير قوة المية.",
+    "p": "a boy smiling with a cork"
+   }
+  ]
+ },
+ {
+  "id": "hot-water-condense-lid",
+  "title": "الغطا والبخار",
+  "cat": "علم",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "البخار بيتحول نقط على الغطا",
+  "chars": "a nine-year-old Egyptian girl named Rana in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "رنا شافت نقط مية على غطا الحلة.",
+    "p": "drops on a pot lid"
+   },
+   {
+    "t": "الغطا كان بارد والبخار طالع من الأكل.",
+    "p": "steam under a lid"
+   },
+   {
+    "t": "سألت: «النقط دي جاية منين؟»",
+    "p": "a girl looking at a lid"
+   },
+   {
+    "t": "ماما قالت: «البخار بيتكثف على الغطا البارد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن البخار بيرجع مية لما يبرد.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nails-paper",
+  "title": "المغناطيس والورق",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "المغناطيس بيعدي من الورق",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط ورق بين مغناطيس ومسمار.",
+    "p": "paper between a magnet and a nail"
+   },
+   {
+    "t": "المسمار اتعلق من تحت الورق.",
+    "p": "a nail stuck under paper"
+   },
+   {
+    "t": "سأل: «المغناطيس شافه من ورا الورق إزاي؟»",
+    "p": "a boy looking at a nail"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من الورق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن في قوى بتعدي من الحواجز.",
+    "p": "a boy smiling with a magnet"
+   }
+  ]
+ }
+]

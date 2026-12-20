@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-elder-shopping",
+  "title": "سوق الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#00897b",
+  "moral": "ساعد جارك في شيل حاجته",
+  "chars": "a nine-year-old Egyptian boy named Rami in a blue t-shirt, in a market",
+  "pages": [
+   {
+    "t": "الجار الكبير كان بيسوق حاجات ومتعب.",
+    "p": "an old neighbor with shopping"
+   },
+   {
+    "t": "الأكياس كانت تقيلة عليه.",
+    "p": "heavy bags"
+   },
+   {
+    "t": "رامي قال: «أشيل معاك كيس؟»",
+    "p": "a boy carrying a bag"
+   },
+   {
+    "t": "وصلوا للبيت والجار شكره.",
+    "p": "a boy at a doorway"
+   },
+   {
+    "t": "عرف إن المساعدة في الطريق أسهل من الوعد.",
+    "p": "a boy smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-late-home",
+  "title": "رجعت متأخر",
+  "cat": "قيم وأخلاق",
+  "emoji": "⏰",
+  "color": "#3949ab",
+  "moral": "الاعتذار عن التأخير احترام",
+  "chars": "a ten-year-old Egyptian girl named Nour in a red dress, at home",
+  "pages": [
+   {
+    "t": "نور رجعت البيت متأخر من غير ما تقول.",
+    "p": "a girl entering home late"
+   },
+   {
+    "t": "ماما كانت قلقت عليها.",
+    "p": "a worried mother"
+   },
+   {
+    "t": "نور قالت: «آسف يا ماما، اتأخرت»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "ماما قالت: «المرة الجاية قوليلي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيريّح اللي قلقان.",
+    "p": "a girl smiling with her mother"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-night",
+  "title": "هدوء الليل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌙",
+  "color": "#455a64",
+  "moral": "الليل وقت راحة الكل",
+  "chars": "an eight-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب بصوت عالي بعد العشا.",
+    "p": "a boy playing at night"
+   },
+   {
+    "t": "الجيران وأهله كانوا بيرتاحوا.",
+    "p": "a quiet home at night"
+   },
+   {
+    "t": "بابا قال: «بالليل خلي الصوت واطي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير بقى يلعب بهدوء أو يقرا.",
+    "p": "a boy reading quietly"
+   },
+   {
+    "t": "عرف إن هدوءه راحة للكل.",
+    "p": "a boy smiling at night"
+   }
+  ]
+ },
+ {
+  "id": "return-lib-book",
+  "title": "كتاب المكتبة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#6a1b9a",
+  "moral": "رجّع اللي استلفته في وقته",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا استلفت كتاب من المكتبة وسابته أسبوعين.",
+    "p": "a library book at home"
+   },
+   {
+    "t": "أمين المكتبة سأل عليها.",
+    "p": "a librarian waiting"
+   },
+   {
+    "t": "هنا رجّعت الكتاب وقالت: «آسف على التأخير»",
+    "p": "a girl returning a book"
+   },
+   {
+    "t": "أمين المكتبة قال: «معلش، الكتاب محتاجينه»",
+    "p": "a librarian smiling"
+   },
+   {
+    "t": "عرفت إن الرجوع في وقته أمانة.",
+    "p": "a girl smiling in a library"
+   }
+  ]
+ },
+ {
+  "id": "thank-neighbor",
+  "title": "اشكر جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#f9a825",
+  "moral": "الشكر بيقوّي الجيرة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, in a building",
+  "pages": [
+   {
+    "t": "الجار ساعد تيتة وهي بتطلع السلم.",
+    "p": "a neighbor helping an older woman"
+   },
+   {
+    "t": "طارق شافه وسأله: «شكراً يا عم، تعبت معاها»",
+    "p": "a boy thanking a neighbor"
+   },
+   {
+    "t": "الجار ابتسم وقال: «دي حاجة بسيطة»",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "بعدها بقوا بيسلموا على بعض كل يوم.",
+    "p": "neighbors greeting each other"
+   },
+   {
+    "t": "عرف إن الشكر بيقوّي الجيرة.",
+    "p": "a boy smiling in a corridor"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-neighbor-bags",
+  "title": "ساعد الجار بالأكياس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛍️",
+  "color": "#3949ab",
+  "moral": "الجيرة إيد بتسند",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جارتهم راجعة من السوق بأكياس كتير.",
+    "p": "a neighbor with bags"
+   },
+   {
+    "t": "كانت مش قادرة تفتح باب العمارة.",
+    "p": "a neighbor at a door"
+   },
+   {
+    "t": "أمير قال: «أشيل معاكي يا طنط»",
+    "p": "a boy carrying bags"
+   },
+   {
+    "t": "وصلوا الشنط للشقة.",
+    "p": "bags at a door"
+   },
+   {
+    "t": "عرف إن الجيرة إيد بتسند.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-ignore-lonely-friend",
+  "title": "متسيبش صاحبك لوحده",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#00897b",
+  "moral": "الوقوف مع الصاحب واجب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "صاحبة سلمى قعدت لوحدها في الفسحة.",
+    "p": "a lonely friend"
+   },
+   {
+    "t": "سلمى كانت بتلعب مع ناس تانية.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "سلمى شافتها وراحت قعدت جنبها.",
+    "p": "two girls sitting"
+   },
+   {
+    "t": "صاحبتها حست إن حد واقف معاها.",
+    "p": "a happy friend"
+   },
+   {
+    "t": "عرفت إن الوقوف مع الصاحب واجب.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-name",
+  "title": "اعتذر لو نسيت اسم حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙂",
+  "color": "#c62828",
+  "moral": "السؤال أحسن من التخمين",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق شاف زميل قديم ونسي اسمه.",
+    "p": "a boy meeting a classmate"
+   },
+   {
+    "t": "كان هيقول اسم غلط.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "طارق قال: «آسف، نسيت اسمك، قوللي تاني»",
+    "p": "a boy asking"
+   },
+   {
+    "t": "الزميل قال اسمه وضحكوا.",
+    "p": "two boys laughing"
+   },
+   {
+    "t": "عرف إن السؤال أحسن من التخمين.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-phone-charge",
+  "title": "شارك الشاحن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔋",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "موبايل هنا كان بيشحن في الفصل.",
+    "p": "a phone charging"
+   },
+   {
+    "t": "صاحبتها موبايلها وقف ومحتاجة تكلم ماما.",
+    "p": "a friend with a dead phone"
+   },
+   {
+    "t": "هنا قالت: «خدي الشاحن شوية»",
+    "p": "a girl sharing a charger"
+   },
+   {
+    "t": "صاحبتها كلمت ماما وطمنت.",
+    "p": "a friend on the phone"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-relative-visit",
+  "title": "سلّم على قريبتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#6a1b9a",
+  "moral": "السلام بيكرّم القريب",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "خالته زارتهم وجلست في الصالة.",
+    "p": "an aunt visiting"
+   },
+   {
+    "t": "رامي كان بيلعب في أوضته.",
+    "p": "a boy playing"
+   },
+   {
+    "t": "ماما نادت: «تعالى سلّم على خالتك»",
+    "p": "a mother calling"
+   },
+   {
+    "t": "رامي خرج وسلّم وقعد يسمع.",
+    "p": "a boy greeting his aunt"
+   },
+   {
+    "t": "عرف إن السلام بيكرّم القريب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

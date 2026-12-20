@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-mother-phone",
+  "title": "هات الموبايل لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة بتفرح",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "موبايل ماما كان في الأوضة التانية.",
+    "p": "a phone in another room"
+   },
+   {
+    "t": "ماما كانت مشغولة في المطبخ.",
+    "p": "a busy mother"
+   },
+   {
+    "t": "سلمى قالت: «أنا أجيبه»",
+    "p": "a girl bringing a phone"
+   },
+   {
+    "t": "ماما ردت على المكالمة في وقتها.",
+    "p": "a mother on the phone"
+   },
+   {
+    "t": "عرفت إن خدمة صغيرة بتفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-brag-marks",
+  "title": "متفاخرش بدرجاتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📊",
+  "color": "#c62828",
+  "moral": "الفخر الزيادة بيزعل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق جاب درجة عالية وفضل يتكلم عنها.",
+    "p": "a boy bragging"
+   },
+   {
+    "t": "زميله جاب درجة أقل وزعل.",
+    "p": "a sad classmate"
+   },
+   {
+    "t": "طارق قال: «معلش، المرة الجاية أحسن»",
+    "p": "a boy supporting"
+   },
+   {
+    "t": "ذاكروا سوا للمرة الجاية.",
+    "p": "two boys studying"
+   },
+   {
+    "t": "عرف إن الفخر الزيادة بيزعل.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-late-dinner",
+  "title": "اعتذر لو اتأخرت على الأكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الوقت بيتحترم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي اتأخر في اللعب ورجع بعد الأكل.",
+    "p": "a late arrival"
+   },
+   {
+    "t": "الأكل كان برد والكل استنى.",
+    "p": "cold food"
+   },
+   {
+    "t": "رامي قال: «آسف على التأخير، كان لازم أقولكم»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اتفقوا يبلغهم لو هيتأخر.",
+    "p": "a family agreeing"
+   },
+   {
+    "t": "عرف إن الوقت بيتحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-headphones-brother",
+  "title": "شارك السماعات",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎧",
+  "color": "#00897b",
+  "moral": "الحاجة الصغيرة بتتشارك",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتسمع حكاية بسماعة واحدة.",
+    "p": "a girl with headphones"
+   },
+   {
+    "t": "أخوها كان عايز يسمع معاها.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "هنا قالت: «خد السماعة التانية»",
+    "p": "two children sharing headphones"
+   },
+   {
+    "t": "سمعوا الحكاية سوا وضحكوا.",
+    "p": "two children laughing"
+   },
+   {
+    "t": "عرفت إن الحاجة الصغيرة بتتشارك.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-gate-guard",
+  "title": "سلّم على حارس البوابة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#455a64",
+  "moral": "الكل بيستاهل تقدير",
+  "chars": "a nine-year-old Egyptian boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "حارس المدرسة واقف على الباب كل يوم.",
+    "p": "a school guard"
+   },
+   {
+    "t": "فادي بيعدي من جنبه من غير كلمة.",
+    "p": "a boy passing"
+   },
+   {
+    "t": "فادي قال: «صباح الخير يا عم»",
+    "p": "a boy greeting a guard"
+   },
+   {
+    "t": "الحارس رد وابتسم وفتح له البوابة.",
+    "p": "a guard smiling"
+   },
+   {
+    "t": "عرف إن الكل بيستاهل تقدير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

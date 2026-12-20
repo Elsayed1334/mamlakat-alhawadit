@@ -1,0 +1,157 @@
+[
+ {
+  "id": "vinegar-soda-bubbles",
+  "title": "الخل والصودا",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#0097a7",
+  "moral": "الاتنين مع بعض بيعملوا هوا",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط صودا خبز في خل.",
+    "p": "soda in vinegar"
+   },
+   {
+    "t": "طلعت فقاعات كتير.",
+    "p": "bubbles fizzing"
+   },
+   {
+    "t": "سأل: «الفقاعات دي إيه؟»",
+    "p": "a boy watching bubbles"
+   },
+   {
+    "t": "بابا قال: «الاتنين بيتفاعلوا وبينتجوا هوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن فيه تفاعل بيعمل هوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bottle-cap-spin",
+  "title": "الغطا والدوران",
+  "cat": "علم",
+  "emoji": "🔘",
+  "color": "#7b1fa2",
+  "moral": "الدوران بيمشي مسافة",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية لفّت غطا زجاجة على الترابيزة.",
+    "p": "a spinning cap"
+   },
+   {
+    "t": "الغطا دار ومشي مسافة قبل ما يقف.",
+    "p": "a cap spinning"
+   },
+   {
+    "t": "سألت: «الغطا مشي ليه؟»",
+    "p": "a girl watching a cap"
+   },
+   {
+    "t": "ماما قالت: «الدوران بيخلي الحاجة تتحرك للأمام»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحركة الدورانية بتحرك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-plane-wind",
+  "title": "الطيارة والهوا",
+  "cat": "علم",
+  "emoji": "✈️",
+  "color": "#1565c0",
+  "moral": "الهوا بيرفع الطيارة",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف طيّر طيارة ورق في أوضة مقفولة، وقعت بسرعة.",
+    "p": "a plane indoors"
+   },
+   {
+    "t": "طيرها في الهوا بره، طارت مسافة.",
+    "p": "a plane outdoors"
+   },
+   {
+    "t": "سأل: «بره طارت أكتر ليه؟»",
+    "p": "a boy holding a plane"
+   },
+   {
+    "t": "بابا قال: «الهوا تحت الجنح بيرفعها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيسند الأشياء الخفيفة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cold-plate-ice",
+  "title": "الطبق الساقع والتلج",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الساقع بيسيح التلج أبطأ",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطت تلج في طبق سخن وطبق ساقع.",
+    "p": "ice on warm and cold plates"
+   },
+   {
+    "t": "على السخن داب أسرع.",
+    "p": "melting ice"
+   },
+   {
+    "t": "سألت: «السخن داب أسرع ليه؟»",
+    "p": "a girl watching ice"
+   },
+   {
+    "t": "ماما قالت: «السخن بيدي حرارة فالتلج بيسيح أسرع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتسرّع الذوبان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-iron-file",
+  "title": "المغناطيس وبرادة الحديد",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#c62828",
+  "moral": "القوة بتجذب الحديد",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط برادة حديد على ورق.",
+    "p": "iron filings on paper"
+   },
+   {
+    "t": "حرّك مغناطيس من تحت، البرادة اتجمعت.",
+    "p": "filings gathering"
+   },
+   {
+    "t": "سأل: «البرادة اتجمعت ليه؟»",
+    "p": "a boy watching filings"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتجذب الحديد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتشتغل من غير لمس.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-open-oven",
+  "title": "متفتحش الفرن",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "الفرن سخن ومش باين",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حاول يفتح باب الفرن وهو شغال.",
+    "p": "an oven door"
+   },
+   {
+    "t": "السخونة طلعت في وشه.",
+    "p": "hot air from an oven"
+   },
+   {
+    "t": "ماما قالت: «الفرن مش ليك، سيبيه لماما»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بعد إيده وقعد بعيد.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن الفرن سخن ومش باين.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-knife",
+  "title": "متلعبش بالسكينة",
+  "cat": "أمان",
+  "emoji": "🔪",
+  "color": "#455a64",
+  "moral": "السكينة مش لعبة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "طارق مسك سكينة وهو بيلعب.",
+    "p": "a boy holding a knife"
+   },
+   {
+    "t": "كان بيلف بيها وهو بيتكلم.",
+    "p": "a boy waving a knife"
+   },
+   {
+    "t": "ماما قالت: «السكينة مش لعبة، سيبها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق حطها في مكانها.",
+    "p": "a knife put away"
+   },
+   {
+    "t": "عرف إن السكينة مش لعبة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-before-cook",
+  "title": "اغسل إيدك قبل ما تساعد",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#00897b",
+  "moral": "المطبخ محتاج نضافة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت هتساعد ماما في المطبخ.",
+    "p": "a girl helping cook"
+   },
+   {
+    "t": "كانت جاية من اللعب وإيدها مش نضيفة.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيدك الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى غسلت إيدها وساعدت.",
+    "p": "a girl with clean hands"
+   },
+   {
+    "t": "عرفت إن المطبخ محتاج نضافة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-stay-wet-clothes",
+  "title": "متقعدش بهدوم مبلولة",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المبلول بيبرد الجسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي اتغطس في المية بهدومه.",
+    "p": "wet clothes"
+   },
+   {
+    "t": "قعد بالهدوم المبلولة وهو بيلعب.",
+    "p": "a boy in wet clothes"
+   },
+   {
+    "t": "حس ببرد ورشح.",
+    "p": "a cold"
+   },
+   {
+    "t": "ماما قالت: «غيّر هدومك لو بليت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن المبلول بيبرد الجسم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-too-much-sweets",
+  "title": "متكترش حلويات",
+  "cat": "صحة",
+  "emoji": "🍬",
+  "color": "#6a1b9a",
+  "moral": "الحلو الزيادة بيسوّس",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتاكل حلويات كتير كل يوم.",
+    "p": "sweets"
+   },
+   {
+    "t": "سنانها بقت توجعها.",
+    "p": "a toothache"
+   },
+   {
+    "t": "ماما قالت: «الحلويات حلوة بس مش كل يوم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تاكل حلو قليل وتغسل سنانها.",
+    "p": "a girl brushing teeth"
+   },
+   {
+    "t": "عرفت إن الحلو الزيادة بيسوّس.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-water-glass-frost",
+  "title": "التلج والزجاج",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الساقع بيسحب الحرارة",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط تلج في كوباية زجاج.",
+    "p": "ice in a glass"
+   },
+   {
+    "t": "بعد شوية، برا الكوباية بقى فيه نقط.",
+    "p": "drops outside a glass"
+   },
+   {
+    "t": "سأل: «النقط دي جاية منين؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "بابا قال: «الكوباية بقت ساقعة فبخار الهوا بيتكثف عليها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الساقع بيسحب حرارة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "salt-water-boil-slow",
+  "title": "الملح والغليان",
+  "cat": "علم",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "الملح بيرفع درجة الغليان",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية شافت مية مملحة بتغلي أبطأ من العادية.",
+    "p": "salt water boiling"
+   },
+   {
+    "t": "سألت ماما: «المملحة بتغلي بعد ليه؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "ماما قالت: «الملح بيرفع درجة الغليان»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "آية لاحظت إن الوقت بيختلف.",
+    "p": "a girl watching"
+   },
+   {
+    "t": "عرفت إن الملح بيغير سلوك المية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-bottle-screw",
+  "title": "المغناطيس والبرغي",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من الزجاج",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط برغي صغير في زجاجة فاضية.",
+    "p": "a screw in a bottle"
+   },
+   {
+    "t": "حرّك مغناطيس على برا الزجاجة، البرغي اتحرك.",
+    "p": "a screw moving in a bottle"
+   },
+   {
+    "t": "سأل: «البرغي اتحرك إزاي؟»",
+    "p": "a boy watching a bottle"
+   },
+   {
+    "t": "بابا قال: «قوة المغناطيس بتعدي من الزجاج»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من مواد كتير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-two-lamps",
+  "title": "لمبتين وظلين",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "كل نور بيعمل ظله",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت لمبتين في أوضة.",
+    "p": "two lamps on"
+   },
+   {
+    "t": "حطت كوباية في النص وشافت ظلين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "سألت: «ظلين ليه؟»",
+    "p": "a girl looking at shadows"
+   },
+   {
+    "t": "ماما قالت: «كل لمبة بتمنع النور منها فبتعمل ظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن عدد الأنوار بيغير الظلال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-clap-wall",
+  "title": "التصفيق والحيطة",
+  "cat": "علم",
+  "emoji": "👏",
+  "color": "#6d4c41",
+  "moral": "الحيطة بترد الصوت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in an empty room",
+  "pages": [
+   {
+    "t": "فادي صفّق في أوضة فاضية.",
+    "p": "a clap in an empty room"
+   },
+   {
+    "t": "سمع صدى خفيف بعد التصفيق.",
+    "p": "a faint echo"
+   },
+   {
+    "t": "سأل: «الصدى ده منين؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الصوت بيرتد من الحيطة البعيدة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصدى بيرجع الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

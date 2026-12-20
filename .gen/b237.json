@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-colors-name",
+  "title": "أسماء الألوان",
+  "cat": "تعليمي",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "الاسم بيثبت اللون",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت تعرف الألوان بس مش أسمائها.",
+    "p": "a girl pointing at colors"
+   },
+   {
+    "t": "ماما سمّت كل لون قدامها.",
+    "p": "a mother naming colors"
+   },
+   {
+    "t": "نور بقت تقول اللون باسمه.",
+    "p": "a girl naming colors"
+   },
+   {
+    "t": "ساعدت ماما ترتب الهدوم بالألوان.",
+    "p": "sorting clothes by color"
+   },
+   {
+    "t": "عرفت إن الاسم بيثبت اللون.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-count-backwards",
+  "title": "عد بالعكس",
+  "cat": "تعليمي",
+  "emoji": "🔢",
+  "color": "#1565c0",
+  "moral": "العد العكسي بيرجّع",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيعد من ١ لـ١٠ بس.",
+    "p": "a boy counting forward"
+   },
+   {
+    "t": "بابا علمه يعد بالعكس من ١٠ لـ١.",
+    "p": "counting backwards"
+   },
+   {
+    "t": "أمير بقى يقدر يرجع بالعد.",
+    "p": "a boy counting backwards"
+   },
+   {
+    "t": "بقى يعرف كم فاضل قبل ما يخلص.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن العد العكسي بيرجّع.",
+    "p": "a boy at home"
+   }
+  ]
+ },
+ {
+  "id": "read-picture-story",
+  "title": "اقرا من الصور",
+  "cat": "تعليمي",
+  "emoji": "🖼️",
+  "color": "#00897b",
+  "moral": "الصور بتحكي حكاية",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كان معاها كتاب صور من غير كلام.",
+    "p": "a picture book"
+   },
+   {
+    "t": "حكت الحكاية من الصور.",
+    "p": "a girl telling a story"
+   },
+   {
+    "t": "ماما قالت: «كل صورة فيها حكاية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة بقت تحكي حكايات من الصور.",
+    "p": "a girl telling stories"
+   },
+   {
+    "t": "عرفت إن الصور بتحكي حكاية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-invite-card",
+  "title": "اكتب كارت دعوة",
+  "cat": "تعليمي",
+  "emoji": "💌",
+  "color": "#ef6c00",
+  "moral": "الكلمة المكتوبة بتوصل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق عايز يعزم صاحبه على عيد ميلاده.",
+    "p": "a birthday plan"
+   },
+   {
+    "t": "كتب كارت صغير باسم صاحبه.",
+    "p": "a written invitation"
+   },
+   {
+    "t": "ادي الكارت لصاحبه في المدرسة.",
+    "p": "a boy giving a card"
+   },
+   {
+    "t": "صاحبه فرح وقال إنه جاي.",
+    "p": "a happy friend"
+   },
+   {
+    "t": "عرف إن الكلمة المكتوبة بتوصل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-explain-homework",
+  "title": "اطلب شرح الواجب",
+  "cat": "تعليمي",
+  "emoji": "📓",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت واقفة في سؤال في الواجب.",
+    "p": "a girl stuck on homework"
+   },
+   {
+    "t": "خافت تسأل ماما في الأول.",
+    "p": "a shy girl"
+   },
+   {
+    "t": "سألت: «مش فاهمة الخطوة دي»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "ماما شرحت لها وفهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن السؤال بيفتح الفهم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

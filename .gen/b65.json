@@ -1,0 +1,162 @@
+[
+ {
+  "id": "sound-vibration",
+  "title": "الصوت بيهز",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#6a1b9a",
+  "moral": "الصوت حركة مش بنشوفها بس بنحسها",
+  "chars": "an eight-year-old Egyptian boy named Fouad in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة حطت ورق على طبق وحطت عليه رز.",
+    "p": "a bowl covered with paper and rice in a classroom"
+   },
+   {
+    "t": "قرّبت الطبق من السبيكر وشدّت الصوت.",
+    "p": "a bowl near a speaker in a classroom"
+   },
+   {
+    "t": "الرز بدأ ينط على الورق.",
+    "b": "شوفوا",
+    "p": "rice grains jumping on paper"
+   },
+   {
+    "t": "المعلمة قالت: «الصوت بيهز الهوا، والهوا بيهز الورق»",
+    "p": "a teacher explaining sound near a speaker"
+   },
+   {
+    "t": "فؤاد فهم إن الصوت حركة، وعرف إن العلم حواليه في كل حاجة.",
+    "p": "a boy smiling at the bowl in class"
+   }
+  ]
+ },
+ {
+  "id": "water-drop-magnify",
+  "title": "قطرة مية تكبّر",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "شكل المية بيكبّر اللي وراها",
+  "chars": "an eight-year-old Egyptian girl named Rasha in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رشا حطت ورقة فيها كلام صغير على الترابيزة.",
+    "p": "a paper with small writing on a table"
+   },
+   {
+    "t": "حطت قطرة مية على الورقة وبصت من فوقها.",
+    "p": "a water drop on paper seen from above"
+   },
+   {
+    "t": "الكلام الصغير بقى أكبر وبان أوضح.",
+    "b": "كبّر!",
+    "p": "large letters seen through a water drop"
+   },
+   {
+    "t": "بابا قال: «القطرة زي عدسة صغيرة، بتحني الضوء»",
+    "p": "a father explaining a water drop to his daughter"
+   },
+   {
+    "t": "عرفت إن حاجة بسيطة زي المية بتعمل شغل العدسة.",
+    "p": "a girl looking at a water drop on paper"
+   }
+  ]
+ },
+ {
+  "id": "sand-water-filter",
+  "title": "فلتر الرمل",
+  "cat": "علم",
+  "emoji": "⏳",
+  "color": "#8d6e63",
+  "moral": "الرمل بيصفّي المية خطوة خطوة",
+  "chars": "a nine-year-old Egyptian boy named Adel in a grey t-shirt, at home",
+  "pages": [
+   {
+    "t": "عادل جاب كباية مية فيها تراب وشوية رمل وحجر.",
+    "p": "a glass of muddy water and a bowl of sand"
+   },
+   {
+    "t": "حط الرمل والحجر في زجاجة مقطوعة وحط المية الوسخة.",
+    "p": "a bottle filter with sand and stones"
+   },
+   {
+    "t": "المية اللي نزلت تحت كانت أنضف من اللي فوق.",
+    "b": "أنضف",
+    "p": "clear water dripping from a bottle filter"
+   },
+   {
+    "t": "بابا قال: «كل طبقة بتشيل حاجة، والنتيجة مية أنضف»",
+    "p": "a father looking at a homemade filter"
+   },
+   {
+    "t": "عرف إن الصفا خطوة خطوة بيشتغل في المية والدنيا.",
+    "p": "a boy smiling at his filter experiment"
+   }
+  ]
+ },
+ {
+  "id": "fingerprint",
+  "title": "بصمة إيدك",
+  "cat": "علم",
+  "emoji": "🖐️",
+  "color": "#c2185b",
+  "moral": "كل واحد فيه حاجة مفيش حد زيه فيها",
+  "chars": "an eight-year-old Egyptian girl named Maha in a yellow dress, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة ادت كل طفل ورقة وطلبت منه يحط صباعه في حبر خفيف.",
+    "p": "children pressing fingers on paper in a classroom"
+   },
+   {
+    "t": "مها بصت على بصمة صباعها بشوية تكبير.",
+    "p": "a fingerprint on paper being examined"
+   },
+   {
+    "t": "لقت خطوط ملولبة ومش زي زميلها.",
+    "b": "مش زي بعض",
+    "p": "two fingerprints side by side"
+   },
+   {
+    "t": "المعلمة قالت: «كل واحد في الدنيا ليه بصمة لوحده»",
+    "p": "a teacher showing fingerprints to children"
+   },
+   {
+    "t": "مها عرفت إن كونها مختلفة مش عيب، دي حقيقتها.",
+    "p": "a girl smiling at her fingerprint"
+   }
+  ]
+ },
+ {
+  "id": "celery-colors",
+  "title": "الكرفس بيشرب لون",
+  "cat": "علم",
+  "emoji": "🥬",
+  "color": "#2e7d32",
+  "moral": "النبات بيشرب من تحت، وإحنا بنشوف النتيجة فوق",
+  "chars": "a nine-year-old Egyptian boy named Shady in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شادي حط عود كرفس في كباية مية فيها لون أزرق.",
+    "p": "celery stalks in a glass of blue water"
+   },
+   {
+    "t": "سابه ساعة ورجع يبص.",
+    "p": "a boy coming back to look at a glass"
+   },
+   {
+    "t": "الورق الأخضر بقى فيه خطوط زرقا.",
+    "b": "بقى أزرق!",
+    "p": "celery leaves with blue lines"
+   },
+   {
+    "t": "بابا قال: «النبات بيشرب من تحت ويطلع المية لفوق»",
+    "p": "a father showing celery to his son"
+   },
+   {
+    "t": "عرف إن اللي بيحصل تحت بيبان فوق بعد شوية.",
+    "p": "a boy smiling at coloured celery"
+   }
+  ]
+ }
+]

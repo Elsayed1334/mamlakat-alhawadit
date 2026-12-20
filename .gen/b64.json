@@ -1,0 +1,162 @@
+[
+ {
+  "id": "walk-school-buddy",
+  "title": "امشي مع صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#1565c0",
+  "moral": "الطريق مع صاحب أسهل وأأمن",
+  "chars": "an eight-year-old Egyptian boy named Essam in a blue t-shirt, walking to school on a street",
+  "pages": [
+   {
+    "t": "عصام كان بيمشي للمدرسة لوحده كل يوم.",
+    "p": "a boy walking alone on a street to school"
+   },
+   {
+    "t": "في يوم حس إن الطريق طويل وممل.",
+    "p": "a boy walking alone looking bored"
+   },
+   {
+    "t": "صاحبه قال: «تعالى نمشي مع بعض، إحنا نفس الطريق»",
+    "b": "مع بعض",
+    "p": "two boys walking together on a street"
+   },
+   {
+    "t": "بقوا يمشوا مع بعض كل صباح ويرجعوا مع بعض.",
+    "p": "two boys walking to school together"
+   },
+   {
+    "t": "الطريق بقى أسرع، وعرف إن الصحبة بتخلي الطريق أسهل.",
+    "p": "two boys laughing while walking home"
+   }
+  ]
+ },
+ {
+  "id": "share-tablet",
+  "title": "بالدور على التابلت",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#5e35b1",
+  "moral": "الدور بيخلي الحاجة تكفي الاتنين",
+  "chars": "an eight-year-old Egyptian girl named Menna in a yellow dress, at home with her brother",
+  "pages": [
+   {
+    "t": "منة وأخوها اتخانقوا على التابلت، كل واحد عايزه الأول.",
+    "p": "two children pulling a tablet at home"
+   },
+   {
+    "t": "ماما خدت التابلت وقالت: «كل واحد نص ساعة، وبعدين الدور»",
+    "b": "نص ساعة لكل واحد",
+    "p": "a mother holding a tablet talking to two children"
+   },
+   {
+    "t": "منة أخدت الدور الأول، ولما خلص الوقت سلّمت للتاني.",
+    "p": "a girl handing a tablet to her brother"
+   },
+   {
+    "t": "مبقى فيه خناق، والاتنين عرفوا ميعادهم.",
+    "p": "two children playing with a tablet in turn"
+   },
+   {
+    "t": "عرفت إن الدور العدل بيريح الكل.",
+    "p": "a girl and her brother smiling on a sofa"
+   }
+  ]
+ },
+ {
+  "id": "wash-cup",
+  "title": "اغسل كوبايتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#00838f",
+  "moral": "كوباية مغسولة بتوفر على اللي بعدك",
+  "chars": "a seven-year-old Egyptian boy named Sabry in a green t-shirt, in a home kitchen",
+  "pages": [
+   {
+    "t": "صبري كان بيشرب ويحط الكوباية في الحوض ويمشي.",
+    "p": "a boy leaving a used glass in a sink"
+   },
+   {
+    "t": "الكوبايات بقت تتجمع في الحوض لحد ما مفيش مكان.",
+    "p": "a sink full of used glasses"
+   },
+   {
+    "t": "ماما قالت: «اغسل كوبايتك قبل ما تسيبها»",
+    "b": "اغسلها",
+    "p": "a mother washing a glass at a sink"
+   },
+   {
+    "t": "صبري بقى يغسل كوبايته على طول.",
+    "p": "a boy washing a glass under a tap"
+   },
+   {
+    "t": "الحوض بقى فاضي، وعرف إن حاجة دقيقة بتوفر شغل كبير.",
+    "p": "a clean kitchen sink with one glass drying"
+   }
+  ]
+ },
+ {
+  "id": "apologize-bump",
+  "title": "خبطت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚸",
+  "color": "#c62828",
+  "moral": "كلمة آسف بتنهي مشكلة قبل ما تبدأ",
+  "chars": "a seven-year-old Egyptian girl named Lina in a pink dress, at school",
+  "pages": [
+   {
+    "t": "لينا كانت بتجري وخبطت زميلها وهو شايل كتبه.",
+    "p": "a girl bumping into a boy carrying books"
+   },
+   {
+    "t": "الكتب وقعت، والزميل زعل ومشي.",
+    "p": "books on the floor in a school corridor"
+   },
+   {
+    "t": "لينا جمعت الكتب وراحت له وقالت: «أنا آسفة»",
+    "b": "أنا آسفة",
+    "p": "a girl handing books back to a boy"
+   },
+   {
+    "t": "الزميل قال: «معلش» ورجعوا يكلموا بعض.",
+    "p": "two children talking in a school corridor"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيمنع الزعل يكبر.",
+    "p": "a girl smiling with her classmate"
+   }
+  ]
+ },
+ {
+  "id": "fridge-leftovers",
+  "title": "حط الأكل في التلاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "الأكل اللي بيتحفظ بياكل تاني يوم",
+  "chars": "a nine-year-old Egyptian girl named Heba in a green dress, in a home kitchen",
+  "pages": [
+   {
+    "t": "هبة سابت طبق الأكل على السفرة بعد الغدا.",
+    "p": "a plate of food left on a table"
+   },
+   {
+    "t": "تاني يوم لقت الأكل بوظ ورموه.",
+    "p": "spoiled food being thrown away"
+   },
+   {
+    "t": "ماما قالت: «الأكل الباقي بيتحط في علبة وفي التلاجة»",
+    "b": "في التلاجة",
+    "p": "a mother putting food in a container"
+   },
+   {
+    "t": "هبة بقت تحط الباقي في علبة قبل ما تقوم.",
+    "p": "a girl putting leftovers in a fridge"
+   },
+   {
+    "t": "بقوا ياكلوه تاني يوم، وعرفت إن الحفظ بيوفر أكل وفلوس.",
+    "p": "a family eating leftovers at a table"
+   }
+  ]
+ }
+]

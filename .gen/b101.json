@@ -1,0 +1,157 @@
+[
+ {
+  "id": "lemon-vitamin-c",
+  "title": "الليمون والمية السخنة",
+  "cat": "تعليمي",
+  "emoji": "🍋",
+  "color": "#f9a825",
+  "moral": "السخونة بتغيّر طعم الليمون",
+  "chars": "a ten-year-old Egyptian girl named Soha in a purple dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سهى عملت عصير ليمون بساقع، وعملت كوباية تانية بمية سخنة.",
+    "p": "two glasses of lemon drink"
+   },
+   {
+    "t": "اللي بالميّة السخنة طعمه بقى مرّ شوية.",
+    "p": "a girl tasting a warm drink"
+   },
+   {
+    "t": "سألت: «نفس الليمون طعمه اتغير ليه؟»",
+    "p": "a girl looking at two glasses"
+   },
+   {
+    "t": "ماما قالت: «السخونة بتغيّر طعم الليمون، وبتقلل فيتامين سي»",
+    "p": "a mother explaining lemon and heat"
+   },
+   {
+    "t": "عرفت إن درجة الحرارة بتأثر في الطعم والفايدة.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "bread-mold",
+  "title": "العيش والعفن",
+  "cat": "تعليمي",
+  "emoji": "🍞",
+  "color": "#6d4c41",
+  "moral": "الرطوبة بتخلي العفن يكبر",
+  "chars": "a nine-year-old Egyptian boy named Nader in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط شريحة عيش في كيس مقفول وشريحة على الطبق.",
+    "p": "bread in a sealed bag and on a plate"
+   },
+   {
+    "t": "بعد يومين، اللي في الكيس بقى عليه عفن أخضر.",
+    "p": "mold on bread in a bag"
+   },
+   {
+    "t": "سأل: «العفن كبر في الكيس ليه؟»",
+    "p": "a boy looking at a bag"
+   },
+   {
+    "t": "بابا قال: «الكيس بيحفظ الرطوبة، والعفن بيحب الرطوبة»",
+    "p": "a father explaining mold"
+   },
+   {
+    "t": "عرف إن الهوا والجفاف بيخلوا الأكل يقعد أطول.",
+    "p": "a boy smiling at a plate of bread"
+   }
+  ]
+ },
+ {
+  "id": "hand-water-feel",
+  "title": "إيدك والماية",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#1565c0",
+  "moral": "إحساسك بالحرارة مش مقياس دقيق",
+  "chars": "an eight-year-old Egyptian boy named Wael in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "وائل حط إيده في مية ساقعة وبعدها في مية وسط.",
+    "p": "a boy with his hand in a bowl of water"
+   },
+   {
+    "t": "المية الوسط بانت له سخنة، وأخوه حس إنها ساقعة.",
+    "p": "two boys touching the same water"
+   },
+   {
+    "t": "سأل: «إحنا حاسين نفس المية بشكل مختلف ليه؟»",
+    "p": "a boy looking at his hands"
+   },
+   {
+    "t": "بابا قال: «إيدك بتقارن باللي كان قبلها، مش بتحس الحرارة لوحدها»",
+    "p": "a father explaining temperature"
+   },
+   {
+    "t": "عرف إن الإحساس مش مقياس، والمقياس هو اللي بيقول الحقيقة.",
+    "p": "a boy smiling beside a thermometer"
+   }
+  ]
+ },
+ {
+  "id": "straw-water-lift",
+  "title": "الشاليموة",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#00838f",
+  "moral": "الهوا بيدفع المية لفوق",
+  "chars": "a nine-year-old Egyptian girl named Yasmin in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ياسمين حطّت شاليموة في كوباية مية وسحبت.",
+    "p": "a straw in a glass of water"
+   },
+   {
+    "t": "المية طلعت في الشاليموة لفوق.",
+    "p": "water rising inside a straw"
+   },
+   {
+    "t": "سألت: «المية بتطلع لفوق ليه؟»",
+    "p": "a girl holding a straw"
+   },
+   {
+    "t": "بابا قال: «لما تسحبي الهوا، ضغط الهوا بره بيدفع المية»",
+    "p": "a father explaining air pressure"
+   },
+   {
+    "t": "عرفت إن الشفط بيعمل فرق ضغط، والفرق هو اللي بيرفع المية.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "plant-light-bend",
+  "title": "النبتة بتلف",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "النبات بيدوّر على النور",
+  "chars": "a ten-year-old Egyptian boy named Hossam in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حسام حط أصيص على شباك ولفّه بعيد عن النور.",
+    "p": "a plant pot away from a window"
+   },
+   {
+    "t": "بعد أيام، ساق النبتة بقت مايلة ناحية الشباك.",
+    "p": "a plant bending toward light"
+   },
+   {
+    "t": "سأل: «النبتة بتلف لوحدها ليه؟»",
+    "p": "a boy looking at a plant"
+   },
+   {
+    "t": "بابا قال: «النبات بيدوّر على النور عشان يعمل غذاه»",
+    "p": "a father explaining plants"
+   },
+   {
+    "t": "عرف إن النبات بيتحرك في اتجاه اللي محتاجه.",
+    "p": "a boy smiling at a plant"
+   }
+  ]
+ }
+]

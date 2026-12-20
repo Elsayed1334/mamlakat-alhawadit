@@ -1,0 +1,162 @@
+[
+ {
+  "id": "give-seat-elder",
+  "title": "الكرسي للكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "اللي أكبر منك ليه حق الأول",
+  "chars": "an eight-year-old Egyptian boy named Fady in a green t-shirt, in a waiting room",
+  "pages": [
+   {
+    "t": "فادي قعد على الكرسي الوحيد الفاضي في العيادة.",
+    "p": "a boy sitting on the only empty chair"
+   },
+   {
+    "t": "دخل راجل كبير واقف على رجليه بيعبان.",
+    "p": "an old man standing in a waiting room"
+   },
+   {
+    "t": "فادي قام وقال: «اتفضل اقعد يا عم»",
+    "b": "اتفضل",
+    "p": "a boy offering his chair"
+   },
+   {
+    "t": "الراجل قعد وشكر ودعا له، وفادي قعد جنبه على الكنبة.",
+    "p": "an old man and a boy sitting together"
+   },
+   {
+    "t": "فادي عرف إن الكرسي اللي بتسيبه لحد كبير بيرجع لك راحة.",
+    "p": "a boy smiling in a waiting room"
+   }
+  ]
+ },
+ {
+  "id": "donate-toy",
+  "title": "لعبتك اللي كبرت عليها",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ad1457",
+  "moral": "لعبة مش بتلعبها تفرّح غيرك",
+  "chars": "a nine-year-old Egyptian girl named Shaimaa in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "شيماء لقيت صندوق لعب صغيرة وهي بترتب أوضتها.",
+    "p": "a girl opening a box of old toys"
+   },
+   {
+    "t": "اللعب دي كانت بتاعة وهي صغيرة، ودلوقتي مش بتلعبها.",
+    "p": "a teddy bear and toy cars in a box"
+   },
+   {
+    "t": "شيماء قالت: «أديهم لأطفال محتاجينها»",
+    "b": "لغيري",
+    "p": "a girl holding a box of toys"
+   },
+   {
+    "t": "راحوا سوا لدار الأطفال، وطفل حضن الدبدوب وضحك.",
+    "p": "a child hugging a teddy bear"
+   },
+   {
+    "t": "شيماء عرفت إن اللعبة اللي مش بتلعبها بقت فرحة عند حد تاني.",
+    "p": "a girl smiling beside a child"
+   }
+  ]
+ },
+ {
+  "id": "say-good-word",
+  "title": "كلمة حلوة",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#00897b",
+  "moral": "كلمة حلوة بتغيّر يوم حد",
+  "chars": "a ten-year-old Egyptian boy named Mahmoud in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "محمود شاف زميله زعلان لأنه أخد درجة قليلة.",
+    "p": "a boy sitting sad at a desk"
+   },
+   {
+    "t": "الزميل كان ساكت ومش بيرد على حد.",
+    "p": "a boy looking down at a paper"
+   },
+   {
+    "t": "محمود قعد جنبه وقال: «انت بتحاول، وأنا هساعدك»",
+    "b": "أنا معاك",
+    "p": "a boy sitting beside a classmate"
+   },
+   {
+    "t": "الزميل ابتسم وذاكروا سوا، وجاب درجة أحسن في التالي.",
+    "p": "two boys studying together"
+   },
+   {
+    "t": "محمود عرف إن الكلمة الحلوة بتفتح باب مش بتسدّه.",
+    "p": "two boys smiling in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "close-tap",
+  "title": "الحنفية المفتوحة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#0288d1",
+  "moral": "المية نعمة، ما تسيبهاش تجري",
+  "chars": "an eight-year-old Egyptian girl named Heba in a red dress, at school",
+  "pages": [
+   {
+    "t": "هبة دخلت الحمام في المدرسة ولقت الحنفية مفتوحة.",
+    "p": "a running tap in a school bathroom"
+   },
+   {
+    "t": "المية كانت بتجري على الأرض ومحدش واخد باله.",
+    "p": "water running on the floor"
+   },
+   {
+    "t": "هبة قفلت الحنفية ونشفت الأرض بمنديل.",
+    "p": "a girl closing a tap"
+   },
+   {
+    "t": "قالت لصحابها: «لما نلاقي حنفية مفتوحة نقفلها»",
+    "b": "اقفلها",
+    "p": "a girl telling her friends"
+   },
+   {
+    "t": "عرفت إن المية اللي بتجري من غير فايدة بتضيع من حد تاني.",
+    "p": "a girl smiling in a school corridor"
+   }
+  ]
+ },
+ {
+  "id": "respect-worker",
+  "title": "سلام على عم حسن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧹",
+  "color": "#5d4037",
+  "moral": "اللي بينضف مدرستك يستاهل سلامك",
+  "chars": "a nine-year-old Egyptian boy named Omar in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "عمر وأصحابه بيعدّوا جنب عم حسن اللي بينضف الفصل ومحدش بيسلم.",
+    "p": "a cleaner sweeping a classroom"
+   },
+   {
+    "t": "عم حسن كان بيشيل الكراكيب لوحده وهو تعبان.",
+    "p": "a man carrying a bin in a classroom"
+   },
+   {
+    "t": "عمر وقف وقال: «صباح الخير يا عم حسن، محتاج أساعد؟»",
+    "b": "صباح الخير",
+    "p": "a boy greeting a cleaner"
+   },
+   {
+    "t": "عم حسن ابتسم وقال: «ربنا يخليك، أنت أول واحد يسلم النهاردة»",
+    "p": "a cleaner smiling at a boy"
+   },
+   {
+    "t": "عمر عرف إن كل شغل محترم يستاهل سلام واحترام.",
+    "p": "a boy waving at a cleaner"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-spin-bowl",
+  "title": "الطبق واللف",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#0277bd",
+  "moral": "اللف بيرفع المية للحواف",
+  "chars": "a ten-year-old Egyptian boy named Nader in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر لف كوباية مية بسرعة.",
+    "p": "a spinning cup of water"
+   },
+   {
+    "t": "المية طلعت على الحواف ومش وقعت.",
+    "p": "water rising at the edges"
+   },
+   {
+    "t": "سأل: «المية طلعت للحواف ليه؟»",
+    "p": "a boy watching water"
+   },
+   {
+    "t": "بابا قال: «اللف بيزق المية بره، والحواف بتمسكها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحركة بتأثر على السوايل.",
+    "p": "a boy smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "mirror-spoon-face",
+  "title": "المعلقة والوش",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "المعلقة بتبان مقلوبة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا بصّت في ضهر المعلقة وشافت وشها.",
+    "p": "a face in a spoon"
+   },
+   {
+    "t": "الوش بان مقلوب وصغير.",
+    "p": "a distorted reflection"
+   },
+   {
+    "t": "سألت: «وشي مقلوب ليه؟»",
+    "p": "a girl looking at a spoon"
+   },
+   {
+    "t": "بابا قال: «السطح المقعر بيعكس بشكل مقلوب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن شكل السطح بيغير الصورة.",
+    "p": "a girl smiling with a spoon"
+   }
+  ]
+ },
+ {
+  "id": "cold-water-condense-glass",
+  "title": "الكوباية الباردة",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#0097a7",
+  "moral": "المية بتتجمع من الهوا",
+  "chars": "a ten-year-old Egyptian girl named Menna in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "منة جابت كوباية باردة من التلاجة.",
+    "p": "a cold glass from the fridge"
+   },
+   {
+    "t": "بعد شوية لقت نقط مية على براها.",
+    "p": "droplets on a glass"
+   },
+   {
+    "t": "سألت: «المية دي جاية منين؟»",
+    "p": "a girl looking at drops"
+   },
+   {
+    "t": "ماما قالت: «بخار المية في الهوا بيتكثف على الساقع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا فيه مية مش بنشوفها.",
+    "p": "a girl smiling with a glass"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-chain",
+  "title": "المغناطيس والمشابك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#c62828",
+  "moral": "القوة بتعدي بين الحاجات",
+  "chars": "a nine-year-old Egyptian boy named Sherif in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق مشبك في المغناطيس.",
+    "p": "a clip stuck to a magnet"
+   },
+   {
+    "t": "لزق مشبك تاني في الأول، والتاني مسك تالت.",
+    "p": "clips forming a chain"
+   },
+   {
+    "t": "سأل: «المشابك بتمسك بعض ليه؟»",
+    "p": "a boy watching clips"
+   },
+   {
+    "t": "بابا قال: «المغناطيس بيمغنط الحديد اللي بيلزق فيه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي بين الحاجات.",
+    "p": "a boy smiling with a magnet"
+   }
+  ]
+ },
+ {
+  "id": "shadow-torch-far",
+  "title": "الكشاف البعيد",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#f9a825",
+  "moral": "قرب النور بيكبّر الظل",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية ولّعت كشاف على الحيطة من بعيد، الظل كان صغير.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "قرّبت الكشاف، الظل كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "سألت: «الظل كبر ليه؟»",
+    "p": "a girl looking at a shadow"
+   },
+   {
+    "t": "بابا قال: «قرب النور بيوسّع الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المسافة بتغير الحجم.",
+    "p": "a girl smiling at a wall"
+   }
+  ]
+ }
+]

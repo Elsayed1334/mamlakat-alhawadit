@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-book-bag",
+  "title": "شنطة أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#3949ab",
+  "moral": "شيل مع اللي أصغر منك",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخت أمير الصغيرة كانت بتشيل شنطة كتب تقيلة.",
+    "p": "a little girl with a heavy bag"
+   },
+   {
+    "t": "كانت بتمشي ببطء على السلالم.",
+    "p": "a girl on stairs"
+   },
+   {
+    "t": "أمير قال: «هاتيها أنا أشيلها»",
+    "p": "a boy carrying a bag"
+   },
+   {
+    "t": "وصلوا لفوق وأختها كانت مبسوطة.",
+    "p": "two children at home"
+   },
+   {
+    "t": "عرف إن الشيل مع الأصغر واجب.",
+    "p": "a boy smiling with his sister"
+   }
+  ]
+ },
+ {
+  "id": "dont-talk-about-friend",
+  "title": "متكلمش على صحابك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤐",
+  "color": "#6a1b9a",
+  "moral": "الكلام الجارح بيكبر",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى كانت بتحكي عن صاحبتها مع ناس تانية.",
+    "p": "girls talking together"
+   },
+   {
+    "t": "الكلام وصل لصاحبتها وزعلت.",
+    "p": "a sad girl"
+   },
+   {
+    "t": "سلمى حسّت إنها غلطت.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "راحت اعتذرت وقالت: «مش هتكلم على حد تاني»",
+    "p": "two girls talking"
+   },
+   {
+    "t": "عرفت إن الكلام الجارح بيكبر.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-good-morning-neighbor",
+  "title": "صبّح على جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☀️",
+  "color": "#ef6c00",
+  "moral": "السلام بيعمل جيران",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق بيعدي على جاره كل يوم من غير ما يسلم.",
+    "p": "a boy passing a neighbor"
+   },
+   {
+    "t": "الجار كان بيسلم الأول دايمًا.",
+    "p": "a neighbor greeting"
+   },
+   {
+    "t": "طارق قال: «صباح الخير يا عم»",
+    "p": "a boy greeting a neighbor"
+   },
+   {
+    "t": "الجار ابتسم وفتح له الباب.",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيعمل جيران.",
+    "p": "a boy smiling in a street"
+   }
+  ]
+ },
+ {
+  "id": "share-pencil-sharpener",
+  "title": "شارك المبراة",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#00897b",
+  "moral": "أداة صغيرة بتنفع الكل",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت مبراة جديدة في الفصل.",
+    "p": "a new sharpener"
+   },
+   {
+    "t": "زميلها قلمه مش مبراي.",
+    "p": "a blunt pencil"
+   },
+   {
+    "t": "هنا قالت: «خدها برّي قلمك»",
+    "p": "a girl lending a sharpener"
+   },
+   {
+    "t": "زميلها برّى قلمه وشكره.",
+    "p": "a boy sharpening a pencil"
+   },
+   {
+    "t": "عرفت إن الأداة الصغيرة بتنفع الكل.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-step-foot",
+  "title": "اعتذر لو دست على حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجع الود",
+  "chars": "a nine-year-old Egyptian boy named Rami in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي جري في الممر وخبط في زميله.",
+    "p": "a boy bumping a classmate"
+   },
+   {
+    "t": "الزميل وقع كتابه على الأرض.",
+    "p": "a dropped book"
+   },
+   {
+    "t": "رامي وقف وقال: «آسف، أنا السبب»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "ساعده يشيل الكتب ومشوا سوا.",
+    "p": "two boys walking"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجع الود.",
+    "p": "two boys smiling"
+   }
+  ]
+ }
+]

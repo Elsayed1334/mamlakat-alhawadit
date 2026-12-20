@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-stairs",
+  "title": "متلعبش على السلالم",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#c62828",
+  "moral": "السلالم مش ملعب",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بينط على السلالم.",
+    "p": "a boy jumping on stairs"
+   },
+   {
+    "t": "رجله اتزحلقت وكاد يقع.",
+    "p": "a boy slipping on stairs"
+   },
+   {
+    "t": "ماما قالت: «السلالم مش ملعب، انزل بشويش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بقى ينزل واحدة واحدة.",
+    "p": "a boy walking down stairs"
+   },
+   {
+    "t": "عرف إن الشويش بيحمي.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wear-sun-hat",
+  "title": "القبعة والشمس",
+  "cat": "صحة",
+  "emoji": "🧢",
+  "color": "#f9a825",
+  "moral": "القبعة بتحمي راسك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a garden",
+  "pages": [
+   {
+    "t": "نور لعبت في الشمس من غير قبعة.",
+    "p": "a girl playing in the sun"
+   },
+   {
+    "t": "راسها سخنت وحسّت بصداع.",
+    "p": "a girl with a headache"
+   },
+   {
+    "t": "ماما قالت: «في الشمس البسي قبعة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور لبست قبعة ورجعت تلعب.",
+    "p": "a girl with a hat"
+   },
+   {
+    "t": "عرفت إن القبعة بتحميها من الشمس.",
+    "p": "a girl smiling in a garden"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-unknown-berry",
+  "title": "متاكلش من الشارع",
+  "cat": "صحة",
+  "emoji": "🍇",
+  "color": "#6a1b9a",
+  "moral": "اللي مش عارفه متاكلهوش",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق لقى حبوب حمرا على شجرة في الشارع.",
+    "p": "red berries on a bush"
+   },
+   {
+    "t": "كان عايز ياكلها.",
+    "p": "a boy reaching for berries"
+   },
+   {
+    "t": "ماما قالت: «متاكلش حاجة مش عارفها، ممكن تضرك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق سابها ورجع البيت.",
+    "p": "a boy walking home"
+   },
+   {
+    "t": "عرف إن اللي مش عارفه متاكلوش.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "wash-fruit-basket",
+  "title": "اغسل الفاكهة",
+  "cat": "صحة",
+  "emoji": "🥬",
+  "color": "#2e7d32",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى كانت بتاكل خيار من غير غسل.",
+    "p": "an unwashed cucumber"
+   },
+   {
+    "t": "ماما قالت: «الخضار بيتغسل قبل الأكل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى غسلت الخيار بمية وشالته من التراب.",
+    "p": "washing vegetables"
+   },
+   {
+    "t": "أكلت وهي مطمنة.",
+    "p": "a girl eating"
+   },
+   {
+    "t": "عرفت إن الغسل بيشيل التراب والجراثيم.",
+    "p": "a girl smiling in a kitchen"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-wet-floor",
+  "title": "الأرضية المبلولة",
+  "cat": "أمان",
+  "emoji": "🧹",
+  "color": "#455a64",
+  "moral": "المبلول بيزحلق",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيجري والأرضية لسه مبلولة.",
+    "p": "a boy running on a wet floor"
+   },
+   {
+    "t": "رجله اتزحلقت واتشبث في الحيطة.",
+    "p": "a boy slipping"
+   },
+   {
+    "t": "ماما قالت: «الأرضية المبلولة بتزحلق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رامي بقى يمشي بشويش لحد ما تنشف.",
+    "p": "a boy walking slowly"
+   },
+   {
+    "t": "عرف إن الشويش أمان.",
+    "p": "a boy smiling at home"
+   }
+  ]
+ }
+]

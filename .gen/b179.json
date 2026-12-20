@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-sink-water",
+  "title": "التلج بيغطس",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "التلج بيتقلب في المية",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مكعب تلج في كوباية مية.",
+    "p": "ice in a glass of water"
+   },
+   {
+    "t": "التلج عايم في الأول، وبعد شوية بيتقلب.",
+    "p": "floating ice turning"
+   },
+   {
+    "t": "سأل: «التلج بيتقلب ليه؟»",
+    "p": "a boy watching ice"
+   },
+   {
+    "t": "بابا قال: «لما بيسيح شوية بيتقل، والتقل بيغطّس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الكثافة بتحدد الطفو.",
+    "p": "a boy smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "sugar-cube-stack",
+  "title": "السكر والمية",
+  "cat": "علم",
+  "emoji": "🍬",
+  "color": "#6d4c41",
+  "moral": "السكر بيدوب من تحت",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت مكعب سكر في كوباية وحطت فوقه مكعب تاني.",
+    "p": "sugar cubes stacked"
+   },
+   {
+    "t": "المكعب اللي تحت داب الأول.",
+    "p": "sugar dissolving from below"
+   },
+   {
+    "t": "سألت: «اللي تحت داب الأول ليه؟»",
+    "p": "a girl watching sugar"
+   },
+   {
+    "t": "ماما قالت: «المية بتوصل للي تحت الأول»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الذوبان بيبدأ من نقطة التلامس.",
+    "p": "a girl smiling with a cup"
+   }
+  ]
+ },
+ {
+  "id": "warm-air-rises-window",
+  "title": "الهوا السخن بيطلع",
+  "cat": "علم",
+  "emoji": "🪟",
+  "color": "#ef6c00",
+  "moral": "السخن بيطلع والبارد بينزل",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف فتح الشباك وحط ورقة رقيقة عند الفتحة.",
+    "p": "paper at a window opening"
+   },
+   {
+    "t": "الورقة طلعت لفوق عند النص العلوي.",
+    "p": "paper lifting at the top"
+   },
+   {
+    "t": "سأل: «الورقة طلعت لفوق ليه؟»",
+    "p": "a boy watching paper"
+   },
+   {
+    "t": "بابا قال: «الهوا السخن بيطلع لفوق والبارد بينزل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيتحرك بالحرارة.",
+    "p": "a boy smiling at a window"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-water-bend",
+  "title": "الكشاف والمية",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#1565c0",
+  "moral": "المية بتحني الضوء",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على كوباية مية من الجنب.",
+    "p": "a torch shining into a glass"
+   },
+   {
+    "t": "الضوء اللي في المية بان مايل.",
+    "p": "bent light in water"
+   },
+   {
+    "t": "سألت: «الضوء اتني ليه؟»",
+    "p": "a girl looking at light"
+   },
+   {
+    "t": "ماما قالت: «الضوء بيتني لما يعدي من هوا لمية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الضوء بيتغير لما يعدي من مادة لمادة.",
+    "p": "a girl smiling at a glass"
+   }
+  ]
+ },
+ {
+  "id": "sound-echo-room",
+  "title": "الصدى",
+  "cat": "علم",
+  "emoji": "📢",
+  "color": "#5e35b1",
+  "moral": "الصدى صوت راجع",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in an empty room",
+  "pages": [
+   {
+    "t": "فادي نادى بصوت عالي في أوضة فاضية.",
+    "p": "a boy shouting in an empty room"
+   },
+   {
+    "t": "سمع صوته راجع له تاني.",
+    "p": "an echo in a room"
+   },
+   {
+    "t": "سأل: «الصوت رجع ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «الصوت بيرتد من الحيطة البعيدة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصدى صوت راجع.",
+    "p": "a boy smiling in a room"
+   }
+  ]
+ }
+]

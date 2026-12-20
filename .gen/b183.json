@@ -1,0 +1,157 @@
+[
+ {
+  "id": "count-coins",
+  "title": "عد الفلوس",
+  "cat": "تعليمي",
+  "emoji": "🪙",
+  "color": "#f9a825",
+  "moral": "العد بيعرّفك إيه عندك",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي جمع فلوسه في علبة.",
+    "p": "coins in a box"
+   },
+   {
+    "t": "كان عايز يعرف معاه كام.",
+    "p": "a boy counting coins"
+   },
+   {
+    "t": "عدّها واحدة واحدة ورتبها.",
+    "p": "coins sorted"
+   },
+   {
+    "t": "عرف إنه معاه كفاية يشتري القلم.",
+    "p": "a boy holding a pencil"
+   },
+   {
+    "t": "عرف إن العد بيعرّفه إيه عنده.",
+    "p": "a boy smiling with coins"
+   }
+  ]
+ },
+ {
+  "id": "learn-new-word",
+  "title": "كلمة جديدة",
+  "cat": "تعليمي",
+  "emoji": "📗",
+  "color": "#5e35b1",
+  "moral": "كلمة كل يوم بتكبّر لغتك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "نور سمعت كلمة جديدة في الحصة.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "كتبتها في كراسة صغيرة.",
+    "p": "a notebook with a word"
+   },
+   {
+    "t": "بقت تستخدمها في كلامها.",
+    "p": "a girl talking"
+   },
+   {
+    "t": "المعلمة لاحظت إن لغتها بتكبر.",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "عرفت إن كلمة كل يوم بتفرق.",
+    "p": "a girl smiling with a notebook"
+   }
+  ]
+ },
+ {
+  "id": "ask-question-class",
+  "title": "اسأل في الفصل",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#1565c0",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق مش فاهم جزء في الشرح.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "خاف يسأل في الأول.",
+    "p": "a shy boy"
+   },
+   {
+    "t": "رفع إيده وسأل المعلمة.",
+    "p": "a boy raising his hand"
+   },
+   {
+    "t": "المعلمة شرحت تاني وفهم.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن السؤال بيفتح الفهم.",
+    "p": "a boy smiling in class"
+   }
+  ]
+ },
+ {
+  "id": "practice-writing-daily",
+  "title": "اكتب كل يوم",
+  "cat": "تعليمي",
+  "emoji": "✍️",
+  "color": "#6d4c41",
+  "moral": "التكرار بيحسّن الخط",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كان خطها مش واضح.",
+    "p": "messy handwriting"
+   },
+   {
+    "t": "قررت تكتب صفحة كل يوم.",
+    "p": "a girl writing daily"
+   },
+   {
+    "t": "بعد أسبوع خطها بقى أحسن.",
+    "p": "neat handwriting"
+   },
+   {
+    "t": "المعلمة قالت: «خطك اتحسن كتير»",
+    "p": "a teacher praising"
+   },
+   {
+    "t": "عرفت إن التكرار بيحسّن أي مهارة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "listen-story-then-tell",
+  "title": "احكي اللي سمعته",
+  "cat": "تعليمي",
+  "emoji": "🗣️",
+  "color": "#00897b",
+  "moral": "اللي بتحكيه بيثبت في دماغك",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا حكى لأمير حكاية قبل النوم.",
+    "p": "a father telling a story"
+   },
+   {
+    "t": "أمير سمعها بتركيز.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "تاني يوم حكاها لأصحابه.",
+    "p": "a boy telling a story"
+   },
+   {
+    "t": "افتكر تفاصيل كتير وهو بيحكي.",
+    "p": "friends listening"
+   },
+   {
+    "t": "عرف إن الحكي بيثبت اللي اتعلمه.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

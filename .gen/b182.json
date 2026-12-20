@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-groceries",
+  "title": "شيل مع بابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛒",
+  "color": "#ef6c00",
+  "moral": "شيل مع اللي شايل",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, in a street",
+  "pages": [
+   {
+    "t": "بابا رجع من السوق شايل أكياس تقيلة.",
+    "p": "a father with heavy bags"
+   },
+   {
+    "t": "كان تعبان ومحتاج حد يساعده.",
+    "p": "a tired father"
+   },
+   {
+    "t": "هنا قالت: «أشيل معاك كيس»",
+    "p": "a girl carrying a bag"
+   },
+   {
+    "t": "وصلوا البيت أسرع وبابا ارتاح.",
+    "p": "a father and daughter at home"
+   },
+   {
+    "t": "عرفت إن المساعدة بتبدأ بكيس.",
+    "p": "a girl smiling with her father"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-turn",
+  "title": "استنى دورك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎠",
+  "color": "#3949ab",
+  "moral": "الدور بيسعد الكل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a playground",
+  "pages": [
+   {
+    "t": "طارق زق نفسه قدام في طابور اللعب.",
+    "p": "a boy pushing in line"
+   },
+   {
+    "t": "الأطفال زعلوا منه.",
+    "p": "children complaining"
+   },
+   {
+    "t": "طارق قال: «معلش، أنا آخر الطابور»",
+    "p": "a boy going to the end"
+   },
+   {
+    "t": "لعبوا كلهم بالدور.",
+    "p": "children playing in turn"
+   },
+   {
+    "t": "عرف إن الدور بيسعد الكل.",
+    "p": "children smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-thank-you-gift",
+  "title": "اشكر الهدية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎁",
+  "color": "#6a1b9a",
+  "moral": "الشكر بيفرح اللي بيدي",
+  "chars": "a nine-year-old Egyptian girl named Salma in a blue dress, at home",
+  "pages": [
+   {
+    "t": "عمتها جابت لها هدية.",
+    "p": "a gift from an aunt"
+   },
+   {
+    "t": "سلمى خدتها وسابت من غير كلمة.",
+    "p": "a girl holding a gift"
+   },
+   {
+    "t": "ماما قالت: «اشكري اللي جابلك حاجة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى رجعت وقالت: «شكراً يا عمتو»",
+    "p": "a girl thanking her aunt"
+   },
+   {
+    "t": "عرفت إن الشكر بيفرح اللي بيدي.",
+    "p": "a girl smiling with her aunt"
+   }
+  ]
+ },
+ {
+  "id": "share-bench-class",
+  "title": "شارك الدكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#00897b",
+  "moral": "المكان بيسع لو اتوسّع",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان قاعد على كرسي واسع لوحده.",
+    "p": "a boy on a bench"
+   },
+   {
+    "t": "زميله كان واقف مفيش مكان.",
+    "p": "a standing classmate"
+   },
+   {
+    "t": "أمير زق نفسه وقال: «اقعد جنبي»",
+    "p": "a boy making space"
+   },
+   {
+    "t": "قعدوا الاتنين وذاكروا سوا.",
+    "p": "two boys sitting"
+   },
+   {
+    "t": "عرف إن المكان بيسع لو اتوسّع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-desk-clean",
+  "title": "نضف مكتبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗂️",
+  "color": "#455a64",
+  "moral": "الترتيب بيسهل الشغل",
+  "chars": "a nine-year-old Egyptian boy named Fady in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "مكتب فادي كان مليان ورق وأقلام.",
+    "p": "a messy desk"
+   },
+   {
+    "t": "مش لاقي قلمه ولا كراسته.",
+    "p": "a boy searching"
+   },
+   {
+    "t": "رتب المكتب وحط كل حاجة في مكانها.",
+    "p": "a tidy desk"
+   },
+   {
+    "t": "بعد كده لقى كل حاجة بسرعة.",
+    "p": "a boy finding things"
+   },
+   {
+    "t": "عرف إن الترتيب بيسهل الشغل.",
+    "p": "a boy smiling at a desk"
+   }
+  ]
+ }
+]

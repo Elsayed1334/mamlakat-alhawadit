@@ -11049,5 +11049,435 @@
    }
   ],
   "audio": "audio/help-neighbor-key.mp3"
+ },
+ {
+  "id": "brave-doctor",
+  "title": "الحقنة مش وحشة",
+  "cat": "تعليمي",
+  "emoji": "💉",
+  "color": "#0288d1",
+  "moral": "الخوف قبل الحقنة أكبر من الحقنة",
+  "cover": "img/brave-doctor/cover.webp",
+  "thumb": "img/brave-doctor/thumb.webp",
+  "pages": [
+   {
+    "t": "هالة كانت خايفة من الحقنة وعيطت قبل ما تدخل.",
+    "b": null,
+    "img": "img/brave-doctor/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الدكتور قال: «هعدّ لتلاتة، وخلاص»",
+    "b": "لتلاتة وخلاص",
+    "img": "img/brave-doctor/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "هالة مسكت إيد ماما وقفلت عينها.",
+    "b": null,
+    "img": "img/brave-doctor/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "خلصت بسرعة، وهالة قالت: «دي مش وحشة خالص»",
+    "b": "مش وحشة!",
+    "img": "img/brave-doctor/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الخوف قبل الحاجة أكبر من الحاجة نفسها.",
+    "b": null,
+    "img": "img/brave-doctor/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/brave-doctor.mp3"
+ },
+ {
+  "id": "help-old-book",
+  "title": "كتاب قديم",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#795548",
+  "moral": "الحاجة القديمة ممكن تفيد حد تاني",
+  "cover": "img/help-old-book/cover.webp",
+  "thumb": "img/help-old-book/thumb.webp",
+  "pages": [
+   {
+    "t": "نور كان عنده كتب قديمة خلصها ومش محتاجها.",
+    "b": null,
+    "img": "img/help-old-book/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «فيه مكتبة بتاخد الكتب وتديها لناس محتاجة»",
+    "b": "ناس محتاجة",
+    "img": "img/help-old-book/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "نور رتّب الكتب في كرتونة وحملها للمكتبة.",
+    "b": null,
+    "img": "img/help-old-book/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمين المكتبة شكره وقال إن في أطفال هتفرح بيهم.",
+    "b": "هتفرح بيهم",
+    "img": "img/help-old-book/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الحاجة اللي مش محتاجها ممكن تكون كنز لحد تاني.",
+    "b": null,
+    "img": "img/help-old-book/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-old-book.mp3"
+ },
+ {
+  "id": "polite-bus",
+  "title": "أدب الأتوبيس",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚍",
+  "color": "#455a64",
+  "moral": "الأتوبيس مكان مشترك، والذوق بيمشي فيه",
+  "cover": "img/polite-bus/cover.webp",
+  "thumb": "img/polite-bus/thumb.webp",
+  "pages": [
+   {
+    "t": "منى كانت بتحط شنطتها على الكرسي اللي جنبها في الأتوبيس.",
+    "b": null,
+    "img": "img/polite-bus/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المواصلات بقت زحمة، وست واقفة.",
+    "b": "مفيش مكان",
+    "img": "img/polite-bus/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "منى شالت شنطتها وقالت: «اتفضلي اقعدي»",
+    "b": "اتفضلي",
+    "img": "img/polite-bus/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الست شكرتها وقعدت، ومنى وقفت وهي مرتاحة.",
+    "b": null,
+    "img": "img/polite-bus/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الكرسي بيتعب لو قعد عليه حد محتاجه.",
+    "b": null,
+    "img": "img/polite-bus/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/polite-bus.mp3"
+ },
+ {
+  "id": "no-argue-price",
+  "title": "السعر الصح",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏷️",
+  "color": "#e64a19",
+  "moral": "الغلط في السعر مش رزق",
+  "cover": "img/no-argue-price/cover.webp",
+  "thumb": "img/no-argue-price/thumb.webp",
+  "pages": [
+   {
+    "t": "أشرف اشترى حاجة، والبياع حسبله سعر أقل بالغلط.",
+    "b": null,
+    "img": "img/no-argue-price/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أشرف فرح، بس بعدين افتكر إن ده مش عدل.",
+    "b": "ده مش عدل",
+    "img": "img/no-argue-price/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجع للبياع وقاله: «انت حسبتلي أقل»",
+    "b": "حسبتلي أقل",
+    "img": "img/no-argue-price/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "البياع شكره وقال: «ربنا يبارك فيك»",
+    "b": null,
+    "img": "img/no-argue-price/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "أشرف عرف إن الغلط في السعر مش رزق.",
+    "b": null,
+    "img": "img/no-argue-price/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-argue-price.mp3"
+ },
+ {
+  "id": "wash-after-toilet",
+  "title": "غسل الإيد بعد الحمام",
+  "cat": "تعليمي",
+  "emoji": "🚻",
+  "color": "#00897b",
+  "moral": "خطوة صغيرة بتحميك إنت وكل البيت",
+  "cover": "img/wash-after-toilet/cover.webp",
+  "thumb": "img/wash-after-toilet/thumb.webp",
+  "pages": [
+   {
+    "t": "زكي كان بيطلع من الحمام على طول من غير غسل.",
+    "b": null,
+    "img": "img/wash-after-toilet/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قاله: «اغسل إيديك بالصابون كل مرة»",
+    "b": "كل مرة",
+    "img": "img/wash-after-toilet/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "زكي بقى يغسل إيديه ويعدّ لحد عشرين.",
+    "b": null,
+    "img": "img/wash-after-toilet/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "معدته بقت مرتاحة، ومحدش في البيت مرض.",
+    "b": "محدش مرض",
+    "img": "img/wash-after-toilet/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن خطوة صغيرة بتحمي كل البيت.",
+    "b": null,
+    "img": "img/wash-after-toilet/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wash-after-toilet.mp3"
+ },
+ {
+  "id": "say-thanks-food",
+  "title": "شكر الأكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "شكر اللي عمل الأكل بيفرحه",
+  "cover": "img/say-thanks-food/cover.webp",
+  "thumb": "img/say-thanks-food/thumb.webp",
+  "pages": [
+   {
+    "t": "نور كانت بتاكل وتقوم من غير كلمة.",
+    "b": null,
+    "img": "img/say-thanks-food/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «ماما تعبت في الأكل، قوليها شكرًا»",
+    "b": "قوليها شكرًا",
+    "img": "img/say-thanks-food/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "نور رجعت وقالت: «شكرًا يا ماما، الأكل جميل»",
+    "b": "الأكل جميل",
+    "img": "img/say-thanks-food/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما ابتسمت وحسّت إن تعبها راح.",
+    "b": null,
+    "img": "img/say-thanks-food/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نور عرفت إن كلمة شكر بترجع لحد تعب عشانها.",
+    "b": null,
+    "img": "img/say-thanks-food/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/say-thanks-food.mp3"
+ },
+ {
+  "id": "no-laugh-fall",
+  "title": "متضحكش على اللي وقع",
+  "cat": "قيم وأخلاق",
+  "emoji": "😔",
+  "color": "#c62828",
+  "moral": "الضحك على حد بيوجعه أكتر من الوقعة",
+  "cover": "img/no-laugh-fall/cover.webp",
+  "thumb": "img/no-laugh-fall/thumb.webp",
+  "pages": [
+   {
+    "t": "زميل تارق وقع في الفسحة، والناس ضحكوا.",
+    "b": null,
+    "img": "img/no-laugh-fall/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "تارق كان هيضحك معاهم، بس شاف وشه زعلان.",
+    "b": "وشه زعلان",
+    "img": "img/no-laugh-fall/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "راحله ومد إيده وساعده يقف.",
+    "b": "تعال",
+    "img": "img/no-laugh-fall/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الزميل شكره، والضحك وقف.",
+    "b": null,
+    "img": "img/no-laugh-fall/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "تارق عرف إن الضحك على حد بيوجعه أكتر من الوقعة.",
+    "b": null,
+    "img": "img/no-laugh-fall/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-laugh-fall.mp3"
+ },
+ {
+  "id": "use-tissue",
+  "title": "منديل في الجيب",
+  "cat": "تعليمي",
+  "emoji": "🤧",
+  "color": "#039be5",
+  "moral": "الجاهزية بتحل نص المشاكل",
+  "cover": "img/use-tissue/cover.webp",
+  "thumb": "img/use-tissue/thumb.webp",
+  "pages": [
+   {
+    "t": "سلمى كانت بتحتاج منديل كل مرة ومش بتلاقي.",
+    "b": null,
+    "img": "img/use-tissue/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «حطي منديل في جيبك كل صبح»",
+    "b": "منديل في جيبك",
+    "img": "img/use-tissue/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سلمى بقت تحط منديلين في شنطتها.",
+    "b": null,
+    "img": "img/use-tissue/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "في يوم عطس، وطلعت المنديل بسرعة.",
+    "b": "جاهز",
+    "img": "img/use-tissue/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الجاهزية بتحل نص المشاكل قبل ما تحصل.",
+    "b": null,
+    "img": "img/use-tissue/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/use-tissue.mp3"
+ },
+ {
+  "id": "help-carry-bags",
+  "title": "أساعد في البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#5c6bc0",
+  "moral": "البصيرة الصغيرة بتبني بيت",
+  "cover": "img/help-carry-bags/cover.webp",
+  "thumb": "img/help-carry-bags/thumb.webp",
+  "pages": [
+   {
+    "t": "فادي كان بيقعد يتفرج على التليفزيون وماما شغالة.",
+    "b": null,
+    "img": "img/help-carry-bags/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «شوف إيه اللي محتاج مساعدة»",
+    "b": "شوف اللي محتاج",
+    "img": "img/help-carry-bags/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فادي رفع الفرش، ورمى الزبالة، ورتّب الجزمة.",
+    "b": null,
+    "img": "img/help-carry-bags/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "خلصوا مع بعض بسرعة، وقعدوا يستريحوا.",
+    "b": "خلصنا",
+    "img": "img/help-carry-bags/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن البصيرة الصغيرة بتبني بيت.",
+    "b": null,
+    "img": "img/help-carry-bags/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/help-carry-bags.mp3"
+ },
+ {
+  "id": "no-litter-window",
+  "title": "متبدش من الشباك",
+  "cat": "تعليمي",
+  "emoji": "🪟",
+  "color": "#6d4c41",
+  "moral": "اللي بيرميه من الشباك بيأذي اللي تحت",
+  "cover": "img/no-litter-window/cover.webp",
+  "thumb": "img/no-litter-window/thumb.webp",
+  "pages": [
+   {
+    "t": "رامي كان بيرمي منديل من الشباك على الأرض.",
+    "b": null,
+    "img": "img/no-litter-window/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قاله: «اللي تحت هيتوسخ، وده مش أدب»",
+    "b": "اللي تحت",
+    "img": "img/no-litter-window/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رامي نزل وجاب سلة وحطها جنب الشباك.",
+    "b": null,
+    "img": "img/no-litter-window/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقى يرمي الزبالة في السلة، والأرض تحت بقت نضيفة.",
+    "b": "في السلة",
+    "img": "img/no-litter-window/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن اللي بيرميه من فوق بيأذي اللي تحت.",
+    "b": null,
+    "img": "img/no-litter-window/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/no-litter-window.mp3"
  }
 ]

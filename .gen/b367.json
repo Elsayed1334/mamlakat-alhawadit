@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-bag-neighbor2",
+  "title": "شيل شنطة لجارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛍️",
+  "color": "#3949ab",
+  "moral": "الجيرة بتبان",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "الجار كان شايل شنط تقيلة.",
+    "p": "a neighbor with bags"
+   },
+   {
+    "t": "رامي شاله معاه.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "وصلوا الباب.",
+    "p": "a door"
+   },
+   {
+    "t": "الجار شكره.",
+    "p": "a neighbor thanking"
+   },
+   {
+    "t": "عرف إن الجيرة بتبان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-umbrella2",
+  "title": "متاخدش شمسية صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير خد شمسية زميله.",
+    "p": "an umbrella taken"
+   },
+   {
+    "t": "زميله كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "أمير رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الحاجة بإذن.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-name-school2",
+  "title": "اعتذر لو نسيت اسم زميل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙂",
+  "color": "#c62828",
+  "moral": "السؤال أحسن",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى شافت زميل قديم.",
+    "p": "an old classmate"
+   },
+   {
+    "t": "نسيت اسمه.",
+    "p": "a forgotten name"
+   },
+   {
+    "t": "سألته بصراحة.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "قالها وضحكوا.",
+    "p": "two classmates laughing"
+   },
+   {
+    "t": "عرفت إن السؤال أحسن.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toys-neighbor2",
+  "title": "شارك ألعابك مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "جار هنا زارها.",
+    "p": "a neighbor visiting"
+   },
+   {
+    "t": "هنا كانت بتلعب لوحدها.",
+    "p": "a girl playing alone"
+   },
+   {
+    "t": "قالت: «تعالى نلعب سوا»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two children playing"
+   },
+   {
+    "t": "عرفت إن اللعب بيكبر.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-uncle2",
+  "title": "سلّم على عم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "عم صاحبه كان قاعد.",
+    "p": "an uncle sitting"
+   },
+   {
+    "t": "طارق سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "العم رحب بيه.",
+    "p": "an uncle welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

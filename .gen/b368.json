@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-spoons2",
+  "title": "عد المعالق",
+  "cat": "تعليمي",
+  "emoji": "🥄",
+  "color": "#1565c0",
+  "moral": "العد قبل السفرة",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتجهز السفرة.",
+    "p": "a mother setting the table"
+   },
+   {
+    "t": "نور عدّت اللي هيتغدوا.",
+    "p": "counting people"
+   },
+   {
+    "t": "حطّت نفس العدد معالق.",
+    "p": "spoons on a table"
+   },
+   {
+    "t": "السفرة بقت جاهزة.",
+    "p": "a ready table"
+   },
+   {
+    "t": "عرفت إن العد قبل السفرة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-bakery2",
+  "title": "اقرا لافتة الفرن",
+  "cat": "تعليمي",
+  "emoji": "🥖",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على فرن.",
+    "p": "searching for a bakery"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وجاب عيش.",
+    "p": "a boy with bread"
+   },
+   {
+    "t": "رجع بسرعة.",
+    "p": "a boy home"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-water-bottle2",
+  "title": "اكتب اسمك على زجاجتك",
+  "cat": "تعليمي",
+  "emoji": "🚰",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old Egyptian girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "زجاجات المية اتلخبطت.",
+    "p": "mixed water bottles"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank bottles"
+   },
+   {
+    "t": "منة كتبت اسمها.",
+    "p": "a girl writing"
+   },
+   {
+    "t": "بقيت تعرف زجاجتها.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيمنع اللخبطة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-grandma-story2",
+  "title": "اطلب من جدتك حكاية",
+  "cat": "تعليمي",
+  "emoji": "👵",
+  "color": "#6d4c41",
+  "moral": "الحكاية بتعلّم",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان زهقان.",
+    "p": "a bored boy"
+   },
+   {
+    "t": "طلب من جدته حكاية.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "الجدة حكتله.",
+    "p": "a grandmother telling"
+   },
+   {
+    "t": "فادي اتعلم حاجة.",
+    "p": "a boy learning"
+   },
+   {
+    "t": "عرف إن الحكاية بتعلّم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-match2",
+  "title": "وصّل الشكل بصورته",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الوصل بيرتب",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما رسمت أشكال وحاجات.",
+    "p": "shapes and objects"
+   },
+   {
+    "t": "رنا وصلت الدايرة بالطبق.",
+    "p": "a circle and a plate"
+   },
+   {
+    "t": "وصلت المربع بالشباك.",
+    "p": "a square and a window"
+   },
+   {
+    "t": "خلصت كل الوصل.",
+    "p": "a finished sheet"
+   },
+   {
+    "t": "عرفت إن الوصل بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

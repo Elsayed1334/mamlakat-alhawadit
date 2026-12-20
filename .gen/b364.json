@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-sister2",
+  "title": "شيل طبق لأختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخته كانت شايلة طبق.",
+    "p": "a sister with a plate"
+   },
+   {
+    "t": "أمير فتحلها الباب.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "حطّت الطبق على السفرة.",
+    "p": "a plate on a table"
+   },
+   {
+    "t": "أخته شكرته.",
+    "p": "a sister thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-glue2",
+  "title": "متاخدش صمغ صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧴",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الاستخدام",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت صمغ زميلها.",
+    "p": "glue taken"
+   },
+   {
+    "t": "زميلها كان محتاجه.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الاستخدام.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-thanks2",
+  "title": "اعتذر لو نسيت تشكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#c62828",
+  "moral": "الشكر بيتقال",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد ساعد طارق.",
+    "p": "someone helping"
+   },
+   {
+    "t": "طارق نسي يشكره.",
+    "p": "a forgotten thanks"
+   },
+   {
+    "t": "رجع وقال: «شكراً، نسيت أشكرك»",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "اللي ساعده فرح.",
+    "p": "a helper happy"
+   },
+   {
+    "t": "عرف إن الشكر بيتقال.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-crayons-sister2",
+  "title": "شارك ألوانك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#ef6c00",
+  "moral": "الألوان بتكفي",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتلوّن.",
+    "p": "a girl colouring"
+   },
+   {
+    "t": "أختها عايزة ألوان.",
+    "p": "a sister asking"
+   },
+   {
+    "t": "هنا قالت: «خدي نصهم»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "لوّنوا الاتنين.",
+    "p": "two girls colouring"
+   },
+   {
+    "t": "عرفت إن الألوان بتكفي.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-brother2",
+  "title": "سلّم على أخو صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#00897b",
+  "moral": "السلام بيوسّع الصحبة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخوه كان قاعد.",
+    "p": "a brother sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "three boys talking"
+   },
+   {
+    "t": "عرف إن السلام بيوسّع الصحبة.",
+    "p": "boys smiling"
+   }
+  ]
+ }
+]

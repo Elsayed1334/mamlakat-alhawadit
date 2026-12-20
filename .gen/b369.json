@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-give-water-guest2",
+  "title": "قدّم مية للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "💧",
+  "color": "#3949ab",
+  "moral": "الضيافة بتبدأ بمية",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ضيف دخل البيت.",
+    "p": "a guest arriving"
+   },
+   {
+    "t": "أمير جابله كوباية مية.",
+    "p": "a boy bringing water"
+   },
+   {
+    "t": "الضيف شرب وشكره.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "talking together"
+   },
+   {
+    "t": "عرف إن الضيافة بتبدأ بمية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-seat-bus2",
+  "title": "متاخدش مكان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a bus",
+  "pages": [
+   {
+    "t": "طارق قعد في مكان صاحبه.",
+    "p": "a friend's seat"
+   },
+   {
+    "t": "صاحبه رجع.",
+    "p": "a friend returning"
+   },
+   {
+    "t": "طارق قام وقال: «آسف»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه قعد.",
+    "p": "a friend sitting"
+   },
+   {
+    "t": "عرف إن المكان لصاحبه.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-call2",
+  "title": "اعتذر لو نسيت تكلم حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الصلة",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى وعدت جارتها تكلمها.",
+    "p": "a promised call"
+   },
+   {
+    "t": "نسيت.",
+    "p": "a forgotten call"
+   },
+   {
+    "t": "كلمتها وقالت: «آسفة»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "اتكلموا كتير.",
+    "p": "a long call"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجّع الصلة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-snack-sister2",
+  "title": "شارك السناك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍪",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي جاب سناك.",
+    "p": "a snack"
+   },
+   {
+    "t": "أخته كانت جعانة.",
+    "p": "a hungry sister"
+   },
+   {
+    "t": "رامي قسمه.",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "two siblings eating"
+   },
+   {
+    "t": "عرف إن القليل بيتقسم.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-shop2",
+  "title": "سلّم على جارك في المحل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏪",
+  "color": "#00897b",
+  "moral": "السلام بيقرّب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير شاف جاره في المحل.",
+    "p": "a neighbor in a shop"
+   },
+   {
+    "t": "سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "اتكلموا شوية.",
+    "p": "a short chat"
+   },
+   {
+    "t": "بقوا أقرب.",
+    "p": "closer neighbors"
+   },
+   {
+    "t": "عرف إن السلام بيقرّب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

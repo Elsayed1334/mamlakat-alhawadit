@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-detergent2",
+  "title": "متبلاش المسحوق",
+  "cat": "أمان",
+  "emoji": "🧴",
+  "color": "#c62828",
+  "moral": "المسحوق مش للعب",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لقى مسحوق غسيل.",
+    "p": "washing powder"
+   },
+   {
+    "t": "كان هيفتحه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «ده خطر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير سابه.",
+    "p": "a boy leaving it"
+   },
+   {
+    "t": "عرف إن المسحوق مش للعب.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-ride-bike-street2",
+  "title": "متسوقش العجلة في الشارع",
+  "cat": "أمان",
+  "emoji": "🚲",
+  "color": "#455a64",
+  "moral": "الشارع للعربيات",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى كانت عايزة تسوق في الشارع.",
+    "p": "a bike on a street"
+   },
+   {
+    "t": "ماما قالت: «الشارع للعربيات»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى ساقت في المكان الواسع.",
+    "p": "a safe place"
+   },
+   {
+    "t": "استمتعت بأمان.",
+    "p": "a girl riding safely"
+   },
+   {
+    "t": "عرفت إن الشارع للعربيات.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-head-sun2",
+  "title": "غطي راسك من الشمس",
+  "cat": "صحة",
+  "emoji": "🧢",
+  "color": "#6a1b9a",
+  "moral": "الشمس بتحتاج وقاية",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان في الشمس كتير.",
+    "p": "long sun exposure"
+   },
+   {
+    "t": "حس بدوخة.",
+    "p": "dizzy"
+   },
+   {
+    "t": "لبس كاب وشرب مية.",
+    "p": "a cap and water"
+   },
+   {
+    "t": "حس أحسن.",
+    "p": "feeling better"
+   },
+   {
+    "t": "عرف إن الشمس بتحتاج وقاية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-school2",
+  "title": "خد مية معاك للمدرسة",
+  "cat": "صحة",
+  "emoji": "🚰",
+  "color": "#0277bd",
+  "moral": "المية بتمنع العطش",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at school",
+  "pages": [
+   {
+    "t": "نور نسيت زجاجة المية.",
+    "p": "a forgotten bottle"
+   },
+   {
+    "t": "عطشت في الفسحة.",
+    "p": "a thirsty break"
+   },
+   {
+    "t": "تانى يوم خدت مية.",
+    "p": "a bottle taken"
+   },
+   {
+    "t": "فضلت مرتاحة.",
+    "p": "a girl comfortable"
+   },
+   {
+    "t": "عرفت إن المية بتمنع العطش.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-fast2",
+  "title": "متاكلش بسرعة",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الأكل على مهلك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل بسرعة.",
+    "p": "eating fast"
+   },
+   {
+    "t": "حس بتقل في بطنه.",
+    "p": "a stomach ache"
+   },
+   {
+    "t": "ماما قالت: «كل على مهلك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أكل على مهله وارتاح.",
+    "p": "eating slowly"
+   },
+   {
+    "t": "عرف إن الأكل على مهلك أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

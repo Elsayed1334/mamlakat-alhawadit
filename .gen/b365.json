@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-paper-absorb2",
+  "title": "الورق بيشرب المية",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#0277bd",
+  "moral": "كل حاجة ليها امتصاص",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط ورقة في مية.",
+    "p": "paper in water"
+   },
+   {
+    "t": "الورقة ابتلّت.",
+    "p": "wet paper"
+   },
+   {
+    "t": "سأل: «الورقة ابتلّت إزاي؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الورق بيشرب المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الورق بيمتص.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-float2",
+  "title": "المسمار في المية",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من المية",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مسمار في كوباية مية.",
+    "p": "a nail in water"
+   },
+   {
+    "t": "قرّبت مغناطيس من برّه.",
+    "p": "a magnet outside"
+   },
+   {
+    "t": "المسمار اتحرك.",
+    "p": "a nail moving"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من السوائل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-two-cups2",
+  "title": "كوبايتين والنور",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "كل كوباية بتحني",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كوبايتين مية قدام النور.",
+    "p": "two water glasses"
+   },
+   {
+    "t": "النور اتكسر مرتين.",
+    "p": "light bent twice"
+   },
+   {
+    "t": "سألت: «اتكسر مرتين ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «كل كوباية بتحني النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل سطح بيحني النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-rice2",
+  "title": "العلبة والرز",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#6d4c41",
+  "moral": "الاهتزاز بيظهر",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط رز على علبة.",
+    "p": "rice on a box"
+   },
+   {
+    "t": "طق جنبها.",
+    "p": "tapping nearby"
+   },
+   {
+    "t": "الرز نط.",
+    "p": "rice jumping"
+   },
+   {
+    "t": "بابا قال: «الصوت اهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الاهتزاز بيظهر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-toy-light2",
+  "title": "اللعبة والظل",
+  "cat": "علم",
+  "emoji": "🧸",
+  "color": "#f9a825",
+  "moral": "الظل بيتحرك",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت لعبة قدام اللمبة.",
+    "p": "a toy in light"
+   },
+   {
+    "t": "الظل وقع على الحيطة.",
+    "p": "a shadow on a wall"
+   },
+   {
+    "t": "حرّكت اللعبة، الظل اتحرك.",
+    "p": "a moving shadow"
+   },
+   {
+    "t": "ماما قالت: «الظل بيتبع الحاجة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيتحرك مع الجسم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

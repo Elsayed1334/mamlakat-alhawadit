@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-week-days",
+  "title": "أيام الأسبوع",
+  "cat": "تعليمي",
+  "emoji": "📅",
+  "color": "#1565c0",
+  "moral": "الأيام بترتب الوقت",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت مش عارفة النهارده إيه.",
+    "p": "a girl confused about the day"
+   },
+   {
+    "t": "ماما علمتها أيام الأسبوع بالترتيب.",
+    "p": "a mother teaching days"
+   },
+   {
+    "t": "نور بقيت تعرف مين يوم المدرسة.",
+    "p": "a girl naming days"
+   },
+   {
+    "t": "بقت تجهز نفسها صح.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الأيام بترتب الوقت.",
+    "p": "a girl at home"
+   }
+  ]
+ },
+ {
+  "id": "know-emergency-number",
+  "title": "رقم الطوارئ",
+  "cat": "تعليمي",
+  "emoji": "🚑",
+  "color": "#c62828",
+  "moral": "رقم واحد بينجّي",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا سأل أمير: «تعرف رقم الطوارئ؟»",
+    "p": "a father asking"
+   },
+   {
+    "t": "أمير قال رقم غلط.",
+    "p": "a boy guessing"
+   },
+   {
+    "t": "بابا علمه الرقم الصح وقال: «ده للتعب الشديد بس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير حفظه ومش هيستخدمه في اللعب.",
+    "p": "a boy repeating a number"
+   },
+   {
+    "t": "عرف إن رقم واحد بينجّي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-menu",
+  "title": "اقرا المنيو",
+  "cat": "تعليمي",
+  "emoji": "📋",
+  "color": "#ef6c00",
+  "moral": "القراية بتخليك تختار",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a blue t-shirt, at a restaurant",
+  "pages": [
+   {
+    "t": "المطعم ادى منيو لتارك.",
+    "p": "a menu"
+   },
+   {
+    "t": "تارك مش عارف يقرا الأسماء.",
+    "p": "a boy looking at a menu"
+   },
+   {
+    "t": "بابا ساعده يقرا واحدة واحدة.",
+    "p": "a father reading a menu"
+   },
+   {
+    "t": "تارك اختار اللي عايزه بنفسه.",
+    "p": "a boy pointing at food"
+   },
+   {
+    "t": "عرف إن القراية بتخليه يختار.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sort-colors-toys",
+  "title": "رتّب ألعابك",
+  "cat": "تعليمي",
+  "emoji": "🧸",
+  "color": "#5e35b1",
+  "moral": "الترتيب بيسهل اللعب",
+  "chars": "a ten-year-old Egyptian girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "ألعاب منة كانت مبعترة في الأوضة.",
+    "p": "toys scattered"
+   },
+   {
+    "t": "مش لاقية اللعبة اللي عايزاها.",
+    "p": "a girl searching"
+   },
+   {
+    "t": "رتبت الألعاب بالألوان في صناديق.",
+    "p": "toys sorted by color"
+   },
+   {
+    "t": "بقت تلاقي أي لعبة بسرعة.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "عرفت إن الترتيب بيسهل اللعب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-directions-safe",
+  "title": "اسأل عن الطريق",
+  "cat": "تعليمي",
+  "emoji": "🧭",
+  "color": "#00897b",
+  "moral": "السؤال بيرجّعك للطريق",
+  "chars": "a nine-year-old Egyptian girl named Hana in a green dress, in a street",
+  "pages": [
+   {
+    "t": "هنا وبابا كانوا بيدوروا على عنوان.",
+    "p": "looking for an address"
+   },
+   {
+    "t": "الشوارع كانت متشابهة.",
+    "p": "similar streets"
+   },
+   {
+    "t": "بابا قال: «نسأل راجل في دكان»",
+    "p": "asking a shopkeeper"
+   },
+   {
+    "t": "الدكاني ورّاهم الطريق.",
+    "p": "a shopkeeper pointing"
+   },
+   {
+    "t": "عرفت إن السؤال بيرجّع للطريق.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

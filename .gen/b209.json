@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-sugar-melt-ice",
+  "title": "الملح والسكر والتلج",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "الملح بيسرّع أكتر",
+  "chars": "a ten-year-old Egyptian girl named Aya in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية حطت تلج في طبقين: واحد عليه ملح وواحد عليه سكر.",
+    "p": "ice with salt and sugar"
+   },
+   {
+    "t": "اللي عليه ملح داب أسرع.",
+    "p": "melting ice"
+   },
+   {
+    "t": "سألت: «الملح أسرع ليه؟»",
+    "p": "a girl watching ice"
+   },
+   {
+    "t": "بابا قال: «الملح بينزّل درجة التجمد أكتر من السكر»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن كل مادة ليها تأثير مختلف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "warm-water-glass-fog",
+  "title": "الكوباية السخنة",
+  "cat": "علم",
+  "emoji": "☕",
+  "color": "#ef6c00",
+  "moral": "البخار بيتكثف على البارد",
+  "chars": "a nine-year-old Egyptian boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط طبق بارد فوق كوباية شاي سخن.",
+    "p": "a cold plate over hot tea"
+   },
+   {
+    "t": "طلع نقط مية على الطبق.",
+    "p": "droplets on a plate"
+   },
+   {
+    "t": "سأل: «النقط دي منين؟»",
+    "p": "a boy looking at a plate"
+   },
+   {
+    "t": "بابا قال: «بخار الشاي بيتكثف على الطبق البارد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن البخار بيرجع مية على البارد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-paper-clip-hang",
+  "title": "المغناطيس والمشبك المعلّق",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتمسك من بعيد",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف لزق مشبك في مغناطيس وخلاّه يتدلى.",
+    "p": "a hanging clip"
+   },
+   {
+    "t": "قرّب مشبك تاني من تحت، اتعلق.",
+    "p": "a chain of clips"
+   },
+   {
+    "t": "سأل: «التاني اتعلق إزاي؟»",
+    "p": "a boy watching clips"
+   },
+   {
+    "t": "بابا قال: «المشبك الأول بقى مغناطيس صغير»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتنتقل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-mirror-maze",
+  "title": "المراية والزوايا",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "المراية بتلف النور",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة ولّعت كشاف على مراية بزاوية.",
+    "p": "a torch on a mirror"
+   },
+   {
+    "t": "النور انعكس على ناحية تانية.",
+    "p": "reflected light"
+   },
+   {
+    "t": "سألت: «النور لف ليه؟»",
+    "p": "a girl with a mirror"
+   },
+   {
+    "t": "ماما قالت: «المراية بتعكس النور بزاوية زي ما جه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الزاوية بتحدد اتجاه النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottles-water-levels",
+  "title": "الزجاجات والنغمات",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "المية بتوطّي النغمة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط مية بمستويات مختلفة في تلات زجاجات.",
+    "p": "bottles with water levels"
+   },
+   {
+    "t": "طق على كل واحدة، كل واحدة ليها نغمة.",
+    "p": "tapping bottles"
+   },
+   {
+    "t": "سأل: «النغمات مختلفة ليه؟»",
+    "p": "a boy listening"
+   },
+   {
+    "t": "بابا قال: «المية بتغير حجم الهوا اللي بيرن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن المستوى بيغير النغمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

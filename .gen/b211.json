@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-cream-melt",
+  "title": "الآيس كريم والسخونة",
+  "cat": "علم",
+  "emoji": "🍦",
+  "color": "#f9a825",
+  "moral": "السخونة بتحوّل الجامد لسايل",
+  "chars": "a nine-year-old Egyptian girl named Aya in a green dress, at home",
+  "pages": [
+   {
+    "t": "آية سابت الآيس كريم على الترابيزة.",
+    "p": "ice cream on a table"
+   },
+   {
+    "t": "بعد شوية بقى سايل.",
+    "p": "melted ice cream"
+   },
+   {
+    "t": "سألت: «بقى سايل ليه؟»",
+    "p": "a girl looking at ice cream"
+   },
+   {
+    "t": "ماما قالت: «حرارة الأوضة بتسيحه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغير الحالة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sand-water-hold",
+  "title": "الرمل والمية",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#6d4c41",
+  "moral": "الرمل بيمسك المية",
+  "chars": "a ten-year-old Egyptian boy named Sherif in a green t-shirt, at a beach",
+  "pages": [
+   {
+    "t": "شريف حط مية على رمل وحطها على طبق فاضي.",
+    "p": "water on sand"
+   },
+   {
+    "t": "مية الرمل فضلت متمسكة مش جارية.",
+    "p": "wet sand holding water"
+   },
+   {
+    "t": "سأل: «المية مسكت في الرمل ليه؟»",
+    "p": "a boy touching sand"
+   },
+   {
+    "t": "بابا قال: «حبيبات الرمل بتشيل المية بينها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الرمل بيشيل مية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bottle-cap-float",
+  "title": "غطا الزجاجة والطفو",
+  "cat": "علم",
+  "emoji": "🔘",
+  "color": "#0277bd",
+  "moral": "الشكل بيساعد الطفو",
+  "chars": "a nine-year-old Egyptian girl named Menna in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطت غطا زجاجة بوشه لفوق في مية، عايم.",
+    "p": "a floating bottle cap"
+   },
+   {
+    "t": "حطته بالجنب، غطس.",
+    "p": "a sinking cap"
+   },
+   {
+    "t": "سألت: «مرة عايم ومرة غطس ليه؟»",
+    "p": "a girl watching a cap"
+   },
+   {
+    "t": "ماما قالت: «الوش الواسع بيحمل أكتر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الوضع بيغير الطفو.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cardboard-bend",
+  "title": "الكرتون والثني",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#c62828",
+  "moral": "الطبقات بتقوّي",
+  "chars": "a ten-year-old Egyptian boy named Nader in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر ثنى كرتون رقيق بسهولة.",
+    "p": "a thin cardboard bending"
+   },
+   {
+    "t": "جرب كرتون بطبقتين، كان أصعب.",
+    "p": "a thicker cardboard"
+   },
+   {
+    "t": "سأل: «التاني أصعب ليه؟»",
+    "p": "a boy holding cardboard"
+   },
+   {
+    "t": "بابا قال: «الطبقات الزيادة بتدّي قوة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن التركيب بيدّي قوة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "spoon-shine-light",
+  "title": "المعلقة اللامعة",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#ef6c00",
+  "moral": "اللمعة بتعكس النور",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا شافت نقطة نور على الحيطة جاية من معلقة.",
+    "p": "a light spot from a spoon"
+   },
+   {
+    "t": "لما حرّكت المعلقة، النقطة اتحركت.",
+    "p": "a moving light spot"
+   },
+   {
+    "t": "سألت: «النقطة دي إيه؟»",
+    "p": "a girl with a spoon"
+   },
+   {
+    "t": "بابا قال: «المعلقة اللامعة بتعكس نور اللمبة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الأسطح اللامعة بتعكس النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

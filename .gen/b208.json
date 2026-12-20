@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-neighbor-garden",
+  "title": "ساعد الجار في الجنينة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌿",
+  "color": "#2e7d32",
+  "moral": "المساعدة بتبني الجيرة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "جارهم كان بيسقي زرع الجنينة لوحده.",
+    "p": "a neighbor watering plants"
+   },
+   {
+    "t": "الخرطوم كان تقيل عليه.",
+    "p": "a heavy hose"
+   },
+   {
+    "t": "أمير قال: «أشيل الخرطوم معاك»",
+    "p": "a boy helping a neighbor"
+   },
+   {
+    "t": "خلصوا السقي بسرعة.",
+    "p": "a watered garden"
+   },
+   {
+    "t": "عرف إن المساعدة بتبني الجيرة.",
+    "p": "a boy smiling with his neighbor"
+   }
+  ]
+ },
+ {
+  "id": "dont-snatch-phone",
+  "title": "متاخدش موبايل حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#6a1b9a",
+  "moral": "حاجات الناس ليها إذن",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت موبايل بابا من غير ما تسأل.",
+    "p": "a girl taking a phone"
+   },
+   {
+    "t": "بابا دوّر عليه وقلق.",
+    "p": "a worried father"
+   },
+   {
+    "t": "سلمى رجّعته وقالت: «آسفة، كان لازم أستأذن»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "بابا قال: «لو عايزة حاجة، اسألي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن حاجات الناس ليها إذن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-promise",
+  "title": "اعتذر لو نسيت وعد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗓️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجع الثقة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق وعد صاحبه يجيب له الكتاب ونسي.",
+    "p": "a boy who forgot"
+   },
+   {
+    "t": "صاحبه استنى ومافيش حاجة.",
+    "p": "a waiting friend"
+   },
+   {
+    "t": "طارق قال: «آسف نسيت، هجيبه بكرة الصبح»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "جابه الصبح ووفى.",
+    "p": "a book delivered"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجع الثقة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-hat-sun",
+  "title": "شارك القبعة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧢",
+  "color": "#f9a825",
+  "moral": "الشمس بتحتاج غطا",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a park",
+  "pages": [
+   {
+    "t": "رامي كان لابس قبعة والشمس قوية.",
+    "p": "a boy with a hat"
+   },
+   {
+    "t": "صاحبه كان من غير قبعة ووشه احمر.",
+    "p": "a friend without a hat"
+   },
+   {
+    "t": "رامي قال: «خد القبعة شوية»",
+    "p": "a boy sharing a hat"
+   },
+   {
+    "t": "تبادلوها وفضلوا في الضل.",
+    "p": "two boys in shade"
+   },
+   {
+    "t": "عرف إن الشمس بتحتاج غطا.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-father-home",
+  "title": "استقبل بابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "الاستقبال بيفرح اللي راجع",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "بابا رجع من الشغل تعبان.",
+    "p": "a tired father arriving"
+   },
+   {
+    "t": "هنا كانت بتلعب ومش واخدة بالها.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "هنا قامت وقالت: «حمد لله على السلامة يا بابا»",
+    "p": "a girl greeting her father"
+   },
+   {
+    "t": "بابا ابتسم وحس إنه في بيته.",
+    "p": "a father smiling"
+   },
+   {
+    "t": "عرفت إن الاستقبال بيفرح اللي راجع.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

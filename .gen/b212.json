@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-grandma-walk",
+  "title": "ساعد جدتك تمشي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#3949ab",
+  "moral": "الإيد بتسند",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "ستها كانت بتمشي بصعوبة على الرصيف.",
+    "p": "an old lady walking"
+   },
+   {
+    "t": "الرصيف كان عالي شوية.",
+    "p": "a high curb"
+   },
+   {
+    "t": "سلمى قالت: «امسكي إيدي يا تيتة»",
+    "p": "a girl helping her grandmother"
+   },
+   {
+    "t": "عدّوا الرصيف بأمان.",
+    "p": "a grandmother and girl walking"
+   },
+   {
+    "t": "عرفت إن الإيد بتسند.",
+    "p": "a girl smiling with her grandmother"
+   }
+  ]
+ },
+ {
+  "id": "dont-mock-accent",
+  "title": "متضحكش على لهجة حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#6a1b9a",
+  "moral": "الكل بيتكلم بطريقته",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل جديد كان بيتكلم بلهجة مختلفة.",
+    "p": "a new classmate speaking"
+   },
+   {
+    "t": "بعض التلامذة ضحكوا على لهجته.",
+    "p": "children laughing"
+   },
+   {
+    "t": "طارق قال: «كل واحد بيتكلم بطريقته»",
+    "p": "a boy defending"
+   },
+   {
+    "t": "الزميل حس إنه مرتاح وقعد معاهم.",
+    "p": "a happy classmate"
+   },
+   {
+    "t": "عرف إن الكل بيتكلم بطريقته.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-thanks-teacher-end",
+  "title": "اشكر معلمتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎓",
+  "color": "#00897b",
+  "moral": "الشكر بيسيب أثر حلو",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "آخر اليوم المعلمة كانت تعبانة.",
+    "p": "a tired teacher"
+   },
+   {
+    "t": "هنا قالت: «شكراً يا أبلة على اليوم»",
+    "p": "a girl thanking a teacher"
+   },
+   {
+    "t": "المعلمة ابتسمت وقالت: «ربنا يخليكي»",
+    "p": "a teacher smiling"
+   },
+   {
+    "t": "اليوم خلص وهو أحلى.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الشكر بيسيب أثر حلو.",
+    "p": "a girl in class"
+   }
+  ]
+ },
+ {
+  "id": "share-pen-classmate",
+  "title": "شارك قلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#ef6c00",
+  "moral": "أداة صغيرة بتنجّي موقف",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل رامي قلمه خلص في الامتحان.",
+    "p": "a classmate without a pen"
+   },
+   {
+    "t": "كان قلق ومش عارف يعمل إيه.",
+    "p": "a worried classmate"
+   },
+   {
+    "t": "رامي قال: «خد القلم التاني»",
+    "p": "a boy lending a pen"
+   },
+   {
+    "t": "الزميل كمّل الامتحان.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "عرف إن أداة صغيرة بتنجّي موقف.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-door-quiet",
+  "title": "اقفل الباب بهدوء",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "الصوت بيفرق في البيت",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيقفل الباب بعنف.",
+    "p": "a door slamming"
+   },
+   {
+    "t": "أخوه الصغير كان نايم وصحي.",
+    "p": "a baby waking"
+   },
+   {
+    "t": "ماما قالت: «اقفل الباب بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "فادي بقى يقفل الباب بشويش.",
+    "p": "a boy closing a door quietly"
+   },
+   {
+    "t": "عرفت إن الصوت بيفرق في البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

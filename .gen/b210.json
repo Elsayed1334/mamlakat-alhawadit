@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-jump-bed",
+  "title": "متنتطش على السرير",
+  "cat": "أمان",
+  "emoji": "🛏️",
+  "color": "#c62828",
+  "moral": "السرير مش ملعب",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بينط على السرير.",
+    "p": "a boy jumping on a bed"
+   },
+   {
+    "t": "اتزحلق وكاد يخبط في الحيطة.",
+    "p": "a boy slipping"
+   },
+   {
+    "t": "ماما قالت: «السرير مش ملعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير نزل وقعد يلعب على الأرض.",
+    "p": "a boy playing on the floor"
+   },
+   {
+    "t": "عرف إن لكل حاجة استخدامها.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-cleaner",
+  "title": "مواد التنضيف",
+  "cat": "أمان",
+  "emoji": "🧴",
+  "color": "#455a64",
+  "moral": "مواد التنضيف مش للعب",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى لقيت زجاجة منضف تحت الحوض.",
+    "p": "a cleaner bottle"
+   },
+   {
+    "t": "كانت عايزة تفتحها وتشمها.",
+    "p": "a girl reaching for a bottle"
+   },
+   {
+    "t": "ماما قالت: «المواد دي سامة، متتلمسش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى سابتها وبلغت ماما.",
+    "p": "a girl telling her mother"
+   },
+   {
+    "t": "عرفت إن مواد التنضيف مش للعب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "eat-breakfast-school",
+  "title": "فطار قبل المدرسة",
+  "cat": "صحة",
+  "emoji": "🍳",
+  "color": "#f9a825",
+  "moral": "الفطار بيشغّل اليوم",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خرج من غير فطار.",
+    "p": "a boy leaving without breakfast"
+   },
+   {
+    "t": "في الحصة التانية حس إنه مش قادر يركز.",
+    "p": "a tired boy in class"
+   },
+   {
+    "t": "ماما قالت: «الفطار قبل المدرسة مش اختياري»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طارق بقى يفطر كل يوم.",
+    "p": "a boy eating breakfast"
+   },
+   {
+    "t": "عرف إن الفطار بيشغّل اليوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-head-cold",
+  "title": "غطي راسك في البرد",
+  "cat": "صحة",
+  "emoji": "🧣",
+  "color": "#0277bd",
+  "moral": "الدفا بيبدأ من الراس",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور خرجت في برد شديد من غير غطا.",
+    "p": "a girl in cold weather"
+   },
+   {
+    "t": "ودنيها وجعتها وحسّت ببرد.",
+    "p": "cold ears"
+   },
+   {
+    "t": "ماما قالت: «غطي راسك وودنيك في البرد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور لبست الطاقية ودفيت.",
+    "p": "a girl with a hat"
+   },
+   {
+    "t": "عرفت إن الدفا بيبدأ من الراس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-put-hand-window-car",
+  "title": "إيدك من الشباك",
+  "cat": "أمان",
+  "emoji": "🚗",
+  "color": "#6a1b9a",
+  "moral": "الشباك مش مكان للإيد",
+  "chars": "a ten-year-old Egyptian boy named Rami in a white t-shirt, in a car",
+  "pages": [
+   {
+    "t": "رامي حط إيده من شباك العربية.",
+    "p": "a hand out of a car window"
+   },
+   {
+    "t": "عربية عدت قريبة جداً.",
+    "p": "a passing car"
+   },
+   {
+    "t": "بابا قال: «متطلعش إيدك من الشباك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رامي سحب إيده وقفل الشباك.",
+    "p": "a boy closing a window"
+   },
+   {
+    "t": "عرف إن الإيد بره خطر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ }
+]

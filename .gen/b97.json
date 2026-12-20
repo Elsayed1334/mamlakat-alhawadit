@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ink-water-spread",
+  "title": "الحبر في المية",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#1565c0",
+  "moral": "الحبر بيسيح في المية عشان الاتنين سايلين",
+  "chars": "a nine-year-old Egyptian boy named Adel in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "عادل حط نقطة حبر في كوباية مية.",
+    "p": "a drop of ink falling into a glass of water"
+   },
+   {
+    "t": "الحبر عمل خيوط زرقا واتنشر في المية لوحده.",
+    "p": "ink spreading in water"
+   },
+   {
+    "t": "سأل: «هو الحبر بيسيح لوحده ليه؟»",
+    "p": "a boy looking closely at a glass"
+   },
+   {
+    "t": "بابا قال: «الحبر والمية سايلين، فبيختلطوا من غير تقليب»",
+    "p": "a father explaining liquids"
+   },
+   {
+    "t": "عرف إن السوايل بتختلط مع بعضها لوحدها.",
+    "p": "a boy smiling at blue water"
+   }
+  ]
+ },
+ {
+  "id": "candle-needs-air",
+  "title": "الشمعة والكوباية",
+  "cat": "علم",
+  "emoji": "🕯️",
+  "color": "#f9a825",
+  "moral": "النار محتاجة هوا عشان تفضل شغالة",
+  "chars": "a ten-year-old Egyptian girl named Hoda in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هدى ولّعت شمعة وحطّت فوقها كوباية.",
+    "p": "a glass cup over a lit candle"
+   },
+   {
+    "t": "بعد شوية الشمعة طفيت والكوباية بقى فيها بخار.",
+    "p": "a candle going out inside a glass"
+   },
+   {
+    "t": "سألت: «هي الشمعة طفيت ليه؟»",
+    "p": "a girl looking at a glass"
+   },
+   {
+    "t": "بابا قال: «الشمعة بتاخد هوا، ولما الهوا خلص طفيت»",
+    "p": "a father explaining air and fire"
+   },
+   {
+    "t": "عرفت إن النار محتاجة هوا عشان تفضل شغالة.",
+    "p": "a girl smiling at a candle"
+   }
+  ]
+ },
+ {
+  "id": "ice-cube-float",
+  "title": "التلج بيعوم",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0097a7",
+  "moral": "التلج أخف من المية عشان بيعوم",
+  "chars": "an eight-year-old Egyptian boy named Sameh in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "سامح حط مكعب تلج في كوباية مية.",
+    "p": "an ice cube dropping into a glass"
+   },
+   {
+    "t": "التلج عوم فوق المية ومغطسش.",
+    "p": "an ice cube floating in a glass"
+   },
+   {
+    "t": "سأل: «هو التلج بيعوم ليه؟»",
+    "p": "a boy looking at a glass"
+   },
+   {
+    "t": "ماما قالت: «التلج أخف من المية، عشان كده بيعوم»",
+    "p": "a mother explaining ice"
+   },
+   {
+    "t": "عرف إن الحاجة الأخف بتعوم فوق الأتقل.",
+    "p": "a boy smiling at a floating ice cube"
+   }
+  ]
+ },
+ {
+  "id": "ruler-vibrate",
+  "title": "المسطرة بتطن",
+  "cat": "علم",
+  "emoji": "📏",
+  "color": "#7b1fa2",
+  "moral": "الاهتزاز بيعمل صوت",
+  "chars": "a nine-year-old Egyptian girl named Basma in a green dress, at school",
+  "pages": [
+   {
+    "t": "بسمة حطّت المسطرة على طرف الترابيزة وضربتها.",
+    "p": "a ruler held on a table edge"
+   },
+   {
+    "t": "المسطرة اهتزت وطلعت صوت طنين.",
+    "p": "a vibrating ruler"
+   },
+   {
+    "t": "قصّرت المسطرة، والصوت بقى أرفع.",
+    "p": "a shorter ruler on a table"
+   },
+   {
+    "t": "المعلمة قالت: «الاهتزاز بيعمل صوت، ولما تقصر يبقى أسرع»",
+    "p": "a teacher explaining sound"
+   },
+   {
+    "t": "عرفت إن الصوت جاي من الاهتزاز مش من المسطرة نفسها.",
+    "p": "a girl smiling with a ruler"
+   }
+  ]
+ },
+ {
+  "id": "shadow-sun-clock",
+  "title": "الظل بيقول الوقت",
+  "cat": "علم",
+  "emoji": "☀️",
+  "color": "#ef6c00",
+  "moral": "مكان الظل بيتغيّر مع حركة الشمس",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "طارق غرز عصاية في الأرض ورسم مكان ظلها الصبح.",
+    "p": "a stick in the ground with a shadow"
+   },
+   {
+    "t": "بعد شوية الشمس اتحركت والظل اتحرك بعيد.",
+    "p": "a moving shadow on the ground"
+   },
+   {
+    "t": "سأل: «الظل بيتحرك ليه؟»",
+    "p": "a boy looking at a shadow"
+   },
+   {
+    "t": "بابا قال: «الشمس بتمشي في السما، فمكان الظل بيتغير»",
+    "p": "a father explaining the sun"
+   },
+   {
+    "t": "عرف إن الظل بيلف مع الشمس زي ساعة.",
+    "p": "a boy smiling at a stick and shadow"
+   }
+  ]
+ }
+]

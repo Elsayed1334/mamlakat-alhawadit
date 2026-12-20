@@ -1,0 +1,161 @@
+[
+ {
+  "id": "lend-umbrella",
+  "title": "الشمسية",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#3949ab",
+  "moral": "اللي بتسلفه بيرجع لك",
+  "chars": "a nine-year-old Egyptian girl named Salma in a pink dress, at school",
+  "pages": [
+   {
+    "t": "سلمى شافت زميلتها واقفة في الشمس مستنية أهلها.",
+    "p": "a girl standing in the sun at a school gate"
+   },
+   {
+    "t": "السماء كانت صافية والشمس قوية جداً.",
+    "p": "a bright hot sun over a school yard"
+   },
+   {
+    "t": "سلمى قالت: «خدي شمسيتي لحد ما ييجي بابا»",
+    "b": "خديها",
+    "p": "a girl handing an umbrella to a classmate"
+   },
+   {
+    "t": "الزميلة استنت تحت الشمسية والشمس مش لمساها.",
+    "p": "a girl waiting under an umbrella"
+   },
+   {
+    "t": "تاني يوم رجّعت الشمسية ومعاها وردة، وعرفت سلمى إن اللي بتسلفه بيرجع لها.",
+    "p": "a girl giving back an umbrella with a flower"
+   }
+  ]
+ },
+ {
+  "id": "wait-turn-elevator",
+  "title": "الدور في الأسانسير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛗",
+  "color": "#455a64",
+  "moral": "الدور بيخلي الكل يوصل",
+  "chars": "an eight-year-old Egyptian boy named Youssef in a green t-shirt, in a building lobby",
+  "pages": [
+   {
+    "t": "يوسف جري على الأسانسير عشان يلحق قبل الناس.",
+    "p": "a boy running toward an elevator"
+   },
+   {
+    "t": "لقي عجوز واقف مستني، وواحد شايل شنط كتير.",
+    "p": "an old man and a man with bags waiting"
+   },
+   {
+    "t": "يوسف وقف ورا الناس وقال: «اتفضلوا أنتم الأول»",
+    "b": "اتفضل",
+    "p": "a boy stepping back at an elevator door"
+   },
+   {
+    "t": "الكل دخل والأسانسير وسع الكل بهدوء.",
+    "p": "people inside an elevator smiling"
+   },
+   {
+    "t": "يوسف وصل متأخر شوية بس مبسوط، وعرف إن الدور بيخلي الكل يوصل.",
+    "p": "a boy walking into a classroom"
+   }
+  ]
+ },
+ {
+  "id": "donate-old-clothes",
+  "title": "الهدوم القديمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#00897b",
+  "moral": "حاجتك اللي مش محتاجها تنفع غيرك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a light blue dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتفصص الدولاب وطلعت هدوم صغيرة عليها.",
+    "p": "a girl emptying a wardrobe"
+   },
+   {
+    "t": "ماما قالت: «الهدوم دي مش بتقعدلك، في ناس محتاجاها»",
+    "p": "a mother holding folded clothes"
+   },
+   {
+    "t": "نور غسلت الهدوم وكويتها وحطتها في كيس نظيف.",
+    "p": "a girl folding clean clothes in a bag"
+   },
+   {
+    "t": "الأسرة ودت الكيس للجمعية، وطفلة لبست الفستان وضحكت.",
+    "p": "a little girl wearing a dress and laughing"
+   },
+   {
+    "t": "نور عرفت إن حاجتها اللي مش محتاجاها بتنفع غيرها.",
+    "p": "a girl smiling at an empty wardrobe shelf"
+   }
+  ]
+ },
+ {
+  "id": "call-before-visit",
+  "title": "اتصل قبل ما تزور",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#6a1b9a",
+  "moral": "الزيارة من غير ميعاد بتتعب حد",
+  "chars": "a nine-year-old Egyptian boy named Karim in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "كريم قرر يزور صاحبه من غير ما يقول له.",
+    "p": "a boy walking to a friend's house"
+   },
+   {
+    "t": "خبط الباب كتير، وصاحب كريم كان نايم بعد شغل طويل.",
+    "p": "a boy knocking on a door"
+   },
+   {
+    "t": "صاحب كريم فتح بعينين تعبانة وقال: «مكنتش أعرف إنك جاي»",
+    "b": "ميعاد؟",
+    "p": "a tired man opening a door"
+   },
+   {
+    "t": "كريم اعتذر ورجع، وتاني يوم اتصل الأول وسأل: «أقدر أجي؟»",
+    "p": "a boy calling on a phone at home"
+   },
+   {
+    "t": "صاحب كريم قال أهلاً وفرح، وعرف كريم إن الزيارة ليها ميعاد.",
+    "p": "two friends sitting and talking"
+   }
+  ]
+ },
+ {
+  "id": "thank-bus-driver",
+  "title": "اشكر السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#ef6c00",
+  "moral": "كلمة شكر بتفرّح اللي بيخدمك",
+  "chars": "an eight-year-old Egyptian girl named Aya in a red dress, on a school bus",
+  "pages": [
+   {
+    "t": "آية كانت بتركب الباص كل يوم ومحدش بيقول حاجة للسواق.",
+    "p": "children getting off a school bus"
+   },
+   {
+    "t": "السواق عم رجب كان بيستنى الأطفال كلهم يعدّوا.",
+    "p": "a bus driver waiting at the door"
+   },
+   {
+    "t": "آية قالت وهو نازلة: «شكراً يا عم رجب»",
+    "b": "شكراً!",
+    "p": "a girl thanking a bus driver"
+   },
+   {
+    "t": "عم رجب ابتسم وقال: «ربنا يخليكي، أنا مبسوط إني بوصلّكم»",
+    "p": "a smiling bus driver"
+   },
+   {
+    "t": "باقي الأطفال بقوا بيشكروه، وعرفت آية إن كلمة شكر بتفرّح اللي بيخدمها.",
+    "p": "children waving at a bus"
+   }
+  ]
+ }
+]

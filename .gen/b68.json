@@ -1,0 +1,163 @@
+[
+ {
+  "id": "respect-opinion",
+  "title": "رأيك ورأيي",
+  "cat": "قيم وأخلاق",
+  "emoji": "💭",
+  "color": "#5e35b1",
+  "moral": "الاختلاف في الرأي مش خناقة",
+  "chars": "a nine-year-old Egyptian boy named Monzer in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "منذر وصاحبه اختلفوا على أفضل لعبة في الفسحة.",
+    "p": "two boys talking in a schoolyard"
+   },
+   {
+    "t": "منذر قال: «كلامك غلط» وزعل صاحبه ومشي.",
+    "p": "a boy walking away looking upset"
+   },
+   {
+    "t": "المعلمة قالت: «تقدر تقول رأيك من غير ما تقول إنه غلط»",
+    "b": "رأيك مش غلطه",
+    "p": "a teacher talking to a boy in a classroom"
+   },
+   {
+    "t": "منذر راح قال: «أنا بحب لعبة تانية، إنت حر»",
+    "p": "two boys talking calmly in a schoolyard"
+   },
+   {
+    "t": "لعبوا الاتنين، وعرف إن الاختلاف مش خناقة.",
+    "p": "two boys playing together in a schoolyard"
+   }
+  ]
+ },
+ {
+  "id": "wait-slow-sibling",
+  "title": "استنى أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#00838f",
+  "moral": "الاستنى شوية بيسند اللي معاك",
+  "chars": "an eight-year-old Egyptian girl named Farah in a yellow dress, walking with her little brother",
+  "pages": [
+   {
+    "t": "فرح كانت بتمشي بسرعة وأخوها الصغير بيفضل ورا.",
+    "p": "a girl walking fast ahead of her little brother"
+   },
+   {
+    "t": "أخوها قعد على الرصيف وقال: «إنتِ بتسيبيني»",
+    "b": "بتسيبيني",
+    "p": "a small boy sitting on a pavement"
+   },
+   {
+    "t": "فرح رجعت له وقالت: «تعالى نمشي مع بعض»",
+    "p": "a girl going back to her little brother"
+   },
+   {
+    "t": "مشيت على قد خطواته لحد ما وصلوا.",
+    "p": "a girl walking slowly with her little brother"
+   },
+   {
+    "t": "عرفت إن الاستنى مش تضييع وقت، ده مساندة.",
+    "p": "a brother and sister walking hand in hand"
+   }
+  ]
+ },
+ {
+  "id": "quiet-baby-sleep",
+  "title": "البيبي نايم",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤫",
+  "color": "#6a1b9a",
+  "moral": "الهدوء وقت نوم البيبي رحمة لأمه",
+  "chars": "an eight-year-old Egyptian boy named Iyad in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "إياد كان بيلعب ويصرخ في الصالة والبيبي نايم.",
+    "p": "a boy shouting in a living room"
+   },
+   {
+    "t": "البيبي صحى وعيّط، وماما تعبت وهي بتحاول تنيمه تاني.",
+    "p": "a mother holding a crying baby"
+   },
+   {
+    "t": "ماما قالت: «لو سمحت، اهدى شوية لحد ما ينام»",
+    "b": "اهدی شوية",
+    "p": "a mother talking to her son at home"
+   },
+   {
+    "t": "إياد خد لعبه في أوضته ولعب بهدوء.",
+    "p": "a boy playing quietly in his room"
+   },
+   {
+    "t": "البيبي نام، وعرف إن هدوءه بيساعد أمه.",
+    "p": "a baby sleeping peacefully at home"
+   }
+  ]
+ },
+ {
+  "id": "proud-of-effort",
+  "title": "افتخر بمجهودك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏅",
+  "color": "#f9a825",
+  "moral": "المجهود يستاهل فرح حتى لو الدرجة قليلة",
+  "chars": "a nine-year-old Egyptian girl named Heifa in a purple dress, at school and at home",
+  "pages": [
+   {
+    "t": "هيفاء ذاكرت كتير وجابت ١٢ من ٢٠.",
+    "p": "a girl holding a test paper at school"
+   },
+   {
+    "t": "قعدت زعلانة وقالت: «أنا فاشلة»",
+    "b": "أنا فاشلة",
+    "p": "a sad girl at home with a test paper"
+   },
+   {
+    "t": "بابا قال: «إنتِ ذاكرتي وحاولتي، والدرجة مش كل حاجة»",
+    "p": "a father talking with his daughter at home"
+   },
+   {
+    "t": "هيفاء بقت تشوف الغلطات وتصلحها.",
+    "p": "a girl correcting her test paper"
+   },
+   {
+    "t": "المرة الجاية جابت ١٦، وعرفت إن المجهود بيفتح الطريق.",
+    "p": "a girl smiling with a new test paper"
+   }
+  ]
+ },
+ {
+  "id": "ask-for-hug",
+  "title": "عايز حضن",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤗",
+  "color": "#c2185b",
+  "moral": "طلب الحضن مش ضعف، ده كلام",
+  "chars": "a six-year-old Egyptian boy named Tim in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "تيم كان زعلان من حاجة في المدرسة وقعد ساكت.",
+    "p": "a quiet boy sitting on a sofa at home"
+   },
+   {
+    "t": "ماما سألته: «عايز حاجة؟» فقال: «مش عارف»",
+    "b": "مش عارف",
+    "p": "a mother sitting beside her son"
+   },
+   {
+    "t": "بعد شوية قال: «عايز حضن»",
+    "b": "عايز حضن",
+    "p": "a boy talking to his mother"
+   },
+   {
+    "t": "ماما حضنته وقعدوا شوية سوا.",
+    "p": "a mother hugging her son on a sofa"
+   },
+   {
+    "t": "الزعل خف، وعرف إن طلب اللي محتاجه مش عيب.",
+    "p": "a boy smiling beside his mother"
+   }
+  ]
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "spider-web",
+  "title": "شبكة العنكبوت",
+  "cat": "علم",
+  "emoji": "🕸️",
+  "color": "#6d4c41",
+  "moral": "الحيوان الصغير بيعمل شغل عجيب",
+  "chars": "an eight-year-old Egyptian girl named Doaa in a green dress, on a home balcony",
+  "pages": [
+   {
+    "t": "دعاء شافت شبكة عنكبوت في ركن البلكونة.",
+    "p": "a spider web in a balcony corner"
+   },
+   {
+    "t": "بصت عليها من قريب ولقت خطوط مظبوطة زي الرسم.",
+    "p": "a girl looking closely at a spider web"
+   },
+   {
+    "t": "فيها حشرة صغيرة عالقة، والعنكبوت جاي.",
+    "b": "شوفوا",
+    "p": "an insect caught in a spider web"
+   },
+   {
+    "t": "بابا قال: «الشبكة دبقة ومتينة عشان تمسك الأكل»",
+    "p": "a father explaining a spider web"
+   },
+   {
+    "t": "عرفت إن الحاجة الصغيرة بتعمل شغل عجيب.",
+    "p": "a girl smiling at a spider web"
+   }
+  ]
+ },
+ {
+  "id": "moon-day",
+  "title": "القمر بالنهار",
+  "cat": "علم",
+  "emoji": "🌙",
+  "color": "#0277bd",
+  "moral": "القمر موجود بالنهار، إحنا بس مش بنبص",
+  "chars": "a seven-year-old Egyptian boy named Aws in a blue t-shirt, on a home rooftop",
+  "pages": [
+   {
+    "t": "أوس كان فاكر إن القمر بيطلع بالليل بس.",
+    "p": "a boy looking at the sky from a rooftop"
+   },
+   {
+    "t": "بابا قال: «بص على السما دلوقتي، في نص النهار»",
+    "b": "بص فوق",
+    "p": "a father pointing at the sky"
+   },
+   {
+    "t": "أوس شاف القمر باهت في السما الزرقا.",
+    "p": "a pale moon visible in the daytime sky"
+   },
+   {
+    "t": "بابا قال: «الشمس منوّرة، فالقمر بيبان باهت»",
+    "p": "a father explaining the daytime moon"
+   },
+   {
+    "t": "عرف إن القمر مش بيمشي، إحنا بس بنشوفه لما الضوء يسمح.",
+    "p": "a boy smiling at the sky"
+   }
+  ]
+ },
+ {
+  "id": "rainbow-prism",
+  "title": "قوس قزح في الكباية",
+  "cat": "علم",
+  "emoji": "🌈",
+  "color": "#c2185b",
+  "moral": "الضوء الأبيض فيه كل الألوان",
+  "chars": "an eight-year-old Egyptian girl named Raghad in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "رغد حطت كباية مية في الشمس جنب الشباك.",
+    "p": "a glass of water in sunlight on a windowsill"
+   },
+   {
+    "t": "على الحيط طلع شكل فيه ألوان.",
+    "p": "colours appearing on a wall"
+   },
+   {
+    "t": "صرخت: «في قوس قزح في الأوضة!»",
+    "b": "قوس قزح!",
+    "p": "a girl pointing at colours on a wall"
+   },
+   {
+    "t": "بابا قال: «المية بتفصّل الضوء لألوانه»",
+    "p": "a father explaining colours on a wall"
+   },
+   {
+    "t": "عرفت إن الضوء اللي شايفينه أبيض، جواه كل الألوان.",
+    "p": "a girl smiling at colours on a wall"
+   }
+  ]
+ },
+ {
+  "id": "stars-city",
+  "title": "النجوم في المدينة",
+  "cat": "علم",
+  "emoji": "✨",
+  "color": "#283593",
+  "moral": "الضوء الكتير بيخفي حاجات جميلة",
+  "chars": "a nine-year-old Egyptian boy named Amr in a grey t-shirt, on a roof in the city and in the desert",
+  "pages": [
+   {
+    "t": "عمرو كان بيبص على السما من السطح في المدينة ومش شايف نجوم كتير.",
+    "p": "a boy looking at a city sky at night"
+   },
+   {
+    "t": "في رحلة للصحرا، السما كانت مليانة نجوم.",
+    "p": "a sky full of stars over the desert"
+   },
+   {
+    "t": "عمرو سأل: «هي النجوم كانت فين؟»",
+    "b": "كانت فين؟",
+    "p": "a boy looking up at a starry sky"
+   },
+   {
+    "t": "بابا قال: «نور المدينة بيغطي النجوم الضعيفة»",
+    "p": "a father explaining city lights"
+   },
+   {
+    "t": "عرف إن الضوء الزيادة بيخفي حاجات جميلة موجودة.",
+    "p": "a boy lying on sand looking at stars"
+   }
+  ]
+ },
+ {
+  "id": "cold-glass-sweat",
+  "title": "الكباية بتعرق",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية في الهوا بتتحول نقط على الكباية الباردة",
+  "chars": "a seven-year-old Egyptian girl named Naglaa in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نجلاء شافت نقط مية على كباية العصير الساقعة.",
+    "p": "water drops on a cold glass"
+   },
+   {
+    "t": "قالت: «الكباية بتعرق!» وضحكت.",
+    "b": "بتعرق!",
+    "p": "a girl laughing at a cold glass"
+   },
+   {
+    "t": "بابا قال: «المية اللي في الهوا بتلمس الكباية الباردة وتتحول نقط»",
+    "p": "a father explaining water drops on a glass"
+   },
+   {
+    "t": "نجلاء مسحت الكباية ورجعت النقط تاني.",
+    "p": "a girl wiping a cold glass"
+   },
+   {
+    "t": "عرفت إن النقط جاية من الهوا مش من جوه الكباية.",
+    "p": "a girl looking at water drops on a glass"
+   }
+  ]
+ }
+]

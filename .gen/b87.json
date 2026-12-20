@@ -1,0 +1,162 @@
+[
+ {
+  "id": "spoon-mirror",
+  "title": "المعلقة المراية",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "الشكل المنحني بيغيّر الصورة",
+  "chars": "an eight-year-old Egyptian girl named Gihan in a purple dress, at home",
+  "pages": [
+   {
+    "t": "جيهان بصت في المعلقة المعدن من الناحية اللامعة.",
+    "p": "a girl looking at a metal spoon"
+   },
+   {
+    "t": "من ناحية، شكلها مقلوب؛ ومن الناحية التانية، مكبر.",
+    "b": "مقلوب!",
+    "p": "a reflection in a spoon"
+   },
+   {
+    "t": "سألت: «إزاي المعلقة بتعمل كده؟»",
+    "p": "a girl holding a spoon"
+   },
+   {
+    "t": "بابا قال: «السطح المنحني بيغيّر اتجاه الضوء»",
+    "p": "a father explaining a spoon reflection"
+   },
+   {
+    "t": "عرفت إن شكل السطح بيفرق في الصورة اللي بنشوفها.",
+    "p": "a girl smiling at a spoon"
+   }
+  ]
+ },
+ {
+  "id": "paper-fold-count",
+  "title": "اطوي الورقة",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#5e35b1",
+  "moral": "كل طوية بتضاعف الحجم",
+  "chars": "a nine-year-old Egyptian boy named Motasem in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "معتصم قرر يطوي ورقة أكتر ما يقدر.",
+    "p": "a boy folding a sheet of paper"
+   },
+   {
+    "t": "بعد ست طويات، الورقة بقت سميكة ومش قادرة تتطوى.",
+    "p": "thick folded paper on a table"
+   },
+   {
+    "t": "بابا قال: «كل طوية بتضاعف السمك، فبتكبر بسرعة»",
+    "b": "بتضاعف",
+    "p": "a father explaining paper folding"
+   },
+   {
+    "t": "معتصم حسب: سبع طويات = ١٢٨ طبقة.",
+    "p": "a boy counting paper layers"
+   },
+   {
+    "t": "عرف إن التضاعف بيكبر بسرعة أكتر من الجمع.",
+    "p": "a boy smiling at folded paper"
+   }
+  ]
+ },
+ {
+  "id": "rice-bottle-friction",
+  "title": "الرز بيمسك الزجاجة",
+  "cat": "علم",
+  "emoji": "🍚",
+  "color": "#00838f",
+  "moral": "الاحتكاك بيشيل أوزان",
+  "chars": "a nine-year-old Egyptian boy named Wael in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "وائل ملا زجاجة رز وغطاها.",
+    "p": "a bottle filled with rice"
+   },
+   {
+    "t": "دخل عود خشب في الرز وضغط عليه.",
+    "p": "a stick pushed into rice"
+   },
+   {
+    "t": "شال العود، والزجاجة طلعت معاه.",
+    "b": "طلعت!",
+    "p": "a bottle lifted by a stick"
+   },
+   {
+    "t": "بابا قال: «الرز بيمسك العود بالاحتكاك، فالوزن بيتشال»",
+    "p": "a father explaining friction"
+   },
+   {
+    "t": "عرف إن الاحتكاك قوة بتشيل حاجات تقيلة.",
+    "p": "a boy smiling with a rice bottle"
+   }
+  ]
+ },
+ {
+  "id": "coloured-shadow",
+  "title": "ظل ملون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#c2185b",
+  "moral": "الضوء الملون بيعمل ظل ملون",
+  "chars": "an eight-year-old Egyptian girl named Suad in a green dress, at home",
+  "pages": [
+   {
+    "t": "سعاد حطت كيس بلاستيك أحمر قدام لمبة.",
+    "p": "a red plastic sheet in front of a lamp"
+   },
+   {
+    "t": "الضوء اللي عدّى بقى أحمر، والظل على الحيط بقى ملون.",
+    "b": "أحمر!",
+    "p": "a coloured shadow on a wall"
+   },
+   {
+    "t": "جرّبت أزرق وأصفر، وكل مرة الظل بيتغير.",
+    "p": "coloured shadows on a wall"
+   },
+   {
+    "t": "بابا قال: «الكيس بيشيل بعض الألوان من الضوء»",
+    "p": "a father explaining coloured light"
+   },
+   {
+    "t": "عرفت إن الضوء الأبيض فيه ألوان، والفلتر بيختار منها.",
+    "p": "a girl smiling at a coloured shadow"
+   }
+  ]
+ },
+ {
+  "id": "steam-lid",
+  "title": "البخار على الغطا",
+  "cat": "علم",
+  "emoji": "🍲",
+  "color": "#0277bd",
+  "moral": "البخار مية، والمية بترجع للأكل",
+  "chars": "an eight-year-old Egyptian boy named Saeed in a grey t-shirt, in a home kitchen",
+  "pages": [
+   {
+    "t": "سعيد شاف نقط مية على غطا الحلة وهي بتغلي.",
+    "p": "water drops on a pot lid"
+   },
+   {
+    "t": "سأل: «المية دي جاية منين؟ هي الحلة مقفولة»",
+    "b": "منين؟",
+    "p": "a boy looking at a pot lid"
+   },
+   {
+    "t": "ماما قالت: «المية بتغلي وتبقى بخار، والبخار بيتكثف على الغطا»",
+    "p": "a mother explaining steam"
+   },
+   {
+    "t": "سعيد شاف البخار طالع من جنب الغطا.",
+    "p": "steam escaping from a pot"
+   },
+   {
+    "t": "عرف إن المية بتلف بين الحالة السايلة والبخار.",
+    "p": "a boy smiling in a kitchen"
+   }
+  ]
+ }
+]

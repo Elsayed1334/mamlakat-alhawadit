@@ -1,0 +1,162 @@
+[
+ {
+  "id": "clean-sink",
+  "title": "نضف الحوض",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#00838f",
+  "moral": "الحوض النضيف بيريّح اللي بعده",
+  "chars": "an eight-year-old Egyptian boy named Ramzy in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "رمزي كان بيغسل إيده ويسيب الصابون والمايحة في الحوض.",
+    "p": "a messy sink with soap and water"
+   },
+   {
+    "t": "الحوض بقى دبق واللي بعده بيتضايق.",
+    "p": "a sticky sink in a bathroom"
+   },
+   {
+    "t": "بابا قال: «خلّي الحوض زي ما لقيته»",
+    "b": "سيبه نضيف",
+    "p": "a father pointing at a sink"
+   },
+   {
+    "t": "رمزي بقى يفتح المية وينضف الحوض بعد ما يخلص.",
+    "p": "a boy rinsing a sink clean"
+   },
+   {
+    "t": "الحوض فضل نضيف، وعرف إن النضافة بعد الاستخدام جزء من الأدب.",
+    "p": "a clean bathroom sink"
+   }
+  ]
+ },
+ {
+  "id": "notes-for-absent-friend",
+  "title": "لصاحبك الغايب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#5e35b1",
+  "moral": "تفكيرك في حد غايب بيرجّعه قريب",
+  "chars": "a nine-year-old Egyptian girl named Shaimaa in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "صاحبة شيماء كانت غايبة عن المدرسة أسبوع.",
+    "p": "an empty chair in a classroom"
+   },
+   {
+    "t": "شيماء كانت بتاخد الدروس وتكمل عادي من غير ما تفتكرها.",
+    "p": "a girl writing in a classroom"
+   },
+   {
+    "t": "المعلمة قالت: «اكتبي لها الدروس اللي فاتت»",
+    "b": "اكتبيلها",
+    "p": "a teacher talking to a girl"
+   },
+   {
+    "t": "شيماء كتبت لها كل حاجة وحطتها في كشكول.",
+    "p": "a girl writing notes for a friend"
+   },
+   {
+    "t": "لما رجعت، فرحت جدًا، وعرفت إن التفكير في حد غايب بيرجّعه قريب.",
+    "p": "two girls talking in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "greet-parents-home",
+  "title": "رجعت البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#ef6c00",
+  "moral": "الرجوع بكلمة بيريّح البيت",
+  "chars": "an eight-year-old Egyptian boy named Bishoy in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بيشوي كان بيرجع من المدرسة ويدخل أوضته على طول.",
+    "p": "a boy walking straight to his room"
+   },
+   {
+    "t": "ماما كانت بتستنى تسمع صوته وتقلق لو اتأخر.",
+    "p": "a mother waiting by a window"
+   },
+   {
+    "t": "ماما قالت: «قول أنا جيت لما تدخل»",
+    "b": "أنا جيت",
+    "p": "a mother talking at home"
+   },
+   {
+    "t": "بيشوي بقى يدخل يقول «أنا جيت» ويحكي عن يومه.",
+    "p": "a boy greeting his mother at home"
+   },
+   {
+    "t": "البيت بقى أدفى، وعرف إن كلمة واحدة بتطمن أمه.",
+    "p": "a boy and his mother talking at home"
+   }
+  ]
+ },
+ {
+  "id": "bring-tissue-friend",
+  "title": "منديل لصاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧻",
+  "color": "#0277bd",
+  "moral": "حاجة صغيرة معاك بتنقذ موقف صاحبك",
+  "chars": "a seven-year-old Egyptian girl named Nargis in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "زميل نرجس عطس ومفيش عنده منديل.",
+    "p": "a boy sneezing without a tissue"
+   },
+   {
+    "t": "محدش في الفصل اداله حاجة، وده كان محرج.",
+    "p": "children looking at a boy in class"
+   },
+   {
+    "t": "نرجس طلّعت منديل من جيبها وقالت: «خد»",
+    "b": "خد",
+    "p": "a girl handing a tissue to a classmate"
+   },
+   {
+    "t": "بعد كده بقت تحط مناديل زيادة كل يوم.",
+    "p": "a girl with tissues in her pocket"
+   },
+   {
+    "t": "عرفت إن حاجة صغيرة معاك بتخدم غيرك.",
+    "p": "two children smiling in a classroom"
+   }
+  ]
+ },
+ {
+  "id": "wet-floor-careful",
+  "title": "الأرض المبلولة",
+  "cat": "أمان",
+  "emoji": "⚠️",
+  "color": "#c62828",
+  "moral": "علامة صغيرة بتمنع وقعة كبيرة",
+  "chars": "a seven-year-old Egyptian boy named Esmat in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "عاملة النضافة سيبت الأرض مبلولة في الممر.",
+    "p": "a wet hallway floor"
+   },
+   {
+    "t": "عصمت جري ودخل الممر واتزحلق وكاد يقع.",
+    "p": "a boy slipping on a wet floor"
+   },
+   {
+    "t": "ماما قالت: «لازم علامة تحذير على الأرض المبلولة»",
+    "b": "حط علامة",
+    "p": "a mother placing a warning sign"
+   },
+   {
+    "t": "عصمت بقى يحط العلامة لو شاف مية على الأرض.",
+    "p": "a boy placing a wet floor sign"
+   },
+   {
+    "t": "مبقى حد بيتزحلق، وعرف إن علامة صغيرة بتمنع وقعة كبيرة.",
+    "p": "a hallway with a warning sign"
+   }
+  ]
+ }
+]

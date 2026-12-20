@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-cup-uncle2",
+  "title": "قدّم كوباية لعمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☕",
+  "color": "#3949ab",
+  "moral": "الضيافة بتفرح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عم أمير كان تعبان.",
+    "p": "a tired uncle"
+   },
+   {
+    "t": "أمير جابله كوباية شاي.",
+    "p": "a boy bringing tea"
+   },
+   {
+    "t": "العم شكره.",
+    "p": "an uncle thanking"
+   },
+   {
+    "t": "ارتاح شوية.",
+    "p": "resting"
+   },
+   {
+    "t": "عرف إن الضيافة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-scissors2",
+  "title": "متاخدش مقص صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✂️",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الاستخدام",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت مقص زميلها.",
+    "p": "scissors taken"
+   },
+   {
+    "t": "زميلها كان محتاجه.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الاستخدام.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-line2",
+  "title": "اعتذر لو نسيت دورك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎭",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الشغل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق كان ليه دور في مسرحية.",
+    "p": "a play role"
+   },
+   {
+    "t": "نسي كلامه.",
+    "p": "a forgotten line"
+   },
+   {
+    "t": "اعتذر وفريقو ساعده.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "كمّلوا المسرحية.",
+    "p": "a finished play"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الشغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pencil-sister2",
+  "title": "شارك قلمك مع أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "القلم بيتقسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخت رامي مكانش عندها قلم.",
+    "p": "a sister without a pen"
+   },
+   {
+    "t": "رامي قال: «خدي قلمي»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "كتبت واجبها.",
+    "p": "a sister writing"
+   },
+   {
+    "t": "رجّعت القلم.",
+    "p": "a pen returned"
+   },
+   {
+    "t": "عرف إن القلم بيتقسم.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-aunt2",
+  "title": "سلّم على خالة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "خالته كانت قاعد.",
+    "p": "an aunt sitting"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الخالة رحبت بيه.",
+    "p": "an aunt welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

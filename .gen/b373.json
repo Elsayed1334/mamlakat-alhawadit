@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-toy-brother2",
+  "title": "شيل لعبة أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#3949ab",
+  "moral": "مساعدة صغيرة",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "أخو هنا كان شايل لعبة تقيلة.",
+    "p": "a brother with a heavy toy"
+   },
+   {
+    "t": "هنا ساعدته.",
+    "p": "a girl helping"
+   },
+   {
+    "t": "حطوها في مكانها.",
+    "p": "a toy in place"
+   },
+   {
+    "t": "أخوها شكرها.",
+    "p": "a brother thanking"
+   },
+   {
+    "t": "عرفت إن المساعدة الصغيرة بتفرح.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-pen-bag2",
+  "title": "متاخدش شنطة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد شنطة زميله.",
+    "p": "a bag taken"
+   },
+   {
+    "t": "زميله كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "رامي رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الحاجة بإذن.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-day2",
+  "title": "اعتذر لو نسيت ميعاد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📅",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الثقة",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان عنده ميعاد مع صاحبه.",
+    "p": "a meeting"
+   },
+   {
+    "t": "نسي وراح يلعب.",
+    "p": "a forgotten meeting"
+   },
+   {
+    "t": "اعتذر منه.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اتفقوا على ميعاد تاني.",
+    "p": "a new meeting"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الثقة.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-mirror-sister2",
+  "title": "شارك المراية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪞",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتنفع",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتسرّح شعرها.",
+    "p": "brushing hair"
+   },
+   {
+    "t": "أختها كانت مستعجلة.",
+    "p": "a rushed sister"
+   },
+   {
+    "t": "سلمى قالت: «خدي المراية»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أختها سرّحت شعرها.",
+    "p": "a sister brushing"
+   },
+   {
+    "t": "عرفت إن الحاجة بتنفع.",
+    "p": "two sisters smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-cousin2",
+  "title": "سلّم على ولد عم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#00897b",
+  "moral": "السلام بيوسّع الصحبة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "ولد عمه كان قاعد.",
+    "p": "a cousin sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "لعبوا تلاتة.",
+    "p": "three boys playing"
+   },
+   {
+    "t": "عرف إن السلام بيوسّع الصحبة.",
+    "p": "boys smiling"
+   }
+  ]
+ }
+]

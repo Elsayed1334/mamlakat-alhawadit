@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-book-uncle3",
+  "title": "شيل كتاب عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عم أمير كان شايل كتب.",
+    "p": "an uncle with books"
+   },
+   {
+    "t": "أمير شال نصهم.",
+    "p": "a boy carrying books"
+   },
+   {
+    "t": "وصلوا بسرعة.",
+    "p": "arriving faster"
+   },
+   {
+    "t": "العم شكره.",
+    "p": "an uncle thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-marker2",
+  "title": "متاخدش قلم ماركر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت ماركر زميلها.",
+    "p": "a marker taken"
+   },
+   {
+    "t": "زميلها كان بيستخدمه.",
+    "p": "a classmate using it"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-water2",
+  "title": "اعتذر لو نسيت تسقي الزرع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا نسيت تسقي الزرع.",
+    "p": "a forgotten plant"
+   },
+   {
+    "t": "الزرع داب.",
+    "p": "a wilting plant"
+   },
+   {
+    "t": "اعتذرت وسقته.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "الزرع رجع.",
+    "p": "a green plant"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيعوّض.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-neighbor3",
+  "title": "شارك لعبتك مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "جار رامي زاره.",
+    "p": "a neighbor visiting"
+   },
+   {
+    "t": "رامي كان بيلعب لوحده.",
+    "p": "a boy playing alone"
+   },
+   {
+    "t": "قال: «تعالى نلعب سوا»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two boys playing"
+   },
+   {
+    "t": "عرف إن اللعب بيكبر.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-neighbor3",
+  "title": "سلّم على جار صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيقرّب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جاره كان قاعد على الباب.",
+    "p": "a neighbor sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رحب بيه.",
+    "p": "a neighbor welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيقرّب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

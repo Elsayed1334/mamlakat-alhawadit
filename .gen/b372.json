@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-broken-plug2",
+  "title": "متحطش إيدك في فيشة مكسورة",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#c62828",
+  "moral": "الفيشة المكسورة خطر",
+  "chars": "a nine-year-old Egyptian boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف فيشة مكسورة.",
+    "p": "a broken plug"
+   },
+   {
+    "t": "كان هيلمسها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "بابا نده عليه.",
+    "p": "a father calling"
+   },
+   {
+    "t": "بابا صلّحها.",
+    "p": "a father fixing it"
+   },
+   {
+    "t": "عرف إن الفيشة المكسورة خطر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-door2",
+  "title": "متلعبش بالباب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "الباب بيخبط",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتفتح وتقفل الباب.",
+    "p": "playing with a door"
+   },
+   {
+    "t": "صباعها اتزنق.",
+    "p": "a pinched finger"
+   },
+   {
+    "t": "ماما حطتلها تلج.",
+    "p": "ice"
+   },
+   {
+    "t": "سلمى سابت الباب.",
+    "p": "a girl leaving the door"
+   },
+   {
+    "t": "عرفت إن الباب بيخبط.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-cloth2",
+  "title": "غطي الأكل بقماش",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأكل كان مكشوف.",
+    "p": "uncovered food"
+   },
+   {
+    "t": "ماما غطته بقماش.",
+    "p": "a cloth cover"
+   },
+   {
+    "t": "الأكل فضل نضيف.",
+    "p": "clean food"
+   },
+   {
+    "t": "أكلوا وهو مطمنين.",
+    "p": "eating safely"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-morning2",
+  "title": "اشرب مية الصبح",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتبدأ اليوم",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور صحيت عطشانة.",
+    "p": "a thirsty morning"
+   },
+   {
+    "t": "شربت كوباية مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "حسّت بنشاط.",
+    "p": "a fresh girl"
+   },
+   {
+    "t": "بقت تشرب كل صبح.",
+    "p": "water every morning"
+   },
+   {
+    "t": "عرفت إن المية بتبدأ اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-cold-food2",
+  "title": "متاكلش أكل ساقع كتير",
+  "cat": "صحة",
+  "emoji": "🥗",
+  "color": "#f9a825",
+  "moral": "الجسم بيحب الدفا",
+  "chars": "a ten-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل أكل ساقع كتير.",
+    "p": "cold food"
+   },
+   {
+    "t": "بطنه وجعته.",
+    "p": "a stomach ache"
+   },
+   {
+    "t": "ماما قالت: «الأكل الساقع مش كل يوم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أكل دافي وارتاح.",
+    "p": "warm food"
+   },
+   {
+    "t": "عرف إن الجسم بيحب الدفا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

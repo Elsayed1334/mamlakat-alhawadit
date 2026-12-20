@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-books2",
+  "title": "عد الكتب",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيرتب مكتبه.",
+    "p": "tidying a desk"
+   },
+   {
+    "t": "عد الكتب.",
+    "p": "counting books"
+   },
+   {
+    "t": "لقى ٧ كتب.",
+    "p": "seven books"
+   },
+   {
+    "t": "رتبهم في مكانهم.",
+    "p": "books in place"
+   },
+   {
+    "t": "عرف إن العد بيرتب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-mosque2",
+  "title": "اقرا لافتة الجامع",
+  "cat": "تعليمي",
+  "emoji": "🕌",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت بتدوّر على الجامع.",
+    "p": "looking for a mosque"
+   },
+   {
+    "t": "قرأت اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقيت المكان.",
+    "p": "finding the place"
+   },
+   {
+    "t": "دخلت وصلّت.",
+    "p": "a girl praying"
+   },
+   {
+    "t": "عرفت إن القراية بتوصلك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-book-school2",
+  "title": "اكتب اسمك على كتابك",
+  "cat": "تعليمي",
+  "emoji": "📕",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old Egyptian boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "كتب طارق اتلخبطت.",
+    "p": "mixed books"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank covers"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف كتبه.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيمنع اللخبطة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-uncle-help2",
+  "title": "اطلب مساعدة عمك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيعمل مشروع.",
+    "p": "a project"
+   },
+   {
+    "t": "مكانش عارف يبدأ.",
+    "p": "a stuck boy"
+   },
+   {
+    "t": "طلب من عمه يساعده.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "بدأوا مع بعض.",
+    "p": "working together"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-find2",
+  "title": "لاقي الشكل",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الشكل موجود في كل حاجة",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما قالت: «لاقي دايرة»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "رنا لقيت طبق.",
+    "p": "a plate"
+   },
+   {
+    "t": "قالت: «ولاقي مربع»",
+    "p": "another shape"
+   },
+   {
+    "t": "لقيت شباك.",
+    "p": "a window"
+   },
+   {
+    "t": "عرفت إن الشكل موجود في كل حاجة.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

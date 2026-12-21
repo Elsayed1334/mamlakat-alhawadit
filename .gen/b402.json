@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-near-stairs2",
+  "title": "متلعبش جنب السلم",
+  "cat": "أمان",
+  "emoji": "🪜",
+  "color": "#c62828",
+  "moral": "السلم مكان خطر",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب جنب السلم.",
+    "p": "playing near stairs"
+   },
+   {
+    "t": "كاد يقع.",
+    "p": "a near fall"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد عن السلم.",
+    "p": "a boy stepping away"
+   },
+   {
+    "t": "عرف إن السلم مكان خطر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-plug2b",
+  "title": "متحطش حاجة في الكهربا",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#455a64",
+  "moral": "الكهربا خطر",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت هتحط قلم في الفيشة.",
+    "p": "a pen near a socket"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى بعدت إيدها.",
+    "p": "a girl pulling back"
+   },
+   {
+    "t": "ماما شرحتلها.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الكهربا خطر.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-cleaner2",
+  "title": "غطي نفسك من ريحة المنضف",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "الريحة بتحتاج هوا",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما نضفت بالمنضف.",
+    "p": "cleaning with a product"
+   },
+   {
+    "t": "كانت فيه ريحة قوية.",
+    "p": "a strong smell"
+   },
+   {
+    "t": "طارق فتح الشباك.",
+    "p": "opening a window"
+   },
+   {
+    "t": "الريحة خفت.",
+    "p": "the smell fading"
+   },
+   {
+    "t": "عرف إن الريحة بتحتاج هوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-sand2",
+  "title": "اغسل إيدك من الرمل",
+  "cat": "صحة",
+  "emoji": "🏖️",
+  "color": "#0277bd",
+  "moral": "الرمل بيتشال بالغسل",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتلعب بالرمل.",
+    "p": "playing with sand"
+   },
+   {
+    "t": "إيدها كانت مليانة.",
+    "p": "sandy hands"
+   },
+   {
+    "t": "غسلتها بالمية والصابون.",
+    "p": "washing hands"
+   },
+   {
+    "t": "بقت نضيفة.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن الرمل بيتشال بالغسل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-too-salt2",
+  "title": "متاكلش ملح كتير",
+  "cat": "صحة",
+  "emoji": "🧂",
+  "color": "#f9a825",
+  "moral": "الملح الزيادة مش كويس",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيحط ملح كتير.",
+    "p": "adding too much salt"
+   },
+   {
+    "t": "الأكل بقى مالوح.",
+    "p": "salty food"
+   },
+   {
+    "t": "ماما قالت: «الملح على قد الأكل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "حط ملح قليل.",
+    "p": "less salt"
+   },
+   {
+    "t": "عرف إن الملح الزيادة مش كويس.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

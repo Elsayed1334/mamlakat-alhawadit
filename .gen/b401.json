@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sun-makes-shadow2",
+  "title": "الشمس بتعمل ظل",
+  "cat": "علم",
+  "emoji": "☀️",
+  "color": "#f9a825",
+  "moral": "الشمس مصدر نور",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نادر كان واقف في الشمس.",
+    "p": "a boy in the sun"
+   },
+   {
+    "t": "شاف ظله على الأرض.",
+    "p": "a shadow on the ground"
+   },
+   {
+    "t": "سأل: «الظل ده منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الشمس بتعمل نور فبيطلع ظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الشمس مصدر نور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "rain-water-plants2",
+  "title": "المطر بيسقي الزرع",
+  "cat": "علم",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "المطر مية من السما",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "نزل مطر.",
+    "p": "rain falling"
+   },
+   {
+    "t": "الزرع في البلكونة بقى أخضر.",
+    "p": "green plants"
+   },
+   {
+    "t": "سألت: «مين سقى الزرع؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «المطر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المطر بيسقي الزرع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wind-moves-cloth2",
+  "title": "الهوا بيحرك القماش",
+  "cat": "علم",
+  "emoji": "🌬️",
+  "color": "#6d4c41",
+  "moral": "الهوا ليه قوة",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط قماش على الحبل.",
+    "p": "cloth on a line"
+   },
+   {
+    "t": "الهوا حركه.",
+    "p": "cloth moving"
+   },
+   {
+    "t": "سأل: «القماش بيتحرك ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الهوا ليه قوة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا بيحرك الأشياء.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "soil-grows-seed2",
+  "title": "التراب بينبت الزرع",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "البذرة محتاجة تراب ومية",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت بذرة في تراب.",
+    "p": "a seed in soil"
+   },
+   {
+    "t": "سقتها كل يوم.",
+    "p": "watering daily"
+   },
+   {
+    "t": "طلع نبات صغير.",
+    "p": "a small plant"
+   },
+   {
+    "t": "ماما قالت: «البذرة محتاجة تراب ومية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الزرع بينبت بالرعاية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "moon-changes-shape2",
+  "title": "القمر بيتغير شكله",
+  "cat": "علم",
+  "emoji": "🌙",
+  "color": "#5e35b1",
+  "moral": "القمر بيدور",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي شاف القمر ليلة.",
+    "p": "the moon"
+   },
+   {
+    "t": "كان نص دايرة.",
+    "p": "a half circle"
+   },
+   {
+    "t": "شافة ليلة تانية، كان كامل.",
+    "p": "a full moon"
+   },
+   {
+    "t": "بابا قال: «القمر بيدور حوالينا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن القمر بيتغير شكله.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

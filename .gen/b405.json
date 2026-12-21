@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-cup-guest2",
+  "title": "قدّم كوباية للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "☕",
+  "color": "#3949ab",
+  "moral": "الضيافة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ضيف دخل البيت.",
+    "p": "a guest arriving"
+   },
+   {
+    "t": "أمير جابله كوباية.",
+    "p": "a boy bringing a cup"
+   },
+   {
+    "t": "الضيف شكره.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "talking together"
+   },
+   {
+    "t": "عرف إن الضيافة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-seat2b",
+  "title": "متاخدش مكان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى قعدت في مكان زميلها.",
+    "p": "a friend's seat"
+   },
+   {
+    "t": "زميلها رجع.",
+    "p": "a classmate returning"
+   },
+   {
+    "t": "سلمى قامت واعتذرت.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "زميلها قعد.",
+    "p": "a classmate sitting"
+   },
+   {
+    "t": "عرفت إن المكان لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-book3",
+  "title": "اعتذر لو نسيت كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خد كتاب صاحبه.",
+    "p": "a book borrowed"
+   },
+   {
+    "t": "نسي يرجّعه.",
+    "p": "a forgotten return"
+   },
+   {
+    "t": "اعتذر ورجّعه.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه سامحه.",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella-classmate2",
+  "title": "شارك شمسيتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#ef6c00",
+  "moral": "الشمسية بتوسع",
+  "chars": "a nine-year-old girl named Hana in a yellow dress, in a street",
+  "pages": [
+   {
+    "t": "هنا كانت شايلة شمسية.",
+    "p": "a girl with an umbrella"
+   },
+   {
+    "t": "زميلها كان في الشمس.",
+    "p": "a classmate in the sun"
+   },
+   {
+    "t": "هنا قالت: «تعالى تحت»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "مشوا الاتنين في الظل.",
+    "p": "both walking in shade"
+   },
+   {
+    "t": "عرفت إن الشمسية بتوسع.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-aunt2b",
+  "title": "سلّم على خالة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "خالته كانت قاعد.",
+    "p": "an aunt sitting"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الخالة رحبت بيه.",
+    "p": "an aunt welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

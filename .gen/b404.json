@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-people2",
+  "title": "عد اللي في البيت",
+  "cat": "تعليمي",
+  "emoji": "👨‍👩‍👧",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتجهز أكل.",
+    "p": "a mother cooking"
+   },
+   {
+    "t": "نور عدّت اللي في البيت.",
+    "p": "counting people"
+   },
+   {
+    "t": "لقيت ٥ أفراد.",
+    "p": "five people"
+   },
+   {
+    "t": "جهزوا أكل للكل.",
+    "p": "food for everyone"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-post2",
+  "title": "اقرا لافتة البوسطة",
+  "cat": "تعليمي",
+  "emoji": "📮",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على البوسطة.",
+    "p": "looking for a post office"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقى المكان.",
+    "p": "the place"
+   },
+   {
+    "t": "بعت الرسالة.",
+    "p": "sending a letter"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-pencil-case2",
+  "title": "اكتب اسمك على مقلمتك",
+  "cat": "تعليمي",
+  "emoji": "✏️",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "المقالم اتلخبطت.",
+    "p": "mixed pencil cases"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank cases"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف مقلمته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-grandpa-help2",
+  "title": "اطلب من جدك يساعدك",
+  "cat": "تعليمي",
+  "emoji": "👴",
+  "color": "#6d4c41",
+  "moral": "الخبرة بتسهّل",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيعمل حاجة صعبة.",
+    "p": "a hard task"
+   },
+   {
+    "t": "طلب من جده يساعده.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "جده وراه خطوة خطوة.",
+    "p": "a grandfather helping"
+   },
+   {
+    "t": "فادي عملها.",
+    "p": "a boy finishing"
+   },
+   {
+    "t": "عرف إن الخبرة بتسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-sort2",
+  "title": "رتّب الأشكال",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الترتيب بيسهّل",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما حطت أشكال مخلوطة.",
+    "p": "mixed shapes"
+   },
+   {
+    "t": "رنا رتبتهم.",
+    "p": "sorting shapes"
+   },
+   {
+    "t": "كل شكل في مكانه.",
+    "p": "shapes in groups"
+   },
+   {
+    "t": "بقى يسهل تختار.",
+    "p": "easy to pick"
+   },
+   {
+    "t": "عرفت إن الترتيب بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

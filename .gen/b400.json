@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cat-drinks-milk2",
+  "title": "القطة بتشرب لبن",
+  "cat": "عالم الحيوان",
+  "emoji": "🐈",
+  "color": "#8d6e63",
+  "moral": "الحيوان ليه أكل مخصوص",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا حطت لبن للقطة.",
+    "p": "a girl with milk"
+   },
+   {
+    "t": "القطة شربت.",
+    "p": "a cat drinking"
+   },
+   {
+    "t": "جرّبت تدّيها أكل تاني.",
+    "p": "another kind of food"
+   },
+   {
+    "t": "القطة سابته.",
+    "p": "a cat walking away"
+   },
+   {
+    "t": "عرفت إن الحيوان ليه أكل مخصوص.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "bird-builds-nest2",
+  "title": "العصفورة بتعمل عش",
+  "cat": "عالم الحيوان",
+  "emoji": "🐦",
+  "color": "#6d4c41",
+  "moral": "كل طير ليه بيته",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف عصفورة.",
+    "p": "a bird"
+   },
+   {
+    "t": "كانت بتجمع قش.",
+    "p": "gathering straw"
+   },
+   {
+    "t": "عملت عش على الشجرة.",
+    "p": "a nest in a tree"
+   },
+   {
+    "t": "حطت فيه بيض.",
+    "p": "eggs in a nest"
+   },
+   {
+    "t": "عرف إن كل طير ليه بيته.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ant-carry-food2",
+  "title": "النملة بتشيل أكلها",
+  "cat": "عالم الحيوان",
+  "emoji": "🐜",
+  "color": "#5d4037",
+  "moral": "الشغل الصغير بيكبر",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور شافت نملة.",
+    "p": "an ant"
+   },
+   {
+    "t": "كانت شايلة حبة.",
+    "p": "carrying a crumb"
+   },
+   {
+    "t": "مشيت مسافة طويلة.",
+    "p": "a long walk"
+   },
+   {
+    "t": "وصلت للعش.",
+    "p": "an anthill"
+   },
+   {
+    "t": "عرفت إن الشغل الصغير بيكبر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "fish-need-water2",
+  "title": "السمكة محتاجة مية",
+  "cat": "عالم الحيوان",
+  "emoji": "🐟",
+  "color": "#0277bd",
+  "moral": "كل كائن ليه بيته",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شاف سمكة في حوض.",
+    "p": "a fish in a bowl"
+   },
+   {
+    "t": "حطها في حاجة من غير مية.",
+    "p": "out of water"
+   },
+   {
+    "t": "السمكة تعبت.",
+    "p": "a weak fish"
+   },
+   {
+    "t": "رجّعها للمية.",
+    "p": "back in water"
+   },
+   {
+    "t": "عرف إن كل كائن ليه بيته.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "goat-eats-grass2",
+  "title": "العنزة بتاكل نبات",
+  "cat": "عالم الحيوان",
+  "emoji": "🐐",
+  "color": "#558b2f",
+  "moral": "كل حيوان ليه أكله",
+  "chars": "a nine-year-old girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى شافت عنزة.",
+    "p": "a goat"
+   },
+   {
+    "t": "كانت بتاكل نبات.",
+    "p": "eating grass"
+   },
+   {
+    "t": "جرّبت تدّيها أكل تاني.",
+    "p": "other food"
+   },
+   {
+    "t": "العنزة سابته.",
+    "p": "a goat ignoring it"
+   },
+   {
+    "t": "عرفت إن كل حيوان ليه أكله.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

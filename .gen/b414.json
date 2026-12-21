@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-glass-table2",
+  "title": "متجريش جنب ترابيزة الزجاج",
+  "cat": "أمان",
+  "emoji": "🪟",
+  "color": "#c62828",
+  "moral": "الزجاج بيتكسر",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيجري جنب ترابيزة زجاج.",
+    "p": "running near a glass table"
+   },
+   {
+    "t": "كاد يخبطها.",
+    "p": "a near collision"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير مشي بهدوء.",
+    "p": "a boy walking calmly"
+   },
+   {
+    "t": "عرف إن الزجاج بيتكسر.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-candle2",
+  "title": "متبلاش الشمعة",
+  "cat": "أمان",
+  "emoji": "🕯️",
+  "color": "#455a64",
+  "moral": "النار بتحرق",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "كان فيه شمعة مولّعة.",
+    "p": "a lit candle"
+   },
+   {
+    "t": "سلمى كانت هتلمسها.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى بعدت إيدها.",
+    "p": "a girl pulling back"
+   },
+   {
+    "t": "عرفت إن النار بتحرق.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-paint2",
+  "title": "غطي نفسك من ريحة البوية",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "الريحة القوية بتحتاج هوا",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "كان فيه بوية في الأوضة.",
+    "p": "paint smell"
+   },
+   {
+    "t": "طارق فتح الشباك.",
+    "p": "opening a window"
+   },
+   {
+    "t": "خرج من الأوضة شوية.",
+    "p": "going out briefly"
+   },
+   {
+    "t": "الريحة خفت.",
+    "p": "the smell fading"
+   },
+   {
+    "t": "عرف إن الريحة القوية بتحتاج هوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-before-cook2",
+  "title": "اغسل إيدك قبل ما تساعد",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#0277bd",
+  "moral": "النضافة في المطبخ",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت هتساعد في المطبخ.",
+    "p": "a girl helping in the kitchen"
+   },
+   {
+    "t": "غسلت إيدها الأول.",
+    "p": "washing hands"
+   },
+   {
+    "t": "ساعدت بأمان.",
+    "p": "helping safely"
+   },
+   {
+    "t": "ماما شكرتها.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرفت إن النضافة في المطبخ.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-unwashed-veg2",
+  "title": "اغسل الخضار",
+  "cat": "صحة",
+  "emoji": "🥬",
+  "color": "#f9a825",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان هياكل خضار من غير غسل.",
+    "p": "unwashed vegetables"
+   },
+   {
+    "t": "ماما قالت: «اغسله»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير غسله.",
+    "p": "washing vegetables"
+   },
+   {
+    "t": "أكل وهو نضيف.",
+    "p": "clean vegetables"
+   },
+   {
+    "t": "عرف إن الغسل بيشيل التراب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

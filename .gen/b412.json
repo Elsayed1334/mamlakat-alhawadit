@@ -1,0 +1,157 @@
+[
+ {
+  "id": "turtle-hides-shell2",
+  "title": "السلحفاة بتختبي في قشرتها",
+  "cat": "عالم الحيوان",
+  "emoji": "🐢",
+  "color": "#558b2f",
+  "moral": "كل كائن ليه حماية",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف سلحفاة.",
+    "p": "a turtle"
+   },
+   {
+    "t": "خافت ودخلت في قشرتها.",
+    "p": "a turtle hiding"
+   },
+   {
+    "t": "سأل: «بتختبي ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «ده بيتها وحمايتها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن كل كائن ليه حماية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "rabbit-jumps2",
+  "title": "الأرنب بينط",
+  "cat": "عالم الحيوان",
+  "emoji": "🐰",
+  "color": "#8d6e63",
+  "moral": "كل كائن ليه حركته",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شافت أرنب.",
+    "p": "a rabbit"
+   },
+   {
+    "t": "الأرنب بينط بسرعة.",
+    "p": "a jumping rabbit"
+   },
+   {
+    "t": "سألت: «بينط ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «كده بيتحرك ويهرب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل كائن ليه حركته.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "chicken-lays-egg2",
+  "title": "الفرخة بتحط بيض",
+  "cat": "عالم الحيوان",
+  "emoji": "🐔",
+  "color": "#f9a825",
+  "moral": "كل كائن ليه عطاء",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق شاف فرخة.",
+    "p": "a chicken"
+   },
+   {
+    "t": "حطت بيضة.",
+    "p": "an egg laid"
+   },
+   {
+    "t": "سأل: «البيضة دي منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الفرخة بتحطها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن كل كائن ليه عطاء.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "horse-runs-fast2",
+  "title": "الحصان بيجري",
+  "cat": "عالم الحيوان",
+  "emoji": "🐴",
+  "color": "#6d4c41",
+  "moral": "القوة بتحتاج تدريب",
+  "chars": "a nine-year-old girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى شافت حصان.",
+    "p": "a horse"
+   },
+   {
+    "t": "الحصان جري بسرعة.",
+    "p": "a running horse"
+   },
+   {
+    "t": "سألت: «بيجري كده إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بيتدرب على كده»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتحتاج تدريب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cow-gives-milk2",
+  "title": "البقرة بتدي لبن",
+  "cat": "عالم الحيوان",
+  "emoji": "🐄",
+  "color": "#90a4ae",
+  "moral": "الحيوان بيساعد الإنسان",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير شاف بقرة.",
+    "p": "a cow"
+   },
+   {
+    "t": "صاحبها بيحلبها.",
+    "p": "milking a cow"
+   },
+   {
+    "t": "سأل: «اللبن ده منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «البقرة بتديه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الحيوان بيساعد الإنسان.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

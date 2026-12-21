@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-water-plant-mom2",
+  "title": "اسقي الزرع لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#3949ab",
+  "moral": "الرعاية بتبان",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت مشغولة.",
+    "p": "a busy mother"
+   },
+   {
+    "t": "أمير سقى الزرع.",
+    "p": "a boy watering plants"
+   },
+   {
+    "t": "الزرع فضل أخضر.",
+    "p": "green plants"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الرعاية بتبان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-crayon3",
+  "title": "متاخدش ألوان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت ألوان زميلها.",
+    "p": "crayons taken"
+   },
+   {
+    "t": "زميلها كان بيلوّن.",
+    "p": "a classmate colouring"
+   },
+   {
+    "t": "سلمى رجّعتهم واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-line3",
+  "title": "اعتذر لو نسيت كلمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الكلام",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيحكي حكاية.",
+    "p": "telling a story"
+   },
+   {
+    "t": "نسي كلمة.",
+    "p": "a forgotten word"
+   },
+   {
+    "t": "اعتذر وكمّل.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الحكاية كمّلت.",
+    "p": "a finished story"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الكلام.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-seat-home2",
+  "title": "اقعد أخوك جنبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛋️",
+  "color": "#ef6c00",
+  "moral": "المكان بيتوسع",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان قاعد على الكنبة.",
+    "p": "a boy on a sofa"
+   },
+   {
+    "t": "أخوه مكانش لاقي مكان.",
+    "p": "a brother without a seat"
+   },
+   {
+    "t": "رامي وسّعله.",
+    "p": "a boy making room"
+   },
+   {
+    "t": "قعدوا الاتنين.",
+    "p": "two brothers sitting"
+   },
+   {
+    "t": "عرف إن المكان بيتوسع.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-sister4",
+  "title": "سلّم على أخت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخته فتحت.",
+    "p": "a sister opening"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "دخل بأدب.",
+    "p": "a boy entering politely"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

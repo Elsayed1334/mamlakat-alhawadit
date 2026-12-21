@@ -1,0 +1,157 @@
+[
+ {
+  "id": "shadow-moves-with-sun2",
+  "title": "الظل بيتحرك مع الشمس",
+  "cat": "علم",
+  "emoji": "☀️",
+  "color": "#f9a825",
+  "moral": "الشمس بتتحرك",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نادر وقف في الشمس الصبح.",
+    "p": "morning sun"
+   },
+   {
+    "t": "ظله كان طويل.",
+    "p": "a long shadow"
+   },
+   {
+    "t": "وقف تاني بعد الضهر.",
+    "p": "afternoon"
+   },
+   {
+    "t": "ظله بقى قصير.",
+    "p": "a short shadow"
+   },
+   {
+    "t": "عرف إن الظل بيتحرك مع الشمس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-takes-heat2",
+  "title": "المية بتسخن",
+  "cat": "علم",
+  "emoji": "♨️",
+  "color": "#0277bd",
+  "moral": "الحرارة بتتنقل",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مية على النار.",
+    "p": "water on a stove"
+   },
+   {
+    "t": "المية سخنت.",
+    "p": "hot water"
+   },
+   {
+    "t": "سألت: «المية سخنت إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الحرارة بتنقلها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتتنقل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-needs-air2",
+  "title": "الصوت محتاج هوا",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#6d4c41",
+  "moral": "من غير هوا مفيش صوت",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط جرس في علبة.",
+    "p": "a bell in a box"
+   },
+   {
+    "t": "قفل العلبة، الصوت خف.",
+    "p": "a quieter sound"
+   },
+   {
+    "t": "بابا قال: «الصوت محتاج هوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "فتح العلبة، الصوت رجع.",
+    "p": "sound returned"
+   },
+   {
+    "t": "عرف إن الصوت محتاج هوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "seed-needs-water2",
+  "title": "البذرة محتاجة مية",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "الرعاية بتخلي الحاجة تنمو",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت بذرة في تراب جاف.",
+    "p": "a seed in dry soil"
+   },
+   {
+    "t": "مطلعتش.",
+    "p": "nothing grew"
+   },
+   {
+    "t": "سقتها كل يوم.",
+    "p": "watering daily"
+   },
+   {
+    "t": "طلعت نبات.",
+    "p": "a plant"
+   },
+   {
+    "t": "عرفت إن الرعاية بتخلي الحاجة تنمو.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "iron-rusts2",
+  "title": "الحديد بيصدّي",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#5d4037",
+  "moral": "المية والهوا بيأثروا",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي شاف مسمار قديم.",
+    "p": "an old nail"
+   },
+   {
+    "t": "كان لونه بني.",
+    "p": "brown rust"
+   },
+   {
+    "t": "سأل: «لونه اتغير ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «المية والهوا بيصدّوه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن المية والهوا بيأثروا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

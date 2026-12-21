@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-shoes2",
+  "title": "عد الجزم",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بترتب الجزم.",
+    "p": "a mother tidying shoes"
+   },
+   {
+    "t": "نور عدّت الجزم.",
+    "p": "counting shoes"
+   },
+   {
+    "t": "لقيت ١٠ جزم.",
+    "p": "ten pairs"
+   },
+   {
+    "t": "رتبتهم في مكانهم.",
+    "p": "shoes in place"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-grocery2",
+  "title": "اقرا لافتة البقالة",
+  "cat": "تعليمي",
+  "emoji": "🏪",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على بقالة.",
+    "p": "looking for a grocery"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وجاب حاجة.",
+    "p": "a boy buying"
+   },
+   {
+    "t": "رجع بيته.",
+    "p": "a boy home"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-towel2",
+  "title": "اكتب اسمك على فوطتك",
+  "cat": "تعليمي",
+  "emoji": "🧻",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الفوط اتلخبطت.",
+    "p": "mixed towels"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank towels"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف فوطته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-sister-read2",
+  "title": "اطلب من أختك تقرا معاك",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#6d4c41",
+  "moral": "القراية سوا أحلى",
+  "chars": "a ten-year-old girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتقرا.",
+    "p": "a girl reading"
+   },
+   {
+    "t": "طلبت من أختها تقرا معاها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "قرأوا مع بعض.",
+    "p": "reading together"
+   },
+   {
+    "t": "فهمت أكتر.",
+    "p": "understanding more"
+   },
+   {
+    "t": "عرفت إن القراية سوا أحلى.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-house2",
+  "title": "الشكل في البيت",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الأشكال حوالينا",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا سأل: «فين المربع؟»",
+    "p": "a father asking"
+   },
+   {
+    "t": "فادي لقى الشباك.",
+    "p": "a window"
+   },
+   {
+    "t": "سأل: «فين المستطيل؟»",
+    "p": "another question"
+   },
+   {
+    "t": "لقى الباب.",
+    "p": "a door"
+   },
+   {
+    "t": "عرف إن الأشكال حوالينا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

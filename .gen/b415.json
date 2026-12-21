@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-chair-guest2",
+  "title": "هات كرسي للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "الضيافة بتبدأ بكرسي",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ضيف دخل البيت.",
+    "p": "a guest arriving"
+   },
+   {
+    "t": "مكانش فيه كرسي.",
+    "p": "no chair"
+   },
+   {
+    "t": "هنا جابت كرسي.",
+    "p": "a girl bringing a chair"
+   },
+   {
+    "t": "الضيف قعد.",
+    "p": "a guest sitting"
+   },
+   {
+    "t": "عرفت إن الضيافة بتبدأ بكرسي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-jacket2",
+  "title": "متاخدش جاكيت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧥",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد جاكيت زميله.",
+    "p": "a jacket taken"
+   },
+   {
+    "t": "زميله كان بردان.",
+    "p": "a classmate cold"
+   },
+   {
+    "t": "رامي رجّعه واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-bell2",
+  "title": "اعتذر لو نسيت ترد على الباب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔔",
+  "color": "#c62828",
+  "moral": "الرد بيحترم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد خبط على الباب.",
+    "p": "a knock"
+   },
+   {
+    "t": "طارق مكانش سامع.",
+    "p": "a boy not hearing"
+   },
+   {
+    "t": "اعتذر لما عرف.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بقى يسمع الباب.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "عرف إن الرد بيحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-food-cousin2",
+  "title": "شارك أكلك مع ولد عمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتاكل.",
+    "p": "a girl eating"
+   },
+   {
+    "t": "ولد عمها كان جعان.",
+    "p": "a hungry cousin"
+   },
+   {
+    "t": "سلمى قالت: «خد نصه»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "both eating"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-uncle4",
+  "title": "سلّم على عم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "عمه كان قاعد.",
+    "p": "an uncle sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "العم رحب بيه.",
+    "p": "an uncle welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

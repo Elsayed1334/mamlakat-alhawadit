@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-play-with-soap2",
+  "title": "متلعبش بالصابون على الأرض",
+  "cat": "أمان",
+  "emoji": "🧼",
+  "color": "#c62828",
+  "moral": "الأرضية بتزحلق",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير وقع صابون على الأرض.",
+    "p": "soap on the floor"
+   },
+   {
+    "t": "الأرضية بقت زحلقة.",
+    "p": "a slippery floor"
+   },
+   {
+    "t": "ماما نضّفتها.",
+    "p": "a mother cleaning"
+   },
+   {
+    "t": "أمير مشي بحرص.",
+    "p": "a boy walking carefully"
+   },
+   {
+    "t": "عرف إن الأرضية بتزحلق.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-bathroom2",
+  "title": "متجريش في الحمام",
+  "cat": "أمان",
+  "emoji": "🚿",
+  "color": "#455a64",
+  "moral": "الحمام أرضيته مبلولة",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري في الحمام.",
+    "p": "a girl running"
+   },
+   {
+    "t": "اتزحلقت.",
+    "p": "a slip"
+   },
+   {
+    "t": "ماما قالت: «امشي بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بقت تمشي.",
+    "p": "a girl walking"
+   },
+   {
+    "t": "عرفت إن الحمام أرضيته مبلولة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-window2",
+  "title": "غطي الأكل جنب الشباك",
+  "cat": "صحة",
+  "emoji": "🪟",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأكل كان جنب الشباك.",
+    "p": "food by a window"
+   },
+   {
+    "t": "طارق غطاه.",
+    "p": "a boy covering it"
+   },
+   {
+    "t": "الأكل فضل نضيف.",
+    "p": "clean food"
+   },
+   {
+    "t": "أكلوا وهو مطمنين.",
+    "p": "eating safely"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-before-school2",
+  "title": "اشرب مية قبل المدرسة",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتبدأ اليوم",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتخرج للمدرسة.",
+    "p": "a girl leaving for school"
+   },
+   {
+    "t": "شربت كوباية مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "حسّت بنشاط.",
+    "p": "a fresh girl"
+   },
+   {
+    "t": "وصلت المدرسة نشيطة.",
+    "p": "a girl at school"
+   },
+   {
+    "t": "عرفت إن المية بتبدأ اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-very-cold2",
+  "title": "متاكلش حاجة ساقعة جداً",
+  "cat": "صحة",
+  "emoji": "🍦",
+  "color": "#f9a825",
+  "moral": "الساقع بيعمل وجع",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل حاجة ساقعة جداً.",
+    "p": "very cold food"
+   },
+   {
+    "t": "سنانه وجعته.",
+    "p": "tooth pain"
+   },
+   {
+    "t": "ماما قالت: «خد بالك من الساقع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أكل على مهله.",
+    "p": "eating slowly"
+   },
+   {
+    "t": "عرف إن الساقع بيعمل وجع.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

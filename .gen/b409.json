@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-glass-mom2",
+  "title": "قدّم كوباية لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت عطشانة.",
+    "p": "a thirsty mother"
+   },
+   {
+    "t": "هنا جابتلها مية.",
+    "p": "a girl bringing water"
+   },
+   {
+    "t": "ماما شربت.",
+    "p": "a mother drinking"
+   },
+   {
+    "t": "شكرت هنا.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرفت إن الخدمة بتفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-toy3",
+  "title": "متاخدش لعبة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "الطلب أحسن",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي خد لعبة أخوه.",
+    "p": "a toy taken"
+   },
+   {
+    "t": "أخوه زعل.",
+    "p": "a brother upset"
+   },
+   {
+    "t": "رامي رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "أخوه وافق.",
+    "p": "a brother agreeing"
+   },
+   {
+    "t": "عرف إن الطلب أحسن.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-knock2b",
+  "title": "اعتذر لو خبطت الباب بقوة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الهدوء بيريّح",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خبط الباب بقوة.",
+    "p": "a loud knock"
+   },
+   {
+    "t": "ماما اتفزعت.",
+    "p": "a startled mother"
+   },
+   {
+    "t": "طارق اعتذر.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بقى يخبط بهدوء.",
+    "p": "a quiet knock"
+   },
+   {
+    "t": "عرف إن الهدوء بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pen-classmate2",
+  "title": "شارك قلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#ef6c00",
+  "moral": "القلم بيتقسم",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "زميل سلمى كان من غير قلم.",
+    "p": "a classmate without a pen"
+   },
+   {
+    "t": "سلمى قالت: «خد قلمي»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "كتب واجبه.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "رجّع القلم.",
+    "p": "a pen returned"
+   },
+   {
+    "t": "عرفت إن القلم بيتقسم.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-grandma3",
+  "title": "سلّم على جدة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#00897b",
+  "moral": "السلام بيحترم الكبير",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جدته كانت قاعد.",
+    "p": "a grandmother sitting"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجدة ضحكت.",
+    "p": "a grandmother smiling"
+   },
+   {
+    "t": "عرف إن السلام بيحترم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

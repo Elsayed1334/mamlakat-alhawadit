@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-freezes-shape2",
+  "title": "المية بتاخد شكل الإناء",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "المية بتاخد الشكل",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية في قالب.",
+    "p": "water in a mould"
+   },
+   {
+    "t": "حطه في الفريزر.",
+    "p": "in a freezer"
+   },
+   {
+    "t": "المية جمدت وخدت شكل القالب.",
+    "p": "frozen in a shape"
+   },
+   {
+    "t": "بابا قال: «المية بتاخد شكل الإناء»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن المية بتاخد الشكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "air-in-balloon2",
+  "title": "الهوا في البالون",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#ef6c00",
+  "moral": "الهوا بياخد مساحة",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية نفخت بالون.",
+    "p": "blowing a balloon"
+   },
+   {
+    "t": "البالون كبر.",
+    "p": "a big balloon"
+   },
+   {
+    "t": "سألت: «البالون كبر ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الهوا دخل جوّه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بياخد مساحة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-needs-light2",
+  "title": "الزرع محتاج نور",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "النور بيغذي الزرع",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط نبات في أوضة ضلمة.",
+    "p": "a plant in a dark room"
+   },
+   {
+    "t": "النبات مال.",
+    "p": "a wilting plant"
+   },
+   {
+    "t": "حطه في النور.",
+    "p": "a plant in light"
+   },
+   {
+    "t": "رجع أخضر.",
+    "p": "a green plant"
+   },
+   {
+    "t": "عرف إن الزرع محتاج نور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "stone-sinks2",
+  "title": "الحجر بيغرق",
+  "cat": "علم",
+  "emoji": "🪨",
+  "color": "#5d4037",
+  "moral": "التقيل بينزل",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت حجر في مية.",
+    "p": "a stone in water"
+   },
+   {
+    "t": "الحجر غرق.",
+    "p": "a sinking stone"
+   },
+   {
+    "t": "حطت ورقة، عومت.",
+    "p": "paper floating"
+   },
+   {
+    "t": "ماما قالت: «التقيل بينزل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الوزن بيفرق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "mirror-reflects2",
+  "title": "المراية بتشوفك",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#7b1fa2",
+  "moral": "المراية بترد الصورة",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي وقف قدام المراية.",
+    "p": "a boy at a mirror"
+   },
+   {
+    "t": "شاف نفسه.",
+    "p": "his reflection"
+   },
+   {
+    "t": "حرّك إيده، الصورة اتحركت.",
+    "p": "a moving reflection"
+   },
+   {
+    "t": "بابا قال: «المراية بترد الصورة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن المراية بترد الضوء.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

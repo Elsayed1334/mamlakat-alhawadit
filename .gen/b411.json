@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-bag-grandma2",
+  "title": "شيل شنطة جدتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛍️",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "جدته كانت شايلة شنطة.",
+    "p": "a grandmother with a bag"
+   },
+   {
+    "t": "أمير شالها.",
+    "p": "a boy carrying it"
+   },
+   {
+    "t": "وصلوا البيت.",
+    "p": "home"
+   },
+   {
+    "t": "الجدة شكرته.",
+    "p": "a grandmother thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-blanket2",
+  "title": "متاخدش بطانية حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت بطانية أخوها.",
+    "p": "a blanket taken"
+   },
+   {
+    "t": "أخوها كان بردان.",
+    "p": "a cold brother"
+   },
+   {
+    "t": "سلمى رجّعتها واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أخوها وافق.",
+    "p": "a brother agreeing"
+   },
+   {
+    "t": "عرفت إن الحاجة بإذن.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-name2b",
+  "title": "اعتذر لو نسيت اسم حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙂",
+  "color": "#c62828",
+  "moral": "السؤال أحسن",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق شاف واحد يعرفه.",
+    "p": "someone he knows"
+   },
+   {
+    "t": "نسي اسمه.",
+    "p": "a forgotten name"
+   },
+   {
+    "t": "سأله بصراحة.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "اتكلموا وضحكوا.",
+    "p": "talking and laughing"
+   },
+   {
+    "t": "عرف إن السؤال أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toys-sister3",
+  "title": "شارك ألعابك مع أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيلعب.",
+    "p": "a boy playing"
+   },
+   {
+    "t": "أخته عايزة تلعب.",
+    "p": "a sister asking"
+   },
+   {
+    "t": "رامي قال: «تعالى»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two siblings playing"
+   },
+   {
+    "t": "عرف إن اللعب بيكبر.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-brother4",
+  "title": "سلّم على أخو صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#00897b",
+  "moral": "السلام بيوسّع الصحبة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخوه كان قاعد.",
+    "p": "a brother sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "boys talking"
+   },
+   {
+    "t": "عرف إن السلام بيوسّع الصحبة.",
+    "p": "boys smiling"
+   }
+  ]
+ }
+]

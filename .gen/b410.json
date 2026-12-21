@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-tables2",
+  "title": "عد الترابيزات",
+  "cat": "تعليمي",
+  "emoji": "🪑",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "كان فيه ضيوف كتير.",
+    "p": "many guests"
+   },
+   {
+    "t": "نور عدّت الترابيزات.",
+    "p": "counting tables"
+   },
+   {
+    "t": "لقيت ٣ ترابيزات.",
+    "p": "three tables"
+   },
+   {
+    "t": "عرفت كل واحد يقعد فين.",
+    "p": "seating everyone"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-bank2",
+  "title": "اقرا لافتة البنك",
+  "cat": "تعليمي",
+  "emoji": "🏦",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على بنك.",
+    "p": "looking for a bank"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقى المكان.",
+    "p": "the place"
+   },
+   {
+    "t": "خلّص ورقته.",
+    "p": "paperwork done"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-bag-school2",
+  "title": "اكتب اسمك على شنطتك",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الشنط اتلخبطت.",
+    "p": "mixed bags"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank bags"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف شنطته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-mother-explain2",
+  "title": "اطلب من ماما تشرح",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "الشرح بيسهّل",
+  "chars": "a ten-year-old girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة مكانتش فاهمة.",
+    "p": "a confused girl"
+   },
+   {
+    "t": "طلبت من ماما تشرح.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "ماما شرحت.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "منة فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن الشرح بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-sides2",
+  "title": "أضلاع المربع",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "كل شكل ليه عدد",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رسم مربع.",
+    "p": "a square"
+   },
+   {
+    "t": "فادي عد الأضلاع.",
+    "p": "counting sides"
+   },
+   {
+    "t": "لقى ٤.",
+    "p": "four sides"
+   },
+   {
+    "t": "عد أضلاع المثلث.",
+    "p": "a triangle"
+   },
+   {
+    "t": "عرف إن كل شكل ليه عدد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

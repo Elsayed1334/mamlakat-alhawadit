@@ -1,0 +1,157 @@
+[
+ {
+  "id": "camel-drinks-lots2",
+  "title": "الجمل بيشرب كتير",
+  "cat": "عالم الحيوان",
+  "emoji": "🐪",
+  "color": "#a1887f",
+  "moral": "الصحرا محتاجة صبر",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير شاف جمل.",
+    "p": "a camel"
+   },
+   {
+    "t": "الجمل شرب مية كتير.",
+    "p": "a camel drinking"
+   },
+   {
+    "t": "سأل: «بيشرب كده ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الصحرا فيها مية قليلة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الجمل بيتحمل العطش.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bee-makes-honey2",
+  "title": "النحلة بتعمل عسل",
+  "cat": "عالم الحيوان",
+  "emoji": "🐝",
+  "color": "#f9a825",
+  "moral": "الشغل الصغير بيكبر",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شافت نحلة على وردة.",
+    "p": "a bee on a flower"
+   },
+   {
+    "t": "سألت: «بتعمل إيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بتجمع رحيق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "النحل بيعمل عسل.",
+    "p": "honey"
+   },
+   {
+    "t": "عرفت إن الشغل الصغير بيكبر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "spider-web2",
+  "title": "العنكبوت بتعمل بيتها",
+  "cat": "عالم الحيوان",
+  "emoji": "🕷️",
+  "color": "#5d4037",
+  "moral": "كل كائن ليه شغل",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شاف عنكبوت.",
+    "p": "a spider"
+   },
+   {
+    "t": "كان بيعمل خيوط.",
+    "p": "spinning a web"
+   },
+   {
+    "t": "الخيوط عملت شبكة.",
+    "p": "a web"
+   },
+   {
+    "t": "بابا قال: «ده بيته»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن كل كائن ليه شغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "duck-swims2",
+  "title": "البطة بتعرف تعوم",
+  "cat": "عالم الحيوان",
+  "emoji": "🦆",
+  "color": "#0277bd",
+  "moral": "كل كائن ليه مهارة",
+  "chars": "a nine-year-old girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى شافت بطة في المية.",
+    "p": "a duck in water"
+   },
+   {
+    "t": "البطة عومت.",
+    "p": "a duck swimming"
+   },
+   {
+    "t": "سألت: «بتعوم إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «البطة بتعرف تعوم من طبيعتها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل كائن ليه مهارة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "donkey-carries-load2",
+  "title": "الحمار بيشيل الحمل",
+  "cat": "عالم الحيوان",
+  "emoji": "🐴",
+  "color": "#8d6e63",
+  "moral": "الشيل محتاج راحة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير شاف حمار شايل حمل.",
+    "p": "a donkey with a load"
+   },
+   {
+    "t": "صاحبه حطله حمل تقيل.",
+    "p": "a heavy load"
+   },
+   {
+    "t": "الحمار تعب.",
+    "p": "a tired donkey"
+   },
+   {
+    "t": "خففوا عنه.",
+    "p": "lighter load"
+   },
+   {
+    "t": "عرف إن الشيل محتاج راحة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

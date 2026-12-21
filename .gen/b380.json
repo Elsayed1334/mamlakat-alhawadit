@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-plates-food2",
+  "title": "عد الأطباق",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#1565c0",
+  "moral": "العد قبل التقديم",
+  "chars": "a nine-year-old Egyptian boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتقدّم الأكل.",
+    "p": "a mother serving"
+   },
+   {
+    "t": "أمير عد الأطباق.",
+    "p": "counting plates"
+   },
+   {
+    "t": "لقى ٦ أطباق.",
+    "p": "six plates"
+   },
+   {
+    "t": "قدّموا لكل واحد.",
+    "p": "serving everyone"
+   },
+   {
+    "t": "عرف إن العد قبل التقديم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-school2",
+  "title": "اقرا لافتة المدرسة",
+  "cat": "تعليمي",
+  "emoji": "🏫",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت بتدوّر على المدرسة.",
+    "p": "looking for a school"
+   },
+   {
+    "t": "قرأت اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقيت الباب.",
+    "p": "a school gate"
+   },
+   {
+    "t": "دخلت في الميعاد.",
+    "p": "a girl on time"
+   },
+   {
+    "t": "عرفت إن القراية بتوصلك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-cap2",
+  "title": "اكتب اسمك على كابك",
+  "cat": "تعليمي",
+  "emoji": "🧢",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "كابات الفصل اتلخبطت.",
+    "p": "mixed caps"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank caps"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف كابه.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيمنع اللخبطة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-mother-permission2",
+  "title": "استأذن ماما قبل الخروج",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "الإذن قبل الحركة",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان عايز يخرج.",
+    "p": "a boy wanting to go out"
+   },
+   {
+    "t": "استأذن ماما.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "ماما وافقت.",
+    "p": "a mother agreeing"
+   },
+   {
+    "t": "خرج ورجع في الميعاد.",
+    "p": "a boy back on time"
+   },
+   {
+    "t": "عرف إن الإذن قبل الحركة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw-square2",
+  "title": "ارسم الشكل",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيثبت الشكل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما طلبت من رنا ترسم مربع.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "رنا رسمت ٤ خطوط.",
+    "p": "four lines"
+   },
+   {
+    "t": "طلعت مربع.",
+    "p": "a square"
+   },
+   {
+    "t": "رسمت مثلث كمان.",
+    "p": "a triangle"
+   },
+   {
+    "t": "عرفت إن الرسم بيثبت الشكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

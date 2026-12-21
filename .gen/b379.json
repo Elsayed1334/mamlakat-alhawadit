@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-towel2",
+  "title": "هات فوطة لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧻",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان بيمسح إيده.",
+    "p": "a father drying hands"
+   },
+   {
+    "t": "مكانش فيه فوطة.",
+    "p": "no towel"
+   },
+   {
+    "t": "أمير جابله فوطة.",
+    "p": "a boy bringing a towel"
+   },
+   {
+    "t": "بابا شكره.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "عرف إن الخدمة الصغيرة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-comb2",
+  "title": "متاخدش مشط صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪮",
+  "color": "#6a1b9a",
+  "moral": "الحاجة الشخصية لصاحبها",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد مشط زميله.",
+    "p": "a comb taken"
+   },
+   {
+    "t": "زميله زعل.",
+    "p": "a classmate upset"
+   },
+   {
+    "t": "طارق رجّعه واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الحاجة الشخصية لصاحبها.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-date2",
+  "title": "اعتذر لو نسيت تاريخ مهم",
+  "cat": "قيم وأخلاق",
+  "emoji": "📅",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى نسيت عيد ميلاد صاحبتها.",
+    "p": "a forgotten birthday"
+   },
+   {
+    "t": "اعتذرت منها.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "عملتلها كارت.",
+    "p": "a card"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجّع.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-jacket-cousin2",
+  "title": "شارك جاكيتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧥",
+  "color": "#ef6c00",
+  "moral": "الدفا بيتقسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ولد عم رامي كان بردان.",
+    "p": "a cold cousin"
+   },
+   {
+    "t": "رامي قال: «خد جاكيتي»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لبسه ودفا.",
+    "p": "a cousin warming up"
+   },
+   {
+    "t": "رامي فرح.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الدفا بيتقسم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-neighbor4",
+  "title": "سلّم على جار صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيقرّب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جارهم كان قاعد.",
+    "p": "a neighbor sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد بابتسامة.",
+    "p": "a neighbor smiling"
+   },
+   {
+    "t": "عرف إن السلام بيقرّب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

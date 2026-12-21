@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-cloth-dry2",
+  "title": "القماش بينشف",
+  "cat": "علم",
+  "emoji": "🧺",
+  "color": "#0277bd",
+  "moral": "التبخير بيشيل المية",
+  "chars": "a ten-year-old Egyptian boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر بلّ قماش وحطه في الشمس.",
+    "p": "a wet cloth in sun"
+   },
+   {
+    "t": "بعد شوية نشف.",
+    "p": "dry cloth"
+   },
+   {
+    "t": "سأل: «المية راحت فين؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «المية بتبخّر في الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن التبخير بيشيل المية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-key-attract2",
+  "title": "المفتاح والمغناطيس",
+  "cat": "علم",
+  "emoji": "🔑",
+  "color": "#1565c0",
+  "moral": "المعدن بيتجذب",
+  "chars": "a nine-year-old Egyptian girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مفتاح.",
+    "p": "a key and a magnet"
+   },
+   {
+    "t": "المفتاح اتجذب.",
+    "p": "a key pulled"
+   },
+   {
+    "t": "جرّبت على ملعقة بلاستيك.",
+    "p": "a plastic spoon"
+   },
+   {
+    "t": "ماما قالت: «المعدن بيتجذب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بيتجذب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-water-shadow2",
+  "title": "المية والظل",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "المية بتحني وبتمنع",
+  "chars": "a ten-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كوباية مية قدام اللمبة.",
+    "p": "a water glass"
+   },
+   {
+    "t": "شافت ظل ونور مكسور.",
+    "p": "shadow and bent light"
+   },
+   {
+    "t": "سألت: «الاتنين مع بعض ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «المية بتحني وبتمنع»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتعمل الاتنين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-balloon-tap2",
+  "title": "البالون والطق",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#6d4c41",
+  "moral": "الهوا بيرن",
+  "chars": "a ten-year-old Egyptian boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على بالون.",
+    "p": "tapping a balloon"
+   },
+   {
+    "t": "سمع صوت.",
+    "p": "a sound"
+   },
+   {
+    "t": "حط بالون على ودن زميله وطق.",
+    "p": "a balloon on an ear"
+   },
+   {
+    "t": "بابا قال: «الهوا بينقل الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا بينقل الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-spoon-bowl2",
+  "title": "المعلقة والطبق",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#f9a825",
+  "moral": "الظل بياخد الشكل",
+  "chars": "a nine-year-old Egyptian girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت معلقة في طبق قدام النور.",
+    "p": "a spoon in a bowl"
+   },
+   {
+    "t": "شافت ظل غريب.",
+    "p": "an odd shadow"
+   },
+   {
+    "t": "سألت: «الظل شكله غريب ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الطبق بيلف النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الشكل بيأثر في الظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

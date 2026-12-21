@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-bring-slippers2",
+  "title": "هات الشبشب لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🩴",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة بتبهج",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا كان تعبان من الشغل.",
+    "p": "a tired father"
+   },
+   {
+    "t": "أمير جابله الشبشب.",
+    "p": "a boy bringing slippers"
+   },
+   {
+    "t": "بابا ارتاح.",
+    "p": "a father resting"
+   },
+   {
+    "t": "شكر أمير.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "عرف إن خدمة صغيرة بتبهج.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-rubber2",
+  "title": "متاخدش أستيكة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧽",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد أستيكة زميله.",
+    "p": "an eraser taken"
+   },
+   {
+    "t": "زميله كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "طارق رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-book-bag2",
+  "title": "اعتذر لو نسيت كتاب في البيت",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#c62828",
+  "moral": "الصدق أحسن",
+  "chars": "a ten-year-old Egyptian girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى نسيت كتابها.",
+    "p": "a forgotten book"
+   },
+   {
+    "t": "خافت تقول.",
+    "p": "a scared girl"
+   },
+   {
+    "t": "قالت للمعلمة بصراحة.",
+    "p": "a girl admitting"
+   },
+   {
+    "t": "المعلمة ساعدتها.",
+    "p": "a teacher helping"
+   },
+   {
+    "t": "عرفت إن الصدق أحسن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-cookie-neighbor2",
+  "title": "شارك البسكوت مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍪",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بياكل بسكوت.",
+    "p": "eating biscuits"
+   },
+   {
+    "t": "جاره كان قاعد.",
+    "p": "a neighbor sitting"
+   },
+   {
+    "t": "رامي قال: «خد واحدة»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أكلوا مع بعض.",
+    "p": "eating together"
+   },
+   {
+    "t": "عرف إن القليل بيتقسم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-mother2b",
+  "title": "سلّم على أم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أمه فتحت الباب.",
+    "p": "a mother at the door"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الأم رحبت بيه.",
+    "p": "a mother welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

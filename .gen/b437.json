@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ice-melts-faster2",
+  "title": "التلج بيدوب أسرع في الشمس",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الشمس بتسرّع",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نادر حط تلج في الشمس.",
+    "p": "ice in the sun"
+   },
+   {
+    "t": "داب بسرعة.",
+    "p": "melting fast"
+   },
+   {
+    "t": "حط تلج في الظل.",
+    "p": "ice in shade"
+   },
+   {
+    "t": "داب أبطأ.",
+    "p": "melting slowly"
+   },
+   {
+    "t": "عرف إن الشمس بتسرّع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-colour-mix2",
+  "title": "لونين مية",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "الخلط بيعمل لون",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت لون أحمر في مية.",
+    "p": "red colour in water"
+   },
+   {
+    "t": "حطت أزرق.",
+    "p": "blue colour"
+   },
+   {
+    "t": "المية بقت بنفسجي.",
+    "p": "purple water"
+   },
+   {
+    "t": "سألت: «بقى بنفسجي ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الخلط بيعمل لون.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-grows-up2",
+  "title": "النبات بيكبر لفوق",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "النمو ليه اتجاه",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط نبتة مقلوبة.",
+    "p": "a plant upside down"
+   },
+   {
+    "t": "بعد يومين لفت لفوق.",
+    "p": "turning upward"
+   },
+   {
+    "t": "سأل: «لفت ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «النبات بيكبر لفوق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النمو ليه اتجاه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wind-cools-water2",
+  "title": "الهوا بيبرد المية",
+  "cat": "علم",
+  "emoji": "🌬️",
+  "color": "#0277bd",
+  "moral": "الهوا بياخد الحرارة",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت مية سخنة قدام مروحة.",
+    "p": "hot water near a fan"
+   },
+   {
+    "t": "بردت أسرع.",
+    "p": "cooling faster"
+   },
+   {
+    "t": "سألت: «بردت أسرع ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الهوا بياخد الحرارة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيبرد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "rainbow-colours2",
+  "title": "قوس قزح",
+  "cat": "علم",
+  "emoji": "🌈",
+  "color": "#f9a825",
+  "moral": "النور فيه ألوان",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نزل مطر والشمس طلعت.",
+    "p": "rain and sun"
+   },
+   {
+    "t": "فادي شاف قوس قزح.",
+    "p": "a rainbow"
+   },
+   {
+    "t": "سأل: «الألوان دي منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «النور بيتفكك في المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النور فيه ألوان.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

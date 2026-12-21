@@ -1,0 +1,157 @@
+[
+ {
+  "id": "winter-coat2",
+  "title": "جاكت الشتا",
+  "cat": "فصول السنة",
+  "emoji": "🧥",
+  "color": "#0277bd",
+  "moral": "الشتا محتاج دفا",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "الشتا دخل.",
+    "p": "winter arrived"
+   },
+   {
+    "t": "أمير كان بيردان.",
+    "p": "a cold boy"
+   },
+   {
+    "t": "لبس جاكت.",
+    "p": "a coat"
+   },
+   {
+    "t": "دفا.",
+    "p": "warm"
+   },
+   {
+    "t": "عرف إن الشتا محتاج دفا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "summer-fan2",
+  "title": "مروحة الصيف",
+  "cat": "فصول السنة",
+  "emoji": "🌀",
+  "color": "#f9a825",
+  "moral": "الصيف محتاج هوا",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "الصيف كان حر.",
+    "p": "hot summer"
+   },
+   {
+    "t": "نور ولّعت المروحة.",
+    "p": "a fan on"
+   },
+   {
+    "t": "الأوضة بردت.",
+    "p": "a cooler room"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن الصيف محتاج هوا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "spring-flowers2",
+  "title": "ورد الربيع",
+  "cat": "فصول السنة",
+  "emoji": "🌸",
+  "color": "#e91e63",
+  "moral": "الربيع بيورّد",
+  "chars": "a ten-year-old Egyptian girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "الربيع دخل.",
+    "p": "spring arrived"
+   },
+   {
+    "t": "الورد فتح.",
+    "p": "flowers blooming"
+   },
+   {
+    "t": "هنا شمّت الريحة.",
+    "p": "a girl smelling flowers"
+   },
+   {
+    "t": "فرحت.",
+    "p": "happy"
+   },
+   {
+    "t": "عرفت إن الربيع بيورّد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "autumn-leaves2",
+  "title": "ورق الخريف",
+  "cat": "فصول السنة",
+  "emoji": "🍂",
+  "color": "#ef6c00",
+  "moral": "الخريف بيغيّر",
+  "chars": "a nine-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "الخريف دخل.",
+    "p": "autumn arrived"
+   },
+   {
+    "t": "الورق بقى أصفر.",
+    "p": "yellow leaves"
+   },
+   {
+    "t": "طارق شاف الورق بيقع.",
+    "p": "leaves falling"
+   },
+   {
+    "t": "جمع ورق حلو.",
+    "p": "collecting leaves"
+   },
+   {
+    "t": "عرف إن الخريف بيغيّر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "rain-boots2",
+  "title": "جزمة المطر",
+  "cat": "فصول السنة",
+  "emoji": "👢",
+  "color": "#3949ab",
+  "moral": "المطر محتاج استعداد",
+  "chars": "a ten-year-old boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نزل مطر.",
+    "p": "rain"
+   },
+   {
+    "t": "رامي لبس جزمة مطر.",
+    "p": "rain boots"
+   },
+   {
+    "t": "مشى من غير ما يتبل.",
+    "p": "walking dry"
+   },
+   {
+    "t": "رجع البيت نضيف.",
+    "p": "home clean"
+   },
+   {
+    "t": "عرف إن المطر محتاج استعداد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

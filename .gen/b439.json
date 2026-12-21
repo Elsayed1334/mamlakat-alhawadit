@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-bag-dad2",
+  "title": "شيل شنطة بابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "💼",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "بابا رجع من الشغل.",
+    "p": "a father home"
+   },
+   {
+    "t": "كان شايل شنطة تقيلة.",
+    "p": "a heavy bag"
+   },
+   {
+    "t": "هنا شالتها معاه.",
+    "p": "a girl helping"
+   },
+   {
+    "t": "بابا شكرها.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "عرفت إن الشيل بيريّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-toy4",
+  "title": "متاخدش لعبة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#6a1b9a",
+  "moral": "الطلب أحسن",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي خد لعبة أخته.",
+    "p": "a toy taken"
+   },
+   {
+    "t": "أخته زعلت.",
+    "p": "a sister upset"
+   },
+   {
+    "t": "رامي رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "أخته وافقت.",
+    "p": "a sister agreeing"
+   },
+   {
+    "t": "عرف إن الطلب أحسن.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-knock3",
+  "title": "اعتذر لو دخلت من غير ما تخبط",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الاستئذان بيحترم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق دخل أوضة أخوه.",
+    "p": "a boy entering"
+   },
+   {
+    "t": "أخوه اتفاجئ.",
+    "p": "a brother surprised"
+   },
+   {
+    "t": "طارق اعتذر.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بقى يخبط الأول.",
+    "p": "a boy knocking"
+   },
+   {
+    "t": "عرف إن الاستئذان بيحترم.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-juice-cousin2",
+  "title": "شارك العصير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى جابت عصير.",
+    "p": "juice"
+   },
+   {
+    "t": "ولد عمها كان عطشان.",
+    "p": "a thirsty cousin"
+   },
+   {
+    "t": "سلمى قسمته.",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "شربوا الاتنين.",
+    "p": "both drinking"
+   },
+   {
+    "t": "عرفت إن القليل بيتقسم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-father5",
+  "title": "سلّم على والد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "والده كان قاعد.",
+    "p": "a father sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الوالد رحب بيه.",
+    "p": "a father welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

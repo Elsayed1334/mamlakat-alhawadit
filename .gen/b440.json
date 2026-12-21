@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-cushions2",
+  "title": "عد الكنبات",
+  "cat": "تعليمي",
+  "emoji": "🛋️",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بترتب الصالة.",
+    "p": "a mother tidying"
+   },
+   {
+    "t": "نور عدّت الكنبات.",
+    "p": "counting cushions"
+   },
+   {
+    "t": "لقيت ٤ كنبات.",
+    "p": "four cushions"
+   },
+   {
+    "t": "رتبتهم.",
+    "p": "arranging them"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-laundry2",
+  "title": "اقرا لافتة المغسلة",
+  "cat": "تعليمي",
+  "emoji": "🧺",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على مغسلة.",
+    "p": "looking for a laundry"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وساب الهدوم.",
+    "p": "dropping clothes"
+   },
+   {
+    "t": "رجع خدها.",
+    "p": "collecting them"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-lunchbox2b",
+  "title": "اكتب اسمك على علبة أكلك",
+  "cat": "تعليمي",
+  "emoji": "🍱",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "علب الأكل اتلخبطت.",
+    "p": "mixed lunchboxes"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank lids"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف علبته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-mother-help2",
+  "title": "اطلب مساعدة ماما",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتعمل حاجة صعبة.",
+    "p": "a hard task"
+   },
+   {
+    "t": "طلبت مساعدة ماما.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "ماما ساعدتها.",
+    "p": "a mother helping"
+   },
+   {
+    "t": "منة خلّصت.",
+    "p": "a girl finishing"
+   },
+   {
+    "t": "عرفت إن السؤال بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw2b",
+  "title": "ارسم شكلين",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيثبت",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا طلب مربع ومثلث.",
+    "p": "a square and a triangle"
+   },
+   {
+    "t": "فادي رسم الاتنين.",
+    "p": "a boy drawing"
+   },
+   {
+    "t": "الشكلين طلعوا صح.",
+    "p": "correct shapes"
+   },
+   {
+    "t": "فرح.",
+    "p": "happy"
+   },
+   {
+    "t": "عرف إن الرسم بيثبت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

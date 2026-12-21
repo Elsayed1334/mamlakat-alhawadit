@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-fan-blade2",
+  "title": "متحطش إيدك في المروحة",
+  "cat": "أمان",
+  "emoji": "🌀",
+  "color": "#c62828",
+  "moral": "المروحة بتلف",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير قرّب إيده من المروحة.",
+    "p": "a hand near a fan"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "المروحة لفت بسرعة.",
+    "p": "a spinning fan"
+   },
+   {
+    "t": "عرف إن المروحة بتلف.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-near-oven2",
+  "title": "متجريش جنب الفرن",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#455a64",
+  "moral": "الفرن سخن",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري في المطبخ.",
+    "p": "running in a kitchen"
+   },
+   {
+    "t": "الفرن كان سخن.",
+    "p": "a hot oven"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى مشت بهدوء.",
+    "p": "a girl walking calmly"
+   },
+   {
+    "t": "عرفت إن الفرن سخن.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-cover2",
+  "title": "غطي الأكل",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأكل كان مكشوف.",
+    "p": "uncovered food"
+   },
+   {
+    "t": "طارق غطاه.",
+    "p": "a boy covering it"
+   },
+   {
+    "t": "الأكل فضل نضيف.",
+    "p": "clean food"
+   },
+   {
+    "t": "أكلوا مطمنين.",
+    "p": "eating safely"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-cold2",
+  "title": "متشربش ساقع كتير",
+  "cat": "صحة",
+  "emoji": "🥤",
+  "color": "#0277bd",
+  "moral": "الجسم بيحب الاعتدال",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شربت ساقع كتير.",
+    "p": "too much cold drink"
+   },
+   {
+    "t": "زورها وجعها.",
+    "p": "a sore throat"
+   },
+   {
+    "t": "شربت دافي.",
+    "p": "warm drink"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن الجسم بيحب الاعتدال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-dirty-fruit2",
+  "title": "اغسل الفاكهة",
+  "cat": "صحة",
+  "emoji": "🍎",
+  "color": "#f9a825",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان هياكل تفاحة من غير غسل.",
+    "p": "unwashed apple"
+   },
+   {
+    "t": "ماما قالت: «اغسلها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "غسلها وأكلها.",
+    "p": "washing and eating"
+   },
+   {
+    "t": "حس بخير.",
+    "p": "feeling fine"
+   },
+   {
+    "t": "عرف إن الغسل بيشيل التراب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

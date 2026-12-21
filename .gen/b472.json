@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sheep-wool2",
+  "title": "الخروف وصوفه",
+  "cat": "عالم الحيوان",
+  "emoji": "🐑",
+  "color": "#90a4ae",
+  "moral": "الحيوان بيدينا",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a village",
+  "pages": [
+   {
+    "t": "أمير شاف خروف.",
+    "p": "a sheep"
+   },
+   {
+    "t": "صوفه كان كثيف.",
+    "p": "thick wool"
+   },
+   {
+    "t": "الراعي جزّه.",
+    "p": "shearing wool"
+   },
+   {
+    "t": "الصوف بقى هدوم.",
+    "p": "wool clothes"
+   },
+   {
+    "t": "عرف إن الحيوان بيدينا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "frog-jumps2",
+  "title": "الضفدع بينط",
+  "cat": "عالم الحيوان",
+  "emoji": "🐸",
+  "color": "#558b2f",
+  "moral": "كل كائن ليه حركته",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a village",
+  "pages": [
+   {
+    "t": "نور شافت ضفدع.",
+    "p": "a frog"
+   },
+   {
+    "t": "الضفدع نط.",
+    "p": "a jumping frog"
+   },
+   {
+    "t": "سألت: «بينط ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «كده بيتحرك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل كائن ليه حركته.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "snail-slow2",
+  "title": "الحلزون بيمشي ببطء",
+  "cat": "عالم الحيوان",
+  "emoji": "🐌",
+  "color": "#8d6e63",
+  "moral": "البطيء بيوصل",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شاف حلزون.",
+    "p": "a snail"
+   },
+   {
+    "t": "كان بيمشي ببطء.",
+    "p": "moving slowly"
+   },
+   {
+    "t": "سأل: «بيمشي كده ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «كده طبيعته»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن البطيء بيوصل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cat-washes2",
+  "title": "القطة بتنضف نفسها",
+  "cat": "عالم الحيوان",
+  "emoji": "🐈",
+  "color": "#8d6e63",
+  "moral": "النضافة طبيعة",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى شافت قطة.",
+    "p": "a cat"
+   },
+   {
+    "t": "كانت بتنضف نفسها.",
+    "p": "cleaning itself"
+   },
+   {
+    "t": "سألت: «بتعمل إيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بتنضف نفسها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن النضافة طبيعة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "bird-feeds2",
+  "title": "العصفور بيأكل",
+  "cat": "عالم الحيوان",
+  "emoji": "🐦",
+  "color": "#fbc02d",
+  "moral": "الحيوان محتاج أكل",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عصفور جه على البلكونة.",
+    "p": "a bird on a balcony"
+   },
+   {
+    "t": "أمير حطله فتافيت.",
+    "p": "crumbs for a bird"
+   },
+   {
+    "t": "العصفور أكل.",
+    "p": "a bird eating"
+   },
+   {
+    "t": "رجع تاني.",
+    "p": "coming back"
+   },
+   {
+    "t": "عرف إن الحيوان محتاج أكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

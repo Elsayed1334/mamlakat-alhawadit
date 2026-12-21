@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-kettle2",
+  "title": "متبلاش الكاتيل",
+  "cat": "أمان",
+  "emoji": "☕",
+  "color": "#c62828",
+  "moral": "الكاتيل سخن",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الكاتيل كان سخن.",
+    "p": "a hot kettle"
+   },
+   {
+    "t": "أمير كان هيلمسه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "عرف إن الكاتيل سخن.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-drawer2",
+  "title": "متعلقش في الدرج",
+  "cat": "أمان",
+  "emoji": "🗄️",
+  "color": "#455a64",
+  "moral": "الدرج بيتقلب",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى علّقت في الدرج.",
+    "p": "hanging on a drawer"
+   },
+   {
+    "t": "الدرج اتقلب.",
+    "p": "a tipping drawer"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى بعدت.",
+    "p": "a girl stepping away"
+   },
+   {
+    "t": "عرفت إن الدرج بيتقلب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-sick3",
+  "title": "غطي بقك لو تعبان",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي غيرك",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان تعبان.",
+    "p": "a sick boy"
+   },
+   {
+    "t": "غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "بعد عن أخته.",
+    "p": "staying away"
+   },
+   {
+    "t": "أخته ممرضتش.",
+    "p": "she stayed well"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي غيرك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-morning2b",
+  "title": "اشرب مية الصبح",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتبدأ اليوم",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور صحيت.",
+    "p": "a girl waking"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "حسّت بنشاط.",
+    "p": "a fresh girl"
+   },
+   {
+    "t": "بدأت يومها.",
+    "p": "starting the day"
+   },
+   {
+    "t": "عرفت إن المية بتبدأ اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-too-fast3",
+  "title": "متاكلش بسرعة",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الأكل على مهلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل بسرعة.",
+    "p": "eating fast"
+   },
+   {
+    "t": "حس بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "أكل على مهله.",
+    "p": "eating slowly"
+   },
+   {
+    "t": "ارتاح.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرف إن الأكل على مهلك أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

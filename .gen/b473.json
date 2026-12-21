@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-cools-hot2",
+  "title": "المية بترجع الحرارة",
+  "cat": "علم",
+  "emoji": "🌡️",
+  "color": "#0277bd",
+  "moral": "المية بتوازن",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حس بسخونة.",
+    "p": "feeling hot"
+   },
+   {
+    "t": "غسل وشه بمية.",
+    "p": "washing his face"
+   },
+   {
+    "t": "حس ببرد.",
+    "p": "cooler"
+   },
+   {
+    "t": "سأل: «بردت ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن المية بتوازن الحرارة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-iron-rod2",
+  "title": "المغناطيس والقضيب",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "المعدن بيتأثر",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من قضيب حديد.",
+    "p": "a magnet and a rod"
+   },
+   {
+    "t": "القضيب اتجذب.",
+    "p": "the rod pulled"
+   },
+   {
+    "t": "سألت: «اتجذب ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الحديد بيتأثر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المعدن بيتأثر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-colour-sun2",
+  "title": "ألوان الشمس",
+  "cat": "علم",
+  "emoji": "🌈",
+  "color": "#f9a825",
+  "moral": "النور فيه ألوان",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "شريف شاف مية في الشمس.",
+    "p": "water in the sun"
+   },
+   {
+    "t": "شافت ألوان.",
+    "p": "colours visible"
+   },
+   {
+    "t": "سأل: «الألوان دي منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الشمس فيها ألوان»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النور فيه ألوان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-water-glass2",
+  "title": "المية والكوباية",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#6d4c41",
+  "moral": "المية بتغيّر الصوت",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة طقت على كوباية فاضية.",
+    "p": "tapping an empty glass"
+   },
+   {
+    "t": "حطت مية وطقت تاني.",
+    "p": "tapping a full glass"
+   },
+   {
+    "t": "الصوت اتغير.",
+    "p": "a different sound"
+   },
+   {
+    "t": "ماما قالت: «المية بتغيّر الصوت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المحتوى بيغيّر الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-leaves-fall2",
+  "title": "الورق بيقع",
+  "cat": "علم",
+  "emoji": "🍂",
+  "color": "#33691e",
+  "moral": "الورق بيتغير",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي شاف شجرة.",
+    "p": "a tree"
+   },
+   {
+    "t": "الورق بيقع.",
+    "p": "leaves falling"
+   },
+   {
+    "t": "سأل: «الورق بيقع ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الشجرة بتغيّر ورقها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الورق بيتغير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

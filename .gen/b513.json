@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-pick-flowers-park-v5",
+  "title": "متقطفش ورد الحديقة",
+  "cat": "أخلاق",
+  "emoji": "🌼",
+  "color": "#fbc02d",
+  "moral": "الورد للكل",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a park",
+  "pages": [
+   {
+    "t": "سلمى شافت ورد.",
+    "p": "flowers in a park"
+   },
+   {
+    "t": "كانت هتقطف واحدة.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "ماما قالت: «الورد للكل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سابتها.",
+    "p": "a girl stepping back"
+   },
+   {
+    "t": "عرفت إن الورد للكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-quiet-library-v5",
+  "title": "اسكت في المكتبة",
+  "cat": "أخلاق",
+  "emoji": "📖",
+  "color": "#6d4c41",
+  "moral": "السكوت بيساعد",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, in a library",
+  "pages": [
+   {
+    "t": "كريم دخل المكتبة.",
+    "p": "a library"
+   },
+   {
+    "t": "اتكلم بصوت عالي.",
+    "p": "a boy talking loudly"
+   },
+   {
+    "t": "الناس بصّوا له.",
+    "p": "people looking"
+   },
+   {
+    "t": "اتكلم واطي.",
+    "p": "a quiet boy"
+   },
+   {
+    "t": "عرف إن السكوت بيساعد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "queue-for-ice-cream-v5",
+  "title": "استنى دورك في الطابور",
+  "cat": "أخلاق",
+  "emoji": "🍦",
+  "color": "#ec407a",
+  "moral": "الطابور بيعدّل",
+  "chars": "a nine-year-old girl named Nour in a green dress, in a shop",
+  "pages": [
+   {
+    "t": "نور شافت طابور.",
+    "p": "a queue"
+   },
+   {
+    "t": "وقفت في الآخر.",
+    "p": "a girl at the end"
+   },
+   {
+    "t": "استنت دورها.",
+    "p": "waiting"
+   },
+   {
+    "t": "خدت الآيس كريم.",
+    "p": "an ice cream"
+   },
+   {
+    "t": "عرفت إن الطابور بيعدّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-in-mall-v5",
+  "title": "متجريش في المول",
+  "cat": "أخلاق",
+  "emoji": "🏬",
+  "color": "#1e88e5",
+  "moral": "الجري بيعطّل الناس",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a mall",
+  "pages": [
+   {
+    "t": "طارق جري في المول.",
+    "p": "a boy running"
+   },
+   {
+    "t": "خبط واحدة.",
+    "p": "a person bumped"
+   },
+   {
+    "t": "اتأسف.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "مشى بالراحة.",
+    "p": "walking calmly"
+   },
+   {
+    "t": "عرف إن الجري بيعطّل الناس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wave-thank-you-car-v5",
+  "title": "اشكر اللي وقفلك",
+  "cat": "أخلاق",
+  "emoji": "🚗",
+  "color": "#26a69a",
+  "moral": "الشكر بيفرّح",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, in a street",
+  "pages": [
+   {
+    "t": "حبيبة كانت هتعدي.",
+    "p": "a girl at a street"
+   },
+   {
+    "t": "عربية وقفتلها.",
+    "p": "a car stopping"
+   },
+   {
+    "t": "عدّت وشكرتها بإيديها.",
+    "p": "waving thank you"
+   },
+   {
+    "t": "السواق رد بإيده.",
+    "p": "a driver waving"
+   },
+   {
+    "t": "عرفت إن الشكر بيفرّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

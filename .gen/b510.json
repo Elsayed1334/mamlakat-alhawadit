@@ -1,0 +1,157 @@
+[
+ {
+  "id": "share-umbrella-v5",
+  "title": "شارك الشمسية",
+  "cat": "تعاون",
+  "emoji": "☂️",
+  "color": "#0288d1",
+  "moral": "الشمسية تكفي اتنين",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "هاني كان معاه شمسية.",
+    "p": "an umbrella"
+   },
+   {
+    "t": "صاحبه كان في المطر.",
+    "p": "a friend in the rain"
+   },
+   {
+    "t": "فتحها عليه.",
+    "p": "two boys under an umbrella"
+   },
+   {
+    "t": "مشوا سوا.",
+    "p": "walking together"
+   },
+   {
+    "t": "عرف إن الشمسية تكفي اتنين.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-carry-bags-v5",
+  "title": "ساعد في الشنط",
+  "cat": "تعاون",
+  "emoji": "🛍️",
+  "color": "#ef6c00",
+  "moral": "المساعدة بتخفف",
+  "chars": "a nine-year-old girl named Rana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما جابت شنط كتير.",
+    "p": "shopping bags"
+   },
+   {
+    "t": "رنا شالت واحدة.",
+    "p": "a girl carrying a bag"
+   },
+   {
+    "t": "دخلوا بسرعة.",
+    "p": "entering home"
+   },
+   {
+    "t": "ماما شكرتها.",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرفت إن المساعدة بتخفف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "take-turns-watering-v5",
+  "title": "الدور في السقي",
+  "cat": "تعاون",
+  "emoji": "🚿",
+  "color": "#7cb342",
+  "moral": "الدور بيعدّل",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "باسل وأخوه بيسقوا.",
+    "p": "two boys watering"
+   },
+   {
+    "t": "اتخانقوا مين الأول.",
+    "p": "an argument"
+   },
+   {
+    "t": "اتفقوا على دور.",
+    "p": "taking turns"
+   },
+   {
+    "t": "كل واحد سقى.",
+    "p": "watering plants"
+   },
+   {
+    "t": "عرف إن الدور بيعدّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "build-together-blocks-v5",
+  "title": "ابنوا سوا",
+  "cat": "تعاون",
+  "emoji": "🧱",
+  "color": "#3949ab",
+  "moral": "التعاون بيبني أحسن",
+  "chars": "a nine-year-old girl named Farida in a blue dress, at home",
+  "pages": [
+   {
+    "t": "فريدة بنت برج.",
+    "p": "blocks"
+   },
+   {
+    "t": "وقع.",
+    "p": "a fallen tower"
+   },
+   {
+    "t": "أخوها ساعدها.",
+    "p": "a brother helping"
+   },
+   {
+    "t": "بنوا برج عالي.",
+    "p": "a tall tower"
+   },
+   {
+    "t": "عرفت إن التعاون بيبني أحسن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "tell-friend-truth-v5",
+  "title": "قول الحقيقة لصاحبك",
+  "cat": "تعاون",
+  "emoji": "💬",
+  "color": "#26a69a",
+  "moral": "الصدق بيبني الثقة",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, at school",
+  "pages": [
+   {
+    "t": "عمر كسر قلم صاحبه.",
+    "p": "a broken pencil"
+   },
+   {
+    "t": "خاف يقول.",
+    "p": "a scared boy"
+   },
+   {
+    "t": "قال الحقيقة.",
+    "p": "a boy telling the truth"
+   },
+   {
+    "t": "صاحبه سامحه.",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرف إن الصدق بيبني الثقة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

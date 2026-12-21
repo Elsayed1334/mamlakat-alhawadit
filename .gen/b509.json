@@ -1,0 +1,157 @@
+[
+ {
+  "id": "leaf-green-needs-light-v5",
+  "title": "الورق محتاج نور",
+  "cat": "نبات",
+  "emoji": "🍃",
+  "color": "#43a047",
+  "moral": "النور بيخلي الورق أخضر",
+  "chars": "a nine-year-old girl named Habiba in a green dress, at home",
+  "pages": [
+   {
+    "t": "حبيبة حطت نبتة في الضلمة.",
+    "p": "a plant in the dark"
+   },
+   {
+    "t": "الورق اصفر.",
+    "p": "yellow leaves"
+   },
+   {
+    "t": "حطتها في الشمس.",
+    "p": "a plant in the sun"
+   },
+   {
+    "t": "رجع أخضر.",
+    "p": "green leaves"
+   },
+   {
+    "t": "عرفت إن النور بيخلي الورق أخضر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "flower-opens-morning-v5",
+  "title": "الوردة بتفتح",
+  "cat": "نبات",
+  "emoji": "🌷",
+  "color": "#ec407a",
+  "moral": "الورد بيصحى الصبح",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "زياد شاف وردة مقفولة.",
+    "p": "a closed flower"
+   },
+   {
+    "t": "بعد شوية فتحت.",
+    "p": "an open flower"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الصبح»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الورد بيصحى الصبح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "roots-drink-water-v5",
+  "title": "الجذر بيشرب",
+  "cat": "نبات",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "الجذر بيوصّل المية",
+  "chars": "a nine-year-old girl named Malak in a blue dress, in a garden",
+  "pages": [
+   {
+    "t": "ملك سقت نبتة.",
+    "p": "watering a plant"
+   },
+   {
+    "t": "المية نزلت في التراب.",
+    "p": "water in soil"
+   },
+   {
+    "t": "النبتة وقفت.",
+    "p": "a standing plant"
+   },
+   {
+    "t": "سألت: «المية وصلت إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الجذر بيوصّل المية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-turns-to-sun-v5",
+  "title": "النبتة بتبص للشمس",
+  "cat": "نبات",
+  "emoji": "🌻",
+  "color": "#f9a825",
+  "moral": "النبات بيدوّر على النور",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير حط نبتة جنب الشباك.",
+    "p": "a plant near a window"
+   },
+   {
+    "t": "بعد أيام لقتها مايلة.",
+    "p": "a leaning plant"
+   },
+   {
+    "t": "لفّها للشمس.",
+    "p": "a plant turned"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن النبات بيدوّر على النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "tree-shade-big-v5",
+  "title": "الشجرة الكبيرة",
+  "cat": "نبات",
+  "emoji": "🌳",
+  "color": "#2e7d32",
+  "moral": "الشجرة بتدي ظل",
+  "chars": "a nine-year-old girl named Jana in a white dress, in a park",
+  "pages": [
+   {
+    "t": "جنى قعدت تحت شجرة.",
+    "p": "a tree"
+   },
+   {
+    "t": "الظل كان واسع.",
+    "p": "shade under a tree"
+   },
+   {
+    "t": "سألت: «الشجرة دي قديمة؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «أه، سنين»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الشجرة بتدي ظل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

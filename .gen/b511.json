@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wait-for-cake-v5",
+  "title": "استنى الكيك",
+  "cat": "صبر",
+  "emoji": "🎂",
+  "color": "#ec407a",
+  "moral": "الصبر بيدّي أحسن نتيجة",
+  "chars": "a nine-year-old girl named Yara in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "الكيك كان في الفرن.",
+    "p": "a cake in an oven"
+   },
+   {
+    "t": "يارا عايزة تاكل.",
+    "p": "a girl waiting"
+   },
+   {
+    "t": "استنت.",
+    "p": "waiting"
+   },
+   {
+    "t": "الكيك استوى.",
+    "p": "a baked cake"
+   },
+   {
+    "t": "عرفت إن الصبر بيدّي أحسن نتيجة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-grab-toy-v5",
+  "title": "متخطفش اللعبة",
+  "cat": "صبر",
+  "emoji": "🧸",
+  "color": "#8e24aa",
+  "moral": "الخطف بيزعّل",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "سمير شاف لعبة.",
+    "p": "a toy"
+   },
+   {
+    "t": "خطفها من أخوه.",
+    "p": "a boy grabbing"
+   },
+   {
+    "t": "أخوه عيّط.",
+    "p": "a crying brother"
+   },
+   {
+    "t": "استأذن وخدها.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "عرف إن الخطف بيزعّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "finish-what-you-start-v5",
+  "title": "كمّل اللي بدأته",
+  "cat": "صبر",
+  "emoji": "📘",
+  "color": "#1e88e5",
+  "moral": "الكمّل بيفرّح",
+  "chars": "a nine-year-old girl named Dina in a purple dress, at a desk",
+  "pages": [
+   {
+    "t": "دينا بدأت رسمة.",
+    "p": "a drawing"
+   },
+   {
+    "t": "زهقت وسابتها.",
+    "p": "a half drawing"
+   },
+   {
+    "t": "رجعت كمّلتها.",
+    "p": "a finished drawing"
+   },
+   {
+    "t": "فرحت بيها.",
+    "p": "a happy girl"
+   },
+   {
+    "t": "عرفت إن الكمّل بيفرّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "try-again-fail-v5",
+  "title": "حاول تاني",
+  "cat": "صبر",
+  "emoji": "🔁",
+  "color": "#f9a825",
+  "moral": "المحاولة بتوصّل",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, outside",
+  "pages": [
+   {
+    "t": "وليد حاول يركب العجلة.",
+    "p": "a boy on a bike"
+   },
+   {
+    "t": "وقع.",
+    "p": "a boy falling"
+   },
+   {
+    "t": "حاول تاني.",
+    "p": "trying again"
+   },
+   {
+    "t": "ركب لوحده.",
+    "p": "riding a bike"
+   },
+   {
+    "t": "عرف إن المحاولة بتوصّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "listen-before-answer-v5",
+  "title": "اسمع قبل ما ترد",
+  "cat": "صبر",
+  "emoji": "👂",
+  "color": "#43a047",
+  "moral": "السمع بيوضّح",
+  "chars": "a nine-year-old girl named Heba in an orange dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتشرح.",
+    "p": "a mother talking"
+   },
+   {
+    "t": "هبة ردت بسرعة.",
+    "p": "a girl answering fast"
+   },
+   {
+    "t": "ردت غلط.",
+    "p": "a wrong answer"
+   },
+   {
+    "t": "سمعت تاني وردت صح.",
+    "p": "a girl answering right"
+   },
+   {
+    "t": "عرفت إن السمع بيوضّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

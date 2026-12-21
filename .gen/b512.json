@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-bottle-in-bag-v5",
+  "title": "حط الزجاجة في الشنطة",
+  "cat": "تنظيم",
+  "emoji": "🍶",
+  "color": "#039be5",
+  "moral": "المكان لكل حاجة",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف شايل زجاجة في إيده.",
+    "p": "a water bottle"
+   },
+   {
+    "t": "إيده اتشغلت.",
+    "p": "busy hands"
+   },
+   {
+    "t": "حطها في الشنطة.",
+    "p": "a bottle in a bag"
+   },
+   {
+    "t": "ارتاح.",
+    "p": "a comfortable boy"
+   },
+   {
+    "t": "عرف إن المكان لكل حاجة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "put-book-back-shelf-v5",
+  "title": "رجّع الكتاب",
+  "cat": "تنظيم",
+  "emoji": "📚",
+  "color": "#5d4037",
+  "moral": "الرجوع بيسهّل",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "آية خدت كتاب.",
+    "p": "a book"
+   },
+   {
+    "t": "سابته على السرير.",
+    "p": "a book on a bed"
+   },
+   {
+    "t": "رجّعته للرف.",
+    "p": "a book on a shelf"
+   },
+   {
+    "t": "لقته بسرعة بعدها.",
+    "p": "finding a book"
+   },
+   {
+    "t": "عرفت إن الرجوع بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sweep-floor-v5",
+  "title": "اكسح الأرض",
+  "cat": "تنظيم",
+  "emoji": "🧹",
+  "color": "#7cb342",
+  "moral": "النضافة بتحمي",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأرض كان فيها تراب.",
+    "p": "a dusty floor"
+   },
+   {
+    "t": "نادر كسح.",
+    "p": "sweeping"
+   },
+   {
+    "t": "جمع التراب.",
+    "p": "a dustpan"
+   },
+   {
+    "t": "الأرض نظفت.",
+    "p": "a clean floor"
+   },
+   {
+    "t": "عرف إن النضافة بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "hang-towel-v5",
+  "title": "علّق الفوطة",
+  "cat": "تنظيم",
+  "emoji": "🧻",
+  "color": "#00acc1",
+  "moral": "الفوطة محتاجة هوا",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a bathroom",
+  "pages": [
+   {
+    "t": "منة سابت الفوطة مبلولة.",
+    "p": "a wet towel"
+   },
+   {
+    "t": "ريحتها وحشة.",
+    "p": "a smelly towel"
+   },
+   {
+    "t": "علّقتها.",
+    "p": "a hanging towel"
+   },
+   {
+    "t": "نشفت.",
+    "p": "a dry towel"
+   },
+   {
+    "t": "عرفت إن الفوطة محتاجة هوا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "charge-tablet-v5",
+  "title": "اشحن التابلت",
+  "cat": "تنظيم",
+  "emoji": "🔋",
+  "color": "#546e7a",
+  "moral": "الشحن بدري أحسن",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيلعب.",
+    "p": "a tablet"
+   },
+   {
+    "t": "البطارية خلصت.",
+    "p": "an empty battery"
+   },
+   {
+    "t": "حطه على الشاحن.",
+    "p": "charging a tablet"
+   },
+   {
+    "t": "اشتغل تاني.",
+    "p": "a working tablet"
+   },
+   {
+    "t": "عرف إن الشحن بدري أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

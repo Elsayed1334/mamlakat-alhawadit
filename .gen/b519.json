@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wear-shoes-right-v6",
+  "title": "لبس الجزمة صح",
+  "cat": "مهارة",
+  "emoji": "👟",
+  "color": "#5d4037",
+  "moral": "الجزمة ليها يمين وشمال",
+  "chars": "a nine-year-old girl named Salma in a pink dress, at home",
+  "pages": [
+   {
+    "t": "سلمى لبست الجزمة بالعكس.",
+    "p": "shoes on the wrong feet"
+   },
+   {
+    "t": "مشيت وحسّت بوجع.",
+    "p": "a girl uncomfortable"
+   },
+   {
+    "t": "بدّلتهم.",
+    "p": "shoes swapped"
+   },
+   {
+    "t": "مشيت مرتاحة.",
+    "p": "walking comfortably"
+   },
+   {
+    "t": "عرفت إن الجزمة ليها يمين وشمال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "tie-apron-v6",
+  "title": "اربط المريلة",
+  "cat": "مهارة",
+  "emoji": "🧵",
+  "color": "#43a047",
+  "moral": "المريلة بتحمي الهدوم",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "كريم كان هيساعد.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "لسه ملبسش المريلة.",
+    "p": "no apron"
+   },
+   {
+    "t": "وقعت نقطة على القميص.",
+    "p": "a stain on a shirt"
+   },
+   {
+    "t": "لبس المريلة بعدها.",
+    "p": "wearing an apron"
+   },
+   {
+    "t": "عرف إن المريلة بتحمي الهدوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "carry-glass-both-hands-v6",
+  "title": "امسك الكوباية بإيديك",
+  "cat": "مهارة",
+  "emoji": "🥛",
+  "color": "#039be5",
+  "moral": "الإيدين أضمن",
+  "chars": "a nine-year-old girl named Nour in a green dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور شالت كوباية بإيد واحدة.",
+    "p": "a glass in one hand"
+   },
+   {
+    "t": "الكوباية مايلت.",
+    "p": "a tilting glass"
+   },
+   {
+    "t": "شالتها بإيدين.",
+    "p": "a glass in both hands"
+   },
+   {
+    "t": "وصلت بأمان.",
+    "p": "a safe glass"
+   },
+   {
+    "t": "عرفت إن الإيدين أضمن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-climb-fence-v6",
+  "title": "متطلعش على السور",
+  "cat": "أمان",
+  "emoji": "🚧",
+  "color": "#ef5350",
+  "moral": "السور مش سلم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a park",
+  "pages": [
+   {
+    "t": "طارق كان هيطلع السور.",
+    "p": "a fence"
+   },
+   {
+    "t": "ماما نبهته.",
+    "p": "a mother warning"
+   },
+   {
+    "t": "نزل.",
+    "p": "a boy stepping down"
+   },
+   {
+    "t": "خرج من الباب.",
+    "p": "a gate"
+   },
+   {
+    "t": "عرف إن السور مش سلم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-lost-child-v6",
+  "title": "ساعد ولد ضايع",
+  "cat": "أخلاق",
+  "emoji": "🧒",
+  "color": "#d81b60",
+  "moral": "المساعدة بترجّع الأمان",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, in a market",
+  "pages": [
+   {
+    "t": "حبيبة شافت ولد بيعيط.",
+    "p": "a crying child"
+   },
+   {
+    "t": "كان ضايع.",
+    "p": "a lost child"
+   },
+   {
+    "t": "خدته لحد الأمن.",
+    "p": "walking with a child"
+   },
+   {
+    "t": "مامته جت.",
+    "p": "a mother arriving"
+   },
+   {
+    "t": "عرفت إن المساعدة بترجّع الأمان.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

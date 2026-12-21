@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-slam-door-v6",
+  "title": "متبهدلش الباب",
+  "cat": "أخلاق",
+  "emoji": "🚪",
+  "color": "#5d4037",
+  "moral": "الباب بيتعب من البهدلة",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "هاني قفل الباب بقوة.",
+    "p": "a slamming door"
+   },
+   {
+    "t": "الباب بقى بيزيق.",
+    "p": "a noisy door"
+   },
+   {
+    "t": "بابا صلّحه.",
+    "p": "a father fixing"
+   },
+   {
+    "t": "قفله بالراحة.",
+    "p": "closing gently"
+   },
+   {
+    "t": "عرف إن الباب بيتعب من البهدلة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-hello-to-guest-v6",
+  "title": "سلّم على الضيف",
+  "cat": "أخلاق",
+  "emoji": "🤝",
+  "color": "#26a69a",
+  "moral": "السلام بيفرّح الضيف",
+  "chars": "a nine-year-old girl named Rana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ضيف جه البيت.",
+    "p": "a guest"
+   },
+   {
+    "t": "رنا سلمت عليه.",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "الضيف ضحك.",
+    "p": "a happy guest"
+   },
+   {
+    "t": "قعدوا سوا.",
+    "p": "a family together"
+   },
+   {
+    "t": "عرفت إن السلام بيفرّح الضيف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-shout-from-room-v6",
+  "title": "متندهش من أوضة",
+  "cat": "أخلاق",
+  "emoji": "📣",
+  "color": "#ef6c00",
+  "moral": "القرب أهدى",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسل نده من أوضته.",
+    "p": "a boy calling from a room"
+   },
+   {
+    "t": "ماما سمعت بالعافية.",
+    "p": "a mother confused"
+   },
+   {
+    "t": "راح كلمها قريب.",
+    "p": "a boy talking nearby"
+   },
+   {
+    "t": "فهموا بعض.",
+    "p": "a family talking"
+   },
+   {
+    "t": "عرف إن القرب أهدى.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-use-v6",
+  "title": "استأذن قبل ما تستعمل",
+  "cat": "أخلاق",
+  "emoji": "✋",
+  "color": "#8e24aa",
+  "moral": "الحاجة لصاحبها",
+  "chars": "a nine-year-old girl named Farida in a blue dress, at home",
+  "pages": [
+   {
+    "t": "فريدة خدت شنطة أختها.",
+    "p": "a bag"
+   },
+   {
+    "t": "أختها دوّرت عليها.",
+    "p": "a sister searching"
+   },
+   {
+    "t": "استأذنت بعدها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أختها وافقت.",
+    "p": "a sister agreeing"
+   },
+   {
+    "t": "عرفت إن الحاجة لصاحبها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "put-cup-in-sink-v6",
+  "title": "حط الكوباية في الحوض",
+  "cat": "أخلاق",
+  "emoji": "🍵",
+  "color": "#7cb342",
+  "moral": "الترتيب بيسهّل",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "عمر شرب شاي.",
+    "p": "a cup of tea"
+   },
+   {
+    "t": "ساب الكوباية على الطربيزة.",
+    "p": "a cup on a table"
+   },
+   {
+    "t": "حطها في الحوض.",
+    "p": "a cup in a sink"
+   },
+   {
+    "t": "الطربيزة فضلت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرف إن الترتيب بيسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

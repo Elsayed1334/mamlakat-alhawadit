@@ -1,0 +1,157 @@
+[
+ {
+  "id": "loud-sound-shakes-v6",
+  "title": "الصوت العالي بيهز",
+  "cat": "علم",
+  "emoji": "📢",
+  "color": "#0288d1",
+  "moral": "الصوت بيهز الهوا",
+  "chars": "a nine-year-old girl named Habiba in a green dress, at home",
+  "pages": [
+   {
+    "t": "حبيبة زعقت جامد.",
+    "p": "a girl shouting"
+   },
+   {
+    "t": "الورقة اللي جنبها اتحركت.",
+    "p": "paper moving"
+   },
+   {
+    "t": "سألت: «إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «الصوت بيهز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الصوت بيهز الهوا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "torch-in-dark-v6",
+  "title": "النور في الضلمة",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#3949ab",
+  "moral": "النور بيفتح المكان",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "زياد قعد في أوضة ضلمة.",
+    "p": "a dark room"
+   },
+   {
+    "t": "مش شايف حاجة.",
+    "p": "a boy in the dark"
+   },
+   {
+    "t": "نوّر الكشاف.",
+    "p": "a torch"
+   },
+   {
+    "t": "شاف كل حاجة.",
+    "p": "a lit room"
+   },
+   {
+    "t": "عرف إن النور بيفتح المكان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "glass-breaks-easily-v6",
+  "title": "الكوباية بتتكسر",
+  "cat": "علم",
+  "emoji": "🥃",
+  "color": "#00acc1",
+  "moral": "الزجاج بيتكسر بسرعة",
+  "chars": "a nine-year-old girl named Malak in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ملك حطت كوباية على الحرف.",
+    "p": "a glass on an edge"
+   },
+   {
+    "t": "الكوباية وقعت.",
+    "p": "a falling glass"
+   },
+   {
+    "t": "اتكسرت.",
+    "p": "a broken glass"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الزجاج بيتكسر بسرعة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "mirror-reflects-sun-v6",
+  "title": "المراية بترد الشمس",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#fbc02d",
+  "moral": "المراية بترد النور",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "أمير مسك مراية في الشمس.",
+    "p": "a mirror in the sun"
+   },
+   {
+    "t": "النور طلع على الحيطة.",
+    "p": "light on a wall"
+   },
+   {
+    "t": "حرّكها، النور اتحرك.",
+    "p": "a moving light spot"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن المراية بترد النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "mix-two-colours-v6",
+  "title": "لونين بيعملوا لون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#ec407a",
+  "moral": "الألوان بتخلط",
+  "chars": "a nine-year-old girl named Jana in a white dress, at a desk",
+  "pages": [
+   {
+    "t": "جنى خلطت أزرق وأصفر.",
+    "p": "blue and yellow paint"
+   },
+   {
+    "t": "طلع أخضر.",
+    "p": "green paint"
+   },
+   {
+    "t": "خلطت أحمر وأصفر.",
+    "p": "red and yellow"
+   },
+   {
+    "t": "طلع برتقالي.",
+    "p": "orange paint"
+   },
+   {
+    "t": "عرفت إن الألوان بتخلط.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

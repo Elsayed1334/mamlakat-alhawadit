@@ -1,0 +1,157 @@
+[
+ {
+  "id": "save-coins-box-v6",
+  "title": "لمّ الفلوس في علبة",
+  "cat": "فلوس",
+  "emoji": "🪙",
+  "color": "#f9a825",
+  "moral": "اللمّ بيكبّر",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف معاه فلوس قليلة.",
+    "p": "coins"
+   },
+   {
+    "t": "حطها في علبة.",
+    "p": "a money box"
+   },
+   {
+    "t": "كل يوم زادت.",
+    "p": "more coins"
+   },
+   {
+    "t": "جاب اللي عايزه.",
+    "p": "a boy happy"
+   },
+   {
+    "t": "عرف إن اللمّ بيكبّر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-spend-all-v6",
+  "title": "متصرفش كله",
+  "cat": "فلوس",
+  "emoji": "👛",
+  "color": "#ef6c00",
+  "moral": "السيب للبكرة",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, in a shop",
+  "pages": [
+   {
+    "t": "آية معاها فلوس.",
+    "p": "money in a hand"
+   },
+   {
+    "t": "صرفتهم كلهم.",
+    "p": "empty purse"
+   },
+   {
+    "t": "بعدها احتاجت.",
+    "p": "a girl needing money"
+   },
+   {
+    "t": "سابت جزء المرة الجاية.",
+    "p": "saving some"
+   },
+   {
+    "t": "عرفت إن السيب للبكرة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "use-time-well-v6",
+  "title": "استغل وقتك",
+  "cat": "وقت",
+  "emoji": "⏰",
+  "color": "#1e88e5",
+  "moral": "الوقت مابيرجعش",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر قعد يلعب ساعات.",
+    "p": "a boy playing"
+   },
+   {
+    "t": "الواجب فضل.",
+    "p": "homework left"
+   },
+   {
+    "t": "عمل الواجب الأول.",
+    "p": "homework first"
+   },
+   {
+    "t": "لعب بعدها براحته.",
+    "p": "playing after"
+   },
+   {
+    "t": "عرف إن الوقت مابيرجعش.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "check-price-before-buy-v6",
+  "title": "اسأل عن السعر",
+  "cat": "فلوس",
+  "emoji": "🏷️",
+  "color": "#26a69a",
+  "moral": "السعر بيتسأل",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a shop",
+  "pages": [
+   {
+    "t": "منة عجبتها لعبة.",
+    "p": "a toy"
+   },
+   {
+    "t": "خدتها من غير ما تسأل.",
+    "p": "a girl holding a toy"
+   },
+   {
+    "t": "السعر كان غالي.",
+    "p": "a price tag"
+   },
+   {
+    "t": "سألت المرة الجاية.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "عرفت إن السعر بيتسأل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "give-charity-v6",
+  "title": "ساعد محتاج",
+  "cat": "فلوس",
+  "emoji": "🤲",
+  "color": "#8e24aa",
+  "moral": "العطا بيفرّح",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي شاف راجل محتاج.",
+    "p": "a man in need"
+   },
+   {
+    "t": "إيده كانت هتفضل في جيبه.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "إدّاه حاجة.",
+    "p": "a boy giving"
+   },
+   {
+    "t": "الراجل شكره.",
+    "p": "a grateful man"
+   },
+   {
+    "t": "عرف إن العطا بيفرّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

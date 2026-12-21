@@ -1,0 +1,157 @@
+[
+ {
+  "id": "say-well-done-v6",
+  "title": "قول برافو",
+  "cat": "مشاعر",
+  "emoji": "👏",
+  "color": "#43a047",
+  "moral": "التشجيع بيكبّر",
+  "chars": "a nine-year-old girl named Yara in a green dress, at home",
+  "pages": [
+   {
+    "t": "أخو يارا عمل واجبه.",
+    "p": "a brother writing"
+   },
+   {
+    "t": "قالت: «برافو»",
+    "p": "a girl clapping"
+   },
+   {
+    "t": "أخوها فرح.",
+    "p": "a happy brother"
+   },
+   {
+    "t": "عمل أكتر.",
+    "p": "a brother working"
+   },
+   {
+    "t": "عرفت إن التشجيع بيكبّر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-tease-name-v6",
+  "title": "متضحكش على اسم حد",
+  "cat": "مشاعر",
+  "emoji": "😔",
+  "color": "#ec407a",
+  "moral": "الاسم بيتوجع",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, at school",
+  "pages": [
+   {
+    "t": "سمير ضحك على اسم زميل.",
+    "p": "a laughing boy"
+   },
+   {
+    "t": "الزميل زعل.",
+    "p": "a sad classmate"
+   },
+   {
+    "t": "حس سمير بغلطه.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "اتأسف.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "عرف إن الاسم بيتوجع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "include-new-kid-v6",
+  "title": "ضم الجديد",
+  "cat": "مشاعر",
+  "emoji": "🤗",
+  "color": "#1e88e5",
+  "moral": "الضم بيسهّل",
+  "chars": "a nine-year-old girl named Dina in a purple dress, at school",
+  "pages": [
+   {
+    "t": "طالب جديد جه الفصل.",
+    "p": "a new student"
+   },
+   {
+    "t": "قعد لوحده.",
+    "p": "a boy alone"
+   },
+   {
+    "t": "دينا عزمته يلعب.",
+    "p": "a girl inviting"
+   },
+   {
+    "t": "بقوا أصحاب.",
+    "p": "friends"
+   },
+   {
+    "t": "عرفت إن الضم بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-goodnight-v6",
+  "title": "قول تصبح على خير",
+  "cat": "مشاعر",
+  "emoji": "🌙",
+  "color": "#3949ab",
+  "moral": "الكلمة بتطمّن",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "وليد راح ينام.",
+    "p": "a boy going to bed"
+   },
+   {
+    "t": "من غير ما يسلّم.",
+    "p": "a quiet room"
+   },
+   {
+    "t": "رجع قال: «تصبح على خير»",
+    "p": "a boy saying goodnight"
+   },
+   {
+    "t": "ماما طمنت.",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرف إن الكلمة بتطمّن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "forgive-sister-v6",
+  "title": "سامح أختك",
+  "cat": "مشاعر",
+  "emoji": "💛",
+  "color": "#f9a825",
+  "moral": "المسامحة بترجّع الفرح",
+  "chars": "a nine-year-old girl named Heba in an orange dress, at home",
+  "pages": [
+   {
+    "t": "أخت هبة كسرت لعبتها.",
+    "p": "a broken toy"
+   },
+   {
+    "t": "هبة زعلت.",
+    "p": "a sad girl"
+   },
+   {
+    "t": "سامحتها.",
+    "p": "a girl forgiving"
+   },
+   {
+    "t": "لعبوا سوا.",
+    "p": "happy sisters"
+   },
+   {
+    "t": "عرفت إن المسامحة بترجّع الفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

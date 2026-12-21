@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sponge-soaks-water-v6",
+  "title": "السفنجة بتشرب",
+  "cat": "علم",
+  "emoji": "🧽",
+  "color": "#fbc02d",
+  "moral": "السفنجة بتشرب المية",
+  "chars": "a ten-year-old boy named Adel in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "عادل حط سفنجة في مية.",
+    "p": "a sponge in water"
+   },
+   {
+    "t": "المية اختفت.",
+    "p": "water gone"
+   },
+   {
+    "t": "عصرها، نزلت مية.",
+    "p": "squeezing a sponge"
+   },
+   {
+    "t": "سأل: «خبت فين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن السفنجة بتشرب المية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "paper-gets-wet-v6",
+  "title": "الورق بيتبل",
+  "cat": "علم",
+  "emoji": "📄",
+  "color": "#8d6e63",
+  "moral": "الورق مش زيّ البلاستيك",
+  "chars": "a nine-year-old girl named Salma in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى حطت ورقة في مية.",
+    "p": "paper in water"
+   },
+   {
+    "t": "الورقة بقت طرية.",
+    "p": "soft paper"
+   },
+   {
+    "t": "اتقطعت.",
+    "p": "torn paper"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الورق بيتبل بسرعة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "balloon-stretches-v6",
+  "title": "البالونة بتتمطط",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#ef5350",
+  "moral": "المطاط بيتمطط",
+  "chars": "a ten-year-old boy named Karim in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "كريم نفخ بالونة.",
+    "p": "a balloon"
+   },
+   {
+    "t": "البالونة كبرت.",
+    "p": "a big balloon"
+   },
+   {
+    "t": "فرّغها، رجعت صغيرة.",
+    "p": "a small balloon"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن المطاط بيتمطط.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "rubber-band-returns-v6",
+  "title": "الأستيك بيرجع",
+  "cat": "علم",
+  "emoji": "➰",
+  "color": "#7e57c2",
+  "moral": "المطاط بيرجع لشكله",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شدّت أستيك.",
+    "p": "stretching a rubber band"
+   },
+   {
+    "t": "سابته، رجع.",
+    "p": "a rubber band snapping back"
+   },
+   {
+    "t": "شدّته كتير، اتقطع.",
+    "p": "a broken band"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن المطاط بيرجع لشكله.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wheel-rolls-v6",
+  "title": "العجلة بتدور",
+  "cat": "علم",
+  "emoji": "⚙️",
+  "color": "#546e7a",
+  "moral": "العجلة بتسهّل الحركة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, outside",
+  "pages": [
+   {
+    "t": "طارق دفع عربية.",
+    "p": "a toy cart"
+   },
+   {
+    "t": "العجل دار.",
+    "p": "rolling wheels"
+   },
+   {
+    "t": "شال العجل، مبقتش تمشي.",
+    "p": "a cart without wheels"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن العجلة بتسهّل الحركة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

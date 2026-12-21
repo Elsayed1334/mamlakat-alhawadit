@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-bottles-fridge2",
+  "title": "عد الزجاجات",
+  "cat": "تعليمي",
+  "emoji": "🍾",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما جابت زجاجات.",
+    "p": "water bottles"
+   },
+   {
+    "t": "نور عدّتهم.",
+    "p": "counting bottles"
+   },
+   {
+    "t": "لقيت ٦.",
+    "p": "six"
+   },
+   {
+    "t": "حطتهم في التلاجة.",
+    "p": "in a fridge"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-bank3",
+  "title": "اقرا لافتة البنك",
+  "cat": "تعليمي",
+  "emoji": "🏦",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على بنك.",
+    "p": "looking for a bank"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقى المكان.",
+    "p": "the place"
+   },
+   {
+    "t": "خلّص ورقته.",
+    "p": "paperwork done"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-towel2b",
+  "title": "اكتب اسمك على فوطتك",
+  "cat": "تعليمي",
+  "emoji": "🧻",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الفوط اتلخبطت.",
+    "p": "mixed towels"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank towels"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف فوطته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-repeat2b",
+  "title": "اطلب من معلمك يعيد",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "الإعادة بتوضّح",
+  "chars": "a ten-year-old girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "منة مسمعتش كويس.",
+    "p": "a girl not following"
+   },
+   {
+    "t": "طلبت إعادة.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "المعلم أعاد.",
+    "p": "a teacher repeating"
+   },
+   {
+    "t": "منة فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن الإعادة بتوضّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw-triangle3",
+  "title": "ارسم مثلث",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيثبت",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما طلبت مثلث.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "فادي رسم ٣ خطوط.",
+    "p": "three lines"
+   },
+   {
+    "t": "طلع مثلث.",
+    "p": "a triangle"
+   },
+   {
+    "t": "رسم واحد تاني.",
+    "p": "another triangle"
+   },
+   {
+    "t": "عرف إن الرسم بيثبت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

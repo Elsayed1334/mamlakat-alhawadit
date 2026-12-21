@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-boils-steam2",
+  "title": "البخار بيطلع",
+  "cat": "علم",
+  "emoji": "♨️",
+  "color": "#0277bd",
+  "moral": "البخار مية",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر شاف البخار.",
+    "p": "steam"
+   },
+   {
+    "t": "حط طبق فوقه، لقي نقط.",
+    "p": "drops on a plate"
+   },
+   {
+    "t": "سأل: «النقط دي إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «البخار مية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن البخار مية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-sand2",
+  "title": "المغناطيس والرمل",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#1565c0",
+  "moral": "المغناطيس بيفرز",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت رمل فيه حديد.",
+    "p": "sand with iron"
+   },
+   {
+    "t": "قرّبت مغناطيس.",
+    "p": "a magnet"
+   },
+   {
+    "t": "الحديد التصق.",
+    "p": "iron sticking"
+   },
+   {
+    "t": "سألت: «الحديد اتفرز ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن المغناطيس بيفرز.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-rainbow-prism2",
+  "title": "الألوان من النور",
+  "cat": "علم",
+  "emoji": "🌈",
+  "color": "#f9a825",
+  "moral": "النور فيه ألوان",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط كوباية مية قدام الشمس.",
+    "p": "water in the sun"
+   },
+   {
+    "t": "شافت ألوان على الأرض.",
+    "p": "colours on the floor"
+   },
+   {
+    "t": "سأل: «الألوان دي منين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «النور فيه ألوان»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النور فيه ألوان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-hum-tube2",
+  "title": "الأنبوبة والرنة",
+  "cat": "علم",
+  "emoji": "📦",
+  "color": "#6d4c41",
+  "moral": "الشكل بيرن",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة نفخت في أنبوبة.",
+    "p": "blowing in a tube"
+   },
+   {
+    "t": "طلعت رنة.",
+    "p": "a hum"
+   },
+   {
+    "t": "قصّرت الأنبوبة، الرنة اختلفت.",
+    "p": "a shorter tube"
+   },
+   {
+    "t": "ماما قالت: «الطول بيغيّر الرنة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الطول بيغيّر الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-needs-warmth2",
+  "title": "النبات محتاج دفا",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#33691e",
+  "moral": "الحرارة بتساعد",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط نبتة في مكان بارد.",
+    "p": "a plant in a cold place"
+   },
+   {
+    "t": "النبتة مالت.",
+    "p": "the plant leaning"
+   },
+   {
+    "t": "حطها في الشمس.",
+    "p": "a plant in the sun"
+   },
+   {
+    "t": "النبتة رجعت.",
+    "p": "a healthy plant"
+   },
+   {
+    "t": "عرف إن الحرارة بتساعد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

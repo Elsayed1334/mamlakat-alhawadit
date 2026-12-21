@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-guest6",
+  "title": "شيل طبق الضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الضيافة شغل الكل",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "الضيف خلّص.",
+    "p": "a guest finished"
+   },
+   {
+    "t": "أمير شال طبقه.",
+    "p": "a boy clearing a plate"
+   },
+   {
+    "t": "الضيف شكره.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "السفرة نضفت.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرف إن الضيافة شغل الكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-pen3",
+  "title": "متاخدش قلم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت قلم زميلها.",
+    "p": "a pen taken"
+   },
+   {
+    "t": "زميلها كان بيكتب.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-thanks4",
+  "title": "اعتذر لو نسيت تشكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#c62828",
+  "moral": "الشكر بيتقال",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد ساعد طارق.",
+    "p": "someone helping"
+   },
+   {
+    "t": "نسي يشكره.",
+    "p": "a forgotten thanks"
+   },
+   {
+    "t": "رجع وشكره.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "اللي ساعده فرح.",
+    "p": "a helper happy"
+   },
+   {
+    "t": "عرف إن الشكر بيتقال.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-sandwich-friend3",
+  "title": "شارك سندوتشك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "النص بيشبع",
+  "chars": "a nine-year-old girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت سندوتش.",
+    "p": "a sandwich"
+   },
+   {
+    "t": "زميلها كان جعان.",
+    "p": "a hungry classmate"
+   },
+   {
+    "t": "هنا قسمته.",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "both eating"
+   },
+   {
+    "t": "عرفت إن النص بيشبع.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-sister6",
+  "title": "سلّم على أخت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخته فتحت.",
+    "p": "a sister opening"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "دخل بأدب.",
+    "p": "a boy entering politely"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "return-borrowed-thing-v1",
+  "title": "رجّع اللي خدته",
+  "cat": "أخلاق",
+  "emoji": "📕",
+  "color": "#5d4037",
+  "moral": "الرجوع أمانة",
+  "chars": "a nine-year-old girl named Yara in a green dress, at home",
+  "pages": [
+   {
+    "t": "يارا خدت كتاب صاحبتها.",
+    "p": "a borrowed book"
+   },
+   {
+    "t": "نسيت ترجّعه أسبوع.",
+    "p": "a book on a shelf"
+   },
+   {
+    "t": "صاحبتها سألت عليه.",
+    "p": "a friend asking"
+   },
+   {
+    "t": "رجّعته بسرعة.",
+    "p": "a book returned"
+   },
+   {
+    "t": "عرفت إن الرجوع أمانة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-your-turn-game-v1",
+  "title": "استنى دورك",
+  "cat": "أخلاق",
+  "emoji": "🎲",
+  "color": "#1e88e5",
+  "moral": "الدور بييجي",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "سمير لعب مع أصحابه.",
+    "p": "children playing a game"
+   },
+   {
+    "t": "زقّ عشان يلعب الأول.",
+    "p": "a boy pushing"
+   },
+   {
+    "t": "أصحابه زعلوا.",
+    "p": "sad friends"
+   },
+   {
+    "t": "استنى دوره.",
+    "p": "a boy waiting"
+   },
+   {
+    "t": "عرف إن الدور بييجي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-sorry-bumped-v1",
+  "title": "اتأسف لو خبطت",
+  "cat": "أخلاق",
+  "emoji": "🤝",
+  "color": "#ef6c00",
+  "moral": "التأسف بيصلّح",
+  "chars": "a nine-year-old girl named Dina in a purple dress, in a school corridor",
+  "pages": [
+   {
+    "t": "دينا خبطت ولد وهي بتجري.",
+    "p": "a girl bumping into a boy"
+   },
+   {
+    "t": "الولد وقع.",
+    "p": "a boy on the floor"
+   },
+   {
+    "t": "قالت: «آسفة»",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "الولد ضحك وسامح.",
+    "p": "a smiling boy"
+   },
+   {
+    "t": "عرفت إن التأسف بيصلّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-take-seat-v1",
+  "title": "استأذن قبل ما تقعد",
+  "cat": "أخلاق",
+  "emoji": "🪑",
+  "color": "#00897b",
+  "moral": "الكرسي مش ملكك",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "وليد قعد على كرسي حد.",
+    "p": "a boy sitting down"
+   },
+   {
+    "t": "صاحب الكرسي جه.",
+    "p": "a person arriving"
+   },
+   {
+    "t": "وليد قام بسرعة.",
+    "p": "a boy standing up"
+   },
+   {
+    "t": "استأذن المرة الجاية.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "عرف إن الاستئذان أدب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-clean-table-v1",
+  "title": "ساعد في الترتيب",
+  "cat": "أخلاق",
+  "emoji": "🧽",
+  "color": "#7cb342",
+  "moral": "المساعدة بتخفف",
+  "chars": "a nine-year-old girl named Heba in an orange dress, in a kitchen",
+  "pages": [
+   {
+    "t": "هبة شافت ماما بتوضب.",
+    "p": "a mother cleaning"
+   },
+   {
+    "t": "قامت ساعدتها.",
+    "p": "a girl helping"
+   },
+   {
+    "t": "الطربيزة نظفت بسرعة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "ماما قالت: «شكرًا»",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرفت إن المساعدة بتخفف.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

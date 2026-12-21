@@ -1,0 +1,157 @@
+[
+ {
+  "id": "cross-street-hold-hand-v1",
+  "title": "امسك إيد اللي معاك",
+  "cat": "مهارة",
+  "emoji": "🚸",
+  "color": "#d81b60",
+  "moral": "الإيد أمان",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى كانت هتعدي الشارع.",
+    "p": "a girl at a street"
+   },
+   {
+    "t": "ماما مسكت إيدها.",
+    "p": "a mother holding a hand"
+   },
+   {
+    "t": "بصّوا يمين وشمال.",
+    "p": "looking both ways"
+   },
+   {
+    "t": "عدّوا بأمان.",
+    "p": "crossing safely"
+   },
+   {
+    "t": "عرفت إن الإيد أمان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "tell-time-hour-v1",
+  "title": "الساعة كام",
+  "cat": "مهارة",
+  "emoji": "🕒",
+  "color": "#6d4c41",
+  "moral": "العقرب بيقول الساعة",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "كريم شاف الساعة.",
+    "p": "a wall clock"
+   },
+   {
+    "t": "مش عارف الوقت.",
+    "p": "a confused boy"
+   },
+   {
+    "t": "بابا ورّاه العقرب.",
+    "p": "a father pointing"
+   },
+   {
+    "t": "قرأ الساعة لوحده.",
+    "p": "a boy reading the clock"
+   },
+   {
+    "t": "عرف إن العقرب بيقول الساعة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "count-money-coins-v1",
+  "title": "عد الفلوس",
+  "cat": "مهارة",
+  "emoji": "🪙",
+  "color": "#f9a825",
+  "moral": "العد بيحمي حقك",
+  "chars": "a nine-year-old girl named Nour in a green dress, in a shop",
+  "pages": [
+   {
+    "t": "نور معاها فلوس.",
+    "p": "coins in a hand"
+   },
+   {
+    "t": "عدّتهم قبل ما تدفع.",
+    "p": "counting coins"
+   },
+   {
+    "t": "لقيت واحد ناقص.",
+    "p": "a missing coin"
+   },
+   {
+    "t": "عدّت تاني.",
+    "p": "counting again"
+   },
+   {
+    "t": "عرفت إن العد بيحمي حقك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-plants-morning-v1",
+  "title": "اسقي الزرع",
+  "cat": "مهارة",
+  "emoji": "🌿",
+  "color": "#43a047",
+  "moral": "الزرع عايز مية",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "طارق شاف الزرع مالت.",
+    "p": "a drooping plant"
+   },
+   {
+    "t": "سقاه مية.",
+    "p": "watering a plant"
+   },
+   {
+    "t": "بعد شوية وقف.",
+    "p": "a standing plant"
+   },
+   {
+    "t": "سقاه كل صباح.",
+    "p": "a boy watering"
+   },
+   {
+    "t": "عرف إن الزرع عايز مية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "pack-bag-school-v1",
+  "title": "حضّر الشنطة",
+  "cat": "مهارة",
+  "emoji": "🎒",
+  "color": "#5c6bc0",
+  "moral": "التحضير بيوفّر الوقت",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, in a bedroom",
+  "pages": [
+   {
+    "t": "حبيبة نسيت كتابها.",
+    "p": "a school bag"
+   },
+   {
+    "t": "راحت المدرسة من غيره.",
+    "p": "a girl at school"
+   },
+   {
+    "t": "اتكسفت.",
+    "p": "an embarrassed girl"
+   },
+   {
+    "t": "حضّرت شنطتها بالليل.",
+    "p": "packing a bag"
+   },
+   {
+    "t": "عرفت إن التحضير بيوفّر الوقت.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

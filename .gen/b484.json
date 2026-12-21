@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wind-moves-clouds-v1",
+  "title": "السحاب بيمشي",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#0288d1",
+  "moral": "الهوا بيحرك السحاب",
+  "chars": "a ten-year-old boy named Adel in a grey t-shirt, outside in a yard",
+  "pages": [
+   {
+    "t": "عادل شاف السحاب بيتحرك.",
+    "p": "clouds moving"
+   },
+   {
+    "t": "مفيش حد لمسه.",
+    "p": "a boy watching the sky"
+   },
+   {
+    "t": "سأل: «مين بيزقّه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا بيحرك السحاب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "ice-melts-in-hand-v1",
+  "title": "التلج بيسيح",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#4fc3f7",
+  "moral": "الحرارة بتسيح التلج",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى مسكت مكعب تلج.",
+    "p": "an ice cube in a hand"
+   },
+   {
+    "t": "بعد شوية بقى مية.",
+    "p": "water drops"
+   },
+   {
+    "t": "سألت: «راح فين؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «إيدك سخنة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتسيح التلج.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-moves-with-sun-v1",
+  "title": "الظل بيمشي",
+  "cat": "علم",
+  "emoji": "🌞",
+  "color": "#fbc02d",
+  "moral": "الشمس بتعمل الظل",
+  "chars": "a ten-year-old boy named Karim in a yellow t-shirt, outside in a yard",
+  "pages": [
+   {
+    "t": "كريم وقف في الشمس.",
+    "p": "a boy standing in the sun"
+   },
+   {
+    "t": "شاف ظله على الأرض.",
+    "p": "a shadow on the ground"
+   },
+   {
+    "t": "بعد شوية الظل اتحرك.",
+    "p": "a longer shadow"
+   },
+   {
+    "t": "سأل: «ليه اتحرك؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الشمس بتغيّر الظل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "rain-from-clouds-v1",
+  "title": "المطر من السحاب",
+  "cat": "علم",
+  "emoji": "🌧️",
+  "color": "#546e7a",
+  "moral": "السحاب فيه مية",
+  "chars": "a nine-year-old girl named Nour in a blue dress, at a window",
+  "pages": [
+   {
+    "t": "نور شافت مطر بينزل.",
+    "p": "rain at a window"
+   },
+   {
+    "t": "بصّت فوق، لقت سحاب.",
+    "p": "grey clouds"
+   },
+   {
+    "t": "سألت: «المية دي منين؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «من السحاب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن السحاب فيه مية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "seed-grows-root-v1",
+  "title": "الجذر بينزل",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "الجذر بيبدأ تحت",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "طارق زرع فولة في كوباية.",
+    "p": "a bean in a cup"
+   },
+   {
+    "t": "بعد أيام طلع حاجة تحت.",
+    "p": "a small root"
+   },
+   {
+    "t": "سأل: «ده إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "ماما قالت: «ده الجذر»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن الجذر بيبدأ تحت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

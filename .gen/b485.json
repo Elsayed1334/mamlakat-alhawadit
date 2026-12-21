@@ -1,0 +1,157 @@
+[
+ {
+  "id": "mirror-shows-face-v1",
+  "title": "المراية بتوريك",
+  "cat": "علم",
+  "emoji": "🪞",
+  "color": "#78909c",
+  "moral": "المراية بترد الضوء",
+  "chars": "a nine-year-old girl named Habiba in a yellow dress, in a bathroom",
+  "pages": [
+   {
+    "t": "حبيبة وقفت قدام المراية.",
+    "p": "a girl at a mirror"
+   },
+   {
+    "t": "شافت وشها.",
+    "p": "a face in the mirror"
+   },
+   {
+    "t": "رفعت إيدها، الإيد اترفعت.",
+    "p": "a hand in the mirror"
+   },
+   {
+    "t": "سألت: «مين ده؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن المراية بترد الضوء.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "soap-removes-dirt-v1",
+  "title": "الصابون بيغسل",
+  "cat": "علم",
+  "emoji": "🧼",
+  "color": "#42a5f5",
+  "moral": "الصابون بيشيل الوسخ",
+  "chars": "a ten-year-old boy named Ziad in a blue t-shirt, in a bathroom",
+  "pages": [
+   {
+    "t": "زياد إيده كانت وسخة.",
+    "p": "dirty hands"
+   },
+   {
+    "t": "غسلها بمية لوحدها، فضل أثر.",
+    "p": "water only"
+   },
+   {
+    "t": "حط صابون، راح الوسخ.",
+    "p": "soap and foam"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الصابون بيشيل الوسخ.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "float-wood-sink-stone-v1",
+  "title": "الخشب بيعوم",
+  "cat": "علم",
+  "emoji": "🪵",
+  "color": "#8d6e63",
+  "moral": "الخفيف بيعوم",
+  "chars": "a nine-year-old girl named Malak in a red dress, in a kitchen",
+  "pages": [
+   {
+    "t": "ملك حطت خشبة في مية.",
+    "p": "wood in water"
+   },
+   {
+    "t": "الخشبة عومت.",
+    "p": "floating wood"
+   },
+   {
+    "t": "حطت طوبة، غرقت.",
+    "p": "a stone sinking"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الخفيف بيعوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "hot-air-rises-v1",
+  "title": "الهوا السخن بيطلع",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#ef5350",
+  "moral": "السخن بيطلع فوق",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "أمير حط كيس فوق كوباية سخنة.",
+    "p": "a bag over a hot cup"
+   },
+   {
+    "t": "الكيس انتفخ.",
+    "p": "a puffed bag"
+   },
+   {
+    "t": "سأل: «مين نفخه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الهوا السخن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن السخن بيطلع فوق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "echo-in-empty-room-v1",
+  "title": "الصدى في الأوضة الفاضية",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#7e57c2",
+  "moral": "الصوت بيرجع",
+  "chars": "a nine-year-old girl named Jana in a white dress, in an empty room",
+  "pages": [
+   {
+    "t": "جنى ندّت في أوضة فاضية.",
+    "p": "a girl calling"
+   },
+   {
+    "t": "سمعت صوتها رجع.",
+    "p": "an echo"
+   },
+   {
+    "t": "ندهت في أوضة مليانة، مفيش رجع.",
+    "p": "a full room"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الصوت بيرجع.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

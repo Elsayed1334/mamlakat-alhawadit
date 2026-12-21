@@ -1,0 +1,157 @@
+[
+ {
+  "id": "tie-shoelace-v1",
+  "title": "اربط الجزمة",
+  "cat": "مهارة",
+  "emoji": "👟",
+  "color": "#3949ab",
+  "moral": "الربط بيمنع الوقوع",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف جزمته مفتوحة.",
+    "p": "an untied shoe"
+   },
+   {
+    "t": "اتعثر وهو بيمشي.",
+    "p": "a boy stumbling"
+   },
+   {
+    "t": "قعد يربطها.",
+    "p": "tying a shoelace"
+   },
+   {
+    "t": "مشى عدل.",
+    "p": "a boy walking"
+   },
+   {
+    "t": "عرف إن الربط بيمنع الوقوع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "hold-pencil-right-v1",
+  "title": "امسك القلم صح",
+  "cat": "مهارة",
+  "emoji": "✏️",
+  "color": "#f4511e",
+  "moral": "المسكة الصح بتريّح",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, at a desk",
+  "pages": [
+   {
+    "t": "آية مسكت القلم غلط.",
+    "p": "a wrong pencil grip"
+   },
+   {
+    "t": "إيدها تعبت بسرعة.",
+    "p": "a tired hand"
+   },
+   {
+    "t": "المعلمة علمتها المسكة.",
+    "p": "a teacher showing"
+   },
+   {
+    "t": "كتبت أحسن.",
+    "p": "writing neatly"
+   },
+   {
+    "t": "عرفت إن المسكة الصح بتريّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "open-water-bottle-v1",
+  "title": "افتح الزجاجة",
+  "cat": "مهارة",
+  "emoji": "🍶",
+  "color": "#039be5",
+  "moral": "اللَّف بيحلّ",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر عايز يفتح زجاجة.",
+    "p": "a closed bottle"
+   },
+   {
+    "t": "شدّ الغطا لفوق، مش راضي.",
+    "p": "a boy pulling"
+   },
+   {
+    "t": "لفّه، اتفتح.",
+    "p": "a bottle opening"
+   },
+   {
+    "t": "شرب.",
+    "p": "a boy drinking"
+   },
+   {
+    "t": "عرف إن اللف بيحلّ.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "fold-shirt-v1",
+  "title": "اطبق القميص",
+  "cat": "مهارة",
+  "emoji": "👕",
+  "color": "#8e24aa",
+  "moral": "الطبق بيوفّر مكان",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a bedroom",
+  "pages": [
+   {
+    "t": "منة قمصانها مكركبة.",
+    "p": "messy shirts"
+   },
+   {
+    "t": "ماما ورّتها الطبق.",
+    "p": "a mother folding"
+   },
+   {
+    "t": "طبقته لوحدها.",
+    "p": "a folded shirt"
+   },
+   {
+    "t": "الدرج بقى مرتب.",
+    "p": "a tidy drawer"
+   },
+   {
+    "t": "عرفت إن الطبق بيوفّر مكان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-hands-steps-v1",
+  "title": "اغسل إيدك صح",
+  "cat": "مهارة",
+  "emoji": "🧴",
+  "color": "#00acc1",
+  "moral": "الغسل بيحمي",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, in a bathroom",
+  "pages": [
+   {
+    "t": "فادي غسل إيده بسرعة.",
+    "p": "a quick hand wash"
+   },
+   {
+    "t": "لسه فيها صابون.",
+    "p": "soap on hands"
+   },
+   {
+    "t": "غسلها تاني بالصابون.",
+    "p": "washing with soap"
+   },
+   {
+    "t": "نشّفها.",
+    "p": "drying hands"
+   },
+   {
+    "t": "عرف إن الغسل بيحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

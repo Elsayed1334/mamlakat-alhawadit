@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-push-in-line-v1",
+  "title": "متحطش نفسك قدام",
+  "cat": "أخلاق",
+  "emoji": "🚶",
+  "color": "#26a69a",
+  "moral": "الدور بحق",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, in a school corridor",
+  "pages": [
+   {
+    "t": "هاني كان في الطابور.",
+    "p": "a queue of children"
+   },
+   {
+    "t": "ولد سبقه بالزق.",
+    "p": "a boy pushing"
+   },
+   {
+    "t": "هاني زعل.",
+    "p": "a sad boy"
+   },
+   {
+    "t": "المعلم قال: «الدور بحق»",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرف إن الزق مش صح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-thank-you-gift-v1",
+  "title": "اشكر اللي جابلك",
+  "cat": "أخلاق",
+  "emoji": "🎁",
+  "color": "#ec407a",
+  "moral": "الشكر بيفرّح",
+  "chars": "a nine-year-old girl named Rana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "رنا جالها هدية.",
+    "p": "a gift box"
+   },
+   {
+    "t": "نسيت تشكر.",
+    "p": "a girl holding a gift"
+   },
+   {
+    "t": "ماما قالت: «اشكريه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "شكرت، شافت الفرحة.",
+    "p": "a happy face"
+   },
+   {
+    "t": "عرفت إن الشكر بيفرّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-talk-v1",
+  "title": "متقطعش الكلام",
+  "cat": "أخلاق",
+  "emoji": "🗣️",
+  "color": "#ff7043",
+  "moral": "اسمع لحد ما يخلص",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسل قاطع بابا وهو بيتكلم.",
+    "p": "a boy interrupting"
+   },
+   {
+    "t": "بابا سكت.",
+    "p": "a father quiet"
+   },
+   {
+    "t": "باسل حس إنه غلط.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "استنى لحد ما خلص.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "عرف إنه لازم يسمع الأول.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "knock-before-enter-v1",
+  "title": "خبط قبل ما تدخل",
+  "cat": "أخلاق",
+  "emoji": "🚪",
+  "color": "#a1887f",
+  "moral": "الباب بيتخبط",
+  "chars": "a nine-year-old girl named Farida in a blue dress, in a house",
+  "pages": [
+   {
+    "t": "فريدة فتحت الباب فجأة.",
+    "p": "a girl opening a door"
+   },
+   {
+    "t": "لقت أختها بتغيّر.",
+    "p": "a sister surprised"
+   },
+   {
+    "t": "اتكسفت.",
+    "p": "an embarrassed girl"
+   },
+   {
+    "t": "بعدها خبطت واستنت.",
+    "p": "a girl knocking"
+   },
+   {
+    "t": "عرفت إن الخبط أدب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-laugh-at-mistake-v1",
+  "title": "متضحكش على غلط حد",
+  "cat": "أخلاق",
+  "emoji": "😊",
+  "color": "#8e24aa",
+  "moral": "الضحك بيوجع",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "زميل عمر وقع.",
+    "p": "a boy falling"
+   },
+   {
+    "t": "عمر ضحك.",
+    "p": "a laughing boy"
+   },
+   {
+    "t": "الزميل زعل وسكت.",
+    "p": "a sad classmate"
+   },
+   {
+    "t": "عمر راح ساعده.",
+    "p": "a helping hand"
+   },
+   {
+    "t": "عرف إن الضحك بيوجع.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

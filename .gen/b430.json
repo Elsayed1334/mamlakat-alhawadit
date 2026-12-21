@@ -1,0 +1,157 @@
+[
+ {
+  "id": "visit-farm2",
+  "title": "زيارة المزرعة",
+  "cat": "حكايات",
+  "emoji": "🚜",
+  "color": "#558b2f",
+  "moral": "المزرعة بتعلّم",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a village",
+  "pages": [
+   {
+    "t": "أمير راح مزرعة عمه.",
+    "p": "visiting a farm"
+   },
+   {
+    "t": "شاف زرع وحيوانات.",
+    "p": "plants and animals"
+   },
+   {
+    "t": "ساعد في السقي.",
+    "p": "helping water"
+   },
+   {
+    "t": "رجع متعب ومبسوط.",
+    "p": "tired and happy"
+   },
+   {
+    "t": "عرف إن المزرعة بتعلّم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "kite-in-wind2",
+  "title": "الطيّارة والهوا",
+  "cat": "حكايات",
+  "emoji": "🪁",
+  "color": "#ef6c00",
+  "moral": "الهوا بيرفع",
+  "chars": "a nine-year-old Egyptian girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور عملت طيّارة ورق.",
+    "p": "a paper kite"
+   },
+   {
+    "t": "طلعت على السطح.",
+    "p": "on a roof"
+   },
+   {
+    "t": "الهوا رفعها.",
+    "p": "the kite flying"
+   },
+   {
+    "t": "نور فرحت.",
+    "p": "a happy girl"
+   },
+   {
+    "t": "عرفت إن الهوا بيرفع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sand-castle2",
+  "title": "قلعة الرمل",
+  "cat": "حكايات",
+  "emoji": "🏖️",
+  "color": "#f9a825",
+  "moral": "البناء بيحتاج صبر",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق عمل قلعة رمل.",
+    "p": "a sand castle"
+   },
+   {
+    "t": "بناها بالرمل والمية.",
+    "p": "sand and water"
+   },
+   {
+    "t": "كانت عالية.",
+    "p": "a tall castle"
+   },
+   {
+    "t": "فرح بيها.",
+    "p": "a happy boy"
+   },
+   {
+    "t": "عرف إن البناء بيحتاج صبر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-seed-together2",
+  "title": "زرعنا بذرة سوا",
+  "cat": "حكايات",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "الشغل سوا بيكبر",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى وأخوها زرعوا بذرة.",
+    "p": "planting a seed"
+   },
+   {
+    "t": "سقوها كل يوم.",
+    "p": "watering daily"
+   },
+   {
+    "t": "طلعت نبات.",
+    "p": "a plant"
+   },
+   {
+    "t": "فرحوا الاتنين.",
+    "p": "two happy siblings"
+   },
+   {
+    "t": "عرفت إن الشغل سوا بيكبر.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-dad-wash-car2",
+  "title": "ساعد بابا يغسل العربية",
+  "cat": "حكايات",
+  "emoji": "🚗",
+  "color": "#0277bd",
+  "moral": "المساعدة بتقرّب",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "بابا كان بيغسل العربية.",
+    "p": "a father washing a car"
+   },
+   {
+    "t": "أمير ساعده.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "العربية بقت نضيفة.",
+    "p": "a clean car"
+   },
+   {
+    "t": "بابا شكره.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "عرف إن المساعدة بتقرّب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

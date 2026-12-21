@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-bottles2",
+  "title": "عد الزجاجات",
+  "cat": "تعليمي",
+  "emoji": "🍾",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما جابت زجاجات مية.",
+    "p": "water bottles"
+   },
+   {
+    "t": "نور عدّتهم.",
+    "p": "counting bottles"
+   },
+   {
+    "t": "لقيت ٦ زجاجات.",
+    "p": "six bottles"
+   },
+   {
+    "t": "حطتهم في التلاجة.",
+    "p": "bottles in a fridge"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-mosque2b",
+  "title": "اقرا لافتة الجامع",
+  "cat": "تعليمي",
+  "emoji": "🕌",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على الجامع.",
+    "p": "looking for a mosque"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقى المكان.",
+    "p": "the place"
+   },
+   {
+    "t": "دخل وصلّى.",
+    "p": "a boy praying"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-shoes-school2",
+  "title": "اكتب اسمك على جزمتك",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الجزم اتلخبطت.",
+    "p": "mixed shoes"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank shoes"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف جزمته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-again2",
+  "title": "اطلب من معلمك يوضّح",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a ten-year-old girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "منة مكانتش فاهمة.",
+    "p": "a confused girl"
+   },
+   {
+    "t": "طلبت توضيح.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "المعلم وضّح.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "منة فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن السؤال بيفتح الفهم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-in-class2",
+  "title": "الأشكال في الفصل",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الأشكال حوالينا",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "المعلم سأل: «فين المربع؟»",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "فادي لقى السبورة.",
+    "p": "a board"
+   },
+   {
+    "t": "سأل: «فين الدايرة؟»",
+    "p": "another question"
+   },
+   {
+    "t": "لقى الساعة.",
+    "p": "a clock"
+   },
+   {
+    "t": "عرف إن الأشكال حوالينا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

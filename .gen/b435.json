@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-open-door-mom2",
+  "title": "افتح الباب لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت شايلة حاجات.",
+    "p": "a mother carrying things"
+   },
+   {
+    "t": "أمير فتحلها الباب.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "حطت الحاجات.",
+    "p": "things put down"
+   },
+   {
+    "t": "شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الخدمة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-water-bottle2",
+  "title": "متاخدش زجاجة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#6a1b9a",
+  "moral": "الحاجة الشخصية لصاحبها",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت زجاجة زميلها.",
+    "p": "a bottle taken"
+   },
+   {
+    "t": "زميلها كان عطشان.",
+    "p": "a classmate thirsty"
+   },
+   {
+    "t": "سلمى رجّعتها واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الحاجة الشخصية لصاحبها.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-thanks3",
+  "title": "اعتذر لو نسيت تشكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#c62828",
+  "moral": "الشكر بيتقال",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد ساعد طارق.",
+    "p": "someone helping"
+   },
+   {
+    "t": "نسي يشكره.",
+    "p": "a forgotten thanks"
+   },
+   {
+    "t": "رجع وشكره.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "اللي ساعده فرح.",
+    "p": "a helper happy"
+   },
+   {
+    "t": "عرف إن الشكر بيتقال.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-sandwich-brother2",
+  "title": "شارك سندوتشك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "النص بيشبع",
+  "chars": "a nine-year-old girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "هنا جابت سندوتش.",
+    "p": "a sandwich"
+   },
+   {
+    "t": "أخوها كان جعان.",
+    "p": "a hungry brother"
+   },
+   {
+    "t": "هنا قسمته.",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "both eating"
+   },
+   {
+    "t": "عرفت إن النص بيشبع.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-morning4",
+  "title": "صبّح على جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيعمل جيرة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جاره كان واقف.",
+    "p": "a neighbor standing"
+   },
+   {
+    "t": "أمير قال: «صباح الخير»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد.",
+    "p": "a neighbor answering"
+   },
+   {
+    "t": "بقوا أقرب.",
+    "p": "closer neighbors"
+   },
+   {
+    "t": "عرف إن السلام بيعمل جيرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

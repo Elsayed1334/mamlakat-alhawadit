@@ -1,0 +1,157 @@
+[
+ {
+  "id": "plant-leaves-green2",
+  "title": "ليه الورق أخضر",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#558b2f",
+  "moral": "اللون ليه سبب",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر سأل: «الورق أخضر ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «فيه مادة بتمسك النور»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "النبات بيستفيد من النور.",
+    "p": "plant using light"
+   },
+   {
+    "t": "نادر فهم.",
+    "p": "a boy understanding"
+   },
+   {
+    "t": "عرف إن اللون ليه سبب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-bubble-boil2",
+  "title": "المية بتغلي",
+  "cat": "علم",
+  "emoji": "♨️",
+  "color": "#0277bd",
+  "moral": "الغليان بيطلع بخار",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية شافت المية بتغلي.",
+    "p": "boiling water"
+   },
+   {
+    "t": "طلعت فقاقيع.",
+    "p": "bubbles"
+   },
+   {
+    "t": "سألت: «الفقاقيع دي إيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بخار المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الغليان بيطلع بخار.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-vibrates2",
+  "title": "الصوت بيهز",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#6d4c41",
+  "moral": "الصوت اهتزاز",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط إيده على راديوهو.",
+    "p": "hand on a radio"
+   },
+   {
+    "t": "حس باهتزاز.",
+    "p": "vibration felt"
+   },
+   {
+    "t": "سأل: «ده إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الصوت اهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الصوت اهتزاز.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-turns2",
+  "title": "المغناطيس بيلف",
+  "cat": "علم",
+  "emoji": "🧲",
+  "color": "#1565c0",
+  "moral": "المغناطيس ليه وشين",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة قرّبت مغناطيس من مسمار.",
+    "p": "a magnet and a nail"
+   },
+   {
+    "t": "اتجذب.",
+    "p": "pulled"
+   },
+   {
+    "t": "لفّت المغناطيس، اتباعد.",
+    "p": "pushed away"
+   },
+   {
+    "t": "ماما قالت: «ليه وشين»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس ليه وشين.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-tree2",
+  "title": "ظل الشجرة",
+  "cat": "علم",
+  "emoji": "🌳",
+  "color": "#33691e",
+  "moral": "الظل بيريّح",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي وقف تحت شجرة.",
+    "p": "under a tree"
+   },
+   {
+    "t": "حس بالبرد.",
+    "p": "cooler air"
+   },
+   {
+    "t": "سأل: «هنا أبرد ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الشجرة بتمنع الشمس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الظل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

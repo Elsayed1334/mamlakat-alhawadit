@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-bread2",
+  "title": "متبلاش العيش السخن",
+  "cat": "أمان",
+  "emoji": "🥖",
+  "color": "#c62828",
+  "moral": "السخن بيلسع",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "العيش كان طالع من الفرن.",
+    "p": "bread from the oven"
+   },
+   {
+    "t": "أمير كان هيلمسه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «استنى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "استنى لحد ما برد.",
+    "p": "waiting"
+   },
+   {
+    "t": "عرف إن السخن بيلسع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-balcony2",
+  "title": "متجريش في البلكونة",
+  "cat": "أمان",
+  "emoji": "🏢",
+  "color": "#455a64",
+  "moral": "البلكونة ليها سور",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري في البلكونة.",
+    "p": "running on a balcony"
+   },
+   {
+    "t": "قرّبت من السور.",
+    "p": "near a railing"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى دخلت جوه.",
+    "p": "a girl going inside"
+   },
+   {
+    "t": "عرفت إن البلكونة ليها سور.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-dust2b",
+  "title": "غطي نفسك من التراب",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التراب بيضر النفس",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كان فيه تراب كتير.",
+    "p": "lots of dust"
+   },
+   {
+    "t": "طارق غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "مشى بسرعة.",
+    "p": "walking fast"
+   },
+   {
+    "t": "وصل نضيف.",
+    "p": "arriving clean"
+   },
+   {
+    "t": "عرف إن التراب بيضر النفس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-wake2",
+  "title": "اشرب مية أول ما تصحى",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتبدأ اليوم",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور صحيت.",
+    "p": "a girl waking up"
+   },
+   {
+    "t": "شربت كوباية مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "حسّت بنشاط.",
+    "p": "a fresh girl"
+   },
+   {
+    "t": "بدأت يومها.",
+    "p": "starting the day"
+   },
+   {
+    "t": "عرفت إن المية بتبدأ اليوم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-too-fast2",
+  "title": "متاكلش بسرعة",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الأكل على مهلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل بسرعة.",
+    "p": "eating fast"
+   },
+   {
+    "t": "حس بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "أكل على مهله.",
+    "p": "eating slowly"
+   },
+   {
+    "t": "ارتاح.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرف إن الأكل على مهلك أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

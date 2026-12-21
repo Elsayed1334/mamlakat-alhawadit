@@ -1,0 +1,157 @@
+[
+ {
+  "id": "look-both-ways-v4",
+  "title": "بصّ مرتين",
+  "cat": "أمان",
+  "emoji": "👀",
+  "color": "#ef5350",
+  "moral": "البص بيحمي",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "سلمى كانت هتعدي.",
+    "p": "a girl at a street"
+   },
+   {
+    "t": "بصّت يمين بس.",
+    "p": "looking one way"
+   },
+   {
+    "t": "ماما قالت: «بصّ تاني»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "بصّت الشمال.",
+    "p": "looking the other way"
+   },
+   {
+    "t": "عرفت إن البص بيحمي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-stray-dog-v4",
+  "title": "متلمسش كلب غريب",
+  "cat": "أمان",
+  "emoji": "🐕",
+  "color": "#8d6e63",
+  "moral": "الغريب مش صاحبك",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كريم شاف كلب في الشارع.",
+    "p": "a stray dog"
+   },
+   {
+    "t": "مدّ إيده يلمسه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما نبهته.",
+    "p": "a mother warning"
+   },
+   {
+    "t": "بعد إيده.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن الغريب مش صاحبك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-cap-sun-v4",
+  "title": "لبس كاب في الشمس",
+  "cat": "أمان",
+  "emoji": "🧢",
+  "color": "#fbc02d",
+  "moral": "الشمس محتاجة وقاية",
+  "chars": "a nine-year-old girl named Nour in a green dress, outside",
+  "pages": [
+   {
+    "t": "نور لعبت في الشمس.",
+    "p": "a girl in the sun"
+   },
+   {
+    "t": "دماغها سخنت.",
+    "p": "a hot head"
+   },
+   {
+    "t": "لبست كاب.",
+    "p": "wearing a cap"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "a comfortable girl"
+   },
+   {
+    "t": "عرفت إن الشمس محتاجة وقاية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-help-if-lost-v4",
+  "title": "اسأل لو ضعت",
+  "cat": "أمان",
+  "emoji": "🧭",
+  "color": "#1e88e5",
+  "moral": "السؤال بيوصّلك",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a market",
+  "pages": [
+   {
+    "t": "طارق ضاع في السوق.",
+    "p": "a boy in a market"
+   },
+   {
+    "t": "خاف وسكت.",
+    "p": "a scared boy"
+   },
+   {
+    "t": "سأل راجل كبير.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "وصّلوه لبابا.",
+    "p": "a father arriving"
+   },
+   {
+    "t": "عرف إن السؤال بيوصّلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "hold-bag-handle-v4",
+  "title": "امسك الشنطة",
+  "cat": "مهارة",
+  "emoji": "👜",
+  "color": "#6d4c41",
+  "moral": "الشنطة ليها مكان",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, in a market",
+  "pages": [
+   {
+    "t": "حبيبة كانت ماشية.",
+    "p": "a girl walking"
+   },
+   {
+    "t": "شنطتها على كتفها.",
+    "p": "a bag on a shoulder"
+   },
+   {
+    "t": "وقعت.",
+    "p": "a falling bag"
+   },
+   {
+    "t": "مسكتها بإيدها.",
+    "p": "holding a bag"
+   },
+   {
+    "t": "عرفت إن الشنطة ليها مكان.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

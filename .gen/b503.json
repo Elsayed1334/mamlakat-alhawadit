@@ -1,0 +1,157 @@
+[
+ {
+  "id": "summer-hot-shade-v4",
+  "title": "الظل في الصيف",
+  "cat": "طبيعة",
+  "emoji": "🌳",
+  "color": "#43a047",
+  "moral": "الظل بيلطّف",
+  "chars": "a nine-year-old girl named Habiba in a green dress, in a park",
+  "pages": [
+   {
+    "t": "حبيبة كانت في الشمس.",
+    "p": "a girl in the sun"
+   },
+   {
+    "t": "تعبت من الحر.",
+    "p": "a hot girl"
+   },
+   {
+    "t": "قعدت في الظل.",
+    "p": "sitting in shade"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "a calm girl"
+   },
+   {
+    "t": "عرفت إن الظل بيلطّف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "winter-blanket-v4",
+  "title": "البطانية في الشتا",
+  "cat": "طبيعة",
+  "emoji": "🧣",
+  "color": "#3949ab",
+  "moral": "الدفا في البطانية",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "زياد نام من غير بطانية.",
+    "p": "a boy in bed"
+   },
+   {
+    "t": "برد في الليل.",
+    "p": "a cold boy"
+   },
+   {
+    "t": "غطّى نفسه.",
+    "p": "a blanket"
+   },
+   {
+    "t": "دفى ونام.",
+    "p": "a warm boy"
+   },
+   {
+    "t": "عرف إن الدفا في البطانية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wind-blows-leaves-v4",
+  "title": "الهوا بيطيّر الورق",
+  "cat": "طبيعة",
+  "emoji": "🍂",
+  "color": "#ef6c00",
+  "moral": "الهوا بيشيل الخفيف",
+  "chars": "a nine-year-old girl named Malak in a blue dress, in a yard",
+  "pages": [
+   {
+    "t": "ملك شافت ورق واقع.",
+    "p": "leaves on the ground"
+   },
+   {
+    "t": "الهوا شاله لفوق.",
+    "p": "leaves flying"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «الورق خفيف»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيشيل الخفيف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cloud-covers-sun-v4",
+  "title": "السحاب بيغطي الشمس",
+  "cat": "طبيعة",
+  "emoji": "☁️",
+  "color": "#78909c",
+  "moral": "السحاب بيعمل ظل",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, outside",
+  "pages": [
+   {
+    "t": "أمير كان في الشمس.",
+    "p": "a boy in the sun"
+   },
+   {
+    "t": "جت سحابة.",
+    "p": "a cloud"
+   },
+   {
+    "t": "الدنيا بقت برد.",
+    "p": "a shaded yard"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن السحاب بيعمل ظل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dew-morning-grass-v4",
+  "title": "الندى على النجيلة",
+  "cat": "طبيعة",
+  "emoji": "🌿",
+  "color": "#00acc1",
+  "moral": "الندى بيطلع بالليل",
+  "chars": "a nine-year-old girl named Jana in a white dress, in a garden",
+  "pages": [
+   {
+    "t": "جنى مشيت على النجيلة الصبح.",
+    "p": "grass in the morning"
+   },
+   {
+    "t": "لقيت رجلها مبلولة.",
+    "p": "wet feet"
+   },
+   {
+    "t": "بصّت على الورق.",
+    "p": "drops on leaves"
+   },
+   {
+    "t": "سألت: «ده مطر؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الندى بيطلع بالليل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

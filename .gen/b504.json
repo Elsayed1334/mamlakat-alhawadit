@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-crowd-at-door-v4",
+  "title": "متزحمش على الباب",
+  "cat": "أخلاق",
+  "emoji": "🚪",
+  "color": "#26a69a",
+  "moral": "الزحم بيعطّل",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "هاني جري على الباب.",
+    "p": "a boy running"
+   },
+   {
+    "t": "زحم مع أصحابه.",
+    "p": "crowd at a door"
+   },
+   {
+    "t": "حد اتخبط.",
+    "p": "a boy bumped"
+   },
+   {
+    "t": "خرجوا واحد واحد.",
+    "p": "leaving in order"
+   },
+   {
+    "t": "عرف إن الزحم بيعطّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "give-seat-older-v4",
+  "title": "اقعد الكبير",
+  "cat": "أخلاق",
+  "emoji": "🚌",
+  "color": "#1e88e5",
+  "moral": "احترام الكبير",
+  "chars": "a nine-year-old girl named Rana in a pink dress, in a bus",
+  "pages": [
+   {
+    "t": "رنا كانت في الأتوبيس.",
+    "p": "a bus"
+   },
+   {
+    "t": "دخل راجل كبير.",
+    "p": "an older man"
+   },
+   {
+    "t": "مفيش كرسي فاضي.",
+    "p": "no empty seat"
+   },
+   {
+    "t": "قامت وقعدته.",
+    "p": "a girl giving her seat"
+   },
+   {
+    "t": "عرفت إن احترام الكبير واجب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-litter-bus-v4",
+  "title": "مترميش في الأتوبيس",
+  "cat": "أخلاق",
+  "emoji": "🗑️",
+  "color": "#7cb342",
+  "moral": "النضافة مسؤولية",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, in a bus",
+  "pages": [
+   {
+    "t": "باسل كان في الأتوبيس.",
+    "p": "a bus"
+   },
+   {
+    "t": "كان هيرمي ورقة.",
+    "p": "a boy holding paper"
+   },
+   {
+    "t": "حطها في جيبه.",
+    "p": "a pocket"
+   },
+   {
+    "t": "رماها في السلة بعدها.",
+    "p": "a bin"
+   },
+   {
+    "t": "عرف إن النضافة مسؤولية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-please-v4",
+  "title": "قول لو سمحت",
+  "cat": "أخلاق",
+  "emoji": "🙏",
+  "color": "#ec407a",
+  "moral": "الطلب بأدب",
+  "chars": "a nine-year-old girl named Farida in a blue dress, at home",
+  "pages": [
+   {
+    "t": "فريدة طلبت مية.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "طلبت من غير أدب.",
+    "p": "a mother looking"
+   },
+   {
+    "t": "ماما قالت: «لو سمحت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "طلبت بأدب، جالها.",
+    "p": "a girl with water"
+   },
+   {
+    "t": "عرفت إن الطلب بأدب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "thank-driver-v4",
+  "title": "اشكر السواق",
+  "cat": "أخلاق",
+  "emoji": "🚗",
+  "color": "#ef6c00",
+  "moral": "الشكر لكل حد",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, in a car",
+  "pages": [
+   {
+    "t": "عمر وصل بيته.",
+    "p": "a car"
+   },
+   {
+    "t": "نزل من غير ما يقول حاجة.",
+    "p": "a boy leaving"
+   },
+   {
+    "t": "بابا نبهه.",
+    "p": "a father explaining"
+   },
+   {
+    "t": "رجع شكر السواق.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "عرف إن الشكر لكل حد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

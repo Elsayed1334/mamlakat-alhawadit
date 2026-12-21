@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wash-face-morning-v4",
+  "title": "اغسل وشك",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#42a5f5",
+  "moral": "الغسل بيفوق",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, in a bathroom",
+  "pages": [
+   {
+    "t": "شريف صحى تعبان.",
+    "p": "a sleepy boy"
+   },
+   {
+    "t": "غسل وشه بمية.",
+    "p": "washing a face"
+   },
+   {
+    "t": "حس إنه فاق.",
+    "p": "an awake boy"
+   },
+   {
+    "t": "ضحك في المراية.",
+    "p": "a boy in a mirror"
+   },
+   {
+    "t": "عرف إن الغسل بيفوق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cut-nails-v4",
+  "title": "قصّ ضوافرك",
+  "cat": "صحة",
+  "emoji": "✂️",
+  "color": "#26a69a",
+  "moral": "النضافة بتحمي",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "آية ضوافرها طويلة.",
+    "p": "long nails"
+   },
+   {
+    "t": "اتخدشت منها.",
+    "p": "a scratch"
+   },
+   {
+    "t": "ماما قصّتها.",
+    "p": "cutting nails"
+   },
+   {
+    "t": "إيدها بقت نضيفة.",
+    "p": "clean hands"
+   },
+   {
+    "t": "عرفت إن النضافة بتحمي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-clean-socks-v4",
+  "title": "لبس شراب نضيف",
+  "cat": "صحة",
+  "emoji": "🧦",
+  "color": "#3949ab",
+  "moral": "النضيف بيريّح",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر لبس شراب وسخ.",
+    "p": "dirty socks"
+   },
+   {
+    "t": "رجله ريحتها وحشة.",
+    "p": "a boy uncomfortable"
+   },
+   {
+    "t": "لبس شراب نضيف.",
+    "p": "clean socks"
+   },
+   {
+    "t": "اتظبط.",
+    "p": "a happy boy"
+   },
+   {
+    "t": "عرف إن النضيف بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-hot-day-v4",
+  "title": "اشرب مية في الحر",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#039be5",
+  "moral": "المية بتريّح",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a park",
+  "pages": [
+   {
+    "t": "منة لعبت في الشمس.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "حست بعطش.",
+    "p": "a thirsty girl"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "رجعت تلعب.",
+    "p": "a girl playing again"
+   },
+   {
+    "t": "عرفت إن المية بتريّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sleep-early-v4",
+  "title": "نام بدري",
+  "cat": "صحة",
+  "emoji": "🛏️",
+  "color": "#5d4037",
+  "moral": "النوم بدري بيفوّق",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي سهر لآخر الليل.",
+    "p": "a boy awake late"
+   },
+   {
+    "t": "صحى تعبان.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "نام بدري.",
+    "p": "going to bed early"
+   },
+   {
+    "t": "صحى نشيط.",
+    "p": "an active boy"
+   },
+   {
+    "t": "عرف إن النوم بدري بيفوّق.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

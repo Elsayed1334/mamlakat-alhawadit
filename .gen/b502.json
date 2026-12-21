@@ -1,0 +1,157 @@
+[
+ {
+  "id": "duck-swims-pond-v4",
+  "title": "البطة بتعوم",
+  "cat": "طبيعة",
+  "emoji": "🦆",
+  "color": "#0288d1",
+  "moral": "البطة بتعوم بالرجل",
+  "chars": "a ten-year-old boy named Adel in a blue t-shirt, in a park",
+  "pages": [
+   {
+    "t": "عادل شاف بطة في البركة.",
+    "p": "a duck in a pond"
+   },
+   {
+    "t": "البطة عايمة بالراحة.",
+    "p": "a swimming duck"
+   },
+   {
+    "t": "بصّ على رجليها.",
+    "p": "a duck's feet"
+   },
+   {
+    "t": "لقاهم بيدفروا المية.",
+    "p": "feet paddling"
+   },
+   {
+    "t": "عرف إن البطة بتعوم بالرجل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "hen-sits-eggs-v4",
+  "title": "الفرخة بتحضن",
+  "cat": "طبيعة",
+  "emoji": "🐔",
+  "color": "#f9a825",
+  "moral": "الحضن بيدفّي البيض",
+  "chars": "a nine-year-old girl named Salma in a yellow dress, in a farm",
+  "pages": [
+   {
+    "t": "سلمى شافت فرخة قعدت.",
+    "p": "a hen sitting"
+   },
+   {
+    "t": "قعدت على البيض.",
+    "p": "eggs under a hen"
+   },
+   {
+    "t": "سألت: «بتعمل إيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بعد أيام طلع كتاكيت.",
+    "p": "chicks"
+   },
+   {
+    "t": "عرفت إن الحضن بيدفّي البيض.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cow-chews-grass-v4",
+  "title": "البقرة بتاكل العشب",
+  "cat": "طبيعة",
+  "emoji": "🐄",
+  "color": "#7cb342",
+  "moral": "البقرة بتاكل بالراحة",
+  "chars": "a ten-year-old boy named Karim in a white t-shirt, in a farm",
+  "pages": [
+   {
+    "t": "كريم شاف بقرة.",
+    "p": "a cow"
+   },
+   {
+    "t": "البقرة بتاكل عشب.",
+    "p": "a cow eating grass"
+   },
+   {
+    "t": "سأل: «بتاكل كتير ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «عشان اللبن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن البقرة بتاكل بالراحة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "donkey-carries-load-v4",
+  "title": "الحمار بيشيل",
+  "cat": "طبيعة",
+  "emoji": "🫏",
+  "color": "#8d6e63",
+  "moral": "الحمار بيشيل الحمل",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a village",
+  "pages": [
+   {
+    "t": "نور شافت حمار.",
+    "p": "a donkey"
+   },
+   {
+    "t": "شايل حمل تقيل.",
+    "p": "a donkey with a load"
+   },
+   {
+    "t": "ماشي بالراحة.",
+    "p": "walking slowly"
+   },
+   {
+    "t": "وصل الحمل.",
+    "p": "arriving"
+   },
+   {
+    "t": "عرفت إن الحمار بيشيل الحمل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dog-guards-house-v4",
+  "title": "الكلب بيحرس",
+  "cat": "طبيعة",
+  "emoji": "🐕",
+  "color": "#5d4037",
+  "moral": "الكلب بيحرس بيته",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شاف كلب.",
+    "p": "a dog"
+   },
+   {
+    "t": "الكلب واقف عند الباب.",
+    "p": "a dog at a door"
+   },
+   {
+    "t": "نبح على صوت غريب.",
+    "p": "barking"
+   },
+   {
+    "t": "صاحب البيت اطمن.",
+    "p": "a calm person"
+   },
+   {
+    "t": "عرف إن الكلب بيحرس بيته.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

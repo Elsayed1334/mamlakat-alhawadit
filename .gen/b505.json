@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-grandma-v4",
+  "title": "ساعد جدتك",
+  "cat": "عيلة",
+  "emoji": "👵",
+  "color": "#8e24aa",
+  "moral": "المساعدة بحب",
+  "chars": "a nine-year-old girl named Yara in a green dress, at home",
+  "pages": [
+   {
+    "t": "جدة يارا كانت بتقوم.",
+    "p": "a grandmother"
+   },
+   {
+    "t": "يارا ساعدتها.",
+    "p": "a girl helping"
+   },
+   {
+    "t": "قعدت على الكرسي.",
+    "p": "sitting down"
+   },
+   {
+    "t": "قالت: «شكرًا»",
+    "p": "a happy grandmother"
+   },
+   {
+    "t": "عرفت إن المساعدة بحب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "call-grandpa-v4",
+  "title": "كلّم جدك",
+  "cat": "عيلة",
+  "emoji": "📞",
+  "color": "#0288d1",
+  "moral": "السؤال بيفرّح",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "سمير مش كلم جده.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "كلّمه في التليفون.",
+    "p": "a phone call"
+   },
+   {
+    "t": "جده فرح جدًا.",
+    "p": "a happy grandfather"
+   },
+   {
+    "t": "قال: «كلّمني كل يوم»",
+    "p": "a grandfather asking"
+   },
+   {
+    "t": "عرف إن السؤال بيفرّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "play-with-little-brother-v4",
+  "title": "العب مع أخوك الصغير",
+  "cat": "عيلة",
+  "emoji": "🧸",
+  "color": "#43a047",
+  "moral": "وقت اللعب بيسعد",
+  "chars": "a nine-year-old girl named Dina in a purple dress, at home",
+  "pages": [
+   {
+    "t": "أخو دينا كان لوحده.",
+    "p": "a little brother"
+   },
+   {
+    "t": "قال: «تعالي العبي»",
+    "p": "a brother asking"
+   },
+   {
+    "t": "لعبت معاه.",
+    "p": "children playing"
+   },
+   {
+    "t": "ضحكوا كتير.",
+    "p": "happy children"
+   },
+   {
+    "t": "عرفت إن وقت اللعب بيسعد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-fight-over-remote-v4",
+  "title": "متتخانقوش على الريموت",
+  "cat": "عيلة",
+  "emoji": "📺",
+  "color": "#7e57c2",
+  "moral": "الاتفاق أحسن",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "وليد وأخوه اتخانقوا.",
+    "p": "two boys fighting"
+   },
+   {
+    "t": "الاتنين عايزين الريموت.",
+    "p": "a remote control"
+   },
+   {
+    "t": "اتفقوا ياخدوا دور.",
+    "p": "an agreement"
+   },
+   {
+    "t": "خلص اليوم بضحك.",
+    "p": "happy brothers"
+   },
+   {
+    "t": "عرف إن الاتفاق أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-blanket-sister-v4",
+  "title": "شارك البطانية",
+  "cat": "عيلة",
+  "emoji": "🧣",
+  "color": "#d81b60",
+  "moral": "الدفا مشترك",
+  "chars": "a nine-year-old girl named Heba in an orange dress, at home",
+  "pages": [
+   {
+    "t": "هبة عندها بطانية واحدة.",
+    "p": "a blanket"
+   },
+   {
+    "t": "أختها بردت.",
+    "p": "a cold sister"
+   },
+   {
+    "t": "فاتحتها.",
+    "p": "two sisters under a blanket"
+   },
+   {
+    "t": "دفوا سوا.",
+    "p": "warm sisters"
+   },
+   {
+    "t": "عرفت إن الدفا مشترك.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "doctor-helps2",
+  "title": "الدكتور بيساعد",
+  "cat": "مهن الناس",
+  "emoji": "👨‍⚕️",
+  "color": "#0277bd",
+  "moral": "كل مهنة ليها فايدة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان تعبان.",
+    "p": "a sick boy"
+   },
+   {
+    "t": "راح للدكتور.",
+    "p": "going to a doctor"
+   },
+   {
+    "t": "الدكتور فحصه.",
+    "p": "a check-up"
+   },
+   {
+    "t": "أمير خف.",
+    "p": "feeling better"
+   },
+   {
+    "t": "عرف إن كل مهنة ليها فايدة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "farmer-grows2",
+  "title": "الفلاح بيزرع",
+  "cat": "مهن الناس",
+  "emoji": "🌾",
+  "color": "#558b2f",
+  "moral": "الزرع بيوصل بيتك",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a village",
+  "pages": [
+   {
+    "t": "نور شافت فلاح.",
+    "p": "a farmer"
+   },
+   {
+    "t": "كان بيزرع.",
+    "p": "planting"
+   },
+   {
+    "t": "بعد شهور طلع زرع.",
+    "p": "growing crops"
+   },
+   {
+    "t": "الزرع بقى أكل.",
+    "p": "food"
+   },
+   {
+    "t": "عرفت إن الزرع بيوصل بيتك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "driver-carries2",
+  "title": "السواق بيوصّل",
+  "cat": "مهن الناس",
+  "emoji": "🚌",
+  "color": "#3949ab",
+  "moral": "كل شغل ليه قيمة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق ركب أتوبيس.",
+    "p": "a bus ride"
+   },
+   {
+    "t": "السواق وصّله.",
+    "p": "a driver taking him"
+   },
+   {
+    "t": "طارق نزل وشكره.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "السواق ابتسم.",
+    "p": "a driver smiling"
+   },
+   {
+    "t": "عرف إن كل شغل ليه قيمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "teacher-explains2",
+  "title": "المعلم بيشرح",
+  "cat": "مهن الناس",
+  "emoji": "👨‍🏫",
+  "color": "#ef6c00",
+  "moral": "العلم بيوصل",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "المعلم شرح درس.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "سلمى فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "حلّت الواجب.",
+    "p": "homework done"
+   },
+   {
+    "t": "شكرت المعلم.",
+    "p": "a girl thanking"
+   },
+   {
+    "t": "عرفت إن العلم بيوصل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "baker-bakes2",
+  "title": "الخباز بيعمل العيش",
+  "cat": "مهن الناس",
+  "emoji": "🥖",
+  "color": "#a1887f",
+  "moral": "الشغل بيوصلك",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير راح الفرن.",
+    "p": "a bakery"
+   },
+   {
+    "t": "شاف الخباز بيشتغل.",
+    "p": "a baker working"
+   },
+   {
+    "t": "العيش طلع سخن.",
+    "p": "warm bread"
+   },
+   {
+    "t": "أمير خد منه.",
+    "p": "a boy buying"
+   },
+   {
+    "t": "عرف إن الشغل بيوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

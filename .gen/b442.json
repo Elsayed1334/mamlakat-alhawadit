@@ -1,0 +1,157 @@
+[
+ {
+  "id": "hear-with-ears2",
+  "title": "بنسمع بإيه",
+  "cat": "الحواس",
+  "emoji": "👂",
+  "color": "#3949ab",
+  "moral": "كل حاسة ليها شغلها",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير سمع صوت جرس.",
+    "p": "a bell sound"
+   },
+   {
+    "t": "سأل: «سمعت بإيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بودنك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "أمير سد ودنه، الصوت خف.",
+    "p": "covering ears"
+   },
+   {
+    "t": "عرف إن كل حاسة ليها شغلها.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "see-with-eyes2",
+  "title": "بنشوف بإيه",
+  "cat": "الحواس",
+  "emoji": "👁️",
+  "color": "#0277bd",
+  "moral": "النظر نعمة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شافت عصفور.",
+    "p": "a bird seen"
+   },
+   {
+    "t": "سألت: «شفت بإيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بعينك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "نور غمضت عينيها، مبقتش تشوف.",
+    "p": "closing eyes"
+   },
+   {
+    "t": "عرفت إن النظر نعمة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "smell-with-nose2",
+  "title": "بنشم بإيه",
+  "cat": "الحواس",
+  "emoji": "👃",
+  "color": "#ef6c00",
+  "moral": "الشم بيعرّفك",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شم ريحة أكل.",
+    "p": "smelling food"
+   },
+   {
+    "t": "سأل: «شميت بإيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بمناخيرك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "طارق عرف نوع الأكل.",
+    "p": "identifying food"
+   },
+   {
+    "t": "عرف إن الشم بيعرّفك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "taste-with-tongue2",
+  "title": "بنتذوق بإيه",
+  "cat": "الحواس",
+  "emoji": "👅",
+  "color": "#c2185b",
+  "moral": "الذوق بيفرّق",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى داقت أكل.",
+    "p": "tasting food"
+   },
+   {
+    "t": "سألت: «دقت بإيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بلسانك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الأكل حلو.",
+    "p": "sweet food"
+   },
+   {
+    "t": "عرفت إن الذوق بيفرّق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "touch-with-hand2",
+  "title": "بنحس بإيه",
+  "cat": "الحواس",
+  "emoji": "✋",
+  "color": "#6d4c41",
+  "moral": "اللمس بيحمي",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير لمس كوباية سخنة.",
+    "p": "touching a hot cup"
+   },
+   {
+    "t": "حس بسخونة.",
+    "p": "feeling heat"
+   },
+   {
+    "t": "سأل: «حسيت بإيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بإيدك»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن اللمس بيحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

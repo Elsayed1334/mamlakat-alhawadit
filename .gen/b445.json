@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-iron-hot2",
+  "title": "متبلاش المكواة",
+  "cat": "أمان",
+  "emoji": "🧺",
+  "color": "#c62828",
+  "moral": "المكواة سخنة",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "المكواة كانت سخنة.",
+    "p": "a hot iron"
+   },
+   {
+    "t": "أمير كان هيلمسها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "عرف إن المكواة سخنة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-keys2",
+  "title": "متلعبش بمفاتيح الكهربا",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#455a64",
+  "moral": "الكهربا مش لعبة",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتلعب بمفتاح الكهربا.",
+    "p": "playing with a switch"
+   },
+   {
+    "t": "النور قعد يطفي ويولّع.",
+    "p": "lights flickering"
+   },
+   {
+    "t": "ماما قالت: «بلاش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى سابته.",
+    "p": "a girl stopping"
+   },
+   {
+    "t": "عرفت إن الكهربا مش لعبة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-clean3",
+  "title": "غطي نفسك وأنت بتنضف",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التراب بيضر",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق نضّف الأوضة.",
+    "p": "cleaning a room"
+   },
+   {
+    "t": "طلع تراب.",
+    "p": "dust"
+   },
+   {
+    "t": "غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "نضّف بأمان.",
+    "p": "cleaning safely"
+   },
+   {
+    "t": "عرف إن التراب بيضر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-after-run2",
+  "title": "اشرب مية بعد الجري",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بترجّع النفس",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور جريت كتير.",
+    "p": "running"
+   },
+   {
+    "t": "نفسها اتصعّب.",
+    "p": "breathing hard"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "اتظبط نفسها.",
+    "p": "breathing easier"
+   },
+   {
+    "t": "عرفت إن المية بترجّع النفس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-too-much2",
+  "title": "متاكلش أكتر من حاجتك",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الاعتدال بيريّح",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل أكتر من حاجته.",
+    "p": "eating too much"
+   },
+   {
+    "t": "حس بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "أكل على قد حاجته.",
+    "p": "eating enough"
+   },
+   {
+    "t": "ارتاح.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرف إن الاعتدال بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-forks2",
+  "title": "عد الشوك",
+  "cat": "تعليمي",
+  "emoji": "🍴",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتجهز السفرة.",
+    "p": "a mother setting the table"
+   },
+   {
+    "t": "نور عدّت الشوك.",
+    "p": "counting forks"
+   },
+   {
+    "t": "لقيت ٦ شوك.",
+    "p": "six forks"
+   },
+   {
+    "t": "حطّتهم في مكانهم.",
+    "p": "forks in place"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-pharmacy2b",
+  "title": "اقرا لافتة الصيدلية",
+  "cat": "تعليمي",
+  "emoji": "💊",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على صيدلية.",
+    "p": "looking for a pharmacy"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وجاب دوا.",
+    "p": "buying medicine"
+   },
+   {
+    "t": "رجع بسرعة.",
+    "p": "home fast"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-notebook3",
+  "title": "اكتب اسمك على كشكولك",
+  "cat": "تعليمي",
+  "emoji": "📓",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الكشاكيل اتلخبطت.",
+    "p": "mixed notebooks"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank covers"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف كشكوله.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-sister-help3",
+  "title": "اطلب مساعدة أختك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتلف هدية.",
+    "p": "wrapping a gift"
+   },
+   {
+    "t": "طلبت مساعدة أختها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أختها ساعدتها.",
+    "p": "a sister helping"
+   },
+   {
+    "t": "الهدية اتلفت حلو.",
+    "p": "a wrapped gift"
+   },
+   {
+    "t": "عرفت إن السؤال بيسهّل.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-sides3",
+  "title": "عد أضلاع المربع",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "كل شكل ليه عدد",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رسم مربع.",
+    "p": "a square"
+   },
+   {
+    "t": "فادي عد أضلاعه.",
+    "p": "counting sides"
+   },
+   {
+    "t": "لقى ٤ أضلاع.",
+    "p": "four sides"
+   },
+   {
+    "t": "عد أضلاع المثلث.",
+    "p": "a triangle"
+   },
+   {
+    "t": "عرف إن كل شكل ليه عدد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "plant-water-through-stem2",
+  "title": "المية بتوصل للورق",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#558b2f",
+  "moral": "الساق بتنقل",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط نبتة في مية.",
+    "p": "a plant in water"
+   },
+   {
+    "t": "المية وصلت للورق.",
+    "p": "water in leaves"
+   },
+   {
+    "t": "سأل: «وصلت إزاي؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الساق بتنقل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الساق بتنقل المية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-drops-glass2",
+  "title": "نقط المية على الكوباية",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "البخار بيتحول",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية شافت نقط على كوباية ساقعة.",
+    "p": "drops on a cold glass"
+   },
+   {
+    "t": "سألت: «النقط دي منين؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بخار الهوا بيتحول مية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "آية لمستها، كانت مية.",
+    "p": "wet drops"
+   },
+   {
+    "t": "عرفت إن البخار بيتحول.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-through-wall2",
+  "title": "الصوت من أوضة تانية",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#6d4c41",
+  "moral": "الصوت بيعدي",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف سمع صوت من أوضة تانية.",
+    "p": "a sound through a wall"
+   },
+   {
+    "t": "سأل: «سمعت إزاي؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الصوت بيعدي من الحيط»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "قرب من الباب، سمعه أوضح.",
+    "p": "louder near a door"
+   },
+   {
+    "t": "عرف إن الصوت بيعدي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-in-water2",
+  "title": "الظل في المية",
+  "cat": "علم",
+  "emoji": "🌊",
+  "color": "#0277bd",
+  "moral": "الانعكاس صورة",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة شافت شجرة في مية.",
+    "p": "a tree reflected"
+   },
+   {
+    "t": "الصورة كانت مقلوبة.",
+    "p": "an upside-down image"
+   },
+   {
+    "t": "سألت: «مقلوبة ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «ده انعكاس»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الانعكاس صورة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-needs-air2",
+  "title": "النبات محتاج هوا",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#33691e",
+  "moral": "كل كائن محتاج هوا",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط نبتة في علبة مقفولة.",
+    "p": "a plant in a closed box"
+   },
+   {
+    "t": "النبتة مالت.",
+    "p": "a wilting plant"
+   },
+   {
+    "t": "فتح العلبة.",
+    "p": "opening the box"
+   },
+   {
+    "t": "النبتة رجعت.",
+    "p": "a green plant"
+   },
+   {
+    "t": "عرف إن النبات محتاج هوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

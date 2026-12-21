@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-freezes-bottle2",
+  "title": "المية بتجمد",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "البرودة بتجمّد",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط مية في الفريزر.",
+    "p": "water in a freezer"
+   },
+   {
+    "t": "المية جمدت.",
+    "p": "water froze"
+   },
+   {
+    "t": "سأل: «جمدت ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «البرودة بتجمّد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن البرودة بتجمّد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-two-nails2",
+  "title": "مغناطيس ومسمارين",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#1565c0",
+  "moral": "القوة بتوصل",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مسمار.",
+    "p": "a magnet and a nail"
+   },
+   {
+    "t": "المسمار التصق.",
+    "p": "the nail stuck"
+   },
+   {
+    "t": "قرّبت مسمار تاني، التصق بالاول.",
+    "p": "a second nail"
+   },
+   {
+    "t": "ماما قالت: «القوة بتوصل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتوصل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-two-sources2",
+  "title": "نور من مصدرين",
+  "cat": "علم",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "الأنوار بتتجمع",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع لمبتين.",
+    "p": "two lamps"
+   },
+   {
+    "t": "الأوضة بقت أنور.",
+    "p": "a brighter room"
+   },
+   {
+    "t": "طفي واحدة، النور خف.",
+    "p": "one lamp off"
+   },
+   {
+    "t": "بابا قال: «الأنوار بتتجمع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الأنوار بتتجمع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-empty2",
+  "title": "الزجاجة الفاضية",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "الهوا بيرن",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة نفخت في زجاجة فاضية.",
+    "p": "blowing in a bottle"
+   },
+   {
+    "t": "طلع صوت.",
+    "p": "a sound"
+   },
+   {
+    "t": "حطت مية، الصوت اتغير.",
+    "p": "a different sound"
+   },
+   {
+    "t": "ماما قالت: «الهوا بيرن»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيرن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-needs-pot2",
+  "title": "النبات محتاج أصيص",
+  "cat": "علم",
+  "emoji": "🪴",
+  "color": "#33691e",
+  "moral": "المكان بيفرق",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط نبتة في كوباية صغيرة.",
+    "p": "a plant in a small cup"
+   },
+   {
+    "t": "النبتة مالت.",
+    "p": "the plant leaning"
+   },
+   {
+    "t": "حطها في أصيص.",
+    "p": "a proper pot"
+   },
+   {
+    "t": "النبتة رجعت.",
+    "p": "a healthy plant"
+   },
+   {
+    "t": "عرف إن المكان بيفرق.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

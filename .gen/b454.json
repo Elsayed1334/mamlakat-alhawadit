@@ -1,0 +1,157 @@
+[
+ {
+  "id": "postman-delivers2",
+  "title": "البوسطجي بيوصّل",
+  "cat": "مهن الناس",
+  "emoji": "📮",
+  "color": "#c62828",
+  "moral": "الرسالة بتوصل",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "البوسطجي جه.",
+    "p": "a postman arrives"
+   },
+   {
+    "t": "جاب رسالة.",
+    "p": "a letter"
+   },
+   {
+    "t": "أمير خدها.",
+    "p": "a boy taking it"
+   },
+   {
+    "t": "فرح بيها.",
+    "p": "happy"
+   },
+   {
+    "t": "عرف إن الرسالة بتوصل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "mechanic-fixes2",
+  "title": "الميكانيكي بيصلّح",
+  "cat": "مهن الناس",
+  "emoji": "🔧",
+  "color": "#455a64",
+  "moral": "الخبرة بتفرق",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "العربية وقفت.",
+    "p": "a stopped car"
+   },
+   {
+    "t": "الميكانيكي فحصها.",
+    "p": "a mechanic checking"
+   },
+   {
+    "t": "صلّحها.",
+    "p": "fixing it"
+   },
+   {
+    "t": "العربية مشيت.",
+    "p": "the car running"
+   },
+   {
+    "t": "عرفت إن الخبرة بتفرق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "nurse-helps2",
+  "title": "الممرضة بتساعد",
+  "cat": "مهن الناس",
+  "emoji": "👩‍⚕️",
+  "color": "#0277bd",
+  "moral": "المساعدة بتريّح",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان تعبان.",
+    "p": "a sick boy"
+   },
+   {
+    "t": "الممرضة ساعدته.",
+    "p": "a nurse helping"
+   },
+   {
+    "t": "حطتله دوا.",
+    "p": "medicine"
+   },
+   {
+    "t": "خف.",
+    "p": "better"
+   },
+   {
+    "t": "عرف إن المساعدة بتريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cook-makes2",
+  "title": "الطباخ بيعمل الأكل",
+  "cat": "مهن الناس",
+  "emoji": "🍳",
+  "color": "#ef6c00",
+  "moral": "الأكل بيجمع",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "الطباخ عمل أكل.",
+    "p": "a cook making food"
+   },
+   {
+    "t": "الريحة وصلت.",
+    "p": "the smell"
+   },
+   {
+    "t": "الأكل طلع حلو.",
+    "p": "tasty food"
+   },
+   {
+    "t": "الكل أكل.",
+    "p": "everyone eating"
+   },
+   {
+    "t": "عرفت إن الأكل بيجمع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "gardener-cares2",
+  "title": "البستاني بيراعي",
+  "cat": "مهن الناس",
+  "emoji": "🌳",
+  "color": "#558b2f",
+  "moral": "الرعاية بتبان",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "البستاني كان بيسقي.",
+    "p": "a gardener watering"
+   },
+   {
+    "t": "الزرع بقى أخضر.",
+    "p": "green plants"
+   },
+   {
+    "t": "أمير شكره.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "البستاني ابتسم.",
+    "p": "a gardener smiling"
+   },
+   {
+    "t": "عرف إن الرعاية بتبان.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

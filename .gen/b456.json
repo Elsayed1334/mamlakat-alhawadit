@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-water2b",
+  "title": "متحطش إيدك في مية سخنة",
+  "cat": "أمان",
+  "emoji": "♨️",
+  "color": "#c62828",
+  "moral": "السخن بيلسع",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "المية كانت سخنة.",
+    "p": "hot water"
+   },
+   {
+    "t": "أمير كان هيمد إيده.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "عرف إن السخن بيلسع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-jump-on-bed2",
+  "title": "متْنطّطش على السرير",
+  "cat": "أمان",
+  "emoji": "🛏️",
+  "color": "#455a64",
+  "moral": "السرير مش ملعب",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتنطط على السرير.",
+    "p": "jumping on a bed"
+   },
+   {
+    "t": "كادت تقع.",
+    "p": "a near fall"
+   },
+   {
+    "t": "ماما قالت: «السرير مش ملعب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى قعدت.",
+    "p": "a girl sitting"
+   },
+   {
+    "t": "عرفت إن السرير مش ملعب.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-fly2b",
+  "title": "غطي الأكل من الدبان",
+  "cat": "صحة",
+  "emoji": "🍲",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأكل كان مكشوف.",
+    "p": "uncovered food"
+   },
+   {
+    "t": "طارق شاف دبانة.",
+    "p": "a fly"
+   },
+   {
+    "t": "غطى الأكل.",
+    "p": "covering it"
+   },
+   {
+    "t": "الأكل فضل نضيف.",
+    "p": "clean food"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-hot2",
+  "title": "اشرب مية في الحر",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتمنع العطش",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت في الشمس.",
+    "p": "a girl in the sun"
+   },
+   {
+    "t": "عطشت.",
+    "p": "thirsty"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن المية بتمنع العطش.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-cold-night2",
+  "title": "متاكلش ساقع بالليل",
+  "cat": "صحة",
+  "emoji": "🍦",
+  "color": "#f9a825",
+  "moral": "الليل للراحة",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل ساقع بالليل.",
+    "p": "cold food at night"
+   },
+   {
+    "t": "زوره وجعه.",
+    "p": "a sore throat"
+   },
+   {
+    "t": "شرب دافي.",
+    "p": "warm drink"
+   },
+   {
+    "t": "ارتاح.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرف إن الليل للراحة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

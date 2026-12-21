@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-cups-food2",
+  "title": "عد الكوبايات",
+  "cat": "تعليمي",
+  "emoji": "🥛",
+  "color": "#1565c0",
+  "moral": "العد قبل الصب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت هتصب عصير.",
+    "p": "a mother pouring"
+   },
+   {
+    "t": "نور عدّت اللي هيشربوا.",
+    "p": "counting people"
+   },
+   {
+    "t": "صبّت نفس العدد.",
+    "p": "same number of cups"
+   },
+   {
+    "t": "محدش فضل.",
+    "p": "everyone served"
+   },
+   {
+    "t": "عرفت إن العد قبل الصب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-tailor2",
+  "title": "اقرا لافتة الخياط",
+  "cat": "تعليمي",
+  "emoji": "🧵",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على خياط.",
+    "p": "looking for a tailor"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وساب الهدوم.",
+    "p": "dropping clothes"
+   },
+   {
+    "t": "رجع خدها.",
+    "p": "collecting them"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-shoes-bag2",
+  "title": "اكتب اسمك على شنطتك",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الشنط اتلخبطت.",
+    "p": "mixed bags"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank bags"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف شنطته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-grandma-help2",
+  "title": "اطلب من جدتك تساعدك",
+  "cat": "تعليمي",
+  "emoji": "👵",
+  "color": "#6d4c41",
+  "moral": "الخبرة بتسهّل",
+  "chars": "a ten-year-old girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتعمل حاجة صعبة.",
+    "p": "a hard task"
+   },
+   {
+    "t": "طلبت من جدتها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "الجدة ساعدتها.",
+    "p": "a grandmother helping"
+   },
+   {
+    "t": "منة خلّصت.",
+    "p": "a girl finishing"
+   },
+   {
+    "t": "عرفت إن الخبرة بتسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-box2",
+  "title": "الشكل في العلبة",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الأشكال حوالينا",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا سأل: «فين المربع؟»",
+    "p": "a father asking"
+   },
+   {
+    "t": "فادي لقى العلبة.",
+    "p": "a box"
+   },
+   {
+    "t": "سأل: «فين الدايرة؟»",
+    "p": "another question"
+   },
+   {
+    "t": "لقى الغطا.",
+    "p": "a lid"
+   },
+   {
+    "t": "عرف إن الأشكال حوالينا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-cup-guest3",
+  "title": "قدّم كوباية للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "☕",
+  "color": "#3949ab",
+  "moral": "الضيافة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ضيف دخل البيت.",
+    "p": "a guest arriving"
+   },
+   {
+    "t": "أمير جابله كوباية.",
+    "p": "a boy bringing a cup"
+   },
+   {
+    "t": "الضيف شكره.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "talking together"
+   },
+   {
+    "t": "عرف إن الضيافة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-seat3",
+  "title": "متاخدش مكان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#6a1b9a",
+  "moral": "المكان لصاحبه",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى قعدت في مكان زميلها.",
+    "p": "a friend's seat"
+   },
+   {
+    "t": "زميلها رجع.",
+    "p": "a classmate returning"
+   },
+   {
+    "t": "سلمى قامت واعتذرت.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "زميلها قعد.",
+    "p": "a classmate sitting"
+   },
+   {
+    "t": "عرفت إن المكان لصاحبه.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-knock4",
+  "title": "اعتذر لو خبطت بقوة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الهدوء بيريّح",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خبط بقوة.",
+    "p": "a loud knock"
+   },
+   {
+    "t": "ماما اتفزعت.",
+    "p": "a startled mother"
+   },
+   {
+    "t": "اعتذر.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بقى يخبط بهدوء.",
+    "p": "a quiet knock"
+   },
+   {
+    "t": "عرف إن الهدوء بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pen-friend4",
+  "title": "شارك قلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#ef6c00",
+  "moral": "القلم بيتقسم",
+  "chars": "a nine-year-old girl named Hana in a yellow dress, at school",
+  "pages": [
+   {
+    "t": "زميل هنا كان من غير قلم.",
+    "p": "a classmate without a pen"
+   },
+   {
+    "t": "هنا قالت: «خد قلمي»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "كتب واجبه.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "رجّع القلم.",
+    "p": "a pen returned"
+   },
+   {
+    "t": "عرفت إن القلم بيتقسم.",
+    "p": "two children smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-brother5",
+  "title": "سلّم على أخو صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👦",
+  "color": "#00897b",
+  "moral": "السلام بيوسّع الصحبة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخوه كان قاعد.",
+    "p": "a brother sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "boys talking"
+   },
+   {
+    "t": "عرف إن السلام بيوسّع الصحبة.",
+    "p": "boys smiling"
+   }
+  ]
+ }
+]

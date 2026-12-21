@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-sugar-stir2",
+  "title": "السكر والتحريك",
+  "cat": "علم",
+  "emoji": "🍬",
+  "color": "#0277bd",
+  "moral": "التحريك بيسرّع",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط سكر في مية.",
+    "p": "sugar in water"
+   },
+   {
+    "t": "حرّك بسرعة، داب أسرع.",
+    "p": "stirring fast"
+   },
+   {
+    "t": "سأل: «داب أسرع ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «التحريك بيسرّع الدوبان»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن التحريك بيسرّع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-nail-two2",
+  "title": "مسمارين ومغناطيس",
+  "cat": "علم",
+  "emoji": "🔩",
+  "color": "#1565c0",
+  "moral": "المغناطيس بيجذب المعدن",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مسمارين.",
+    "p": "two nails and a magnet"
+   },
+   {
+    "t": "الاتنين اتجذبوا.",
+    "p": "both pulled"
+   },
+   {
+    "t": "سألت: «الاتنين ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الاتنين معدن»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المغناطيس بيجذب المعدن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-glass-dark2",
+  "title": "الكوباية الغامقة",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#7b1fa2",
+  "moral": "الغامق بيمنع",
+  "chars": "a ten-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت كوباية غامقة قدام النور.",
+    "p": "a dark glass"
+   },
+   {
+    "t": "النور اتمنع.",
+    "p": "light blocked"
+   },
+   {
+    "t": "حطت شفافة، النور عدى.",
+    "p": "a clear glass"
+   },
+   {
+    "t": "ماما قالت: «الغامق بيمنع النور»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن اللون بيفرق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-cup-different-size2",
+  "title": "كوبايتين مختلفتين",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#6d4c41",
+  "moral": "الحجم بيغيّر النغمة",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على كوباية كبيرة.",
+    "p": "a big glass"
+   },
+   {
+    "t": "ثم على كوباية صغيرة.",
+    "p": "a small glass"
+   },
+   {
+    "t": "النغمة اختلفت.",
+    "p": "different sounds"
+   },
+   {
+    "t": "بابا قال: «الحجم بيغيّر النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الحجم بيأثر في الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-chair-light2",
+  "title": "الكرسي والظل",
+  "cat": "علم",
+  "emoji": "🪑",
+  "color": "#f9a825",
+  "moral": "الظل بياخد الشكل",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت كرسي قدام النور.",
+    "p": "a chair in light"
+   },
+   {
+    "t": "الظل طلع بأرجل.",
+    "p": "a shadow with legs"
+   },
+   {
+    "t": "سألت: «الظل فيه أرجل ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الظل بياخد الشكل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيوضّح الشكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-give-napkin2",
+  "title": "قدّم منديل للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧻",
+  "color": "#3949ab",
+  "moral": "الضيافة في التفاصيل",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "الضيف كان بياكل.",
+    "p": "a guest eating"
+   },
+   {
+    "t": "أمير جابله منديل.",
+    "p": "a boy bringing a napkin"
+   },
+   {
+    "t": "الضيف شكره.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "كمّل أكله مرتاح.",
+    "p": "eating comfortably"
+   },
+   {
+    "t": "عرف إن الضيافة في التفاصيل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-water2b",
+  "title": "متشربش من مية صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#6a1b9a",
+  "moral": "المية بإذن",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى شربت من زجاجة زميلها.",
+    "p": "a shared bottle"
+   },
+   {
+    "t": "زميلها كان عطشان.",
+    "p": "a classmate thirsty"
+   },
+   {
+    "t": "سلمى اعتذرت وجابتلها مية.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "زميلها شرب.",
+    "p": "a classmate drinking"
+   },
+   {
+    "t": "عرفت إن المية بإذن.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-play2",
+  "title": "اعتذر لو نسيت ميعاد اللعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الصحبة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان وعد أصحابه يلعب.",
+    "p": "a promised game"
+   },
+   {
+    "t": "نسي.",
+    "p": "a forgotten game"
+   },
+   {
+    "t": "اعتذر وراح.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "playing together"
+   },
+   {
+    "t": "عرف إن الاعتذار بيرجّع الصحبة.",
+    "p": "boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-cake-neighbor2",
+  "title": "شارك الكيكة مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#ef6c00",
+  "moral": "الحلو بيحلى سوا",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان عنده كيكة.",
+    "p": "a cake"
+   },
+   {
+    "t": "جاره كان قاعد.",
+    "p": "a neighbor sitting"
+   },
+   {
+    "t": "رامي قال: «خد حتة»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أكلوا مع بعض.",
+    "p": "eating together"
+   },
+   {
+    "t": "عرف إن الحلو بيحلى سوا.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-evening2",
+  "title": "سلّم على جارك بالليل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌙",
+  "color": "#00897b",
+  "moral": "السلام في أي وقت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير رجع بالليل.",
+    "p": "a boy coming home at night"
+   },
+   {
+    "t": "جاره كان واقف.",
+    "p": "a neighbor standing"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد.",
+    "p": "a neighbor answering"
+   },
+   {
+    "t": "عرف إن السلام في أي وقت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

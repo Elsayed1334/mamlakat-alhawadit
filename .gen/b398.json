@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-dishes2",
+  "title": "عد الأطباق",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بترتب المطبخ.",
+    "p": "a mother tidying"
+   },
+   {
+    "t": "نور عدّت الأطباق.",
+    "p": "counting dishes"
+   },
+   {
+    "t": "لقيت ٨ أطباق.",
+    "p": "eight dishes"
+   },
+   {
+    "t": "رتبتهم في مكانهم.",
+    "p": "dishes in place"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-bus-stop2",
+  "title": "اقرا لافتة الموقف",
+  "cat": "تعليمي",
+  "emoji": "🚌",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على موقف.",
+    "p": "looking for a bus stop"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقى الموقف.",
+    "p": "a bus stop"
+   },
+   {
+    "t": "ركب الأتوبيس.",
+    "p": "a boy on a bus"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-jacket2",
+  "title": "اكتب اسمك على جاكيتك",
+  "cat": "تعليمي",
+  "emoji": "🧥",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الجواكيت اتلخبطت.",
+    "p": "mixed jackets"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank jackets"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف جاكيته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيمنع اللخبطة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-father-permission2",
+  "title": "استأذن بابا قبل حاجة",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "الإذن قبل الحركة",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان عايز يستخدم حاجة.",
+    "p": "a boy wanting to use something"
+   },
+   {
+    "t": "استأذن بابا.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "بابا وافق.",
+    "p": "a father agreeing"
+   },
+   {
+    "t": "استخدمها بأمان.",
+    "p": "using it safely"
+   },
+   {
+    "t": "عرف إن الإذن قبل الحركة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-count-corners2",
+  "title": "عد الأركان",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "كل شكل ليه أركان",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما رسمت مربع.",
+    "p": "a square"
+   },
+   {
+    "t": "رنا عدّت الأركان.",
+    "p": "counting corners"
+   },
+   {
+    "t": "لقيت ٤.",
+    "p": "four corners"
+   },
+   {
+    "t": "عدّت أركان المثلث.",
+    "p": "a triangle"
+   },
+   {
+    "t": "عرفت إن كل شكل ليه أركان.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

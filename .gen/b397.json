@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-shoes-brother2",
+  "title": "هات جزمة أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#3949ab",
+  "moral": "خدمة صغيرة",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "أخو هنا كان مستعجل.",
+    "p": "a rushed brother"
+   },
+   {
+    "t": "جزمته كانت بعيدة.",
+    "p": "a shoe across the room"
+   },
+   {
+    "t": "هنا جابتها.",
+    "p": "a girl bringing a shoe"
+   },
+   {
+    "t": "لحق ميعاده.",
+    "p": "a brother on time"
+   },
+   {
+    "t": "عرفت إن الخدمة الصغيرة بتفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-food2b",
+  "title": "متاكلش من أكل صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍱",
+  "color": "#6a1b9a",
+  "moral": "الأكل بإذن",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد من أكل زميله.",
+    "p": "food taken"
+   },
+   {
+    "t": "زميله زعل.",
+    "p": "a classmate upset"
+   },
+   {
+    "t": "رامي اعتذر واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله شاركها.",
+    "p": "a classmate sharing"
+   },
+   {
+    "t": "عرف إن الأكل بإذن.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-visit2b",
+  "title": "اعتذر لو نسيت زيارة حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى وعدت جارتها بزيارة.",
+    "p": "a promised visit"
+   },
+   {
+    "t": "نسيت.",
+    "p": "a forgotten visit"
+   },
+   {
+    "t": "اعتذرت وراحت.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "قعدوا يتكلموا.",
+    "p": "visiting"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجّع.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-classmate2",
+  "title": "شارك لعبتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧩",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير جاب لعبة.",
+    "p": "a toy"
+   },
+   {
+    "t": "زميله كان زهقان.",
+    "p": "a bored classmate"
+   },
+   {
+    "t": "أمير قال: «تعالى نلعب»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two boys playing"
+   },
+   {
+    "t": "عرف إن اللعب بيكبر.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-guard-school2",
+  "title": "سلّم على بواب المدرسة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#00897b",
+  "moral": "السلام بيحترم كل شغل",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "البواب كان واقف على الباب.",
+    "p": "a school guard"
+   },
+   {
+    "t": "طارق سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "البواب رد بابتسامة.",
+    "p": "a guard smiling"
+   },
+   {
+    "t": "طارق شكره.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "عرف إن السلام بيحترم كل شغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

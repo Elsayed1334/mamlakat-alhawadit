@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-bring-chair-dad2",
+  "title": "هات كرسي لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪑",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رجع تعبان.",
+    "p": "a tired father"
+   },
+   {
+    "t": "مكانش فيه كرسي فاضي.",
+    "p": "no free chair"
+   },
+   {
+    "t": "أمير جاب كرسي.",
+    "p": "a boy bringing a chair"
+   },
+   {
+    "t": "بابا قعد وارتاح.",
+    "p": "a father sitting"
+   },
+   {
+    "t": "عرف إن الخدمة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-charger2",
+  "title": "متاخدش شاحن صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🔌",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الاستخدام",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت شاحن أخوها.",
+    "p": "a charger taken"
+   },
+   {
+    "t": "أخوها كان محتاجه.",
+    "p": "a brother needing it"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أخوها وافق.",
+    "p": "a brother agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الاستخدام.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-food2",
+  "title": "اعتذر لو نسيت تجيب حاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛍️",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما طلبت من طارق حاجة.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "طارق نسي.",
+    "p": "a forgotten errand"
+   },
+   {
+    "t": "اعتذر ورجع جابها.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pillow-sister2",
+  "title": "شارك المخدة مع أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتنفع اتنين",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي وأخته كانوا على الكنبة.",
+    "p": "two siblings on a sofa"
+   },
+   {
+    "t": "مخدة واحدة.",
+    "p": "one pillow"
+   },
+   {
+    "t": "رامي قال: «خديها»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أخته ارتاحت.",
+    "p": "a sister comfortable"
+   },
+   {
+    "t": "عرف إن الحاجة بتنفع اتنين.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-mother3",
+  "title": "سلّم على أم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أمه فتحت.",
+    "p": "a mother opening"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الأم رحبت بيه.",
+    "p": "a mother welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

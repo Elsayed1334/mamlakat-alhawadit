@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-soup-hot2",
+  "title": "متبلاش الشوربة السخنة",
+  "cat": "أمان",
+  "emoji": "🍲",
+  "color": "#c62828",
+  "moral": "السخن بيلسع",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الشوربة كانت سخنة.",
+    "p": "hot soup"
+   },
+   {
+    "t": "أمير كان هيشربها بسرعة.",
+    "p": "a boy in a hurry"
+   },
+   {
+    "t": "ماما قالت: «استنى تبرد»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "استنى وشرب بأمان.",
+    "p": "a boy waiting"
+   },
+   {
+    "t": "عرف إن السخن بيلسع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-kitchen-glass2",
+  "title": "متجريش في المطبخ",
+  "cat": "أمان",
+  "emoji": "🍳",
+  "color": "#455a64",
+  "moral": "المطبخ فيه خطر",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري في المطبخ.",
+    "p": "a girl running"
+   },
+   {
+    "t": "كادت تخبط في حاجة.",
+    "p": "a near collision"
+   },
+   {
+    "t": "ماما قالت: «امشي بهدوء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى بقت تمشي.",
+    "p": "a girl walking"
+   },
+   {
+    "t": "عرفت إن المطبخ فيه خطر.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-nose-clean2",
+  "title": "غطي نفسك وأنت بتنضف",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التراب بيضر النفس",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بينضف الأوضة.",
+    "p": "cleaning a room"
+   },
+   {
+    "t": "طلع تراب كتير.",
+    "p": "dust"
+   },
+   {
+    "t": "غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "نضّف بأمان.",
+    "p": "cleaning safely"
+   },
+   {
+    "t": "عرف إن التراب بيضر النفس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-little2",
+  "title": "اشرب مية شوية شوية",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الشرب بالراحة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شربت مية كتير مرة واحدة.",
+    "p": "drinking too fast"
+   },
+   {
+    "t": "حسّت بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "شربت شوية شوية.",
+    "p": "sipping water"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن الشرب بالراحة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-lying2",
+  "title": "متاكلش وانت نايم",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الأكل بيهدأ",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل وهو نايم.",
+    "p": "eating lying down"
+   },
+   {
+    "t": "كاد يشرق.",
+    "p": "choking"
+   },
+   {
+    "t": "ماما قالت: «اقعد كل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "قعد وأكل بأمان.",
+    "p": "eating safely"
+   },
+   {
+    "t": "عرف إن الأكل بيهدأ.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "salt-dissolves-water-v2",
+  "title": "الملح بيدوب",
+  "cat": "علم",
+  "emoji": "🧂",
+  "color": "#546e7a",
+  "moral": "الملح بيختفي في المية",
+  "chars": "a ten-year-old boy named Adel in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "عادل حط ملح في مية.",
+    "p": "salt in water"
+   },
+   {
+    "t": "حرّك، الملح اختفى.",
+    "p": "stirring a glass"
+   },
+   {
+    "t": "سأل: «راح فين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "ماما قالت: «داب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن الملح بيدوب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sugar-melts-pan-v2",
+  "title": "السكر بيسيح",
+  "cat": "علم",
+  "emoji": "🍬",
+  "color": "#8d6e63",
+  "moral": "الحرارة بتغيّر السكر",
+  "chars": "a nine-year-old girl named Salma in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى حطت سكر في طاسة سخنة.",
+    "p": "sugar in a hot pan"
+   },
+   {
+    "t": "السكر بقى سايل.",
+    "p": "melted sugar"
+   },
+   {
+    "t": "سألت: «إيه ده؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «الحرارة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتغيّر السكر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "spoon-in-glass-v2",
+  "title": "المعلقة في الكوباية",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#4fc3f7",
+  "moral": "النور بيتكسر في المية",
+  "chars": "a ten-year-old boy named Karim in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "كريم حط معلقة في كوباية.",
+    "p": "a spoon in a glass"
+   },
+   {
+    "t": "شافها مكسورة.",
+    "p": "a bent-looking spoon"
+   },
+   {
+    "t": "طلّعها، لقتها سليمة.",
+    "p": "a straight spoon"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن المية بتكسر النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-takes-shape-v2",
+  "title": "المية بتاخد شكل الإناء",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#039be5",
+  "moral": "المية مش ليها شكل",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور حطت مية في كوباية.",
+    "p": "water in a cup"
+   },
+   {
+    "t": "صبتها في طبق، اتفرشت.",
+    "p": "water in a plate"
+   },
+   {
+    "t": "سألت: «شكلها اتغير ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بتاخد شكل الإناء»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية مش ليها شكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "oil-floats-water-v2",
+  "title": "الزيت فوق المية",
+  "cat": "علم",
+  "emoji": "🫗",
+  "color": "#fbc02d",
+  "moral": "الزيت أخف من المية",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "طارق حط زيت ومية في كوباية.",
+    "p": "oil and water"
+   },
+   {
+    "t": "الزيت طلع فوق.",
+    "p": "oil on top"
+   },
+   {
+    "t": "رجّ الكوباية، رجعوا.",
+    "p": "shaking a glass"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الزيت أخف من المية.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

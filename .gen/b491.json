@@ -1,0 +1,157 @@
+[
+ {
+  "id": "ant-carries-crumb-v2",
+  "title": "النملة بتشيل",
+  "cat": "طبيعة",
+  "emoji": "🐜",
+  "color": "#5d4037",
+  "moral": "الصغير بيقدر",
+  "chars": "a nine-year-old girl named Habiba in a green dress, in a yard",
+  "pages": [
+   {
+    "t": "حبيبة شافت نملة.",
+    "p": "an ant on the ground"
+   },
+   {
+    "t": "النملة شايلة فتة كبيرة.",
+    "p": "an ant carrying a crumb"
+   },
+   {
+    "t": "سألت: «تقدر؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "فضلت ماشية لحد العش.",
+    "p": "an ant walking"
+   },
+   {
+    "t": "عرفت إن الصغير بيقدر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "bee-takes-nectar-v2",
+  "title": "النحلة بتجمع",
+  "cat": "طبيعة",
+  "emoji": "🐝",
+  "color": "#f9a825",
+  "moral": "النحلة بتصنع العسل",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "زياد شاف نحلة على وردة.",
+    "p": "a bee on a flower"
+   },
+   {
+    "t": "وقفت شوية وطارت.",
+    "p": "a bee flying"
+   },
+   {
+    "t": "سأل: «بتعمل إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بتجمع رحيق»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النحلة بتصنع العسل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bird-builds-nest-v2",
+  "title": "العصفور بيعشش",
+  "cat": "طبيعة",
+  "emoji": "🐦",
+  "color": "#43a047",
+  "moral": "العصفور بيبني بيته",
+  "chars": "a nine-year-old girl named Malak in a blue dress, in a garden",
+  "pages": [
+   {
+    "t": "ملك شافت عصفور بشيل قش.",
+    "p": "a bird with straw"
+   },
+   {
+    "t": "راح على الشجرة.",
+    "p": "a tree branch"
+   },
+   {
+    "t": "بعد أيام لقيت عش.",
+    "p": "a nest"
+   },
+   {
+    "t": "سألت: «مين بناه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن العصفور بيبني بيته.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cat-licks-fur-v2",
+  "title": "القطة بتنضف نفسها",
+  "cat": "طبيعة",
+  "emoji": "🐈",
+  "color": "#78909c",
+  "moral": "القطة بتحافظ على نفسها",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف القطة بتلحس نفسها.",
+    "p": "a cat licking its fur"
+   },
+   {
+    "t": "سأل: «بتعمل إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "ماما قالت: «بتنضف نفسها»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "شافها نضيفة دايمًا.",
+    "p": "a clean cat"
+   },
+   {
+    "t": "عرف إن القطة بتحافظ على نفسها.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "fish-breathes-water-v2",
+  "title": "السمكة بتتنفس في المية",
+  "cat": "طبيعة",
+  "emoji": "🐟",
+  "color": "#0288d1",
+  "moral": "كل كائن وبيته",
+  "chars": "a nine-year-old girl named Jana in a white dress, at home",
+  "pages": [
+   {
+    "t": "جنى شافت سمكة في حوض.",
+    "p": "a fish in a bowl"
+   },
+   {
+    "t": "بصّت، فمها بيتفتح ويقفل.",
+    "p": "a fish opening its mouth"
+   },
+   {
+    "t": "سألت: «بتتنفس إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «من المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن كل كائن وبيته.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

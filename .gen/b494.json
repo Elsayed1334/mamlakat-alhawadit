@@ -1,0 +1,157 @@
+[
+ {
+  "id": "brush-teeth-night-v2",
+  "title": "اغسل سنانك بالليل",
+  "cat": "مهارة",
+  "emoji": "🪥",
+  "color": "#42a5f5",
+  "moral": "الغسل بيحمي السنان",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, in a bathroom",
+  "pages": [
+   {
+    "t": "شريف نام من غير غسل.",
+    "p": "a boy going to bed"
+   },
+   {
+    "t": "صحى سنانه وجعاه.",
+    "p": "a boy with toothache"
+   },
+   {
+    "t": "غسل سنانه بالليل.",
+    "p": "brushing teeth"
+   },
+   {
+    "t": "الوجع خف.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الغسل بيحمي السنان.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "comb-hair-v2",
+  "title": "مشّط شعرك",
+  "cat": "مهارة",
+  "emoji": "🪮",
+  "color": "#a1887f",
+  "moral": "الترتيب بيعجب الناس",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "آية شعرها مكركب.",
+    "p": "messy hair"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "مشطت شعرها.",
+    "p": "combing hair"
+   },
+   {
+    "t": "بصّت في المراية وضحكت.",
+    "p": "a girl in a mirror"
+   },
+   {
+    "t": "عرفت إن الترتيب بيعجب الناس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "zip-jacket-v2",
+  "title": "اقفل الجاكيت",
+  "cat": "مهارة",
+  "emoji": "🧥",
+  "color": "#3949ab",
+  "moral": "الدفا في الإغلاق",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, outside",
+  "pages": [
+   {
+    "t": "نادر كان لابس جاكيت مفتوح.",
+    "p": "an open jacket"
+   },
+   {
+    "t": "برد.",
+    "p": "a cold boy"
+   },
+   {
+    "t": "قفل السحاب.",
+    "p": "zipping a jacket"
+   },
+   {
+    "t": "دفى.",
+    "p": "a warm boy"
+   },
+   {
+    "t": "عرف إن الدفا في الإغلاق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "pour-water-careful-v2",
+  "title": "صب المية بالراحة",
+  "cat": "مهارة",
+  "emoji": "🥛",
+  "color": "#039be5",
+  "moral": "الصب بالراحة أنضف",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة صبت مية بسرعة.",
+    "p": "pouring water fast"
+   },
+   {
+    "t": "وقعت على الطربيزة.",
+    "p": "spilled water"
+   },
+   {
+    "t": "نشّفت وصبت بالراحة.",
+    "p": "pouring slowly"
+   },
+   {
+    "t": "مفيش ولا نقطة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرفت إن الصب بالراحة أنضف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "set-table-spoon-v2",
+  "title": "حط المعلقة",
+  "cat": "مهارة",
+  "emoji": "🍴",
+  "color": "#f4511e",
+  "moral": "الترتيب بيسهّل",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "فادي حط الأكل.",
+    "p": "a table with food"
+   },
+   {
+    "t": "نسي الملاعق.",
+    "p": "missing spoons"
+   },
+   {
+    "t": "حط معلقة لكل واحد.",
+    "p": "setting spoons"
+   },
+   {
+    "t": "الأكل بقى ساهل.",
+    "p": "a family eating"
+   },
+   {
+    "t": "عرف إن الترتيب بيسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

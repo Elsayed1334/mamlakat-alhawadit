@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-shout-indoor-v2",
+  "title": "متزعق جوه البيت",
+  "cat": "أخلاق",
+  "emoji": "🤫",
+  "color": "#26a69a",
+  "moral": "الصوت الواطي أرحم",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "هاني زعق جوه البيت.",
+    "p": "a boy shouting"
+   },
+   {
+    "t": "أخوه الصغير صحى وخاف.",
+    "p": "a baby waking"
+   },
+   {
+    "t": "ماما قالت: «اهدي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "اتكلم واطي.",
+    "p": "a boy talking quietly"
+   },
+   {
+    "t": "عرف إن الصوت الواطي أرحم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-good-morning-v2",
+  "title": "قول صباح الخير",
+  "cat": "أخلاق",
+  "emoji": "🌅",
+  "color": "#fbc02d",
+  "moral": "السلام بيفتح القلوب",
+  "chars": "a nine-year-old girl named Rana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "رنا صحيّت وطلعت.",
+    "p": "a girl waking up"
+   },
+   {
+    "t": "لقت بابا في الصالة.",
+    "p": "a father in a room"
+   },
+   {
+    "t": "قالت: «صباح الخير»",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "بابا ضحك وردّ.",
+    "p": "a smiling father"
+   },
+   {
+    "t": "عرفت إن السلام بيفتح القلوب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-throw-trash-street-v2",
+  "title": "مترميش زبالة في الشارع",
+  "cat": "أخلاق",
+  "emoji": "🗑️",
+  "color": "#7cb342",
+  "moral": "الشوارع بيتنا",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "باسل كان شايل ورقة.",
+    "p": "a boy holding paper"
+   },
+   {
+    "t": "كان هيرميها في الشارع.",
+    "p": "a street"
+   },
+   {
+    "t": "شاف سلة.",
+    "p": "a bin"
+   },
+   {
+    "t": "رمى فيها.",
+    "p": "throwing in a bin"
+   },
+   {
+    "t": "عرف إن الشوارع بيتنا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-until-others-finish-food-v2",
+  "title": "استنى الكل ياكل",
+  "cat": "أخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الأكل للكل",
+  "chars": "a nine-year-old girl named Farida in a blue dress, at a table",
+  "pages": [
+   {
+    "t": "فريدة خلصت أكلها بسرعة.",
+    "p": "a girl finishing food"
+   },
+   {
+    "t": "عايزة تقوم.",
+    "p": "a girl standing"
+   },
+   {
+    "t": "ماما قالت: «استني الكل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "استنت لحد ما خلصوا.",
+    "p": "a family at a table"
+   },
+   {
+    "t": "عرفت إن الأكل للكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-cough-v2",
+  "title": "غطي بقك لما تكح",
+  "cat": "أخلاق",
+  "emoji": "🤧",
+  "color": "#00897b",
+  "moral": "الغطا بيحمي",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "عمر كح قدام أخته.",
+    "p": "a boy coughing"
+   },
+   {
+    "t": "أخته بعدت.",
+    "p": "a sister stepping back"
+   },
+   {
+    "t": "غطى بقّه بإيده.",
+    "p": "covering a mouth"
+   },
+   {
+    "t": "كح تاني وهو مغطي.",
+    "p": "a boy covering"
+   },
+   {
+    "t": "عرف إن الغطا بيحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

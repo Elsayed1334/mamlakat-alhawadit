@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-brag-about-toy-v2",
+  "title": "متفاخرش بحاجتك",
+  "cat": "أخلاق",
+  "emoji": "🧸",
+  "color": "#ec407a",
+  "moral": "الفخر بيزعّل",
+  "chars": "a nine-year-old girl named Yara in a green dress, at school",
+  "pages": [
+   {
+    "t": "يارا جابت لعبة جديدة.",
+    "p": "a new toy"
+   },
+   {
+    "t": "فضلت تتفاخر بيها.",
+    "p": "a girl showing off"
+   },
+   {
+    "t": "صاحبتها زعلت.",
+    "p": "a sad friend"
+   },
+   {
+    "t": "لعبتوا مع بعض.",
+    "p": "children playing"
+   },
+   {
+    "t": "عرفت إن الفخر بيزعّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "invite-friend-play-v2",
+  "title": "اعزم صاحبك يلعب",
+  "cat": "أخلاق",
+  "emoji": "🤗",
+  "color": "#1e88e5",
+  "moral": "العزومة بتفرّح",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "سمير كان بيلعب لوحده.",
+    "p": "a boy alone"
+   },
+   {
+    "t": "شاف صاحبه واقف.",
+    "p": "a boy standing"
+   },
+   {
+    "t": "قال: «تعالى العب»",
+    "p": "a boy inviting"
+   },
+   {
+    "t": "لعبوا سوا.",
+    "p": "children playing"
+   },
+   {
+    "t": "عرف إن العزومة بتفرّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-turn-twice-v2",
+  "title": "متاخدش دورين",
+  "cat": "أخلاق",
+  "emoji": "🎯",
+  "color": "#8e24aa",
+  "moral": "الدور واحد واحد",
+  "chars": "a nine-year-old girl named Dina in a purple dress, at home",
+  "pages": [
+   {
+    "t": "دينا لعبت دورها.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "خدت دور تاني.",
+    "p": "a girl taking another turn"
+   },
+   {
+    "t": "أصحابها زعلوا.",
+    "p": "sad friends"
+   },
+   {
+    "t": "رجّعت الدور.",
+    "p": "a girl waiting"
+   },
+   {
+    "t": "عرفت إن الدور واحد واحد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-bye-when-leaving-v2",
+  "title": "سلّم قبل ما تمشي",
+  "cat": "أخلاق",
+  "emoji": "👋",
+  "color": "#26a69a",
+  "moral": "السلامة واجب",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, at a relative's home",
+  "pages": [
+   {
+    "t": "وليد كان خارج.",
+    "p": "a boy at a door"
+   },
+   {
+    "t": "نسي يسلّم.",
+    "p": "a family in a room"
+   },
+   {
+    "t": "ماما قالت: «سلّم»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رجع سلّم.",
+    "p": "a boy waving goodbye"
+   },
+   {
+    "t": "عرف إن السلامة واجب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-whisper-in-front-v2",
+  "title": "متتكلمش سر قدام حد",
+  "cat": "أخلاق",
+  "emoji": "🤐",
+  "color": "#5d4037",
+  "moral": "السر بيوجع",
+  "chars": "a nine-year-old girl named Heba in an orange dress, at school",
+  "pages": [
+   {
+    "t": "هبة اتكلمت سر قدام صاحبتها.",
+    "p": "two girls whispering"
+   },
+   {
+    "t": "الصاحبة التانية زعلت.",
+    "p": "a sad girl"
+   },
+   {
+    "t": "حسّت إنها غلطت.",
+    "p": "a girl thinking"
+   },
+   {
+    "t": "اتكلموا كلهم سوا.",
+    "p": "three girls talking"
+   },
+   {
+    "t": "عرفت إن السر بيوجع.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

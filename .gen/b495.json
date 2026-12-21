@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-open-door-stranger-v2",
+  "title": "متفتحش لحد غريب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#d81b60",
+  "moral": "الباب مش لكل حد",
+  "chars": "a nine-year-old girl named Salma in a pink dress, at home",
+  "pages": [
+   {
+    "t": "حد خبط الباب.",
+    "p": "a door knocking"
+   },
+   {
+    "t": "سلمى كانت هتفتح.",
+    "p": "a girl near a door"
+   },
+   {
+    "t": "بصّت من العين.",
+    "p": "looking through a peephole"
+   },
+   {
+    "t": "ندهت ماما.",
+    "p": "a mother coming"
+   },
+   {
+    "t": "عرفت إن الباب مش لكل حد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-helmet-bike-v2",
+  "title": "لبس الخوذة",
+  "cat": "أمان",
+  "emoji": "🚴",
+  "color": "#0288d1",
+  "moral": "الخوذة بتحمي",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, outside",
+  "pages": [
+   {
+    "t": "كريم ركب العجلة.",
+    "p": "a boy on a bike"
+   },
+   {
+    "t": "من غير خوذة.",
+    "p": "no helmet"
+   },
+   {
+    "t": "وقع، إيده اتخدشت.",
+    "p": "a boy falling"
+   },
+   {
+    "t": "لبس الخوذة بعدها.",
+    "p": "wearing a helmet"
+   },
+   {
+    "t": "عرف إن الخوذة بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-wet-floor-v2",
+  "title": "متجريش على الأرض المبلولة",
+  "cat": "أمان",
+  "emoji": "⚠️",
+  "color": "#ef5350",
+  "moral": "الأرض المبلولة بتزحلق",
+  "chars": "a nine-year-old girl named Nour in a green dress, at home",
+  "pages": [
+   {
+    "t": "نور جرت في الممر.",
+    "p": "a girl running"
+   },
+   {
+    "t": "الأرض كانت مبلولة.",
+    "p": "a wet floor"
+   },
+   {
+    "t": "اتزحلقت.",
+    "p": "a girl slipping"
+   },
+   {
+    "t": "مشت بالراحة بعدها.",
+    "p": "walking slowly"
+   },
+   {
+    "t": "عرفت إن المبلولة بتزحلق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-cross-street-v2",
+  "title": "استأذن قبل الشارع",
+  "cat": "أمان",
+  "emoji": "🚦",
+  "color": "#6d4c41",
+  "moral": "الشارع مش لعبة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق كان هينزل الشارع.",
+    "p": "a boy at a door"
+   },
+   {
+    "t": "من غير ما يقول.",
+    "p": "a street"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "استأذن وخرج معاها.",
+    "p": "crossing with a mother"
+   },
+   {
+    "t": "عرف إن الشارع مش لعبة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-money-safe-v2",
+  "title": "حط فلوسك في مكان آمن",
+  "cat": "مهارة",
+  "emoji": "👛",
+  "color": "#f9a825",
+  "moral": "الفِلوس بتحتاج مكان",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, at home",
+  "pages": [
+   {
+    "t": "حبيبة ضيّعت فلوسها.",
+    "p": "a girl searching"
+   },
+   {
+    "t": "دوّرت في كل مكان.",
+    "p": "a messy room"
+   },
+   {
+    "t": "لقيتهم في الجيب.",
+    "p": "money in a pocket"
+   },
+   {
+    "t": "حطتهم في محفظة.",
+    "p": "a purse"
+   },
+   {
+    "t": "عرفت إن الفِلوس بتحتاج مكان.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

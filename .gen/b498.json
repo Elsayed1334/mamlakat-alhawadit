@@ -1,0 +1,157 @@
+[
+ {
+  "id": "say-when-sad-v3",
+  "title": "قول لما تزعل",
+  "cat": "مشاعر",
+  "emoji": "💬",
+  "color": "#26a69a",
+  "moral": "الكلام بيريّح",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "هاني كان زعلان.",
+    "p": "a sad boy"
+   },
+   {
+    "t": "سكت ومقالش.",
+    "p": "a quiet boy"
+   },
+   {
+    "t": "ماما سألته.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "قال: «أنا زعلان»",
+    "p": "a boy talking"
+   },
+   {
+    "t": "عرف إن الكلام بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "take-breath-when-angry-v3",
+  "title": "خد نفس",
+  "cat": "مشاعر",
+  "emoji": "🌬️",
+  "color": "#42a5f5",
+  "moral": "النفس بيهدّي",
+  "chars": "a nine-year-old girl named Rana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "رنا كانت متضايقة.",
+    "p": "an upset girl"
+   },
+   {
+    "t": "كانت هتزعق.",
+    "p": "a girl about to shout"
+   },
+   {
+    "t": "خدت نفس عميق.",
+    "p": "taking a deep breath"
+   },
+   {
+    "t": "هديت.",
+    "p": "a calm girl"
+   },
+   {
+    "t": "عرفت إن النفس بيهدّي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-for-hug-v3",
+  "title": "اطلب حضن",
+  "cat": "مشاعر",
+  "emoji": "🤗",
+  "color": "#ec407a",
+  "moral": "الحضن بيطمّن",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسل خاف من صوت.",
+    "p": "a scared boy"
+   },
+   {
+    "t": "قعد لوحده.",
+    "p": "a boy sitting alone"
+   },
+   {
+    "t": "طلب حضن من ماما.",
+    "p": "a hug"
+   },
+   {
+    "t": "حس بأمان.",
+    "p": "a calm boy"
+   },
+   {
+    "t": "عرف إن الحضن بيطمّن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-hide-fear-v3",
+  "title": "متخبيش خوفك",
+  "cat": "مشاعر",
+  "emoji": "😟",
+  "color": "#7e57c2",
+  "moral": "الخوف بيتقال",
+  "chars": "a nine-year-old girl named Farida in a blue dress, at home",
+  "pages": [
+   {
+    "t": "فريدة خافت من الضلمة.",
+    "p": "a dark room"
+   },
+   {
+    "t": "سكتت وخبت.",
+    "p": "a girl hiding"
+   },
+   {
+    "t": "قالت لبابا.",
+    "p": "a girl talking to her father"
+   },
+   {
+    "t": "نوّر الأوضة.",
+    "p": "a lit room"
+   },
+   {
+    "t": "عرفت إن الخوف بيتقال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-i-miss-you-v3",
+  "title": "قول وحشتني",
+  "cat": "مشاعر",
+  "emoji": "💛",
+  "color": "#f9a825",
+  "moral": "الكلمة بتحنّن",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "عمر وحشه جده.",
+    "p": "a boy thinking"
+   },
+   {
+    "t": "كلّمه في التليفون.",
+    "p": "a phone call"
+   },
+   {
+    "t": "قال: «وحشتني»",
+    "p": "a boy talking"
+   },
+   {
+    "t": "جده فرح.",
+    "p": "a happy grandfather"
+   },
+   {
+    "t": "عرف إن الكلمة بتحنّن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

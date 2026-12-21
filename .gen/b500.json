@@ -1,0 +1,157 @@
+[
+ {
+  "id": "knife-blade-sharp-v3",
+  "title": "السكينة خطر",
+  "cat": "أمان",
+  "emoji": "🔪",
+  "color": "#d81b60",
+  "moral": "الحاد بيتقطع",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "شريف شاف سكينة.",
+    "p": "a knife on a counter"
+   },
+   {
+    "t": "مدّ إيده.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما نبهته.",
+    "p": "a mother warning"
+   },
+   {
+    "t": "بعد إيده.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن الحاد بيتقطع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "stay-far-from-stove-v3",
+  "title": "ابعد عن البوتاجاز",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#ef5350",
+  "moral": "النار محتاجة مسافة",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "آية وقفت جنب البوتاجاز.",
+    "p": "a girl near a stove"
+   },
+   {
+    "t": "الشعلة كانت عالية.",
+    "p": "a flame"
+   },
+   {
+    "t": "ماما بعدتها.",
+    "p": "a mother moving her back"
+   },
+   {
+    "t": "وقفت بعيد.",
+    "p": "a girl standing back"
+   },
+   {
+    "t": "عرفت إن النار محتاجة مسافة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "use-cloth-for-hot-plate-v3",
+  "title": "استخدم فوطة",
+  "cat": "أمان",
+  "emoji": "🧤",
+  "color": "#8d6e63",
+  "moral": "السخن بيحرق",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر شاف طبق سخن.",
+    "p": "a hot plate"
+   },
+   {
+    "t": "مدّ إيده من غير فوطة.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "لسع.",
+    "p": "a burned hand"
+   },
+   {
+    "t": "شاله بفوطة.",
+    "p": "carrying with a cloth"
+   },
+   {
+    "t": "عرف إن السخن بيحرق.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "no-metal-in-microwave-v3",
+  "title": "المعدن مش في الميكروويف",
+  "cat": "أمان",
+  "emoji": "📻",
+  "color": "#546e7a",
+  "moral": "المعدن بيعمل شرار",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a kitchen",
+  "pages": [
+   {
+    "t": "منة حطت طبق معدن.",
+    "p": "a metal plate"
+   },
+   {
+    "t": "كانت هتحطه في الميكروويف.",
+    "p": "a microwave"
+   },
+   {
+    "t": "بابا وقّفها.",
+    "p": "a father stopping her"
+   },
+   {
+    "t": "حطت طبق زجاج.",
+    "p": "a glass plate"
+   },
+   {
+    "t": "عرفت إن المعدن بيعمل شرار.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-open-fridge-v3",
+  "title": "استأذن قبل التلاجة",
+  "cat": "أمان",
+  "emoji": "🧊",
+  "color": "#00acc1",
+  "moral": "الأكل مش ليك لوحدك",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي فتح التلاجة.",
+    "p": "an open fridge"
+   },
+   {
+    "t": "خد حاجة من غير ما يقول.",
+    "p": "a boy taking food"
+   },
+   {
+    "t": "ماما سألته.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "استأذن المرة الجاية.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "عرف إن الأكل مش ليه لوحده.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

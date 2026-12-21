@@ -1,0 +1,157 @@
+[
+ {
+  "id": "put-toys-in-box-v3",
+  "title": "لمّ اللعب",
+  "cat": "مساعدة",
+  "emoji": "🧺",
+  "color": "#7cb342",
+  "moral": "الترتيب بيسهّل",
+  "chars": "a nine-year-old girl named Yara in a green dress, at home",
+  "pages": [
+   {
+    "t": "يارا لعبت وسبت اللعب.",
+    "p": "toys on the floor"
+   },
+   {
+    "t": "ماما طلبت منها تلمّ.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "لمّتهم في صندوق.",
+    "p": "toys in a box"
+   },
+   {
+    "t": "الأوضة بقت مرتبة.",
+    "p": "a tidy room"
+   },
+   {
+    "t": "عرفت إن الترتيب بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "carry-shoes-rack-v3",
+  "title": "رتّب الجزم",
+  "cat": "مساعدة",
+  "emoji": "👞",
+  "color": "#5d4037",
+  "moral": "المكان لكل حاجة",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, at home",
+  "pages": [
+   {
+    "t": "الجزم كانت متفرقة.",
+    "p": "scattered shoes"
+   },
+   {
+    "t": "سمير رتّبها على الرف.",
+    "p": "shoes on a rack"
+   },
+   {
+    "t": "بقى يلاقيها بسرعة.",
+    "p": "a boy finding shoes"
+   },
+   {
+    "t": "فرح.",
+    "p": "a happy boy"
+   },
+   {
+    "t": "عرف إن المكان لكل حاجة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "throw-peel-in-bin-v3",
+  "title": "ارمي القشر",
+  "cat": "مساعدة",
+  "emoji": "🍌",
+  "color": "#fbc02d",
+  "moral": "النضافة عادة",
+  "chars": "a nine-year-old girl named Dina in a purple dress, in a kitchen",
+  "pages": [
+   {
+    "t": "دينا قشرت موزة.",
+    "p": "a banana peel"
+   },
+   {
+    "t": "كانت هتسيبه على الطربيزة.",
+    "p": "a peel on a table"
+   },
+   {
+    "t": "رمته في الزبالة.",
+    "p": "throwing in a bin"
+   },
+   {
+    "t": "الطربيزة فضلت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرفت إن النضافة عادة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "close-tap-water-v3",
+  "title": "اقفل الحنفية",
+  "cat": "مساعدة",
+  "emoji": "🚰",
+  "color": "#039be5",
+  "moral": "المية غالية",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, in a bathroom",
+  "pages": [
+   {
+    "t": "وليد فتح الحنفية.",
+    "p": "an open tap"
+   },
+   {
+    "t": "نسي يقفلها.",
+    "p": "running water"
+   },
+   {
+    "t": "سمع الصوت.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "قفلها.",
+    "p": "closing a tap"
+   },
+   {
+    "t": "عرف إن المية غالية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "switch-off-light-v3",
+  "title": "اطفي النور",
+  "cat": "مساعدة",
+  "emoji": "💡",
+  "color": "#f4511e",
+  "moral": "الكهربا بتتوفّر",
+  "chars": "a nine-year-old girl named Heba in an orange dress, at home",
+  "pages": [
+   {
+    "t": "هبة خرجت من الأوضة.",
+    "p": "a girl leaving a room"
+   },
+   {
+    "t": "النور فضل شغال.",
+    "p": "a light on"
+   },
+   {
+    "t": "رجعت طفّته.",
+    "p": "switching off a light"
+   },
+   {
+    "t": "ماما قالت: «برافو»",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرفت إن الكهربا بتتوفّر.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

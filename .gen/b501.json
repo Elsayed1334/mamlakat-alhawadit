@@ -1,0 +1,157 @@
+[
+ {
+  "id": "raise-hand-answer-v3",
+  "title": "ارفع إيدك",
+  "cat": "مدرسة",
+  "emoji": "🙋",
+  "color": "#3949ab",
+  "moral": "الأدب في الفصل",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة سألت سؤال.",
+    "p": "a teacher asking"
+   },
+   {
+    "t": "سلمى عرفت الإجابة.",
+    "p": "a girl knowing"
+   },
+   {
+    "t": "زعقت من غير ما ترفع إيدها.",
+    "p": "a girl shouting"
+   },
+   {
+    "t": "رفعت إيدها بعدها.",
+    "p": "raising a hand"
+   },
+   {
+    "t": "عرفت إن الأدب في الفصل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-crayons-v3",
+  "title": "شارك الألوان",
+  "cat": "مدرسة",
+  "emoji": "🖍️",
+  "color": "#ec407a",
+  "moral": "المشاركة بتكمّل",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "كريم عنده علبة ألوان.",
+    "p": "a box of crayons"
+   },
+   {
+    "t": "زميله مش عنده أحمر.",
+    "p": "a classmate without crayons"
+   },
+   {
+    "t": "خد لون منه.",
+    "p": "a crayon shared"
+   },
+   {
+    "t": "لوّنوا سوا.",
+    "p": "children drawing"
+   },
+   {
+    "t": "عرف إن المشاركة بتكمّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "do-homework-early-v3",
+  "title": "اعمل الواجب بدري",
+  "cat": "مدرسة",
+  "emoji": "📓",
+  "color": "#43a047",
+  "moral": "البدري بيريّح",
+  "chars": "a nine-year-old girl named Nour in a green dress, at a desk",
+  "pages": [
+   {
+    "t": "نور سابت الواجب لآخر وقت.",
+    "p": "a notebook closed"
+   },
+   {
+    "t": "اتأخرت واتعبت.",
+    "p": "a tired girl"
+   },
+   {
+    "t": "عملته بدري المرة الجاية.",
+    "p": "writing homework"
+   },
+   {
+    "t": "خلصت وارتاحت.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن البدري بيريّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-when-lost-v3",
+  "title": "اسأل لو مش فاهم",
+  "cat": "مدرسة",
+  "emoji": "❓",
+  "color": "#f9a825",
+  "moral": "السؤال بيفهّم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "طارق مش فاهم الدرس.",
+    "p": "a boy confused"
+   },
+   {
+    "t": "سكت وخاف يسأل.",
+    "p": "a quiet boy"
+   },
+   {
+    "t": "سأل المعلمة.",
+    "p": "a boy asking a teacher"
+   },
+   {
+    "t": "فهم.",
+    "p": "a boy understanding"
+   },
+   {
+    "t": "عرف إن السؤال بيفهّم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "keep-desk-clean-v3",
+  "title": "نضّف مكتبك",
+  "cat": "مدرسة",
+  "emoji": "🧹",
+  "color": "#7e57c2",
+  "moral": "المكتب المرتب بيريّح",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, in a classroom",
+  "pages": [
+   {
+    "t": "مكتب حبيبة كان مليان أوراق.",
+    "p": "a messy desk"
+   },
+   {
+    "t": "مقدرتش تلاقي قلمها.",
+    "p": "a girl searching"
+   },
+   {
+    "t": "رتّبت المكتب.",
+    "p": "a tidy desk"
+   },
+   {
+    "t": "لقيت كل حاجة.",
+    "p": "a girl finding her pencil"
+   },
+   {
+    "t": "عرفت إن المرتب بيريّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "count-steps-stairs-v3",
+  "title": "عد السلالم",
+  "cat": "أرقام",
+  "emoji": "🪜",
+  "color": "#6d4c41",
+  "moral": "العد بيريح",
+  "chars": "a nine-year-old girl named Habiba in a green dress, at home",
+  "pages": [
+   {
+    "t": "حبيبة طلعت السلالم.",
+    "p": "stairs"
+   },
+   {
+    "t": "عدّت كل درجة.",
+    "p": "counting steps"
+   },
+   {
+    "t": "وصلت عشرة.",
+    "p": "ten steps"
+   },
+   {
+    "t": "سألت: «قد إيه تاني؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن العد بيريح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "match-number-of-plates-v3",
+  "title": "قد الأكل",
+  "cat": "أرقام",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "العدد على قد الناس",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "زياد حضّر طبق لكل واحد.",
+    "p": "plates on a table"
+   },
+   {
+    "t": "عدّ الناس.",
+    "p": "counting people"
+   },
+   {
+    "t": "لقى واحد زيادة.",
+    "p": "an extra plate"
+   },
+   {
+    "t": "شاله.",
+    "p": "a boy removing a plate"
+   },
+   {
+    "t": "عرف إن العدد على قد الناس.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "letter-first-name-v3",
+  "title": "أول حرف في اسمك",
+  "cat": "أرقام",
+  "emoji": "🔤",
+  "color": "#8e24aa",
+  "moral": "كل اسم له حرف",
+  "chars": "a nine-year-old girl named Malak in a blue dress, at school",
+  "pages": [
+   {
+    "t": "المعلمة كتبت حروف.",
+    "p": "letters on a board"
+   },
+   {
+    "t": "ملكت دورت على حرف اسمها.",
+    "p": "a girl looking"
+   },
+   {
+    "t": "لقته.",
+    "p": "a letter"
+   },
+   {
+    "t": "كتبته لوحدها.",
+    "p": "writing a letter"
+   },
+   {
+    "t": "عرفت إن كل اسم له حرف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sort-by-size-v3",
+  "title": "رتّب من الكبير للصغير",
+  "cat": "أرقام",
+  "emoji": "📏",
+  "color": "#1e88e5",
+  "moral": "الترتيب بيوضّح",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير عنده علب مختلفة.",
+    "p": "boxes of different sizes"
+   },
+   {
+    "t": "رتّبها من الكبير.",
+    "p": "sorted boxes"
+   },
+   {
+    "t": "شاف الفرق بسرعة.",
+    "p": "a boy looking"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الترتيب بيوضّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "count-buttons-shirt-v3",
+  "title": "عد الأزرار",
+  "cat": "أرقام",
+  "emoji": "👕",
+  "color": "#43a047",
+  "moral": "العد جزء من اللبس",
+  "chars": "a nine-year-old girl named Jana in a white dress, at home",
+  "pages": [
+   {
+    "t": "جنى لبست قميص.",
+    "p": "a shirt with buttons"
+   },
+   {
+    "t": "عدّت الأزرار.",
+    "p": "counting buttons"
+   },
+   {
+    "t": "لقيت واحد مفتوح.",
+    "p": "an open button"
+   },
+   {
+    "t": "قفلته.",
+    "p": "closing a button"
+   },
+   {
+    "t": "عرفت إن العد جزء من اللبس.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sun-dries-wet-cloth-v3",
+  "title": "الشمس بتنشف",
+  "cat": "علم",
+  "emoji": "☀️",
+  "color": "#fbc02d",
+  "moral": "الشمس بتشيل المية",
+  "chars": "a ten-year-old boy named Adel in a blue t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "عادل غسل فوطة.",
+    "p": "a wet cloth"
+   },
+   {
+    "t": "حطها في الشمس.",
+    "p": "a cloth in the sun"
+   },
+   {
+    "t": "بعد شوية نشفت.",
+    "p": "a dry cloth"
+   },
+   {
+    "t": "سأل: «المية راحت فين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الشمس بتنشف.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wind-moves-kite-v3",
+  "title": "الهوا بيطيّر الطيّارة",
+  "cat": "علم",
+  "emoji": "🪁",
+  "color": "#0288d1",
+  "moral": "الهوا بيشيل",
+  "chars": "a nine-year-old girl named Salma in a yellow dress, in a park",
+  "pages": [
+   {
+    "t": "سلمى طيّرت طيّارة ورق.",
+    "p": "a paper kite"
+   },
+   {
+    "t": "الهوا شالها لفوق.",
+    "p": "a kite flying"
+   },
+   {
+    "t": "سكن الهوا، نزلت.",
+    "p": "a kite falling"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الهوا بيشيل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "thunder-after-lightning-v3",
+  "title": "الرعد بعد البرق",
+  "cat": "علم",
+  "emoji": "⛈️",
+  "color": "#546e7a",
+  "moral": "الصوت بيوصل بعد النور",
+  "chars": "a ten-year-old boy named Karim in a white t-shirt, at a window",
+  "pages": [
+   {
+    "t": "كريم شاف برق.",
+    "p": "lightning in the sky"
+   },
+   {
+    "t": "بعدها سمع رعد.",
+    "p": "a boy listening"
+   },
+   {
+    "t": "سأل: «ليه اتأخر؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الصوت أبطأ»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الصوت بيوصل بعد النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "steam-on-cold-glass-v3",
+  "title": "البخار على الكوباية",
+  "cat": "علم",
+  "emoji": "🥃",
+  "color": "#4fc3f7",
+  "moral": "السخن بيتكثف",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور حطت شاي سخن في كوباية.",
+    "p": "hot tea in a glass"
+   },
+   {
+    "t": "الكوباية عرقت.",
+    "p": "drops on the glass"
+   },
+   {
+    "t": "سألت: «ده منين؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «البخار»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن السخن بيتكثف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dry-sand-vs-wet-sand-v3",
+  "title": "الرمل المبلول",
+  "cat": "علم",
+  "emoji": "🏖️",
+  "color": "#8d6e63",
+  "moral": "المية بتمسك الرمل",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, outside",
+  "pages": [
+   {
+    "t": "طارق لعب برمل ناشف.",
+    "p": "dry sand"
+   },
+   {
+    "t": "مقدرش يعمل شكل.",
+    "p": "sand falling apart"
+   },
+   {
+    "t": "حط مية، عمل قلعة.",
+    "p": "wet sand castle"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن المية بتمسك الرمل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

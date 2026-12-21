@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-plate2",
+  "title": "متبلاش الطبق السخن",
+  "cat": "أمان",
+  "emoji": "🍽️",
+  "color": "#c62828",
+  "moral": "السخن بيلسع",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الطبق كان سخن.",
+    "p": "a hot plate"
+   },
+   {
+    "t": "أمير كان هيلمسه.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما قالت: «استنى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "استنى ولحقه بفوطة.",
+    "p": "using a towel"
+   },
+   {
+    "t": "عرف إن السخن بيلسع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-key2",
+  "title": "متلعبش بمفتاح البيت",
+  "cat": "أمان",
+  "emoji": "🔑",
+  "color": "#455a64",
+  "moral": "المفتاح أمانة",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتلعب بمفتاح البيت.",
+    "p": "playing with a key"
+   },
+   {
+    "t": "نسيته في أوضتها.",
+    "p": "a key left behind"
+   },
+   {
+    "t": "ماما قالت: «المفتاح أمانة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى رجّعته في مكانه.",
+    "p": "a key in place"
+   },
+   {
+    "t": "عرفت إن المفتاح أمانة.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-sneeze2b",
+  "title": "غطي بقك وأنت بتعطس",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق عطس.",
+    "p": "a boy sneezing"
+   },
+   {
+    "t": "غطى بقّه بإيده.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "غسل إيده بعدها.",
+    "p": "washing hands"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-hot-weather2",
+  "title": "اشرب مية في الحر",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتمنع التعب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت في الشمس.",
+    "p": "a girl in the sun"
+   },
+   {
+    "t": "حسّت بتعب.",
+    "p": "tired"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "رجعت طاقتها.",
+    "p": "energy back"
+   },
+   {
+    "t": "عرفت إن المية بتمنع التعب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-many-sweets2",
+  "title": "قلّل الحلويات",
+  "cat": "صحة",
+  "emoji": "🍬",
+  "color": "#f9a825",
+  "moral": "الكتر بيسوّس",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل حلويات كتير.",
+    "p": "too many sweets"
+   },
+   {
+    "t": "سنانه وجعته.",
+    "p": "toothache"
+   },
+   {
+    "t": "قلّل الحلويات وغسل سنانه.",
+    "p": "brushing teeth"
+   },
+   {
+    "t": "بقى أحسن.",
+    "p": "feeling better"
+   },
+   {
+    "t": "عرف إن الكتر بيسوّس.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "warm-air-rises2",
+  "title": "الهوا السخن بيطلع",
+  "cat": "علم",
+  "emoji": "♨️",
+  "color": "#ef6c00",
+  "moral": "السخن بيطلع لفوق",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط ورق خفيف فوق دفاية.",
+    "p": "paper above a heater"
+   },
+   {
+    "t": "الورق اتحرك لفوق.",
+    "p": "paper rising"
+   },
+   {
+    "t": "سأل: «الورق طلع ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «الهوا السخن بيطلع»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا السخن بيطلع.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-cools-down2",
+  "title": "المية بتبرد",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الحرارة بتتنقل للهوا",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مية سخنة في كوباية.",
+    "p": "hot water"
+   },
+   {
+    "t": "بعد شوية بردت.",
+    "p": "cooler water"
+   },
+   {
+    "t": "سألت: «بردت ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الحرارة طلعت للهوا»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتتنقل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "colour-mixes-white2",
+  "title": "الألوان واللون الأبيض",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#7b1fa2",
+  "moral": "الخلط بيغيّر",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف خلط أحمر بأبيض.",
+    "p": "red and white"
+   },
+   {
+    "t": "طلع وردي.",
+    "p": "pink paint"
+   },
+   {
+    "t": "خلط أزرق بأبيض.",
+    "p": "blue and white"
+   },
+   {
+    "t": "طلع سماوي.",
+    "p": "light blue"
+   },
+   {
+    "t": "عرف إن الخلط بيغيّر اللون.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-leaves-hold-water2",
+  "title": "ورق النبات",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#558b2f",
+  "moral": "الورق بيحفظ المية",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة شافت نقط مية على ورق النبات.",
+    "p": "drops on leaves"
+   },
+   {
+    "t": "سألت: «النقط دي منين؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «النبات بيحتفظ بالميّة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سقت النبات أقل.",
+    "p": "watering less"
+   },
+   {
+    "t": "عرفت إن الورق بيحفظ المية.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "rock-layers2",
+  "title": "التراب طبقات",
+  "cat": "علم",
+  "emoji": "🪨",
+  "color": "#795548",
+  "moral": "الطبقات بتحكي",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي شاف حفرة.",
+    "p": "a hole in the ground"
+   },
+   {
+    "t": "لاحظ طبقات مختلفة.",
+    "p": "different soil layers"
+   },
+   {
+    "t": "سأل: «الطبقات دي إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «كل طبقة من زمن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الطبقات بتحكي.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

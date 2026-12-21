@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-cars2",
+  "title": "عد العربيات",
+  "cat": "تعليمي",
+  "emoji": "🚗",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان واقف على الرصيف.",
+    "p": "a boy on a pavement"
+   },
+   {
+    "t": "عد العربيات.",
+    "p": "counting cars"
+   },
+   {
+    "t": "لقى ١٠ عربيات.",
+    "p": "ten cars"
+   },
+   {
+    "t": "عرف يعد لحد عشرة.",
+    "p": "counting to ten"
+   },
+   {
+    "t": "عرف إن العد بيرتب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-bakery3",
+  "title": "اقرا لافتة الفرن",
+  "cat": "تعليمي",
+  "emoji": "🥖",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت بتدوّر على فرن.",
+    "p": "looking for a bakery"
+   },
+   {
+    "t": "قرأت اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخلت وجابت عيش.",
+    "p": "a girl with bread"
+   },
+   {
+    "t": "رجعت البيت.",
+    "p": "home"
+   },
+   {
+    "t": "عرفت إن القراية بتوصلك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-books3",
+  "title": "اكتب اسمك على كتبك",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "كتب طارق اتلخبطت.",
+    "p": "mixed books"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank covers"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف كتبه.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-neighbor-time2",
+  "title": "اسأل جارك على الوقت",
+  "cat": "تعليمي",
+  "emoji": "⏰",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي مكانش عارف الوقت.",
+    "p": "a boy without a watch"
+   },
+   {
+    "t": "سأل جاره.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "الجار قاله الوقت.",
+    "p": "a neighbor answering"
+   },
+   {
+    "t": "فادي لحق ميعاده.",
+    "p": "a boy on time"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw-circle2",
+  "title": "ارسم دايرة",
+  "cat": "تعليمي",
+  "emoji": "⭕",
+  "color": "#5e35b1",
+  "moral": "الرسم بيثبت",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما طلبت دايرة.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "رنا رسمتها بقلم.",
+    "p": "a girl drawing"
+   },
+   {
+    "t": "الدايرة طلعت مدوّرة.",
+    "p": "a round circle"
+   },
+   {
+    "t": "رسمت دايرة تانية.",
+    "p": "another circle"
+   },
+   {
+    "t": "عرفت إن الرسم بيثبت.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

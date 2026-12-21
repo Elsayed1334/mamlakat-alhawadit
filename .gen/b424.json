@@ -1,0 +1,157 @@
+[
+ {
+  "id": "elephant-big-ears2",
+  "title": "الفيل وودانه",
+  "cat": "عالم الحيوان",
+  "emoji": "🐘",
+  "color": "#78909c",
+  "moral": "كل حاجة ليها سبب",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف فيل.",
+    "p": "an elephant"
+   },
+   {
+    "t": "ودانه كبيرة.",
+    "p": "big ears"
+   },
+   {
+    "t": "سأل: «ودانه كبيرة ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بيساعد نفسه يبرد»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن كل حاجة ليها سبب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "lion-sleeps2",
+  "title": "الأسد بيرتاح",
+  "cat": "عالم الحيوان",
+  "emoji": "🦁",
+  "color": "#f9a825",
+  "moral": "الراحة بتقوّي",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شافت أسد في الصورة.",
+    "p": "a lion picture"
+   },
+   {
+    "t": "كان نايم.",
+    "p": "a sleeping lion"
+   },
+   {
+    "t": "سألت: «بينام كتير ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «عشان يقدر يجري»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الراحة بتقوّي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "monkey-uses-hand2",
+  "title": "القرد بيستخدم إيده",
+  "cat": "عالم الحيوان",
+  "emoji": "🐒",
+  "color": "#8d6e63",
+  "moral": "كل كائن ليه طريقة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق شاف قرد.",
+    "p": "a monkey"
+   },
+   {
+    "t": "كان بيمسك أكل بإيده.",
+    "p": "holding food"
+   },
+   {
+    "t": "سأل: «بيمسك إزاي؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «إيده زينا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن كل كائن ليه طريقة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bird-sings-morning2",
+  "title": "العصفور بيغني الصبح",
+  "cat": "عالم الحيوان",
+  "emoji": "🐦",
+  "color": "#fbc02d",
+  "moral": "الصبح ليه صوت",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى صحيت على صوت عصفور.",
+    "p": "a bird singing"
+   },
+   {
+    "t": "فتحت الشباك.",
+    "p": "opening a window"
+   },
+   {
+    "t": "شافت العصفور على الشجرة.",
+    "p": "a bird in a tree"
+   },
+   {
+    "t": "ماما قالت: «بيغني الصبح»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الصبح ليه صوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "turtle-slow2",
+  "title": "السلحفاة بتمشي على مهلها",
+  "cat": "عالم الحيوان",
+  "emoji": "🐢",
+  "color": "#558b2f",
+  "moral": "الهدوء بيوصل",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير شاف سلحفاة.",
+    "p": "a turtle"
+   },
+   {
+    "t": "كانت بتمشي على مهلها.",
+    "p": "a slow turtle"
+   },
+   {
+    "t": "سأل: «بتمشي كده ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «كده طبيعتها»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهدوء بيوصل.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

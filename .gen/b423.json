@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-eggs2",
+  "title": "عد البيض",
+  "cat": "تعليمي",
+  "emoji": "🥚",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما جابت بيض.",
+    "p": "eggs"
+   },
+   {
+    "t": "نور عدّت البيض.",
+    "p": "counting eggs"
+   },
+   {
+    "t": "لقيت ١٢ بيضة.",
+    "p": "twelve eggs"
+   },
+   {
+    "t": "حطتهم في مكانهم.",
+    "p": "eggs stored"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-doctor2",
+  "title": "اقرا لافتة الدكتور",
+  "cat": "تعليمي",
+  "emoji": "🏥",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على دكتور.",
+    "p": "looking for a doctor"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "لقى العيادة.",
+    "p": "the clinic"
+   },
+   {
+    "t": "دخل في الميعاد.",
+    "p": "on time"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-folder2",
+  "title": "اكتب اسمك على فايلك",
+  "cat": "تعليمي",
+  "emoji": "📁",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الفايلات اتلخبطت.",
+    "p": "mixed folders"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank folders"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف فايله.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-father-read2",
+  "title": "اطلب من بابا يقرا معاك",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#6d4c41",
+  "moral": "القراية سوا أحلى",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيقرا.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "طلب من بابا يقرا معاه.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "قرأوا مع بعض.",
+    "p": "reading together"
+   },
+   {
+    "t": "فهم أكتر.",
+    "p": "understanding more"
+   },
+   {
+    "t": "عرف إن القراية سوا أحلى.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-table2",
+  "title": "الشكل على الترابيزة",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الأشكال حوالينا",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما سألت: «فين المستطيل؟»",
+    "p": "a mother asking"
+   },
+   {
+    "t": "رنا لقيت الترابيزة.",
+    "p": "a table"
+   },
+   {
+    "t": "سألت: «فين الدايرة؟»",
+    "p": "another question"
+   },
+   {
+    "t": "لقيت الطبق.",
+    "p": "a plate"
+   },
+   {
+    "t": "عرفت إن الأشكال حوالينا.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

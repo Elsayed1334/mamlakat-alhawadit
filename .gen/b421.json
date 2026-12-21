@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-stove-knob2",
+  "title": "متلعبش بمفاتيح البوتاجاز",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#c62828",
+  "moral": "البوتاجاز مش لعبة",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيلعب بمفتاح البوتاجاز.",
+    "p": "a stove knob"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "ماما شرحتله الخطر.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن البوتاجاز مش لعبة.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-scissors2b",
+  "title": "متجريش بالمقص",
+  "cat": "أمان",
+  "emoji": "✂️",
+  "color": "#455a64",
+  "moral": "المقص بجرح",
+  "chars": "a ten-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى كانت بتجري بالمقص.",
+    "p": "running with scissors"
+   },
+   {
+    "t": "المعلمة ندهت عليها.",
+    "p": "a teacher calling"
+   },
+   {
+    "t": "سلمى سابت المقص.",
+    "p": "a girl putting it down"
+   },
+   {
+    "t": "المعلمة شرحت الخطر.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "عرفت إن المقص بجرح.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-tissue2",
+  "title": "غطي بقك بمنديل",
+  "cat": "صحة",
+  "emoji": "🤧",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيعطس.",
+    "p": "a boy sneezing"
+   },
+   {
+    "t": "غطى بقّه بمنديل.",
+    "p": "covering with a tissue"
+   },
+   {
+    "t": "رمى المنديل في السلة.",
+    "p": "a tissue in a bin"
+   },
+   {
+    "t": "غسل إيده.",
+    "p": "washing hands"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-after-cry2",
+  "title": "اشرب مية بعد العياط",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بترجّع الراحة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور عيّطت.",
+    "p": "a crying girl"
+   },
+   {
+    "t": "حسّت بزور ناشف.",
+    "p": "a dry throat"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن المية بترجّع الراحة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-nails2",
+  "title": "متاكلش ضوافرك",
+  "cat": "صحة",
+  "emoji": "✋",
+  "color": "#f9a825",
+  "moral": "الإيد بتتنضف",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل ضوافره.",
+    "p": "biting nails"
+   },
+   {
+    "t": "صباعه اتجرح.",
+    "p": "a sore finger"
+   },
+   {
+    "t": "ماما قالت: «بلاش»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "أمير بطّل.",
+    "p": "a boy stopping"
+   },
+   {
+    "t": "عرف إن الإيد بتتنضف.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

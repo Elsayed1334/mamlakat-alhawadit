@@ -1,0 +1,157 @@
+[
+ {
+  "id": "visit-grandma2",
+  "title": "زيارة الجدة",
+  "cat": "حكايات",
+  "emoji": "👵",
+  "color": "#8d6e63",
+  "moral": "الزيارة بتفرح",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور راحت تزور جدتها.",
+    "p": "visiting a grandmother"
+   },
+   {
+    "t": "قعدت معاها.",
+    "p": "sitting together"
+   },
+   {
+    "t": "الجدة حكتلها حكاية.",
+    "p": "a grandmother telling a story"
+   },
+   {
+    "t": "نور فرحت.",
+    "p": "a happy girl"
+   },
+   {
+    "t": "عرفت إن الزيارة بتفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "first-bike-ride2",
+  "title": "أول مرة أسوق العجلة",
+  "cat": "حكايات",
+  "emoji": "🚲",
+  "color": "#3949ab",
+  "moral": "المحاولة بتعلّم",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيتعلم العجلة.",
+    "p": "learning to ride"
+   },
+   {
+    "t": "وقع مرة.",
+    "p": "a fall"
+   },
+   {
+    "t": "حاول تاني.",
+    "p": "trying again"
+   },
+   {
+    "t": "ساق لوحده.",
+    "p": "riding alone"
+   },
+   {
+    "t": "عرف إن المحاولة بتعلّم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-neighbor-move2",
+  "title": "ساعد جارك ينقل",
+  "cat": "حكايات",
+  "emoji": "📦",
+  "color": "#00897b",
+  "moral": "الجيرة بتبان في الشغل",
+  "chars": "a ten-year-old Egyptian boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "الجار كان بينقل حاجات.",
+    "p": "a neighbor moving"
+   },
+   {
+    "t": "طارق ساعده في الشيل.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "خلصوا بسرعة.",
+    "p": "finishing faster"
+   },
+   {
+    "t": "الجار شكره.",
+    "p": "a neighbor thanking"
+   },
+   {
+    "t": "عرف إن الجيرة بتبان في الشغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-in-pot2",
+  "title": "زرعنا نبتة",
+  "cat": "حكايات",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "الرعاية بتبان",
+  "chars": "a nine-year-old Egyptian girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة زرعت نبتة في أصيص.",
+    "p": "planting in a pot"
+   },
+   {
+    "t": "سقتها كل يوم.",
+    "p": "watering daily"
+   },
+   {
+    "t": "النبتة كبرت.",
+    "p": "a growing plant"
+   },
+   {
+    "t": "حطتها في البلكونة.",
+    "p": "a plant on a balcony"
+   },
+   {
+    "t": "عرفت إن الرعاية بتبان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "bread-from-bakery2",
+  "title": "العيش من الفرن",
+  "cat": "حكايات",
+  "emoji": "🥖",
+  "color": "#a1887f",
+  "moral": "الشغل بيوصلك",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير راح الفرن الصبح.",
+    "p": "going to a bakery"
+   },
+   {
+    "t": "استنى دوره.",
+    "p": "waiting in line"
+   },
+   {
+    "t": "خد العيش سخن.",
+    "p": "warm bread"
+   },
+   {
+    "t": "رجعت البيت.",
+    "p": "home"
+   },
+   {
+    "t": "عرف إن الشغل بيوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-sugar2",
+  "title": "هات السكر لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧂",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتعمل شاي.",
+    "p": "a mother making tea"
+   },
+   {
+    "t": "نسيت السكر.",
+    "p": "a forgotten sugar"
+   },
+   {
+    "t": "أمير جابه.",
+    "p": "a boy bringing sugar"
+   },
+   {
+    "t": "الشاي بقى جاهز.",
+    "p": "tea ready"
+   },
+   {
+    "t": "عرف إن الخدمة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-pillow2",
+  "title": "متاخدش مخدة حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت مخدة أخوها.",
+    "p": "a pillow taken"
+   },
+   {
+    "t": "أخوها مكانش مرتاح.",
+    "p": "a brother uncomfortable"
+   },
+   {
+    "t": "سلمى رجّعتها واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "أخوها وافق.",
+    "p": "a brother agreeing"
+   },
+   {
+    "t": "عرفت إن الحاجة بإذن.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-shoes2",
+  "title": "اعتذر لو خبطت جزمة حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "👟",
+  "color": "#c62828",
+  "moral": "الاعتذار بيريّح",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خبط جزمة أخته.",
+    "p": "a shoe knocked"
+   },
+   {
+    "t": "أخته زعلت.",
+    "p": "a sister upset"
+   },
+   {
+    "t": "طارق اعتذر ونضّفها.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "أخته سامحته.",
+    "p": "a sister forgiving"
+   },
+   {
+    "t": "عرف إن الاعتذار بيريّح.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-book-neighbor2",
+  "title": "شارك كتابك مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#ef6c00",
+  "moral": "الكتاب بيتقري سوا",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيقرا.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "جاره عايز يقرا.",
+    "p": "a neighbor asking"
+   },
+   {
+    "t": "رامي قال: «خده»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "قرأه ورجّعه.",
+    "p": "a book returned"
+   },
+   {
+    "t": "عرف إن الكتاب بيتقري سوا.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-father4",
+  "title": "سلّم على والد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "والده كان قاعد.",
+    "p": "a father sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الوالد رحب بيه.",
+    "p": "a father welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

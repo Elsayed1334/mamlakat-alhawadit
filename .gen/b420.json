@@ -1,0 +1,157 @@
+[
+ {
+  "id": "wind-blows-leaves2",
+  "title": "الهوا بيحرك الورق",
+  "cat": "علم",
+  "emoji": "🍃",
+  "color": "#558b2f",
+  "moral": "الهوا ليه اتجاه",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "نادر شاف ورق بيتحرك.",
+    "p": "leaves moving"
+   },
+   {
+    "t": "الهوا كان جاي من ناحية.",
+    "p": "wind direction"
+   },
+   {
+    "t": "حط ورقة وشافها بتروح فين.",
+    "p": "a leaf blowing"
+   },
+   {
+    "t": "بابا قال: «الهوا ليه اتجاه»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا ليه اتجاه.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-filters-dirt2",
+  "title": "المية بتشيل التراب",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الترشيح بينضّف",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية صبّت مية وسخة على قماش.",
+    "p": "dirty water"
+   },
+   {
+    "t": "المية نزلت نضيفة.",
+    "p": "clean water"
+   },
+   {
+    "t": "سألت: «التراب راح فين؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «القماش شاله»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الترشيح بينضّف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-of-cloud2",
+  "title": "الظل والسحابة",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#546e7a",
+  "moral": "السحابة بتمنع الشمس",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "شريف كان في الشمس.",
+    "p": "a boy in the sun"
+   },
+   {
+    "t": "عدّت سحابة.",
+    "p": "a cloud passing"
+   },
+   {
+    "t": "الدنيا بقت أبرد شوية.",
+    "p": "cooler air"
+   },
+   {
+    "t": "بابا قال: «السحابة بتمنع الشمس»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن السحابة بتمنع النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-echo2",
+  "title": "الصوت بيرجع",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#6d4c41",
+  "moral": "الصدى بيرجع الصوت",
+  "chars": "a nine-year-old girl named Menna in a blue dress, in a street",
+  "pages": [
+   {
+    "t": "منة ندهت في مكان واسع.",
+    "p": "a girl shouting"
+   },
+   {
+    "t": "سمعت صوتها رجع.",
+    "p": "an echo"
+   },
+   {
+    "t": "سألت: «الصوت رجع ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «ده الصدى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الصدى بيرجع الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-drinks-colour2",
+  "title": "النبات بيشرب لونه",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#558b2f",
+  "moral": "النبات بيشرب من جذوره",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط نبتة في مية ملوّنة.",
+    "p": "a plant in coloured water"
+   },
+   {
+    "t": "بعد يوم الورق لونه اتغير.",
+    "p": "coloured leaves"
+   },
+   {
+    "t": "سأل: «اللون وصل إزاي؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «النبات بيشرب من جذوره»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النبات بيشرب من جذوره.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

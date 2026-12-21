@@ -1,0 +1,157 @@
+[
+ {
+  "id": "first-day-school2",
+  "title": "أول يوم مدرسة",
+  "cat": "حكايات",
+  "emoji": "🏫",
+  "color": "#3949ab",
+  "moral": "البداية بتبقى صعبة وبعدين تحلى",
+  "chars": "a nine-year-old Egyptian boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان خايف من أول يوم.",
+    "p": "a nervous boy"
+   },
+   {
+    "t": "وقف عند باب المدرسة.",
+    "p": "a school gate"
+   },
+   {
+    "t": "المعلم رحب بيه.",
+    "p": "a teacher welcoming"
+   },
+   {
+    "t": "لقى صاحب جديد.",
+    "p": "a new friend"
+   },
+   {
+    "t": "عرف إن البداية بتبقى صعبة وبعدين تحلى.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "rainy-day-home2",
+  "title": "يوم مطر في البيت",
+  "cat": "حكايات",
+  "emoji": "🌧️",
+  "color": "#0277bd",
+  "moral": "المطر بيفرح",
+  "chars": "a ten-year-old Egyptian girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نزل مطر غزير.",
+    "p": "heavy rain"
+   },
+   {
+    "t": "نور قعدت عند الشباك.",
+    "p": "a girl at a window"
+   },
+   {
+    "t": "شافت المية بتنزل.",
+    "p": "rain falling"
+   },
+   {
+    "t": "عملت شاي وسخّنت.",
+    "p": "tea and warmth"
+   },
+   {
+    "t": "عرفت إن المطر بيفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "market-with-mom2",
+  "title": "السوق مع ماما",
+  "cat": "حكايات",
+  "emoji": "🛒",
+  "color": "#ef6c00",
+  "moral": "السوق بيتعلم منه",
+  "chars": "a nine-year-old Egyptian girl named Hana in a yellow dress, in a market",
+  "pages": [
+   {
+    "t": "هنا راحت السوق مع ماما.",
+    "p": "a girl at a market"
+   },
+   {
+    "t": "شافت فاكهة كتير.",
+    "p": "fruit stalls"
+   },
+   {
+    "t": "ساعدت في الاختيار.",
+    "p": "choosing fruit"
+   },
+   {
+    "t": "رجعت البيت مبسوطة.",
+    "p": "a happy girl home"
+   },
+   {
+    "t": "عرفت إن السوق بيتعلم منه.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "birthday-sister2",
+  "title": "عيد ميلاد أختك",
+  "cat": "حكايات",
+  "emoji": "🎂",
+  "color": "#c2185b",
+  "moral": "الفرحة بتكبر سوا",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عيد ميلاد أخته كان قرب.",
+    "p": "a birthday coming"
+   },
+   {
+    "t": "أمير جهّزلها كارت.",
+    "p": "a boy making a card"
+   },
+   {
+    "t": "أخته فرحت.",
+    "p": "a happy sister"
+   },
+   {
+    "t": "احتفلوا مع بعض.",
+    "p": "a family celebration"
+   },
+   {
+    "t": "عرف إن الفرحة بتكبر سوا.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "lost-cat-find2",
+  "title": "القطة الضايعة",
+  "cat": "حكايات",
+  "emoji": "🐈",
+  "color": "#8d6e63",
+  "moral": "الصبر بيلاقي",
+  "chars": "a nine-year-old Egyptian girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "قطة سلمى ضاعت.",
+    "p": "a lost cat"
+   },
+   {
+    "t": "سلمى دورت عليها.",
+    "p": "searching"
+   },
+   {
+    "t": "سمعت صوتها تحت العربية.",
+    "p": "a cat under a car"
+   },
+   {
+    "t": "طلّعتها.",
+    "p": "a rescued cat"
+   },
+   {
+    "t": "عرفت إن الصبر بيلاقي.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

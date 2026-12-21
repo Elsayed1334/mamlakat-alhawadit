@@ -40,3 +40,10 @@ git add -A && git commit
 - الدفعات المنشورة: b38 b39 b40 b41 b42 b43 b44 b45 + أول حدوتتين من b46 (no-phone-walk, share-book-school).
 - المكتوب: لحد b327. جاهز للإرسال.
 - الكوتة قفلت تاني - استنى 00:10 يوم 22 ديسمبر.
+
+## 21 Dec 2026 (12:24) — switch to publish-only
+- Main's instruction 12:23: stop writing new texts, focus on publishing, no 20-min messages, one report per completed publish batch.
+- Writing stopped at b526–b531 (written + pushed, not sent). Inventory kept in repo.
+- Image quota for 21 Dec is exhausted (re-confirmed live 12:24): `daily image limit reached (210 per day)`.
+- Inventory now: 279 live; 936 stories have text+audio; 657 of them wait only on images (=3,285 images, ~16 days at 42/day). 1,748 written stories have no audio yet.
+- Next publish window: 00:10 Asia/Riyadh 22 Dec (wake wakeschedule-01MAAPGTE9ZZF270B9E9SXQCNA, prompt updated).

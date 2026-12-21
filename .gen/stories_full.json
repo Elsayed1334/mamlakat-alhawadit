@@ -11995,5 +11995,134 @@
    }
   ],
   "audio": "audio/share-book-school.mp3"
+ },
+ {
+  "id": "hang-clothes",
+  "title": "هدومي في مكانها",
+  "cat": "تعليمي",
+  "emoji": "👕",
+  "color": "#00897b",
+  "moral": "كل حاجة ليها مكان",
+  "cover": "img/hang-clothes/cover.webp",
+  "thumb": "img/hang-clothes/thumb.webp",
+  "pages": [
+   {
+    "t": "تامر كان بيرمي هدومه على السرير والكرسي.",
+    "b": null,
+    "img": "img/hang-clothes/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «الهدوم النضيفة في الدولاب، والوسخة في السلة»",
+    "b": "كل حاجة مكانها",
+    "img": "img/hang-clothes/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "تامر رتّب هدومه في الدولاب.",
+    "b": null,
+    "img": "img/hang-clothes/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أوضته بقت نضيفة، وبقى يلاقي هدومه بسرعة.",
+    "b": "لقيتها",
+    "img": "img/hang-clothes/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن كل حاجة ليها مكان، والمكان بيوفر وقت.",
+    "b": null,
+    "img": "img/hang-clothes/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/hang-clothes.mp3"
+ },
+ {
+  "id": "greet-neighbor",
+  "title": "السلام على الجار",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙋",
+  "color": "#8e24aa",
+  "moral": "السلام بيفتح باب المحبة",
+  "cover": "img/greet-neighbor/cover.webp",
+  "thumb": "img/greet-neighbor/thumb.webp",
+  "pages": [
+   {
+    "t": "هبة كانت بتعدي على جارتها من غير سلام.",
+    "b": null,
+    "img": "img/greet-neighbor/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «سلّمي على الجيران، ده أدب»",
+    "b": "سلّمي عليهم",
+    "img": "img/greet-neighbor/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "هبة بقت تقول «السلام عليكم» كل مرة تشوفهم.",
+    "b": null,
+    "img": "img/greet-neighbor/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الجيران بقوا يسألوا عليها، وبقوا صحاب.",
+    "b": "إزيك يا هبة",
+    "img": "img/greet-neighbor/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن السلام بيفتح باب المحبة.",
+    "b": null,
+    "img": "img/greet-neighbor/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/greet-neighbor.mp3"
+ },
+ {
+  "id": "cover-food",
+  "title": "غطي الأكل",
+  "cat": "تعليمي",
+  "emoji": "🍲",
+  "color": "#ef6c00",
+  "moral": "الغطا بيحمي الأكل",
+  "cover": "img/cover-food/cover.webp",
+  "thumb": "img/cover-food/thumb.webp",
+  "pages": [
+   {
+    "t": "زياد ساب الأكل مكشوف على السفرة، وجاله تراب.",
+    "b": null,
+    "img": "img/cover-food/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «غطي الأكل، الذبان والتراب بيوقعوا فيه»",
+    "b": "غطي الأكل",
+    "img": "img/cover-food/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "زياد بقى يغطي الأكل بعد ما ياكل.",
+    "b": null,
+    "img": "img/cover-food/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الأكل بقى نضيف، ومحدش اتعب.",
+    "b": "نضيف",
+    "img": "img/cover-food/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الغطا الصغير بيحمي الأكل كله.",
+    "b": null,
+    "img": "img/cover-food/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/cover-food.mp3"
  }
 ]

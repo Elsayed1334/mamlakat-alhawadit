@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dentist-helps2",
+  "title": "دكتور الأسنان بيساعد",
+  "cat": "مهن الناس",
+  "emoji": "🦷",
+  "color": "#0277bd",
+  "moral": "الفحص بيحمي",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان سنّه بيوجعه.",
+    "p": "a toothache"
+   },
+   {
+    "t": "راح للدكتور.",
+    "p": "going to a dentist"
+   },
+   {
+    "t": "الدكتور فحصه.",
+    "p": "a check-up"
+   },
+   {
+    "t": "أمير خف.",
+    "p": "feeling better"
+   },
+   {
+    "t": "عرف إن الفحص بيحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "vet-helps2",
+  "title": "دكتور الحيوانات",
+  "cat": "مهن الناس",
+  "emoji": "🐈",
+  "color": "#8d6e63",
+  "moral": "الرفق بالحيوان",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "قطة كانت تعبانة.",
+    "p": "a sick cat"
+   },
+   {
+    "t": "الدكتور فحصها.",
+    "p": "a vet checking"
+   },
+   {
+    "t": "حطلها دوا.",
+    "p": "medicine"
+   },
+   {
+    "t": "القطة خفت.",
+    "p": "the cat recovered"
+   },
+   {
+    "t": "عرفت إن الرفق بالحيوان.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "librarian-helps2",
+  "title": "أمين المكتبة بيساعد",
+  "cat": "مهن الناس",
+  "emoji": "📚",
+  "color": "#1565c0",
+  "moral": "المكتبة فيها علم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "طارق دخل المكتبة.",
+    "p": "a library"
+   },
+   {
+    "t": "أمين المكتبة ساعده.",
+    "p": "a librarian helping"
+   },
+   {
+    "t": "لقى كتاب حلو.",
+    "p": "a good book"
+   },
+   {
+    "t": "قرأه.",
+    "p": "reading"
+   },
+   {
+    "t": "عرف إن المكتبة فيها علم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "electrician-fixes2",
+  "title": "الكهربائي بيصلّح",
+  "cat": "مهن الناس",
+  "emoji": "💡",
+  "color": "#f9a825",
+  "moral": "الخبرة بتحمي",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "النور قعد يطفي.",
+    "p": "lights flickering"
+   },
+   {
+    "t": "الكهربائي جه.",
+    "p": "an electrician"
+   },
+   {
+    "t": "صلّح العطل.",
+    "p": "fixing a fault"
+   },
+   {
+    "t": "النور رجع.",
+    "p": "lights back"
+   },
+   {
+    "t": "عرفت إن الخبرة بتحمي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sewing-mom2",
+  "title": "ماما بتخيط",
+  "cat": "مهن الناس",
+  "emoji": "🧵",
+  "color": "#c2185b",
+  "moral": "الإيد الشاطرة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "هدوم أمير اتقطعت.",
+    "p": "torn clothes"
+   },
+   {
+    "t": "ماما خاطتها.",
+    "p": "a mother sewing"
+   },
+   {
+    "t": "بقت زي الجديدة.",
+    "p": "like new"
+   },
+   {
+    "t": "أمير لبسها.",
+    "p": "a boy wearing them"
+   },
+   {
+    "t": "عرف إن الإيد الشاطرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-saucepan2",
+  "title": "متبلاش الطاسة السخنة",
+  "cat": "أمان",
+  "emoji": "🍳",
+  "color": "#c62828",
+  "moral": "السخن بيلسع",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الطاسة كانت سخنة.",
+    "p": "a hot pan"
+   },
+   {
+    "t": "أمير كان هيلمسها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "عرف إن السخن بيلسع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-near-door2",
+  "title": "متلعبش جنب الباب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#455a64",
+  "moral": "الباب بيخبط",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى كانت بتلعب جنب الباب.",
+    "p": "playing near a door"
+   },
+   {
+    "t": "الباب اتفتح فجأة.",
+    "p": "a door opening"
+   },
+   {
+    "t": "ماما ندهت عليها.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "سلمى بعدت.",
+    "p": "a girl stepping away"
+   },
+   {
+    "t": "عرفت إن الباب بيخبط.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-cook2",
+  "title": "غطي بقك وأنت بتطبخ",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "النضافة في المطبخ",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان بيساعد في المطبخ.",
+    "p": "helping in a kitchen"
+   },
+   {
+    "t": "غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "غسل إيده.",
+    "p": "washing hands"
+   },
+   {
+    "t": "ساعد بأمان.",
+    "p": "helping safely"
+   },
+   {
+    "t": "عرف إن النضافة في المطبخ.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-play2b",
+  "title": "اشرب مية وأنت بتلعب",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتمنع التعب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت بتلعب.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "عطشت.",
+    "p": "thirsty"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "رجعت تلعب.",
+    "p": "playing again"
+   },
+   {
+    "t": "عرفت إن المية بتمنع التعب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-sweets-school2",
+  "title": "قلّل الحلويات",
+  "cat": "صحة",
+  "emoji": "🍬",
+  "color": "#f9a825",
+  "moral": "الكتر بيسوّس",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير كان بياكل حلويات كتير.",
+    "p": "too many sweets"
+   },
+   {
+    "t": "سنانه وجعته.",
+    "p": "toothache"
+   },
+   {
+    "t": "قلّل الحلويات.",
+    "p": "fewer sweets"
+   },
+   {
+    "t": "غسل سنانه.",
+    "p": "brushing teeth"
+   },
+   {
+    "t": "عرف إن الكتر بيسوّس.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

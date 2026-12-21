@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-plates-mom2",
+  "title": "عد الأطباق",
+  "cat": "تعليمي",
+  "emoji": "🍽️",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتغسل أطباق.",
+    "p": "a mother washing dishes"
+   },
+   {
+    "t": "نور عدّت الأطباق.",
+    "p": "counting plates"
+   },
+   {
+    "t": "لقيت ٧ أطباق.",
+    "p": "seven plates"
+   },
+   {
+    "t": "رتبتهم.",
+    "p": "arranging them"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-clinic2b",
+  "title": "اقرا لافتة العيادة",
+  "cat": "تعليمي",
+  "emoji": "🏥",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على عيادة.",
+    "p": "looking for a clinic"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل في الميعاد.",
+    "p": "on time"
+   },
+   {
+    "t": "شاف الدكتور.",
+    "p": "seeing a doctor"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-cap2b",
+  "title": "اكتب اسمك على كابك",
+  "cat": "تعليمي",
+  "emoji": "🧢",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الكابات اتلخبطت.",
+    "p": "mixed caps"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank caps"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف كابه.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-question2b",
+  "title": "اسأل معلمك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيفتح الفهم",
+  "chars": "a ten-year-old girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "منة مكانتش فاهمة.",
+    "p": "a confused girl"
+   },
+   {
+    "t": "سألت المعلم.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "المعلم شرح.",
+    "p": "a teacher explaining"
+   },
+   {
+    "t": "منة فهمت.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن السؤال بيفتح الفهم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw-square3",
+  "title": "ارسم مربع",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيثبت",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما طلبت مربع.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "فادي رسم ٤ خطوط.",
+    "p": "four lines"
+   },
+   {
+    "t": "طلع مربع.",
+    "p": "a square"
+   },
+   {
+    "t": "رسم واحد تاني.",
+    "p": "another square"
+   },
+   {
+    "t": "عرف إن الرسم بيثبت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

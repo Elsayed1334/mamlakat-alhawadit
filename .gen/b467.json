@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-mixes-sugar2",
+  "title": "السكر بيدوب",
+  "cat": "علم",
+  "emoji": "🍬",
+  "color": "#0277bd",
+  "moral": "الدوبان بيختفي",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط سكر في مية.",
+    "p": "sugar in water"
+   },
+   {
+    "t": "حرّك، السكر اختفى.",
+    "p": "sugar dissolved"
+   },
+   {
+    "t": "سأل: «راح فين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «داب في المية»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الدوبان بيختفي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-chain2",
+  "title": "سلسلة مشابك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتمشي",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مشبك من مغناطيس.",
+    "p": "a clip and a magnet"
+   },
+   {
+    "t": "التصق.",
+    "p": "stuck"
+   },
+   {
+    "t": "حطت مشبك تاني، التصق بالأول.",
+    "p": "a chain"
+   },
+   {
+    "t": "ماما قالت: «القوة بتمشي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتمشي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-through-cloth2",
+  "title": "النور والقماا",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#f9a825",
+  "moral": "القماش بيمنع",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط قماش قدام الكشاف.",
+    "p": "cloth in front of a torch"
+   },
+   {
+    "t": "النور خف.",
+    "p": "dimmer light"
+   },
+   {
+    "t": "حط قماش تخين، النور اتمنع.",
+    "p": "blocked light"
+   },
+   {
+    "t": "بابا قال: «القماش بيمنع النور»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن القماش بيمنع النور.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-clap-room2",
+  "title": "الصدى في الأوضة",
+  "cat": "علم",
+  "emoji": "🔊",
+  "color": "#6d4c41",
+  "moral": "الحيطان بترد",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة صفقت في الأوضة.",
+    "p": "clapping"
+   },
+   {
+    "t": "سمعت صوت رجع.",
+    "p": "an echo"
+   },
+   {
+    "t": "سألت: «رجع ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الحيطان بترد الصوت»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحيطان بترد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-needs-soil2",
+  "title": "النبات محتاج تراب",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#33691e",
+  "moral": "التراب بيغذي",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط نبتة في مية بس.",
+    "p": "a plant in water only"
+   },
+   {
+    "t": "النبتة مالت.",
+    "p": "the plant leaning"
+   },
+   {
+    "t": "حطها في تراب.",
+    "p": "a plant in soil"
+   },
+   {
+    "t": "النبتة رجعت.",
+    "p": "a healthy plant"
+   },
+   {
+    "t": "عرف إن التراب بيغذي.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

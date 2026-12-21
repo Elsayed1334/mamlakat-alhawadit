@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-mom3",
+  "title": "شيل طبق لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتشيل أطباق.",
+    "p": "a mother carrying plates"
+   },
+   {
+    "t": "أمير شال معاها.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "السفرة نضفت.",
+    "p": "a clean table"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الخدمة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-book5",
+  "title": "متاخدش كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📗",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل القراية",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت كتاب زميلها.",
+    "p": "a book taken"
+   },
+   {
+    "t": "زميلها كان بيقرا.",
+    "p": "a classmate reading"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل القراية.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-water3",
+  "title": "اعتذر لو نسيت تسقي الزرع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق نسي الزرع.",
+    "p": "a forgotten plant"
+   },
+   {
+    "t": "الزرع داب.",
+    "p": "a wilting plant"
+   },
+   {
+    "t": "اعتذر وسقاه.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "الزرع رجع.",
+    "p": "a green plant"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-cake-sister2",
+  "title": "شارك الكيكة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍰",
+  "color": "#ef6c00",
+  "moral": "الحلو بيحلى سوا",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي جاب كيكة.",
+    "p": "a cake"
+   },
+   {
+    "t": "أخته كانت عايزة.",
+    "p": "a sister asking"
+   },
+   {
+    "t": "رامي قسمها.",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "أكلوا الاتنين.",
+    "p": "both eating"
+   },
+   {
+    "t": "عرف إن الحلو بيحلى سوا.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-mother6",
+  "title": "سلّم على أم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أمه فتحت.",
+    "p": "a mother opening"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الأم رحبت بيه.",
+    "p": "a mother welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

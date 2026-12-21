@@ -1,0 +1,157 @@
+[
+ {
+  "id": "no-small-things-in-mouth-v7",
+  "title": "متحطش حاجة صغيرة في بقك",
+  "cat": "أمان",
+  "emoji": "⚠️",
+  "color": "#ef5350",
+  "moral": "البق للأكل بس",
+  "chars": "a nine-year-old girl named Yara in a green dress, at home",
+  "pages": [
+   {
+    "t": "يارا حطت زرار في بقها.",
+    "p": "a button in a mouth"
+   },
+   {
+    "t": "كانت هتبلعه.",
+    "p": "a girl scared"
+   },
+   {
+    "t": "طلّعته.",
+    "p": "a button removed"
+   },
+   {
+    "t": "سابتها بعيد.",
+    "p": "a button on a table"
+   },
+   {
+    "t": "عرفت إن البق للأكل بس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-run-with-scissors-v7",
+  "title": "متركضش بمقص",
+  "cat": "أمان",
+  "emoji": "✂️",
+  "color": "#d81b60",
+  "moral": "المقص بيتعب",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, at school",
+  "pages": [
+   {
+    "t": "سمير جري بمقص.",
+    "p": "a boy running with scissors"
+   },
+   {
+    "t": "خبط في كرسي.",
+    "p": "a chair"
+   },
+   {
+    "t": "وقع.",
+    "p": "a boy falling"
+   },
+   {
+    "t": "مشى بالراحة بعدها.",
+    "p": "walking calmly"
+   },
+   {
+    "t": "عرف إن المقص بيتعب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "wear-slippers-bathroom-v7",
+  "title": "لبس الشيب في الحمام",
+  "cat": "أمان",
+  "emoji": "🩴",
+  "color": "#0288d1",
+  "moral": "الأرض بتزحلق",
+  "chars": "a nine-year-old girl named Dina in a purple dress, in a bathroom",
+  "pages": [
+   {
+    "t": "دينا دخلت الحمام بجزمتها.",
+    "p": "wet bathroom floor"
+   },
+   {
+    "t": "اتزحلقت.",
+    "p": "a girl slipping"
+   },
+   {
+    "t": "لبست شيب.",
+    "p": "slippers"
+   },
+   {
+    "t": "مشيت بأمان.",
+    "p": "walking safely"
+   },
+   {
+    "t": "عرفت إن الأرض بتزحلق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-touch-plug-v7",
+  "title": "متلمسش الفيشة",
+  "cat": "أمان",
+  "emoji": "🔌",
+  "color": "#f9a825",
+  "moral": "الكهربا خطر",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "وليد شاف فيشة.",
+    "p": "a plug"
+   },
+   {
+    "t": "مدّ إيده.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "بابا نبهه.",
+    "p": "a father warning"
+   },
+   {
+    "t": "بعد إيده.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "عرف إن الكهربا خطر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "tell-adult-if-hurt-v7",
+  "title": "قول لو اتأذيت",
+  "cat": "أمان",
+  "emoji": "🩹",
+  "color": "#26a69a",
+  "moral": "الكلام بيحمي",
+  "chars": "a nine-year-old girl named Heba in an orange dress, in a park",
+  "pages": [
+   {
+    "t": "هبة وقعت.",
+    "p": "a girl falling"
+   },
+   {
+    "t": "ركبتها اتخدشت.",
+    "p": "a scratched knee"
+   },
+   {
+    "t": "سكتت.",
+    "p": "a quiet girl"
+   },
+   {
+    "t": "قالت لماما.",
+    "p": "a girl telling her mother"
+   },
+   {
+    "t": "عرفت إن الكلام بيحمي.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

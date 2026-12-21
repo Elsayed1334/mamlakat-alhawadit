@@ -1,0 +1,157 @@
+[
+ {
+  "id": "boil-egg-hard-v7",
+  "title": "البيضة بتستوي",
+  "cat": "علم",
+  "emoji": "🥚",
+  "color": "#fbc02d",
+  "moral": "الحرارة بتغيّر الأكل",
+  "chars": "a ten-year-old boy named Adel in a blue t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "عادل حط بيضة في مية سخنة.",
+    "p": "an egg in hot water"
+   },
+   {
+    "t": "استنت شوية.",
+    "p": "waiting"
+   },
+   {
+    "t": "طلّعها، بقت جامدة.",
+    "p": "a hard egg"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الحرارة بتغيّر الأكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "bread-toasts-v7",
+  "title": "العيش بيحمّص",
+  "cat": "علم",
+  "emoji": "🍞",
+  "color": "#8d6e63",
+  "moral": "الحرارة بتنشف",
+  "chars": "a nine-year-old girl named Salma in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى حطت عيش في الطاسة.",
+    "p": "bread in a pan"
+   },
+   {
+    "t": "بقى بني ومقرمش.",
+    "p": "toast"
+   },
+   {
+    "t": "سألت: «إيه اللي غيّره؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «الحرارة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الحرارة بتنشف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "milk-sours-v7",
+  "title": "اللبن بيحمّض",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#4fc3f7",
+  "moral": "اللبن بيتغيّر لو ساب",
+  "chars": "a ten-year-old boy named Karim in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "كريم ساب لبن برة التلاجة.",
+    "p": "milk on a table"
+   },
+   {
+    "t": "بعد ساعات طعمه اتغير.",
+    "p": "sour milk"
+   },
+   {
+    "t": "سأل: «ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «سخن»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن اللبن بيتغيّر لو ساب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "honey-thick-slow-v7",
+  "title": "العسل تقيل",
+  "cat": "علم",
+  "emoji": "🍯",
+  "color": "#f9a825",
+  "moral": "التقيل بيتحرك بالراحة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور صبت عسل.",
+    "p": "pouring honey"
+   },
+   {
+    "t": "نزل بالراحة.",
+    "p": "slow honey"
+   },
+   {
+    "t": "صبت مية، نزلت بسرعة.",
+    "p": "fast water"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن التقيل بيتحرك بالراحة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "lemon-sour-taste-v7",
+  "title": "الليمون حامي",
+  "cat": "علم",
+  "emoji": "🍋",
+  "color": "#fbc02d",
+  "moral": "كل طعم ليه سبب",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "طارق داق ليمون.",
+    "p": "a lemon"
+   },
+   {
+    "t": "وشه اتكرمش.",
+    "p": "a sour face"
+   },
+   {
+    "t": "سأل: «حامي ليه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "ماما قالت: «ده طعمه»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرف إن كل طعم ليه سبب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

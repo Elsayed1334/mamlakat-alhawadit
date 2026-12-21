@@ -1,0 +1,157 @@
+[
+ {
+  "id": "morning-routine-v7",
+  "title": "الصبح بنعمل إيه",
+  "cat": "وقت",
+  "emoji": "🌅",
+  "color": "#fbc02d",
+  "moral": "الصبح ليه ترتيب",
+  "chars": "a nine-year-old girl named Habiba in a green dress, at home",
+  "pages": [
+   {
+    "t": "حبيبة صحيت.",
+    "p": "a girl waking up"
+   },
+   {
+    "t": "غسلت وشها.",
+    "p": "washing a face"
+   },
+   {
+    "t": "لبست وفطرت.",
+    "p": "dressed and eating"
+   },
+   {
+    "t": "خرجت بدري.",
+    "p": "leaving early"
+   },
+   {
+    "t": "عرفت إن الصبح ليه ترتيب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "night-sleep-v7",
+  "title": "بالليل بننام",
+  "cat": "وقت",
+  "emoji": "🌙",
+  "color": "#3949ab",
+  "moral": "النوم بيجهّز بكرة",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "زياد سهر.",
+    "p": "a boy awake"
+   },
+   {
+    "t": "الدنيا هديت.",
+    "p": "a quiet night"
+   },
+   {
+    "t": "نام.",
+    "p": "sleeping"
+   },
+   {
+    "t": "صحى نشيط.",
+    "p": "an active boy"
+   },
+   {
+    "t": "عرف إن النوم بيجهّز بكرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "days-of-week-v7",
+  "title": "أيام الأسبوع",
+  "cat": "وقت",
+  "emoji": "📅",
+  "color": "#26a69a",
+  "moral": "الأيام ليها ترتيب",
+  "chars": "a nine-year-old girl named Malak in a blue dress, at home",
+  "pages": [
+   {
+    "t": "ملك سألت: «النهارده إيه؟»",
+    "p": "a girl asking"
+   },
+   {
+    "t": "ماما قالت: «الخميس»",
+    "p": "a mother answering"
+   },
+   {
+    "t": "عدّت الأيام.",
+    "p": "counting days"
+   },
+   {
+    "t": "عرفت امتى المدرسة.",
+    "p": "a girl knowing"
+   },
+   {
+    "t": "عرفت إن الأيام ليها ترتيب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wait-for-birthday-v7",
+  "title": "عيد ميلادي جاي",
+  "cat": "وقت",
+  "emoji": "🎂",
+  "color": "#ec407a",
+  "moral": "الاستنى بيفرّح",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "عيد ميلاد أمير قرّب.",
+    "p": "a calendar"
+   },
+   {
+    "t": "عدّ الأيام.",
+    "p": "counting days"
+   },
+   {
+    "t": "كل يوم كان أطول.",
+    "p": "waiting"
+   },
+   {
+    "t": "جه اليوم وفرح.",
+    "p": "a happy birthday"
+   },
+   {
+    "t": "عرف إن الاستنى بيفرّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cross-day-calendar-v7",
+  "title": "نشطب اليوم",
+  "cat": "وقت",
+  "emoji": "✖️",
+  "color": "#ef6c00",
+  "moral": "الشطب بيوضّح",
+  "chars": "a nine-year-old girl named Jana in a white dress, at home",
+  "pages": [
+   {
+    "t": "جنى عندها تقويم.",
+    "p": "a calendar on a wall"
+   },
+   {
+    "t": "شطبت اليوم.",
+    "p": "crossing a day"
+   },
+   {
+    "t": "شافت الأيام الفاضلة.",
+    "p": "remaining days"
+   },
+   {
+    "t": "عرفت امتى المناسبة.",
+    "p": "a girl knowing"
+   },
+   {
+    "t": "عرفت إن الشطب بيوضّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

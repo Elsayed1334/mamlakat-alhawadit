@@ -1,0 +1,157 @@
+[
+ {
+  "id": "say-hello-doorman-v7",
+  "title": "سلّم على البواب",
+  "cat": "جيران",
+  "emoji": "🚪",
+  "color": "#6d4c41",
+  "moral": "السلام بيفتح الباب",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف خرج.",
+    "p": "a boy at a door"
+   },
+   {
+    "t": "شاف البواب.",
+    "p": "a doorman"
+   },
+   {
+    "t": "سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "البواب رد بضحكة.",
+    "p": "a doorman smiling"
+   },
+   {
+    "t": "عرف إن السلام بيفتح الباب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-ring-bell-and-run-v7",
+  "title": "متخبطش وتجري",
+  "cat": "جيران",
+  "emoji": "🔔",
+  "color": "#8e24aa",
+  "moral": "المقالب بتزعّل",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, in a building",
+  "pages": [
+   {
+    "t": "آية خبطت وجرت.",
+    "p": "a girl knocking and running"
+   },
+   {
+    "t": "الجار خرج وملقاش حد.",
+    "p": "a neighbor at a door"
+   },
+   {
+    "t": "اتضايق.",
+    "p": "an annoyed neighbor"
+   },
+   {
+    "t": "اعتذرت بعدها.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "عرفت إن المقالب بتزعّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sweep-in-front-door-v7",
+  "title": "اكسح قدام البيت",
+  "cat": "جيران",
+  "emoji": "🧹",
+  "color": "#7cb342",
+  "moral": "النضافة بتبدأ منك",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, outside",
+  "pages": [
+   {
+    "t": "قدام البيت كان تراب.",
+    "p": "a dusty entrance"
+   },
+   {
+    "t": "كريم كسح.",
+    "p": "sweeping"
+   },
+   {
+    "t": "الشارع نظف.",
+    "p": "a clean entrance"
+   },
+   {
+    "t": "الجيران فرحوا.",
+    "p": "happy neighbors"
+   },
+   {
+    "t": "عرف إن النضافة بتبدأ منك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-neighbor-plant-v7",
+  "title": "اسقي زرع الجيران",
+  "cat": "جيران",
+  "emoji": "🌿",
+  "color": "#43a047",
+  "moral": "الجار للجار",
+  "chars": "a nine-year-old girl named Nour in a green dress, outside",
+  "pages": [
+   {
+    "t": "الجيران سافروا.",
+    "p": "a neighbor's plant"
+   },
+   {
+    "t": "الزرع مالت.",
+    "p": "a drooping plant"
+   },
+   {
+    "t": "نور سقته.",
+    "p": "watering a plant"
+   },
+   {
+    "t": "وقف تاني.",
+    "p": "a standing plant"
+   },
+   {
+    "t": "عرفت إن الجار للجار.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "quiet-at-night-v7",
+  "title": "اسكت بالليل",
+  "cat": "جيران",
+  "emoji": "🌙",
+  "color": "#3949ab",
+  "moral": "السكوت بيساعد النوم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق لعب بالليل.",
+    "p": "a boy playing late"
+   },
+   {
+    "t": "الجار خبط.",
+    "p": "a neighbor knocking"
+   },
+   {
+    "t": "سكت.",
+    "p": "a quiet boy"
+   },
+   {
+    "t": "الكل نام.",
+    "p": "a quiet building"
+   },
+   {
+    "t": "عرف إن السكوت بيساعد النوم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "draw-what-you-see-v7",
+  "title": "ارسم اللي شايفه",
+  "cat": "إبداع",
+  "emoji": "🖍️",
+  "color": "#ec407a",
+  "moral": "الرسم بيحفظ التفاصيل",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a park",
+  "pages": [
+   {
+    "t": "سلمى شافت شجرة.",
+    "p": "a tree"
+   },
+   {
+    "t": "رسمتها.",
+    "p": "a drawing"
+   },
+   {
+    "t": "افتكرت شكلها بعدين.",
+    "p": "remembering"
+   },
+   {
+    "t": "سألت: «ليه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الرسم بيحفظ التفاصيل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "tell-story-from-picture-v7",
+  "title": "احكي من الصورة",
+  "cat": "إبداع",
+  "emoji": "📖",
+  "color": "#1e88e5",
+  "moral": "الصورة بتحكي",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير شاف صورة.",
+    "p": "a picture in a book"
+   },
+   {
+    "t": "حكى قصة عنها.",
+    "p": "a boy telling a story"
+   },
+   {
+    "t": "ماما سمعت.",
+    "p": "a mother listening"
+   },
+   {
+    "t": "ضحكوا.",
+    "p": "a happy family"
+   },
+   {
+    "t": "عرف إن الصورة بتحكي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "make-boat-from-paper-v7",
+  "title": "اعمل مركب ورق",
+  "cat": "إبداع",
+  "emoji": "⛵",
+  "color": "#039be5",
+  "moral": "الطبق بيصنع حاجة",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, at a desk",
+  "pages": [
+   {
+    "t": "حبيبة عندها ورقة.",
+    "p": "a sheet of paper"
+   },
+   {
+    "t": "طبقته.",
+    "p": "folding paper"
+   },
+   {
+    "t": "بقى مركب.",
+    "p": "a paper boat"
+   },
+   {
+    "t": "عوّمت في طبق مية.",
+    "p": "a boat in water"
+   },
+   {
+    "t": "عرفت إن الطبق بيصنع حاجة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "build-house-from-box-v7",
+  "title": "اعمل بيت من كرتونة",
+  "cat": "إبداع",
+  "emoji": "📦",
+  "color": "#8d6e63",
+  "moral": "الخيال بيبني",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "زياد جاب كرتونة.",
+    "p": "a cardboard box"
+   },
+   {
+    "t": "قصّ باب.",
+    "p": "cutting a door"
+   },
+   {
+    "t": "بقى بيت لعبة.",
+    "p": "a toy house"
+   },
+   {
+    "t": "أخته لعبت فيه.",
+    "p": "a sister playing"
+   },
+   {
+    "t": "عرف إن الخيال بيبني.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "collect-leaves-shapes-v7",
+  "title": "لمّ ورق بأشكال",
+  "cat": "إبداع",
+  "emoji": "🍁",
+  "color": "#ef6c00",
+  "moral": "التجميع بيلفت النظر",
+  "chars": "a nine-year-old girl named Malak in a blue dress, in a park",
+  "pages": [
+   {
+    "t": "ملك لمّت ورق.",
+    "p": "collecting leaves"
+   },
+   {
+    "t": "رتّبتهم بالأشكال.",
+    "p": "sorted leaves"
+   },
+   {
+    "t": "عملت منهم رسمة.",
+    "p": "a leaf picture"
+   },
+   {
+    "t": "فرحت بيها.",
+    "p": "a happy girl"
+   },
+   {
+    "t": "عرفت إن التجميع بيلفت النظر.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

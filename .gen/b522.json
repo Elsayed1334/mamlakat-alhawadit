@@ -1,0 +1,157 @@
+[
+ {
+  "id": "say-present-when-called-v7",
+  "title": "قول حاضر",
+  "cat": "مدرسة",
+  "emoji": "✋",
+  "color": "#1e88e5",
+  "moral": "الرد بيوضّح",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "المعلمة ندهت على هاني.",
+    "p": "a teacher calling"
+   },
+   {
+    "t": "هاني سكت.",
+    "p": "a quiet boy"
+   },
+   {
+    "t": "ندهت تاني.",
+    "p": "a teacher calling again"
+   },
+   {
+    "t": "قال: «حاضر»",
+    "p": "a boy answering"
+   },
+   {
+    "t": "عرف إن الرد بيوضّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-talk-during-lesson-v7",
+  "title": "متتكلمش في الحصة",
+  "cat": "مدرسة",
+  "emoji": "🤫",
+  "color": "#8e24aa",
+  "moral": "السكوت بيوصّل الدرس",
+  "chars": "a nine-year-old girl named Rana in a pink dress, in a classroom",
+  "pages": [
+   {
+    "t": "رنا اتكلمت مع صاحبتها.",
+    "p": "two girls talking"
+   },
+   {
+    "t": "فاتها جزء من الدرس.",
+    "p": "a missed lesson"
+   },
+   {
+    "t": "سكتت.",
+    "p": "a quiet girl"
+   },
+   {
+    "t": "فهمت الدرس.",
+    "p": "a girl understanding"
+   },
+   {
+    "t": "عرفت إن السكوت بيوصّل الدرس.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "borrow-pencil-ask-v7",
+  "title": "استلف قلم بأدب",
+  "cat": "مدرسة",
+  "emoji": "✏️",
+  "color": "#43a047",
+  "moral": "الاستلاف بأدب",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, in a classroom",
+  "pages": [
+   {
+    "t": "باسل قلمه خلص.",
+    "p": "an empty pen"
+   },
+   {
+    "t": "خد قلم زميله من غير ما يقول.",
+    "p": "a boy taking a pen"
+   },
+   {
+    "t": "الزميل زعل.",
+    "p": "a sad classmate"
+   },
+   {
+    "t": "استأذن بعدها.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "عرف إن الاستلاف بأدب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "return-library-book-v7",
+  "title": "رجّع كتاب المكتبة",
+  "cat": "مدرسة",
+  "emoji": "📚",
+  "color": "#5d4037",
+  "moral": "الكتاب مش ملكك",
+  "chars": "a nine-year-old girl named Farida in a blue dress, in a library",
+  "pages": [
+   {
+    "t": "فريدة خدت كتاب.",
+    "p": "a library book"
+   },
+   {
+    "t": "فات الميعاد.",
+    "p": "a late book"
+   },
+   {
+    "t": "رجّعته.",
+    "p": "a returned book"
+   },
+   {
+    "t": "الأمين شكرها.",
+    "p": "a librarian smiling"
+   },
+   {
+    "t": "عرفت إن الكتاب مش ملكها.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-classmate-carry-v7",
+  "title": "ساعد زميلك",
+  "cat": "مدرسة",
+  "emoji": "🤝",
+  "color": "#00acc1",
+  "moral": "المساعدة بتخفف",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل عمر شايل كتب كتير.",
+    "p": "a classmate with books"
+   },
+   {
+    "t": "عمر شاله معاه.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "وصلوا الفصل.",
+    "p": "arriving in class"
+   },
+   {
+    "t": "الزميل شكره.",
+    "p": "a classmate thanking"
+   },
+   {
+    "t": "عرف إن المساعدة بتخفف.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

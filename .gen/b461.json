@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-changes-colour2",
+  "title": "المية بتغير اللون",
+  "cat": "علم",
+  "emoji": "🎨",
+  "color": "#0277bd",
+  "moral": "المية شفافة",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط مية في كوباية.",
+    "p": "water in a glass"
+   },
+   {
+    "t": "المية شفافة.",
+    "p": "clear water"
+   },
+   {
+    "t": "حط نقطة لون.",
+    "p": "a drop of colour"
+   },
+   {
+    "t": "المية اتلوّنت.",
+    "p": "coloured water"
+   },
+   {
+    "t": "عرف إن المية شفافة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-cup-pin2",
+  "title": "المغناطيس والكوباية",
+  "cat": "علم",
+  "emoji": "📌",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت دبوس في كوباية.",
+    "p": "a pin in a cup"
+   },
+   {
+    "t": "قرّبت مغناطيس من برّه.",
+    "p": "a magnet outside"
+   },
+   {
+    "t": "الدبوس اتحرك.",
+    "p": "the pin moved"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-shines-far2",
+  "title": "النور بيوصل بعيد",
+  "cat": "علم",
+  "emoji": "🔦",
+  "color": "#f9a825",
+  "moral": "النور بيمشي",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع كشاف.",
+    "p": "a torch on"
+   },
+   {
+    "t": "النور وصل للحيطة.",
+    "p": "light on a wall"
+   },
+   {
+    "t": "قرّب الكشاف، النور كبر.",
+    "p": "a bigger light"
+   },
+   {
+    "t": "بابا قال: «النور بيمشي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن النور بيوصل بعيد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-tap-table2",
+  "title": "الطق على الترابيزة",
+  "cat": "علم",
+  "emoji": "🪵",
+  "color": "#6d4c41",
+  "moral": "الاهتزاز بيتنقل",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة طقت على الترابيزة.",
+    "p": "knocking a table"
+   },
+   {
+    "t": "حسّت باهتزاز.",
+    "p": "vibration"
+   },
+   {
+    "t": "حطت إيدها على الطرف.",
+    "p": "hand on the edge"
+   },
+   {
+    "t": "حسّت بالاهتزاز أوضح.",
+    "p": "clearer vibration"
+   },
+   {
+    "t": "عرفت إن الاهتزاز بيتنقل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-roots2",
+  "title": "جذور النبات",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#33691e",
+  "moral": "الجذر بيمسك",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي شاف نبتة مقلوعة.",
+    "p": "an uprooted plant"
+   },
+   {
+    "t": "شافت جذورها.",
+    "p": "roots"
+   },
+   {
+    "t": "سأل: «الجذور دي إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بتمسك النبات وبتشرب»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الجذر بيمسك.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

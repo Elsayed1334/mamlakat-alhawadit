@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-guest5",
+  "title": "شيل طبق الضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الضيافة شغل الكل",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "الضيف خلّص.",
+    "p": "a guest finished"
+   },
+   {
+    "t": "هنا شالت طبقه.",
+    "p": "a girl clearing a plate"
+   },
+   {
+    "t": "الضيف شكرها.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "السفرة نضفت.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرفت إن الضيافة شغل الكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-cup3",
+  "title": "متاخدش كوباية صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#6a1b9a",
+  "moral": "الحاجة الشخصية لصاحبها",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد كوباية زميله.",
+    "p": "a cup taken"
+   },
+   {
+    "t": "زميله كان عطشان.",
+    "p": "a classmate thirsty"
+   },
+   {
+    "t": "رامي رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الحاجة الشخصية لصاحبها.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-knock5",
+  "title": "اعتذر لو دخلت من غير استئذان",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الاستئذان بيحترم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق دخل أوضة أخته.",
+    "p": "a boy entering"
+   },
+   {
+    "t": "أخته اتضايقت.",
+    "p": "a sister bothered"
+   },
+   {
+    "t": "طارق اعتذر.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "بقى يخبط الأول.",
+    "p": "a boy knocking"
+   },
+   {
+    "t": "عرف إن الاستئذان بيحترم.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-pen-brother3",
+  "title": "شارك قلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖊️",
+  "color": "#ef6c00",
+  "moral": "القلم بيتقسم",
+  "chars": "a nine-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "أخو سلمى مكانش عنده قلم.",
+    "p": "a brother without a pen"
+   },
+   {
+    "t": "سلمى قالت: «خد قلمي»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "كتب واجبه.",
+    "p": "a brother writing"
+   },
+   {
+    "t": "رجّع القلم.",
+    "p": "a pen returned"
+   },
+   {
+    "t": "عرفت إن القلم بيتقسم.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-neighbor6",
+  "title": "سلّم على جار صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيقرّب",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جارهم كان واقف.",
+    "p": "a neighbor standing"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد.",
+    "p": "a neighbor answering"
+   },
+   {
+    "t": "عرف إن السلام بيقرّب.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

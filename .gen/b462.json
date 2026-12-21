@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-electric-fan2",
+  "title": "متقرّبش من المروحة",
+  "cat": "أمان",
+  "emoji": "🌀",
+  "color": "#c62828",
+  "moral": "المروحة بتلف",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير قرّب من المروحة.",
+    "p": "a boy near a fan"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد.",
+    "p": "a boy stepping back"
+   },
+   {
+    "t": "المروحة لفت.",
+    "p": "a spinning fan"
+   },
+   {
+    "t": "عرف إن المروحة بتلف.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-soap-water2",
+  "title": "متجريش على أرضية مبلولة",
+  "cat": "أمان",
+  "emoji": "🧼",
+  "color": "#455a64",
+  "moral": "المبلول بيزحلق",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "الأرضية كانت مبلولة.",
+    "p": "a wet floor"
+   },
+   {
+    "t": "سلمى كانت بتجري.",
+    "p": "a girl running"
+   },
+   {
+    "t": "اتزحلقت.",
+    "p": "a slip"
+   },
+   {
+    "t": "مشت بهدوء.",
+    "p": "walking slowly"
+   },
+   {
+    "t": "عرفت إن المبلول بيزحلق.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-dust2",
+  "title": "غطي بقك من التراب",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التراب بيضر",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كان فيه تراب.",
+    "p": "dust"
+   },
+   {
+    "t": "طارق غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "مشى بسرعة.",
+    "p": "walking fast"
+   },
+   {
+    "t": "وصل نضيف.",
+    "p": "arriving clean"
+   },
+   {
+    "t": "عرف إن التراب بيضر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-slow2",
+  "title": "اشرب على مهلك",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الشرب بالراحة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شربت بسرعة.",
+    "p": "drinking fast"
+   },
+   {
+    "t": "حسّت بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "شربت على مهلها.",
+    "p": "drinking slowly"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن الشرب بالراحة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-many-chips2",
+  "title": "قلّل الشيبسي",
+  "cat": "صحة",
+  "emoji": "🍟",
+  "color": "#f9a825",
+  "moral": "الأكل المتوازن أحسن",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل شيبسي كل يوم.",
+    "p": "chips daily"
+   },
+   {
+    "t": "حس بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "قلّل وأكل فاكهة.",
+    "p": "fruit instead"
+   },
+   {
+    "t": "حس أحسن.",
+    "p": "feeling better"
+   },
+   {
+    "t": "عرف إن الأكل المتوازن أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

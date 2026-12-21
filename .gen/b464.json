@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-spoons-table2",
+  "title": "عد المعالق",
+  "cat": "تعليمي",
+  "emoji": "🥄",
+  "color": "#1565c0",
+  "moral": "العد قبل السفرة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتجهز السفرة.",
+    "p": "a mother setting the table"
+   },
+   {
+    "t": "نور عدّت اللي هيتغدوا.",
+    "p": "counting people"
+   },
+   {
+    "t": "حطّت نفس العدد معالق.",
+    "p": "spoons on a table"
+   },
+   {
+    "t": "السفرة جاهزة.",
+    "p": "a ready table"
+   },
+   {
+    "t": "عرفت إن العد قبل السفرة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-workshop2",
+  "title": "اقرا لافتة الورشة",
+  "cat": "تعليمي",
+  "emoji": "🔧",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على ورشة.",
+    "p": "looking for a workshop"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وسأل.",
+    "p": "asking inside"
+   },
+   {
+    "t": "لقى اللي عايزه.",
+    "p": "finding what he needs"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-bag2",
+  "title": "اكتب اسمك على شنطتك",
+  "cat": "تعليمي",
+  "emoji": "🎒",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الشنط اتلخبطت.",
+    "p": "mixed bags"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank bags"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف شنطته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-mother-read2",
+  "title": "اطلب من ماما تقرا معاك",
+  "cat": "تعليمي",
+  "emoji": "📖",
+  "color": "#6d4c41",
+  "moral": "القراية سوا أحلى",
+  "chars": "a ten-year-old girl named Menna in a red dress, at home",
+  "pages": [
+   {
+    "t": "منة كانت بتقرا.",
+    "p": "a girl reading"
+   },
+   {
+    "t": "طلبت من ماما تقرا معاها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "قرأوا مع بعض.",
+    "p": "reading together"
+   },
+   {
+    "t": "فهمت أكتر.",
+    "p": "understanding more"
+   },
+   {
+    "t": "عرفت إن القراية سوا أحلى.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-find-house2",
+  "title": "الشكل في البيت",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الأشكال حوالينا",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا سأل: «فين المربع؟»",
+    "p": "a father asking"
+   },
+   {
+    "t": "فادي لقى الشباك.",
+    "p": "a window"
+   },
+   {
+    "t": "سأل: «فين المستطيل؟»",
+    "p": "another question"
+   },
+   {
+    "t": "لقى الباب.",
+    "p": "a door"
+   },
+   {
+    "t": "عرف إن الأشكال حوالينا.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

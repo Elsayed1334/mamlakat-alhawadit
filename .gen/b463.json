@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-bag-mom3",
+  "title": "شيل شنطة ماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "👜",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "ماما كانت شايلة شنطة.",
+    "p": "a mother with a bag"
+   },
+   {
+    "t": "أمير شالها.",
+    "p": "a boy carrying it"
+   },
+   {
+    "t": "وصلوا البيت.",
+    "p": "home"
+   },
+   {
+    "t": "شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-ruler2b",
+  "title": "متاخدش مسطرة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📏",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت مسطرة زميلها.",
+    "p": "a ruler taken"
+   },
+   {
+    "t": "زميلها كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "سلمى رجّعتها واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-book2c",
+  "title": "اعتذر لو نسيت كتاب",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق خد كتاب صاحبه.",
+    "p": "a book borrowed"
+   },
+   {
+    "t": "نسي يرجّعه.",
+    "p": "a forgotten return"
+   },
+   {
+    "t": "اعتذر ورجّعه.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "صاحبه سامحه.",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرف إن الاعتذار بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-water-friend3",
+  "title": "شارك ميتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#ef6c00",
+  "moral": "القليل بيكفي",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي كان شايل مية.",
+    "p": "a boy with water"
+   },
+   {
+    "t": "صاحبه كان عطشان.",
+    "p": "a thirsty friend"
+   },
+   {
+    "t": "رامي قال: «اشرب»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "شرب وارتاح.",
+    "p": "a friend drinking"
+   },
+   {
+    "t": "عرف إن القليل بيكفي.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-sister5",
+  "title": "سلّم على أخت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخته فتحت.",
+    "p": "a sister opening"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "دخل بأدب.",
+    "p": "a boy entering politely"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

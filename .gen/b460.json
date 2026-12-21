@@ -1,0 +1,157 @@
+[
+ {
+  "id": "firefighter-helps2",
+  "title": "المطافي بتنقذ",
+  "cat": "مهن الناس",
+  "emoji": "🚒",
+  "color": "#c62828",
+  "moral": "النجدة بتيجي",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "كان فيه حريقة صغيرة.",
+    "p": "a small fire"
+   },
+   {
+    "t": "العربية جت.",
+    "p": "a fire truck"
+   },
+   {
+    "t": "المطافي طفّوا النار.",
+    "p": "putting out a fire"
+   },
+   {
+    "t": "الكل شكرهم.",
+    "p": "everyone thanking"
+   },
+   {
+    "t": "عرف إن النجدة بتيجي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "police-helps2",
+  "title": "الشرطي بيساعد",
+  "cat": "مهن الناس",
+  "emoji": "👮",
+  "color": "#1565c0",
+  "moral": "الحد بيساعد",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "طفل كان تايه.",
+    "p": "a lost child"
+   },
+   {
+    "t": "الشرطي ساعده.",
+    "p": "a police officer helping"
+   },
+   {
+    "t": "وصّله لأهله.",
+    "p": "reunited"
+   },
+   {
+    "t": "أهله شكروه.",
+    "p": "a family thanking"
+   },
+   {
+    "t": "عرفت إن الحد بيساعد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "farmer-animals2",
+  "title": "الفلاح بيراعي",
+  "cat": "مهن الناس",
+  "emoji": "🐐",
+  "color": "#558b2f",
+  "moral": "الرعاية شغل",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a village",
+  "pages": [
+   {
+    "t": "الفلاح كان بيراعي.",
+    "p": "a farmer tending"
+   },
+   {
+    "t": "سقى الزرع.",
+    "p": "watering plants"
+   },
+   {
+    "t": "غذّى الحيوانات.",
+    "p": "feeding animals"
+   },
+   {
+    "t": "الشغل خلص.",
+    "p": "work done"
+   },
+   {
+    "t": "عرف إن الرعاية شغل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "builder-builds2",
+  "title": "البنّا بيبني",
+  "cat": "مهن الناس",
+  "emoji": "🧱",
+  "color": "#a1887f",
+  "moral": "البناء بيحتاج صبر",
+  "chars": "a nine-year-old girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "البنّا كان بيبني.",
+    "p": "a builder working"
+   },
+   {
+    "t": "حط طوبة فوق طوبة.",
+    "p": "bricks stacked"
+   },
+   {
+    "t": "الحيطة طلعت.",
+    "p": "a wall"
+   },
+   {
+    "t": "سلمى شافت الشغل.",
+    "p": "a girl watching"
+   },
+   {
+    "t": "عرفت إن البناء بيحتاج صبر.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "fisherman-fishes2",
+  "title": "الصياد بيصطاد",
+  "cat": "مهن الناس",
+  "emoji": "🐟",
+  "color": "#0277bd",
+  "moral": "الصبر بيرزق",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, in a village",
+  "pages": [
+   {
+    "t": "الصياد رمى الشبكة.",
+    "p": "a fisherman casting"
+   },
+   {
+    "t": "استنى شوية.",
+    "p": "waiting"
+   },
+   {
+    "t": "طلّع سمك.",
+    "p": "fish caught"
+   },
+   {
+    "t": "فرح.",
+    "p": "happy"
+   },
+   {
+    "t": "عرف إن الصبر بيرزق.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

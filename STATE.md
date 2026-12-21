@@ -47,3 +47,21 @@ git add -A && git commit
 - Image quota for 21 Dec is exhausted (re-confirmed live 12:24): `daily image limit reached (210 per day)`.
 - Inventory now: 279 live; 936 stories have text+audio; 657 of them wait only on images (=3,285 images, ~16 days at 42/day). 1,748 written stories have no audio yet.
 - Next publish window: 00:10 Asia/Riyadh 22 Dec (wake wakeschedule-01MAAPGTE9ZZF270B9E9SXQCNA, prompt updated).
+
+## 22 Dec 2026 (00:10-00:57) — publish batch 1
+- Published 37 stories: 279 -> 316 in stories.js (live 311 at 00:56, 316 after CDN refresh ~00:03+10m).
+  - b46 remainder: hang-clothes, greet-neighbor, cover-food
+  - b47: clean-board, no-push-crowd, help-sis-dress, give-back-pen, quiet-test
+  - b48: plant-thirsty, seat-belt, spill-clean, donate-toys
+  - b49: dentist-check, grocery-list, kite-wind, clothes-tomorrow
+  - b50: helmet-first, electric-socket, comb-hair, set-table, friend-moves-away
+  - b51: blow-nose, wheelchair-friend, recycle-bottle, jacket-cold, feelings-talk
+  - b52: hot-kettle, barefoot-glass, balcony-safety, emergency-number, tell-teacher
+  - b53: shoes-at-door, wait-bus-stop, check-homework, ask-before-pet
+  - b54: wash-fruit, bed-wet-night
+- Image quota 210/day used up at 00:56 (confirmed live). Next reset: 23 Dec 00:00.
+- Partly imaged (waiting on images, do NOT publish): first-haircut (needs 4), neat-handwriting (2),
+  throw-tissue (1,3,4,5), noise-downstairs (2,3,5), shot-brave (all 5), share-bike (all 5).
+- Image generation notes: max 16 concurrent async jobs; ~15-20% fail with "timed out reading response"
+  and must be retried; a scene that fails twice should get a shorter prompt (~250 chars).
+- Writing stays stopped per Main 12:23. Texts b526-b531 in repo, not sent.

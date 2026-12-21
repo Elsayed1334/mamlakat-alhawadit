@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-cup-dad2",
+  "title": "قدّم كوباية لبابا",
+  "cat": "قيم وأخلاق",
+  "emoji": "☕",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old Egyptian boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا رجع من الشغل تعبان.",
+    "p": "a tired father"
+   },
+   {
+    "t": "أمير جابله كوباية شاي.",
+    "p": "a boy bringing tea"
+   },
+   {
+    "t": "بابا شكره.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "ارتاح شوية.",
+    "p": "resting"
+   },
+   {
+    "t": "عرف إن الخدمة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-book3",
+  "title": "متاخدش كتاب صاحبك من غير إذن",
+  "cat": "قيم وأخلاق",
+  "emoji": "📗",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل القراية",
+  "chars": "a nine-year-old boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد كتاب زميله.",
+    "p": "a book taken"
+   },
+   {
+    "t": "زميله كان بيقراه.",
+    "p": "a classmate reading"
+   },
+   {
+    "t": "طارق رجّعه واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل القراية.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-homework-bag2",
+  "title": "اعتذر لو نسيت واجبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📝",
+  "color": "#c62828",
+  "moral": "الصدق أحسن",
+  "chars": "a ten-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى نسيت واجبها.",
+    "p": "a forgotten homework"
+   },
+   {
+    "t": "قالت للمعلمة بصراحة.",
+    "p": "a girl admitting"
+   },
+   {
+    "t": "المعلمة قالت: «اعمليه»",
+    "p": "a teacher answering"
+   },
+   {
+    "t": "عملته في البيت.",
+    "p": "a girl working"
+   },
+   {
+    "t": "عرفت إن الصدق أحسن.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-sister2",
+  "title": "شارك لعبتك مع أختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي كان بيلعب لوحده.",
+    "p": "a boy playing alone"
+   },
+   {
+    "t": "أخته عايزة تلعب.",
+    "p": "a sister asking"
+   },
+   {
+    "t": "رامي قال: «تعالى»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two siblings playing"
+   },
+   {
+    "t": "عرف إن اللعب بيكبر.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-father3",
+  "title": "سلّم على والد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "والده كان قاعد.",
+    "p": "a father sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الوالد رحب بيه.",
+    "p": "a father welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

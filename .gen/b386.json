@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-stairs2",
+  "title": "عد درج السلم",
+  "cat": "تعليمي",
+  "emoji": "🪜",
+  "color": "#1565c0",
+  "moral": "العد بيسهّل",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتطلع السلم.",
+    "p": "a girl on stairs"
+   },
+   {
+    "t": "عدّت الدرج.",
+    "p": "counting steps"
+   },
+   {
+    "t": "لقيت ١٠ درجات.",
+    "p": "ten steps"
+   },
+   {
+    "t": "عرفت كام درجة فاضلة.",
+    "p": "a girl knowing"
+   },
+   {
+    "t": "عرفت إن العد بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-clinic2",
+  "title": "اقرا لافتة العيادة",
+  "cat": "تعليمي",
+  "emoji": "🏥",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على عيادة.",
+    "p": "looking for a clinic"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل في الميعاد.",
+    "p": "a boy on time"
+   },
+   {
+    "t": "شاف الدكتور.",
+    "p": "seeing a doctor"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-shoes2",
+  "title": "اكتب اسمك على جزمتك",
+  "cat": "تعليمي",
+  "emoji": "👟",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "الجزم اتلخبطت في المدرسة.",
+    "p": "mixed shoes"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank shoes"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف جزمته.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيمنع اللخبطة.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-teacher-help2",
+  "title": "اطلب مساعدة معلمك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "منة كانت مش عارفة تبدأ.",
+    "p": "a stuck girl"
+   },
+   {
+    "t": "طلبت من المعلم يساعدها.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "المعلم وراها خطوة خطوة.",
+    "p": "a teacher helping"
+   },
+   {
+    "t": "منة خلّصت.",
+    "p": "a girl finishing"
+   },
+   {
+    "t": "عرفت إن السؤال بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-colours-mix2",
+  "title": "خلط الألوان",
+  "cat": "تعليمي",
+  "emoji": "🎨",
+  "color": "#5e35b1",
+  "moral": "الخلط بيعمل لون جديد",
+  "chars": "a nine-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "بابا حط أزرق وأصفر.",
+    "p": "blue and yellow"
+   },
+   {
+    "t": "فادي خلطهم.",
+    "p": "mixing paint"
+   },
+   {
+    "t": "طلع أخضر.",
+    "p": "green paint"
+   },
+   {
+    "t": "جرّب أحمر وأصفر.",
+    "p": "red and yellow"
+   },
+   {
+    "t": "عرف إن الخلط بيعمل لون جديد.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

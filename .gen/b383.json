@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-sponge-absorb2",
+  "title": "السفنجة والمية",
+  "cat": "علم",
+  "emoji": "🧽",
+  "color": "#0277bd",
+  "moral": "السفنجة بتشرب",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط سفنجة في مية.",
+    "p": "a sponge in water"
+   },
+   {
+    "t": "السفنجة شربت.",
+    "p": "a wet sponge"
+   },
+   {
+    "t": "عصرها، المية نزلت.",
+    "p": "squeezing water"
+   },
+   {
+    "t": "بابا قال: «السفنجة فيها فراغات»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الفراغات بتمتص.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-clip-float2",
+  "title": "المشبك في المية",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتعدي من المية",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت مشبك في مية.",
+    "p": "a clip in water"
+   },
+   {
+    "t": "قرّبت مغناطيس.",
+    "p": "a magnet nearby"
+   },
+   {
+    "t": "المشبك اتحرك.",
+    "p": "a clip moving"
+   },
+   {
+    "t": "ماما قالت: «القوة بتعدي من المية»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتعدي من السوائل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-bottle-shadow2",
+  "title": "الزجاجة والظل",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#7b1fa2",
+  "moral": "الظل بيتغير",
+  "chars": "a ten-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت زجاجة قدام النور.",
+    "p": "a bottle in light"
+   },
+   {
+    "t": "الظل كان طويل.",
+    "p": "a long shadow"
+   },
+   {
+    "t": "بعدت الزجاجة، الظل طال أكتر.",
+    "p": "a longer shadow"
+   },
+   {
+    "t": "ماما قالت: «البعد بيطوّل الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيتغير بالمسافة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-bottle-tap-diff2",
+  "title": "زجاجتين مختلفتين",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#6d4c41",
+  "moral": "الحجم بيغيّر النغمة",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي طق على زجاجة كبيرة.",
+    "p": "a big bottle"
+   },
+   {
+    "t": "ثم على زجاجة صغيرة.",
+    "p": "a small bottle"
+   },
+   {
+    "t": "النغمة كانت مختلفة.",
+    "p": "different sounds"
+   },
+   {
+    "t": "بابا قال: «الحجم بيغيّر النغمة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الحجم بيأثر في الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-cup-hand2",
+  "title": "الإيد والكوباية",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#f9a825",
+  "moral": "الظل بيجمع الأشكال",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت إيدها قدام الكوباية.",
+    "p": "a hand near a glass"
+   },
+   {
+    "t": "الظل اتغير شكله.",
+    "p": "a changed shadow"
+   },
+   {
+    "t": "سألت: «الظل اتغير ليه؟»",
+    "p": "a girl watching"
+   },
+   {
+    "t": "ماما قالت: «الإيد منعت نور زيادة»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الظل بيتجمع.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

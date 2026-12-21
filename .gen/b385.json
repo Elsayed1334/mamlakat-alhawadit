@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-bring-blanket2",
+  "title": "هات بطانية لأخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#3949ab",
+  "moral": "الدفا بيتقسم",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "أخو هنا كان بردان.",
+    "p": "a cold brother"
+   },
+   {
+    "t": "هنا جابتله بطانية.",
+    "p": "a girl bringing a blanket"
+   },
+   {
+    "t": "أخوها دفا.",
+    "p": "a warm brother"
+   },
+   {
+    "t": "شكرها.",
+    "p": "a brother thanking"
+   },
+   {
+    "t": "عرفت إن الدفا بيتقسم.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-ruler2",
+  "title": "متاخدش مسطرة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📏",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد مسطرة زميله.",
+    "p": "a ruler taken"
+   },
+   {
+    "t": "زميله كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "رامي رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-sorry2",
+  "title": "اعتذر لو زعلت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "الاعتذار بيرجّع الود",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى زعلت أختها.",
+    "p": "a sister upset"
+   },
+   {
+    "t": "سلمى اعتذرت.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "أختها سامحتها.",
+    "p": "a sister forgiving"
+   },
+   {
+    "t": "رجعوا يلعبوا.",
+    "p": "playing together"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيرجّع الود.",
+    "p": "two sisters smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-book-cousin2",
+  "title": "شارك كتابك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#ef6c00",
+  "moral": "الكتاب بيتقري سوا",
+  "chars": "a nine-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيقرا.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "ولد عمه عايز يقرا.",
+    "p": "a cousin asking"
+   },
+   {
+    "t": "أمير قال: «خده»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "قرأه ورجّعه.",
+    "p": "a book returned"
+   },
+   {
+    "t": "عرف إن الكتاب بيتقري سوا.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-neighbor-morning3",
+  "title": "صبّح على جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏠",
+  "color": "#00897b",
+  "moral": "السلام بيعمل جيرة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "جاره كان واقف على الباب.",
+    "p": "a neighbor at a door"
+   },
+   {
+    "t": "طارق قال: «صباح الخير»",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجار رد.",
+    "p": "a neighbor answering"
+   },
+   {
+    "t": "بقوا أقرب.",
+    "p": "closer neighbors"
+   },
+   {
+    "t": "عرف إن السلام بيعمل جيرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

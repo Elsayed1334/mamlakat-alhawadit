@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-guest2",
+  "title": "شيل طبق الضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الضيافة شغل الكل",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "الضيف خلّص أكله.",
+    "p": "a guest finished"
+   },
+   {
+    "t": "أمير شال طبقه.",
+    "p": "a boy clearing a plate"
+   },
+   {
+    "t": "الضيف شكره.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "السفرة بقت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرف إن الضيافة شغل الكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-bag2",
+  "title": "متاخدش شنطة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🎒",
+  "color": "#6a1b9a",
+  "moral": "الحاجة بإذن",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت شنطة زميلها.",
+    "p": "a bag taken"
+   },
+   {
+    "t": "زميلها كان محتاجها.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "سلمى رجّعتها واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الحاجة بإذن.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-answer2",
+  "title": "اعتذر لو نسيت ترد",
+  "cat": "قيم وأخلاق",
+  "emoji": "💬",
+  "color": "#c62828",
+  "moral": "الرد بيحترم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد سأل طارق سؤال.",
+    "p": "someone asking"
+   },
+   {
+    "t": "طارق نسي يرد.",
+    "p": "a forgotten reply"
+   },
+   {
+    "t": "رجع وقال: «آسف، نسيت أرد»",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "رد عليه.",
+    "p": "a reply given"
+   },
+   {
+    "t": "عرف إن الرد بيحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-water-neighbor2",
+  "title": "شارك ميتك مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚰",
+  "color": "#ef6c00",
+  "moral": "القليل بيكفي",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي كان شايل مية.",
+    "p": "a boy with water"
+   },
+   {
+    "t": "جاره كان عطشان.",
+    "p": "a thirsty neighbor"
+   },
+   {
+    "t": "رامي قال: «اشرب»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "شرب وارتاح.",
+    "p": "a neighbor drinking"
+   },
+   {
+    "t": "عرف إن القليل بيكفي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-sister3",
+  "title": "سلّم على أخت صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👧",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أخته فتحت الباب.",
+    "p": "a sister at the door"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "دخل بأدب.",
+    "p": "a boy entering politely"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

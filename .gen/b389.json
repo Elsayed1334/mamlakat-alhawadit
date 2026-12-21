@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-ice-cold2",
+  "title": "التلج والمية",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "التلج بيبرد المية",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "نادر حط تلج في مية.",
+    "p": "ice in water"
+   },
+   {
+    "t": "المية بردت.",
+    "p": "colder water"
+   },
+   {
+    "t": "سأل: «المية بردت ليه؟»",
+    "p": "a boy watching"
+   },
+   {
+    "t": "بابا قال: «التلج بيسحب الحرارة»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن التلج بيبرد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-coin-slide2",
+  "title": "العملة والمغناطيس",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#1565c0",
+  "moral": "الجذب بيحرك",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية حطت عملة على ورق.",
+    "p": "a coin on paper"
+   },
+   {
+    "t": "قرّبت مغناطيس من تحت.",
+    "p": "a magnet below"
+   },
+   {
+    "t": "العملة اتحركت.",
+    "p": "a coin moving"
+   },
+   {
+    "t": "ماما قالت: «الجذب بيعدي من الورق»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتحرك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-torch-plastic-bottle2",
+  "title": "البلاستيك الشفاف",
+  "cat": "علم",
+  "emoji": "🍾",
+  "color": "#7b1fa2",
+  "moral": "الشفاف بيعدّي",
+  "chars": "a ten-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة حطت بلاستيك شفاف قدام النور.",
+    "p": "clear plastic"
+   },
+   {
+    "t": "النور عدى.",
+    "p": "light passing"
+   },
+   {
+    "t": "حطت بلاستيك غامق.",
+    "p": "dark plastic"
+   },
+   {
+    "t": "النور اتمنع.",
+    "p": "light blocked"
+   },
+   {
+    "t": "عرفت إن الشفاف بيعدّي النور.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-fork-table2",
+  "title": "الشوكة والترابيزة",
+  "cat": "علم",
+  "emoji": "🍴",
+  "color": "#6d4c41",
+  "moral": "المعدن بينقل الصوت",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف حط شوكة على الترابيزة.",
+    "p": "a fork on a table"
+   },
+   {
+    "t": "حط ودنه على الترابيزة وطق.",
+    "p": "ear on the table"
+   },
+   {
+    "t": "سمع الصوت أوضح.",
+    "p": "a clearer sound"
+   },
+   {
+    "t": "بابا قال: «الخشب بينقل الاهتزاز»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن المواد بتنقل الصوت.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "shadow-toy-two2",
+  "title": "لعبتين وظلين",
+  "cat": "علم",
+  "emoji": "🧸",
+  "color": "#f9a825",
+  "moral": "كل جسم ليه ظله",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "رنا حطت لعبتين قدام النور.",
+    "p": "two toys"
+   },
+   {
+    "t": "شافت ظلين.",
+    "p": "two shadows"
+   },
+   {
+    "t": "قرّبت لعبة، ظلها كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "ماما قالت: «القرب بيكبّر الظل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن كل جسم ليه ظله.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

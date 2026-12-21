@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-spoons-food2",
+  "title": "عد المعالق",
+  "cat": "تعليمي",
+  "emoji": "🥄",
+  "color": "#1565c0",
+  "moral": "العد قبل التقديم",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتقدّم أكل.",
+    "p": "a mother serving"
+   },
+   {
+    "t": "نور عدّت اللي هيتغدوا.",
+    "p": "counting people"
+   },
+   {
+    "t": "حطّت نفس العدد معالق.",
+    "p": "spoons on a table"
+   },
+   {
+    "t": "قدّموا للكل.",
+    "p": "serving everyone"
+   },
+   {
+    "t": "عرفت إن العد قبل التقديم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-library2",
+  "title": "اقرا لافتة المكتبة",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على مكتبة.",
+    "p": "looking for a library"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل واختار كتاب.",
+    "p": "a boy with a book"
+   },
+   {
+    "t": "رجع يقرا.",
+    "p": "a boy reading"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-book-bag3",
+  "title": "اكتب اسمك على كتبك",
+  "cat": "تعليمي",
+  "emoji": "📗",
+  "color": "#ef6c00",
+  "moral": "الاسم بيمنع اللخبطة",
+  "chars": "a nine-year-old girl named Menna in a red dress, at school",
+  "pages": [
+   {
+    "t": "كتب منة اتلخبطت.",
+    "p": "mixed books"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank covers"
+   },
+   {
+    "t": "منة كتبت اسمها.",
+    "p": "a girl writing"
+   },
+   {
+    "t": "بقيت تعرف كتبها.",
+    "p": "a girl smiling"
+   },
+   {
+    "t": "عرفت إن الاسم بيمنع اللخبطة.",
+    "p": "a girl at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-neighbor-directions2",
+  "title": "اسأل جارك على الطريق",
+  "cat": "تعليمي",
+  "emoji": "🏠",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "فادي كان تايه.",
+    "p": "a lost boy"
+   },
+   {
+    "t": "سأل جاره.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "الجار وراه الطريق.",
+    "p": "a neighbor pointing"
+   },
+   {
+    "t": "فادي وصل.",
+    "p": "a boy arriving"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-draw-triangle2",
+  "title": "ارسم مثلث",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الرسم بيثبت",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما طلبت مثلث.",
+    "p": "a mother asking"
+   },
+   {
+    "t": "رنا رسمت ٣ خطوط.",
+    "p": "three lines"
+   },
+   {
+    "t": "طلع مثلث.",
+    "p": "a triangle"
+   },
+   {
+    "t": "رسمت واحد تاني.",
+    "p": "another triangle"
+   },
+   {
+    "t": "عرفت إن الرسم بيثبت.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-boiling2",
+  "title": "متبلاش الحلة السخنة",
+  "cat": "أمان",
+  "emoji": "🍲",
+  "color": "#c62828",
+  "moral": "الحلة السخنة بتحرق",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الحلة كانت على النار.",
+    "p": "a pot on the stove"
+   },
+   {
+    "t": "أمير كان هيلمسها.",
+    "p": "a boy reaching"
+   },
+   {
+    "t": "ماما ندهت عليه.",
+    "p": "a mother calling"
+   },
+   {
+    "t": "أمير بعد إيده.",
+    "p": "a boy pulling back"
+   },
+   {
+    "t": "عرف إن الحلة السخنة بتحرق.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-matches2",
+  "title": "متلعبش بالكبريت",
+  "cat": "أمان",
+  "emoji": "🔥",
+  "color": "#455a64",
+  "moral": "الكبريت خطر",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى لقيت كبريت.",
+    "p": "matches"
+   },
+   {
+    "t": "كانت هتولّع واحدة.",
+    "p": "a girl reaching"
+   },
+   {
+    "t": "ماما شافته وخدته.",
+    "p": "a mother taking it"
+   },
+   {
+    "t": "شرحتلها الخطر.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الكبريت خطر.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-food-dish2",
+  "title": "غطي طبقك بطبق",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأكل كان مكشوف.",
+    "p": "uncovered food"
+   },
+   {
+    "t": "طارق غطاه بطبق.",
+    "p": "a plate cover"
+   },
+   {
+    "t": "الأكل فضل نضيف.",
+    "p": "clean food"
+   },
+   {
+    "t": "أكل وهو مطمن.",
+    "p": "eating safely"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-heat2",
+  "title": "اشرب مية في الحر",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "المية بتمنع الدوخة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a street",
+  "pages": [
+   {
+    "t": "نور كانت في الشمس.",
+    "p": "a girl in the sun"
+   },
+   {
+    "t": "حسّت بدوخة.",
+    "p": "dizzy"
+   },
+   {
+    "t": "شربت مية وقعدت في الظل.",
+    "p": "water and shade"
+   },
+   {
+    "t": "حسّت أحسن.",
+    "p": "feeling better"
+   },
+   {
+    "t": "عرفت إن المية بتمنع الدوخة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-standing2",
+  "title": "متاكلش وانت واقف",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الأكل بهدوء",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بياكل واقف.",
+    "p": "eating standing"
+   },
+   {
+    "t": "حس بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "ماما قالت: «اقعد كل»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "قعد وأكل مرتاح.",
+    "p": "eating comfortably"
+   },
+   {
+    "t": "عرف إن الأكل بهدوء أحسن.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

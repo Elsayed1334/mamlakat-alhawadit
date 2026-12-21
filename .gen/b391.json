@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-mom2",
+  "title": "شيل طبق لماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بتشيل أطباق.",
+    "p": "a mother carrying plates"
+   },
+   {
+    "t": "هنا شالت معاها.",
+    "p": "a girl helping"
+   },
+   {
+    "t": "السفرة بقت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "ماما شكرتها.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرفت إن الخدمة بتفرح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-folder2",
+  "title": "متاخدش فايل صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📁",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد فايل زميله.",
+    "p": "a folder taken"
+   },
+   {
+    "t": "زميله كان محتاجه.",
+    "p": "a classmate needing it"
+   },
+   {
+    "t": "رامي رجّعه واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-book2b",
+  "title": "اعتذر لو نسيت كتاب صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📕",
+  "color": "#c62828",
+  "moral": "الاعتذار بيعوّض",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى خدت كتاب صاحبتها.",
+    "p": "a book borrowed"
+   },
+   {
+    "t": "نسيت ترجّعه.",
+    "p": "a forgotten return"
+   },
+   {
+    "t": "اعتذرت ورجّعته.",
+    "p": "a girl apologizing"
+   },
+   {
+    "t": "صاحبتها سامحتها.",
+    "p": "a friend forgiving"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيعوّض.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-juice-neighbor2",
+  "title": "شارك العصير مع جارك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧃",
+  "color": "#ef6c00",
+  "moral": "القليل بيتقسم",
+  "chars": "a nine-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير كان بيشرب عصير.",
+    "p": "drinking juice"
+   },
+   {
+    "t": "جاره كان عطشان.",
+    "p": "a thirsty neighbor"
+   },
+   {
+    "t": "أمير قال: «خد نصه»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "شربوا الاتنين.",
+    "p": "both drinking"
+   },
+   {
+    "t": "عرف إن القليل بيتقسم.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-grandpa2",
+  "title": "سلّم على جد صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👴",
+  "color": "#00897b",
+  "moral": "السلام بيحترم الكبير",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جده كان قاعد.",
+    "p": "a grandfather sitting"
+   },
+   {
+    "t": "طارق سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجدة دعيتله.",
+    "p": "a grandfather smiling"
+   },
+   {
+    "t": "عرف إن السلام بيحترم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-open-door-guest2",
+  "title": "افتح الباب للضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚪",
+  "color": "#3949ab",
+  "moral": "الضيافة بتبدأ بالباب",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد خبط على الباب.",
+    "p": "a knock"
+   },
+   {
+    "t": "أمير فتح.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "الضيف دخل.",
+    "p": "a guest entering"
+   },
+   {
+    "t": "رحب بيه.",
+    "p": "a boy welcoming"
+   },
+   {
+    "t": "عرف إن الضيافة بتبدأ بالباب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-cup2",
+  "title": "متاخدش كوباية صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#6a1b9a",
+  "moral": "الحاجة الشخصية لصاحبها",
+  "chars": "a nine-year-old boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد كوباية زميله.",
+    "p": "a cup taken"
+   },
+   {
+    "t": "زميله كان عطشان.",
+    "p": "a classmate thirsty"
+   },
+   {
+    "t": "طارق رجّعها واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الحاجة الشخصية لصاحبها.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-thanks2b",
+  "title": "اعتذر لو نسيت تشكر حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙏",
+  "color": "#c62828",
+  "moral": "الشكر بيتقال",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "حد ساعد سلمى.",
+    "p": "someone helping"
+   },
+   {
+    "t": "نسيت تشكره.",
+    "p": "a forgotten thanks"
+   },
+   {
+    "t": "رجعت وقالت: «شكراً»",
+    "p": "a girl thanking"
+   },
+   {
+    "t": "اللي ساعدها فرح.",
+    "p": "a helper happy"
+   },
+   {
+    "t": "عرفت إن الشكر بيتقال.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-blanket-brother2",
+  "title": "شارك البطانية",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#ef6c00",
+  "moral": "الدفا بيتقسم",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "رامي وأخوه كانوا باردين.",
+    "p": "two cold brothers"
+   },
+   {
+    "t": "بطانية واحدة.",
+    "p": "one blanket"
+   },
+   {
+    "t": "رامي قال: «تعالى تحت»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "دفوا الاتنين.",
+    "p": "both warm"
+   },
+   {
+    "t": "عرف إن الدفا بيتقسم.",
+    "p": "two brothers smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-teacher-morning3",
+  "title": "صبّح على معلمك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨‍🏫",
+  "color": "#00897b",
+  "moral": "السلام بيحترم",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at school",
+  "pages": [
+   {
+    "t": "أمير دخل الفصل.",
+    "p": "a boy entering a class"
+   },
+   {
+    "t": "قال: «صباح الخير يا أستاذ»",
+    "p": "a boy greeting a teacher"
+   },
+   {
+    "t": "المعلم رد.",
+    "p": "a teacher answering"
+   },
+   {
+    "t": "بدأ الدرس.",
+    "p": "a lesson starting"
+   },
+   {
+    "t": "عرف إن السلام بيحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-basket2",
+  "title": "شيل السلة عن ماما",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧺",
+  "color": "#3949ab",
+  "moral": "الشيل بيريّح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "ماما كانت شايلة سلة غسيل.",
+    "p": "a mother with a basket"
+   },
+   {
+    "t": "أمير شالها معاها.",
+    "p": "a boy helping"
+   },
+   {
+    "t": "حطوها في مكانها.",
+    "p": "a basket in place"
+   },
+   {
+    "t": "ماما شكرته.",
+    "p": "a mother thanking"
+   },
+   {
+    "t": "عرف إن الشيل بيريّح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-notebook2",
+  "title": "متاخدش كشكول صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت كشكول زميلها.",
+    "p": "a notebook taken"
+   },
+   {
+    "t": "زميله كان بيكتب فيه.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "سلمى رجّعته واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-umbrella2",
+  "title": "اعتذر لو نسيت ترجّع حاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#c62828",
+  "moral": "الرجوع بيعوّض",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "طارق خد شمسية زميله.",
+    "p": "an umbrella borrowed"
+   },
+   {
+    "t": "نسي يرجّعها.",
+    "p": "a forgotten return"
+   },
+   {
+    "t": "اعتذر ورجّعها.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "زميله سامحه.",
+    "p": "a classmate forgiving"
+   },
+   {
+    "t": "عرف إن الرجوع بيعوّض.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-glue-class2",
+  "title": "شارك صمغك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧴",
+  "color": "#ef6c00",
+  "moral": "الحاجة بتنفع",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "زميل رامي كان من غير صمغ.",
+    "p": "a classmate without glue"
+   },
+   {
+    "t": "رامي قال: «خد صمغي»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "لزق شغله.",
+    "p": "a classmate gluing"
+   },
+   {
+    "t": "رجّع الصمغ.",
+    "p": "glue returned"
+   },
+   {
+    "t": "عرف إن الحاجة بتنفع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-uncle3",
+  "title": "سلّم على عم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👨",
+  "color": "#00897b",
+  "moral": "السلام بيفتح البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "عمه كان قاعد.",
+    "p": "an uncle sitting"
+   },
+   {
+    "t": "أمير سلّم عليه.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "العم رحب بيه.",
+    "p": "an uncle welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيفتح البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

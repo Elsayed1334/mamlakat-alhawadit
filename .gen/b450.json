@@ -1,0 +1,157 @@
+[
+ {
+  "id": "dont-touch-hot-tea2",
+  "title": "متبلاش الشاي السخن",
+  "cat": "أمان",
+  "emoji": "☕",
+  "color": "#c62828",
+  "moral": "السخن بيلسع",
+  "chars": "a nine-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "الشاي كان سخن.",
+    "p": "hot tea"
+   },
+   {
+    "t": "أمير كان هيشربه بسرعة.",
+    "p": "a boy in a hurry"
+   },
+   {
+    "t": "ماما قالت: «استنى»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "استنى وشرب بأمان.",
+    "p": "waiting"
+   },
+   {
+    "t": "عرف إن السخن بيلسع.",
+    "p": "a boy smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-with-bag2",
+  "title": "متلعبش بالكيس على راسك",
+  "cat": "أمان",
+  "emoji": "🛍️",
+  "color": "#455a64",
+  "moral": "الكيس خطر",
+  "chars": "a ten-year-old girl named Salma in a green dress, at home",
+  "pages": [
+   {
+    "t": "سلمى حطت كيس على راسها.",
+    "p": "a bag over the head"
+   },
+   {
+    "t": "ماما شالته بسرعة.",
+    "p": "a mother removing it"
+   },
+   {
+    "t": "ماما شرحت الخطر.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "سلمى سابت الأكياس.",
+    "p": "a girl leaving the bags"
+   },
+   {
+    "t": "عرفت إن الكيس خطر.",
+    "p": "a girl smiling safely"
+   }
+  ]
+ },
+ {
+  "id": "cover-mouth-sick2",
+  "title": "غطي بقك لو تعبان",
+  "cat": "صحة",
+  "emoji": "😷",
+  "color": "#6a1b9a",
+  "moral": "التغطية بتحمي غيرك",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "طارق كان تعبان.",
+    "p": "a sick boy"
+   },
+   {
+    "t": "غطى بقّه.",
+    "p": "covering his mouth"
+   },
+   {
+    "t": "بعد عن أخوه.",
+    "p": "staying away from his brother"
+   },
+   {
+    "t": "أخوه ممرضش.",
+    "p": "his brother stayed well"
+   },
+   {
+    "t": "عرف إن التغطية بتحمي غيرك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-little-sips2",
+  "title": "اشرب على رشفات",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0277bd",
+  "moral": "الشرب بالراحة",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "نور شربت مية كتير مرة واحدة.",
+    "p": "drinking too fast"
+   },
+   {
+    "t": "حسّت بتقل.",
+    "p": "feeling heavy"
+   },
+   {
+    "t": "شربت على رشفات.",
+    "p": "sipping"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "comfortable"
+   },
+   {
+    "t": "عرفت إن الشرب بالراحة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-eat-sweets-night2",
+  "title": "متاكلش حلويات بالليل",
+  "cat": "صحة",
+  "emoji": "🍬",
+  "color": "#f9a825",
+  "moral": "الليل للراحة",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير أكل حلويات بالليل.",
+    "p": "sweets at night"
+   },
+   {
+    "t": "مكانش قادر ينام.",
+    "p": "sleepless"
+   },
+   {
+    "t": "قلّل الحلويات.",
+    "p": "fewer sweets"
+   },
+   {
+    "t": "نام كويس.",
+    "p": "sleeping well"
+   },
+   {
+    "t": "عرف إن الليل للراحة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

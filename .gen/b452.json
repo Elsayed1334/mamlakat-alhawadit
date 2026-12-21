@@ -1,0 +1,157 @@
+[
+ {
+  "id": "learn-count-pillows2",
+  "title": "عد المخدات",
+  "cat": "تعليمي",
+  "emoji": "🛏️",
+  "color": "#1565c0",
+  "moral": "العد بيرتب",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "ماما كانت بترتب الأوضة.",
+    "p": "a mother tidying"
+   },
+   {
+    "t": "نور عدّت المخدات.",
+    "p": "counting pillows"
+   },
+   {
+    "t": "لقيت ٥ مخدات.",
+    "p": "five pillows"
+   },
+   {
+    "t": "رتبتهم.",
+    "p": "arranging them"
+   },
+   {
+    "t": "عرفت إن العد بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "read-sign-garage2",
+  "title": "اقرا لافتة الورشة",
+  "cat": "تعليمي",
+  "emoji": "🔧",
+  "color": "#00897b",
+  "moral": "القراية بتوصلك",
+  "chars": "a ten-year-old boy named Amir in a green t-shirt, in a street",
+  "pages": [
+   {
+    "t": "أمير كان بيدور على ورشة.",
+    "p": "looking for a workshop"
+   },
+   {
+    "t": "قرأ اللافتة.",
+    "p": "reading a sign"
+   },
+   {
+    "t": "دخل وسأل.",
+    "p": "asking inside"
+   },
+   {
+    "t": "لقى اللي عايزه.",
+    "p": "finding what he needs"
+   },
+   {
+    "t": "عرف إن القراية بتوصلك.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "write-name-books4",
+  "title": "اكتب اسمك على كتبك",
+  "cat": "تعليمي",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "الاسم بيميّز",
+  "chars": "a nine-year-old boy named Tarek in an orange t-shirt, at school",
+  "pages": [
+   {
+    "t": "كتب الفصل اتلخبطت.",
+    "p": "mixed books"
+   },
+   {
+    "t": "مكانش فيه أسماء.",
+    "p": "blank covers"
+   },
+   {
+    "t": "طارق كتب اسمه.",
+    "p": "a boy writing"
+   },
+   {
+    "t": "بقى يعرف كتبه.",
+    "p": "a boy smiling"
+   },
+   {
+    "t": "عرف إن الاسم بيميّز.",
+    "p": "a boy at school"
+   }
+  ]
+ },
+ {
+  "id": "ask-brother-help3",
+  "title": "اطلب مساعدة أخوك",
+  "cat": "تعليمي",
+  "emoji": "🙋",
+  "color": "#6d4c41",
+  "moral": "السؤال بيسهّل",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي كان بيعمل واجب صعب.",
+    "p": "hard homework"
+   },
+   {
+    "t": "طلب مساعدة أخوه.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "أخوه شرحله.",
+    "p": "a brother explaining"
+   },
+   {
+    "t": "فادي حلّه.",
+    "p": "a boy finishing"
+   },
+   {
+    "t": "عرف إن السؤال بيسهّل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "learn-shapes-match2b",
+  "title": "وصّل الشكل",
+  "cat": "تعليمي",
+  "emoji": "🔺",
+  "color": "#5e35b1",
+  "moral": "الوصل بيرتب",
+  "chars": "a nine-year-old girl named Rana in a purple dress, at home",
+  "pages": [
+   {
+    "t": "ماما رسمت أشكال.",
+    "p": "shapes drawn"
+   },
+   {
+    "t": "رنا وصلت الدايرة بالطبق.",
+    "p": "a circle and a plate"
+   },
+   {
+    "t": "وصلت المربع بالشباك.",
+    "p": "a square and a window"
+   },
+   {
+    "t": "خلصت كل الوصل.",
+    "p": "a finished sheet"
+   },
+   {
+    "t": "عرفت إن الوصل بيرتب.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

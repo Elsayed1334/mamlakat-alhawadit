@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-sister3",
+  "title": "شيل طبق لأختك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الخدمة بتفرح",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أخته كانت شايلة طبق.",
+    "p": "a sister with a plate"
+   },
+   {
+    "t": "أمير فتحلها الباب.",
+    "p": "a boy opening a door"
+   },
+   {
+    "t": "حطّت الطبق.",
+    "p": "a plate put down"
+   },
+   {
+    "t": "شكرته.",
+    "p": "a sister thanking"
+   },
+   {
+    "t": "عرف إن الخدمة بتفرح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-notebook3",
+  "title": "متاخدش كشكول صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, at school",
+  "pages": [
+   {
+    "t": "رامي خد كشكول زميله.",
+    "p": "a notebook taken"
+   },
+   {
+    "t": "زميله كان بيكتب.",
+    "p": "a classmate writing"
+   },
+   {
+    "t": "رامي رجّعه واستأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "زميله وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرف إن الإذن قبل الخد.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-lunch2",
+  "title": "اعتذر لو نسيت غداك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍱",
+  "color": "#c62828",
+  "moral": "الصدق أحسن",
+  "chars": "a ten-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى نسيت غداها.",
+    "p": "a forgotten lunch"
+   },
+   {
+    "t": "قالت لصاحبتها.",
+    "p": "a girl admitting"
+   },
+   {
+    "t": "صاحبتها شاركتها.",
+    "p": "a friend sharing"
+   },
+   {
+    "t": "أكلوا مع بعض.",
+    "p": "eating together"
+   },
+   {
+    "t": "عرفت إن الصدق أحسن.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-toy-brother2",
+  "title": "شارك لعبتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧸",
+  "color": "#ef6c00",
+  "moral": "اللعب بيكبر",
+  "chars": "a nine-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "هنا كانت بتلعب.",
+    "p": "a girl playing"
+   },
+   {
+    "t": "أخوها عايز يلعب.",
+    "p": "a brother asking"
+   },
+   {
+    "t": "هنا قالت: «تعالى»",
+    "p": "a girl sharing"
+   },
+   {
+    "t": "لعبوا مع بعض.",
+    "p": "two siblings playing"
+   },
+   {
+    "t": "عرفت إن اللعب بيكبر.",
+    "p": "two siblings smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-mother5",
+  "title": "سلّم على أم صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👩",
+  "color": "#00897b",
+  "moral": "السلام بيحترم البيت",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "أمه فتحت.",
+    "p": "a mother opening"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الأم رحبت بيه.",
+    "p": "a mother welcoming"
+   },
+   {
+    "t": "عرف إن السلام بيحترم البيت.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

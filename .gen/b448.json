@@ -1,0 +1,157 @@
+[
+ {
+  "id": "carpenter-fixes2",
+  "title": "النجار بيصلّح",
+  "cat": "مهن الناس",
+  "emoji": "🔨",
+  "color": "#795548",
+  "moral": "الإصلاح بيوفّر",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "كرسي البيت اتكسر.",
+    "p": "a broken chair"
+   },
+   {
+    "t": "النجار صلّحه.",
+    "p": "a carpenter fixing"
+   },
+   {
+    "t": "الكرسي رجع قوي.",
+    "p": "a strong chair"
+   },
+   {
+    "t": "أمير قعد عليه.",
+    "p": "a boy sitting"
+   },
+   {
+    "t": "عرف إن الإصلاح بيوفّر.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "tailor-sews2",
+  "title": "الخياط بيخيط",
+  "cat": "مهن الناس",
+  "emoji": "🧵",
+  "color": "#c2185b",
+  "moral": "الشغل بالإيد",
+  "chars": "a nine-year-old girl named Nour in a pink dress, at home",
+  "pages": [
+   {
+    "t": "هدوم نور اتقطعت.",
+    "p": "torn clothes"
+   },
+   {
+    "t": "الخياط خاطها.",
+    "p": "a tailor sewing"
+   },
+   {
+    "t": "بقت زي الجديدة.",
+    "p": "like new"
+   },
+   {
+    "t": "نور فرحت.",
+    "p": "happy"
+   },
+   {
+    "t": "عرفت إن الشغل بالإيد.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plumber-fixes2",
+  "title": "السباك بيصلّح",
+  "cat": "مهن الناس",
+  "emoji": "🔧",
+  "color": "#0277bd",
+  "moral": "كل شغل محتاج خبرة",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الحنفية كانت بتنقط.",
+    "p": "a leaking tap"
+   },
+   {
+    "t": "السباك صلّحها.",
+    "p": "a plumber fixing"
+   },
+   {
+    "t": "المية وقفت.",
+    "p": "the leak stopped"
+   },
+   {
+    "t": "بابا شكره.",
+    "p": "a father thanking"
+   },
+   {
+    "t": "عرف إن كل شغل محتاج خبرة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cleaner-street2",
+  "title": "عامل النضافة",
+  "cat": "مهن الناس",
+  "emoji": "🧹",
+  "color": "#00897b",
+  "moral": "النضافة شغل محترم",
+  "chars": "a nine-year-old girl named Salma in a green dress, in a street",
+  "pages": [
+   {
+    "t": "عامل النضافة كان بينضف.",
+    "p": "a street cleaner"
+   },
+   {
+    "t": "الشارع بقى نضيف.",
+    "p": "a clean street"
+   },
+   {
+    "t": "سلمى شكرته.",
+    "p": "a girl thanking"
+   },
+   {
+    "t": "العامل ابتسم.",
+    "p": "a cleaner smiling"
+   },
+   {
+    "t": "عرفت إن النضافة شغل محترم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "guard-helps2",
+  "title": "الحارس بيساعد",
+  "cat": "مهن الناس",
+  "emoji": "🏢",
+  "color": "#455a64",
+  "moral": "كل شغل ليه قيمة",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير نسى مفتاحه.",
+    "p": "a forgotten key"
+   },
+   {
+    "t": "الحارس ساعده.",
+    "p": "a guard helping"
+   },
+   {
+    "t": "أمير دخل بيته.",
+    "p": "a boy home"
+   },
+   {
+    "t": "شكر الحارس.",
+    "p": "a boy thanking"
+   },
+   {
+    "t": "عرف إن كل شغل ليه قيمة.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "water-absorbs-cloth2",
+  "title": "القماش بيمتص",
+  "cat": "علم",
+  "emoji": "🧻",
+  "color": "#0277bd",
+  "moral": "المواد مختلفة",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "نادر حط مية على قماش.",
+    "p": "water on cloth"
+   },
+   {
+    "t": "القماش شربها.",
+    "p": "the cloth absorbed it"
+   },
+   {
+    "t": "حط مية على بلاستيك.",
+    "p": "water on plastic"
+   },
+   {
+    "t": "فضلت مكانها.",
+    "p": "water stayed"
+   },
+   {
+    "t": "عرف إن المواد مختلفة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "magnet-holds-clip2",
+  "title": "المغناطيس بيمسك",
+  "cat": "علم",
+  "emoji": "📎",
+  "color": "#1565c0",
+  "moral": "القوة بتمسك",
+  "chars": "a nine-year-old girl named Aya in a red dress, at home",
+  "pages": [
+   {
+    "t": "آية قرّبت مغناطيس من مشبك.",
+    "p": "a magnet and a clip"
+   },
+   {
+    "t": "المشبك التصق.",
+    "p": "the clip stuck"
+   },
+   {
+    "t": "هزّت المغناطيس، فضل ملزوق.",
+    "p": "shaking it"
+   },
+   {
+    "t": "ماما قالت: «القوة بتمسك»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن القوة بتمسك.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "light-blocked-hand2",
+  "title": "الإيد بتمنع النور",
+  "cat": "علم",
+  "emoji": "✋",
+  "color": "#f9a825",
+  "moral": "الظل بيتكوّن",
+  "chars": "a ten-year-old boy named Sherif in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "شريف ولّع كشاف على الحيطة.",
+    "p": "a torch on a wall"
+   },
+   {
+    "t": "حط إيده قدامه.",
+    "p": "a hand in front"
+   },
+   {
+    "t": "الظل ظهر.",
+    "p": "a shadow"
+   },
+   {
+    "t": "بابا قال: «الإيد بتمنع النور»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الظل بيتكوّن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "sound-box-string2",
+  "title": "الصوت والخيط",
+  "cat": "علم",
+  "emoji": "🧶",
+  "color": "#6d4c41",
+  "moral": "الخيط بينقل",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "منة وصلت علبة بخيط.",
+    "p": "a box and a string"
+   },
+   {
+    "t": "طق على العلبة.",
+    "p": "tapping the box"
+   },
+   {
+    "t": "سمعت الصوت من الخيط.",
+    "p": "sound through a string"
+   },
+   {
+    "t": "ماما قالت: «الخيط بينقل الاهتزاز»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الخيط بينقل الصوت.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "plant-shadow-grows2",
+  "title": "ظل النبات",
+  "cat": "علم",
+  "emoji": "🌿",
+  "color": "#33691e",
+  "moral": "الظل بيكبر",
+  "chars": "a ten-year-old boy named Fady in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "فادي حط نبتة قدام النور.",
+    "p": "a plant in light"
+   },
+   {
+    "t": "الظل كان صغير.",
+    "p": "a small shadow"
+   },
+   {
+    "t": "قرّب النبتة، الظل كبر.",
+    "p": "a bigger shadow"
+   },
+   {
+    "t": "بابا قال: «القرب بيكبّر الظل»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الظل بيكبر.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

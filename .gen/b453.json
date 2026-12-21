@@ -1,0 +1,157 @@
+[
+ {
+  "id": "help-carry-plate-guest4",
+  "title": "شيل طبق الضيف",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#3949ab",
+  "moral": "الضيافة شغل الكل",
+  "chars": "a ten-year-old girl named Hana in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "الضيف خلّص.",
+    "p": "a guest finished"
+   },
+   {
+    "t": "هنا شالت طبقه.",
+    "p": "a girl clearing a plate"
+   },
+   {
+    "t": "الضيف شكرها.",
+    "p": "a guest thanking"
+   },
+   {
+    "t": "السفرة نضفت.",
+    "p": "a clean table"
+   },
+   {
+    "t": "عرفت إن الضيافة شغل الكل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-take-friend-crayon4",
+  "title": "متاخدش ألوان صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#6a1b9a",
+  "moral": "الإذن قبل الخد",
+  "chars": "a nine-year-old girl named Salma in a green dress, at school",
+  "pages": [
+   {
+    "t": "سلمى خدت ألوان زميلها.",
+    "p": "crayons taken"
+   },
+   {
+    "t": "زميلها كان بيلوّن.",
+    "p": "a classmate colouring"
+   },
+   {
+    "t": "سلمى رجّعتهم واستأذنت.",
+    "p": "a girl asking"
+   },
+   {
+    "t": "زميلها وافق.",
+    "p": "a classmate agreeing"
+   },
+   {
+    "t": "عرفت إن الإذن قبل الخد.",
+    "p": "two girls smiling"
+   }
+  ]
+ },
+ {
+  "id": "apologize-forgot-phone2",
+  "title": "اعتذر لو نسيت ترد على حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "📞",
+  "color": "#c62828",
+  "moral": "الرد بيحترم",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "حد كلم طارق.",
+    "p": "someone calling"
+   },
+   {
+    "t": "طارق نسي يرد.",
+    "p": "a forgotten reply"
+   },
+   {
+    "t": "اعتذر ورد.",
+    "p": "a boy apologizing"
+   },
+   {
+    "t": "اتكلموا.",
+    "p": "talking"
+   },
+   {
+    "t": "عرف إن الرد بيحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "share-umbrella-friend3",
+  "title": "شارك شمسيتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☂️",
+  "color": "#ef6c00",
+  "moral": "الشمسية بتوسع",
+  "chars": "a nine-year-old boy named Rami in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "رامي كان شايل شمسية.",
+    "p": "a boy with an umbrella"
+   },
+   {
+    "t": "صاحبه كان في الشمس.",
+    "p": "a friend in the sun"
+   },
+   {
+    "t": "رامي قال: «تعالى تحت»",
+    "p": "a boy sharing"
+   },
+   {
+    "t": "مشوا الاتنين في الظل.",
+    "p": "both in shade"
+   },
+   {
+    "t": "عرف إن الشمسية بتوسع.",
+    "p": "two boys smiling"
+   }
+  ]
+ },
+ {
+  "id": "greet-friend-grandma4",
+  "title": "سلّم على جدة صاحبك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#00897b",
+  "moral": "السلام بيحترم الكبير",
+  "chars": "a ten-year-old boy named Amir in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير راح عند صاحبه.",
+    "p": "a boy visiting"
+   },
+   {
+    "t": "جدته كانت قاعد.",
+    "p": "a grandmother sitting"
+   },
+   {
+    "t": "أمير سلّم عليها.",
+    "p": "a boy greeting"
+   },
+   {
+    "t": "الجدة ضحكت.",
+    "p": "a grandmother smiling"
+   },
+   {
+    "t": "عرف إن السلام بيحترم الكبير.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

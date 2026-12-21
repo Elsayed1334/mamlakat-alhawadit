@@ -13371,5 +13371,220 @@
    }
   ],
   "audio": "audio/bed-wet-night.mp3"
+ },
+ {
+  "id": "clothes-tomorrow",
+  "title": "هدوم بكرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#5e35b1",
+  "moral": "لو جهزت بكرة بالليل، صباحك يبقى هادي",
+  "cover": "img/clothes-tomorrow/cover.webp",
+  "thumb": "img/clothes-tomorrow/thumb.webp",
+  "pages": [
+   {
+    "t": "كل صباح، نور كانت بتدور على هدومها وهي مستعجلة.",
+    "b": null,
+    "img": "img/clothes-tomorrow/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "مرة اتأخرت على الأتوبيس ومامتها زعقت.",
+    "b": null,
+    "img": "img/clothes-tomorrow/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «جهزي هدومك بالليل قبل ما تنامي»",
+    "b": "بالليل",
+    "img": "img/clothes-tomorrow/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "نور بقت تحط الهدوم والشنطة جنب السرير كل ليلة.",
+    "b": null,
+    "img": "img/clothes-tomorrow/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح بقى هادي، وعرفت إن التحضير بدري بيوفر عجلة.",
+    "b": null,
+    "img": "img/clothes-tomorrow/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clothes-tomorrow.mp3"
+ },
+ {
+  "id": "emergency-number",
+  "title": "رقم الطوارئ",
+  "cat": "أمان",
+  "emoji": "🚑",
+  "color": "#c62828",
+  "moral": "تعرف رقم الطوارئ وتحكي المكان بوضوح",
+  "cover": "img/emergency-number/cover.webp",
+  "thumb": "img/emergency-number/thumb.webp",
+  "pages": [
+   {
+    "t": "في يوم، جدة روان تعبت فجأة وهي في البيت.",
+    "b": null,
+    "img": "img/emergency-number/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "روان خافت ومش عارفة تعمل إيه.",
+    "b": null,
+    "img": "img/emergency-number/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت لها: «الرقم على ورقة على التلاجة، وإحنا نقول العنوان»",
+    "b": "على التلاجة",
+    "img": "img/emergency-number/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "روان حفظت الرقم وبقت تعرف تقول اسم الشارع والبيت.",
+    "b": null,
+    "img": "img/emergency-number/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن معرفة رقم واحد صغير ممكن تنقذ حد كبير.",
+    "b": null,
+    "img": "img/emergency-number/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/emergency-number.mp3"
+ },
+ {
+  "id": "tell-teacher",
+  "title": "قول للمعلمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🙋",
+  "color": "#6a1b9a",
+  "moral": "السكوت على اللي بيضايقك بيخليه يكبر",
+  "cover": "img/tell-teacher/cover.webp",
+  "thumb": "img/tell-teacher/thumb.webp",
+  "pages": [
+   {
+    "t": "حبيبة كان زميل بياخد قلمها كل يوم ويضحك.",
+    "b": null,
+    "img": "img/tell-teacher/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "هي كانت ساكتة وخايفة تقول لحد.",
+    "b": null,
+    "img": "img/tell-teacher/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "في يوم قررت تقول للمعلمة وهي بتحكي اللي بيحصل.",
+    "b": null,
+    "img": "img/tell-teacher/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة اتكلمت مع الزميل، والموضوع وقف.",
+    "b": null,
+    "img": "img/tell-teacher/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الكلام مع الكبير مش شكوى، ده حماية لنفسها.",
+    "b": null,
+    "img": "img/tell-teacher/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/tell-teacher.mp3"
+ },
+ {
+  "id": "check-homework",
+  "title": "راجع شغلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "📓",
+  "color": "#0277bd",
+  "moral": "دقيقة مراجعة بتوفر زعل كبير",
+  "cover": "img/check-homework/cover.webp",
+  "thumb": "img/check-homework/thumb.webp",
+  "pages": [
+   {
+    "t": "طه خلّص الواجب بسرعة وقفل الكراسة على طول.",
+    "b": null,
+    "img": "img/check-homework/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "تاني يوم المعلمة لقت غلطتين سهلين.",
+    "b": null,
+    "img": "img/check-homework/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «دقيقة واحدة تراجع فيها أحسن من ساعة تصلح»",
+    "b": "دقيقة مراجعة",
+    "img": "img/check-homework/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "طه بقى يراجع صفحته قبل ما يقفل الكراسة.",
+    "b": null,
+    "img": "img/check-homework/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الدرجات اتحسنت، وعرف إن المراجعة جزء من الشغل مش زيادة عليه.",
+    "b": null,
+    "img": "img/check-homework/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/check-homework.mp3"
+ },
+ {
+  "id": "ask-before-pet",
+  "title": "اسأل قبل ما تلمس",
+  "cat": "أمان",
+  "emoji": "🐕",
+  "color": "#6d4c41",
+  "moral": "الحيوان ليه صاحبه، واسأله الأول",
+  "cover": "img/ask-before-pet/cover.webp",
+  "thumb": "img/ask-before-pet/thumb.webp",
+  "pages": [
+   {
+    "t": "أمجد شاف كلب حلو في الشارع ومد إيده يلمسه.",
+    "b": null,
+    "img": "img/ask-before-pet/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الكلب خاف وشد نفسه ورا صاحبه.",
+    "b": null,
+    "img": "img/ask-before-pet/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحب الكلب قال: «اسألني الأول، هو مش متعود على حد»",
+    "b": "اسأل الأول",
+    "img": "img/ask-before-pet/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمجد بقى يسأل صاحب الحيوان قبل ما يلمس.",
+    "b": null,
+    "img": "img/ask-before-pet/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن السؤال الأول بيحمي هو والحيوان.",
+    "b": null,
+    "img": "img/ask-before-pet/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/ask-before-pet.mp3"
  }
 ]

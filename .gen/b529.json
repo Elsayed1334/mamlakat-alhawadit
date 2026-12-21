@@ -1,0 +1,157 @@
+[
+ {
+  "id": "give-water-worker-v8",
+  "title": "ادّي مية للي بيشتغل",
+  "cat": "طيبة",
+  "emoji": "💧",
+  "color": "#039be5",
+  "moral": "العطا بيفرّح",
+  "chars": "a nine-year-old girl named Yara in a green dress, in a street",
+  "pages": [
+   {
+    "t": "يارا شافت عامل في الشمس.",
+    "p": "a worker in the sun"
+   },
+   {
+    "t": "كان عطشان.",
+    "p": "a thirsty man"
+   },
+   {
+    "t": "إدّته مية.",
+    "p": "giving water"
+   },
+   {
+    "t": "شكرها.",
+    "p": "a grateful worker"
+   },
+   {
+    "t": "عرفت إن العطا بيفرّح.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "hold-door-for-someone-v8",
+  "title": "امسك الباب لحد",
+  "cat": "طيبة",
+  "emoji": "🚪",
+  "color": "#26a69a",
+  "moral": "الباب للكل",
+  "chars": "a ten-year-old boy named Samir in a red t-shirt, in a building",
+  "pages": [
+   {
+    "t": "سمير كان داخل.",
+    "p": "a boy at a door"
+   },
+   {
+    "t": "شاف ست وراه.",
+    "p": "a woman behind him"
+   },
+   {
+    "t": "مسك الباب.",
+    "p": "holding a door"
+   },
+   {
+    "t": "شكرته.",
+    "p": "a woman thanking"
+   },
+   {
+    "t": "عرف إن الباب للكل.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-salam-to-elder-v8",
+  "title": "سلّم على الكبير",
+  "cat": "طيبة",
+  "emoji": "🤝",
+  "color": "#8e24aa",
+  "moral": "السلام بيقوّي الصلة",
+  "chars": "a nine-year-old girl named Dina in a purple dress, in a street",
+  "pages": [
+   {
+    "t": "دينا شافت راجل كبير.",
+    "p": "an older man"
+   },
+   {
+    "t": "سلمت عليه.",
+    "p": "a girl greeting"
+   },
+   {
+    "t": "ضحك وقال: «أهلاً»",
+    "p": "a happy man"
+   },
+   {
+    "t": "اتكلموا شوية.",
+    "p": "a friendly talk"
+   },
+   {
+    "t": "عرفت إن السلام بيقوّي الصلة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "help-sweeper-v8",
+  "title": "ساعد اللي بينضف",
+  "cat": "طيبة",
+  "emoji": "🧹",
+  "color": "#7cb342",
+  "moral": "المساعدة بتحترم",
+  "chars": "a ten-year-old boy named Walid in a white t-shirt, in a street",
+  "pages": [
+   {
+    "t": "عامل النضافة بيكنس.",
+    "p": "a sweeper"
+   },
+   {
+    "t": "وليد شال ورقة من طريقه.",
+    "p": "picking up paper"
+   },
+   {
+    "t": "العامل شكره.",
+    "p": "a grateful worker"
+   },
+   {
+    "t": "الشارع نظف أسرع.",
+    "p": "a clean street"
+   },
+   {
+    "t": "عرف إن المساعدة بتحترم.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "give-way-to-elder-v8",
+  "title": "وسّع للكبير",
+  "cat": "طيبة",
+  "emoji": "🚶",
+  "color": "#d81b60",
+  "moral": "الوسع بيحترم",
+  "chars": "a nine-year-old girl named Heba in an orange dress, in a corridor",
+  "pages": [
+   {
+    "t": "هبة كانت في الممر.",
+    "p": "a corridor"
+   },
+   {
+    "t": "جه راجل كبير.",
+    "p": "an older man"
+   },
+   {
+    "t": "وسّعت له.",
+    "p": "stepping aside"
+   },
+   {
+    "t": "عدّ براحته.",
+    "p": "walking past"
+   },
+   {
+    "t": "عرفت إن الوسع بيحترم.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

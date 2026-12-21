@@ -1,0 +1,157 @@
+[
+ {
+  "id": "open-window-air-v8",
+  "title": "افتح الشباك",
+  "cat": "تنظيم",
+  "emoji": "🪟",
+  "color": "#4fc3f7",
+  "moral": "الهوا بيغيّر الجو",
+  "chars": "a ten-year-old boy named Sherif in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "الأوضة كانت خنقة.",
+    "p": "a stuffy room"
+   },
+   {
+    "t": "شريف فتح الشباك.",
+    "p": "opening a window"
+   },
+   {
+    "t": "الهوا دخل.",
+    "p": "fresh air"
+   },
+   {
+    "t": "الأوضة بقت أحسن.",
+    "p": "a fresh room"
+   },
+   {
+    "t": "عرف إن الهوا بيغيّر الجو.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "turn-on-fan-v8",
+  "title": "شغل المروحة",
+  "cat": "تنظيم",
+  "emoji": "🌀",
+  "color": "#0288d1",
+  "moral": "المروحة بتلطّف",
+  "chars": "a nine-year-old girl named Aya in a yellow dress, at home",
+  "pages": [
+   {
+    "t": "آية كانت تعبانة من الحر.",
+    "p": "a hot girl"
+   },
+   {
+    "t": "شغّلت المروحة.",
+    "p": "a fan"
+   },
+   {
+    "t": "حست ببرد.",
+    "p": "a cool girl"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "a comfortable girl"
+   },
+   {
+    "t": "عرفت إن المروحة بتلطّف.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "fold-towel-v8",
+  "title": "اطبق الفوطة",
+  "cat": "تنظيم",
+  "emoji": "🧺",
+  "color": "#00acc1",
+  "moral": "الطبق بيسهّل التخزين",
+  "chars": "a ten-year-old boy named Nader in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "الفوط كانت مكركبة.",
+    "p": "messy towels"
+   },
+   {
+    "t": "نادر طبقها.",
+    "p": "folding towels"
+   },
+   {
+    "t": "دخلت في الدولاب.",
+    "p": "towels in a cupboard"
+   },
+   {
+    "t": "بقى ساهل يلاقيها.",
+    "p": "finding a towel"
+   },
+   {
+    "t": "عرف إن الطبق بيسهّل التخزين.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "put-clothes-basket-v8",
+  "title": "حط الهدوم في السلة",
+  "cat": "تنظيم",
+  "emoji": "👕",
+  "color": "#8e24aa",
+  "moral": "المكان لكل حاجة",
+  "chars": "a nine-year-old girl named Menna in a blue dress, at home",
+  "pages": [
+   {
+    "t": "هدوم منة كانت على الأرض.",
+    "p": "clothes on the floor"
+   },
+   {
+    "t": "حطتها في السلة.",
+    "p": "a laundry basket"
+   },
+   {
+    "t": "الأوضة نظفت.",
+    "p": "a tidy room"
+   },
+   {
+    "t": "ماما فرحت.",
+    "p": "a mother smiling"
+   },
+   {
+    "t": "عرفت إن المكان لكل حاجة.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wipe-table-v8",
+  "title": "امسح الطربيزة",
+  "cat": "تنظيم",
+  "emoji": "🧽",
+  "color": "#7cb342",
+  "moral": "النضافة بتحمي",
+  "chars": "a ten-year-old boy named Fady in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "الطربيزة كانت عليها أثر أكل.",
+    "p": "a messy table"
+   },
+   {
+    "t": "فادي مسحها.",
+    "p": "wiping a table"
+   },
+   {
+    "t": "بقت نضيفة.",
+    "p": "a clean table"
+   },
+   {
+    "t": "قعدوا ياكلوا.",
+    "p": "a family eating"
+   },
+   {
+    "t": "عرف إن النضافة بتحمي.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "id": "air-in-balloon-pushes-v8",
+  "title": "الهوا بيدفع",
+  "cat": "علم",
+  "emoji": "💨",
+  "color": "#0288d1",
+  "moral": "الهوا ليه قوة",
+  "chars": "a ten-year-old boy named Adel in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "عادل نفخ بالونة.",
+    "p": "a balloon"
+   },
+   {
+    "t": "سابها، طارت.",
+    "p": "a flying balloon"
+   },
+   {
+    "t": "سأل: «مين زقّها؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الهوا ليه قوة.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-takes-air-place-v8",
+  "title": "المية بتاخد مكان الهوا",
+  "cat": "علم",
+  "emoji": "🫙",
+  "color": "#4fc3f7",
+  "moral": "المية بتزق الهوا",
+  "chars": "a nine-year-old girl named Salma in a yellow dress, in a kitchen",
+  "pages": [
+   {
+    "t": "سلمى حطت كوباية في مية.",
+    "p": "an upside-down glass"
+   },
+   {
+    "t": "طلعت فقاعات.",
+    "p": "bubbles"
+   },
+   {
+    "t": "سألت: «الفقاعات دي إيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «هوا»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن المية بتاخد مكان الهوا.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "straw-drinks-water-v8",
+  "title": "الشاليمو",
+  "cat": "علم",
+  "emoji": "🥤",
+  "color": "#26a69a",
+  "moral": "الشفط بيرفع المية",
+  "chars": "a ten-year-old boy named Karim in a white t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "كريم شرب بشاليمو.",
+    "p": "drinking with a straw"
+   },
+   {
+    "t": "المية طلعت لفوق.",
+    "p": "water going up"
+   },
+   {
+    "t": "سأل: «إزاي؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «إنت بتشفط»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن الشفط بيرفع المية.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "cup-upside-paper-v8",
+  "title": "الكوباية المقلوبة",
+  "cat": "علم",
+  "emoji": "🧪",
+  "color": "#7e57c2",
+  "moral": "الهوا بيمسك الورق",
+  "chars": "a nine-year-old girl named Nour in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "نور حطت ورقة على كوباية.",
+    "p": "paper on a glass"
+   },
+   {
+    "t": "قلبتها، المية ماسكة.",
+    "p": "an upside-down glass"
+   },
+   {
+    "t": "سألت: «ليه مش بتنزل؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "بابا قال: «الهوا»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرفت إن الهوا بيمسك الورق.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "sink-drain-v8",
+  "title": "الحوض بيصرّف",
+  "cat": "علم",
+  "emoji": "🚿",
+  "color": "#546e7a",
+  "moral": "المية بتمشي في مطرحها",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "المية اتراكمت في الحوض.",
+    "p": "water in a sink"
+   },
+   {
+    "t": "طارق شال الوسخ من البلاعة.",
+    "p": "a drain"
+   },
+   {
+    "t": "المية نزلت.",
+    "p": "water draining"
+   },
+   {
+    "t": "سأل: «راحت فين؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن المية بتمشي في مطرحها.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

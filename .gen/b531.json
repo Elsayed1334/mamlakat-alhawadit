@@ -1,0 +1,157 @@
+[
+ {
+  "id": "spider-web-v8",
+  "title": "بيت العنكبوت",
+  "cat": "طبيعة",
+  "emoji": "🕷️",
+  "color": "#546e7a",
+  "moral": "العنكبوت بيبني بيته",
+  "chars": "a nine-year-old girl named Salma in a pink dress, in a yard",
+  "pages": [
+   {
+    "t": "سلمى شافت شبكة.",
+    "p": "a spider web"
+   },
+   {
+    "t": "على الشبكة نقط مية.",
+    "p": "drops on a web"
+   },
+   {
+    "t": "بصّت، العنكبوت مستني.",
+    "p": "a spider waiting"
+   },
+   {
+    "t": "سألت: «مين بناها؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن العنكبوت بيبني بيته.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "snail-shell-v8",
+  "title": "قوقعة الحلزون",
+  "cat": "طبيعة",
+  "emoji": "🐌",
+  "color": "#8d6e63",
+  "moral": "القوقعة بيت الحلزون",
+  "chars": "a ten-year-old boy named Karim in a blue t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "كريم شاف حلزون.",
+    "p": "a snail"
+   },
+   {
+    "t": "الحلزون دخل قوقعته.",
+    "p": "a snail in its shell"
+   },
+   {
+    "t": "سأل: «بيعمل إيه؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "بابا قال: «بيختبي»",
+    "p": "a father explaining"
+   },
+   {
+    "t": "عرف إن القوقعة بيت الحلزون.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "worm-in-soil-v8",
+  "title": "الدودة في التراب",
+  "cat": "طبيعة",
+  "emoji": "🪱",
+  "color": "#6d4c41",
+  "moral": "الدودة بتفكك التراب",
+  "chars": "a nine-year-old girl named Nour in a green dress, in a garden",
+  "pages": [
+   {
+    "t": "نور شافت دودة.",
+    "p": "a worm in soil"
+   },
+   {
+    "t": "الدودة دخلت التراب.",
+    "p": "soil"
+   },
+   {
+    "t": "سألت: «بتعمل إيه؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "ماما قالت: «بتفكك التراب»",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "عرفت إن الدودة بتفكك التراب.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "butterfly-from-cocoon-v8",
+  "title": "الفراشة من الشرنقة",
+  "cat": "طبيعة",
+  "emoji": "🦋",
+  "color": "#ec407a",
+  "moral": "الفراشة بتتغير",
+  "chars": "a ten-year-old boy named Tarek in a green t-shirt, in a garden",
+  "pages": [
+   {
+    "t": "طارق شاف شرنقة.",
+    "p": "a cocoon"
+   },
+   {
+    "t": "استنى أيام.",
+    "p": "waiting"
+   },
+   {
+    "t": "خرجت فراشة.",
+    "p": "a butterfly"
+   },
+   {
+    "t": "سأل: «إزاي؟»",
+    "p": "a boy wondering"
+   },
+   {
+    "t": "عرف إن الفراشة بتتغير.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "tadpole-frog-v8",
+  "title": "الضفدع الصغير",
+  "cat": "طبيعة",
+  "emoji": "🐸",
+  "color": "#43a047",
+  "moral": "الكائن بيكبر ويتغير",
+  "chars": "a nine-year-old girl named Habiba in a blue dress, in a pond",
+  "pages": [
+   {
+    "t": "حبيبة شافت حاجة سودا في المية.",
+    "p": "a tadpole"
+   },
+   {
+    "t": "بعد أيام طلعت رجلين.",
+    "p": "a tadpole with legs"
+   },
+   {
+    "t": "بقت ضفدع.",
+    "p": "a frog"
+   },
+   {
+    "t": "سألت: «إزاي؟»",
+    "p": "a girl wondering"
+   },
+   {
+    "t": "عرفت إن الكائن بيكبر ويتغير.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

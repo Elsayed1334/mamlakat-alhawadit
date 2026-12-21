@@ -1,0 +1,157 @@
+[
+ {
+  "id": "eat-vegetables-v8",
+  "title": "اكل الخضار",
+  "cat": "صحة",
+  "emoji": "🥦",
+  "color": "#43a047",
+  "moral": "الخضار بيقوّي",
+  "chars": "a nine-year-old girl named Habiba in a green dress, at a table",
+  "pages": [
+   {
+    "t": "حبيبة مش بتحب الخضار.",
+    "p": "vegetables on a plate"
+   },
+   {
+    "t": "ماما حطت شوية.",
+    "p": "a mother serving"
+   },
+   {
+    "t": "داقتها.",
+    "p": "tasting food"
+   },
+   {
+    "t": "عجبتها.",
+    "p": "a girl eating"
+   },
+   {
+    "t": "عرفت إن الخضار بيقوّي.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "wash-fruit-v8",
+  "title": "اغسل الفاكهة",
+  "cat": "صحة",
+  "emoji": "🍎",
+  "color": "#ef5350",
+  "moral": "الغسل بيشيل التراب",
+  "chars": "a ten-year-old boy named Ziad in a yellow t-shirt, in a kitchen",
+  "pages": [
+   {
+    "t": "زياد كان هياكل تفاحة.",
+    "p": "an apple"
+   },
+   {
+    "t": "كانت عليها تراب.",
+    "p": "dusty fruit"
+   },
+   {
+    "t": "غسلها.",
+    "p": "washing fruit"
+   },
+   {
+    "t": "أكلها.",
+    "p": "eating an apple"
+   },
+   {
+    "t": "عرف إن الغسل بيشيل التراب.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "eat-slow-chew-v8",
+  "title": "اكل بالراحة",
+  "cat": "صحة",
+  "emoji": "🍽️",
+  "color": "#f9a825",
+  "moral": "الأكل بالراحة أسهل",
+  "chars": "a nine-year-old girl named Malak in a blue dress, at a table",
+  "pages": [
+   {
+    "t": "ملك أكلت بسرعة.",
+    "p": "a girl eating fast"
+   },
+   {
+    "t": "حست بتقل.",
+    "p": "an uncomfortable girl"
+   },
+   {
+    "t": "أكلت بالراحة.",
+    "p": "eating slowly"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "a comfortable girl"
+   },
+   {
+    "t": "عرفت إن الأكل بالراحة أسهل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "breakfast-morning-v8",
+  "title": "الفطار",
+  "cat": "صحة",
+  "emoji": "🥣",
+  "color": "#00acc1",
+  "moral": "الفطار بيقوّي الصبح",
+  "chars": "a ten-year-old boy named Amir in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "أمير خرج من غير فطار.",
+    "p": "a boy leaving"
+   },
+   {
+    "t": "تعب في المدرسة.",
+    "p": "a tired boy"
+   },
+   {
+    "t": "فطر الصبح.",
+    "p": "breakfast"
+   },
+   {
+    "t": "بقى نشيط.",
+    "p": "an active boy"
+   },
+   {
+    "t": "عرف إن الفطار بيقوّي الصبح.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "water-instead-soda-v8",
+  "title": "مية بدل مشروب",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#039be5",
+  "moral": "المية أنفع",
+  "chars": "a nine-year-old girl named Jana in a white dress, at home",
+  "pages": [
+   {
+    "t": "جنى شربت مشروب غازي.",
+    "p": "a fizzy drink"
+   },
+   {
+    "t": "حست بعطش تاني.",
+    "p": "a thirsty girl"
+   },
+   {
+    "t": "شربت مية.",
+    "p": "drinking water"
+   },
+   {
+    "t": "ارتاحت.",
+    "p": "a comfortable girl"
+   },
+   {
+    "t": "عرفت إن المية أنفع.",
+    "p": "a girl smiling"
+   }
+  ]
+ }
+]

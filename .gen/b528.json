@@ -1,0 +1,157 @@
+[
+ {
+  "id": "answer-phone-polite-v8",
+  "title": "رد على التليفون بأدب",
+  "cat": "أخلاق",
+  "emoji": "📞",
+  "color": "#1e88e5",
+  "moral": "الأدب في الرد",
+  "chars": "a ten-year-old boy named Hany in a blue t-shirt, at home",
+  "pages": [
+   {
+    "t": "التليفون رن.",
+    "p": "a ringing phone"
+   },
+   {
+    "t": "هاني رد بزعيق.",
+    "p": "a boy shouting"
+   },
+   {
+    "t": "ماما نبهته.",
+    "p": "a mother explaining"
+   },
+   {
+    "t": "رد بهدوء.",
+    "p": "a polite answer"
+   },
+   {
+    "t": "عرف إن الأدب في الرد.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-shout-phone-v8",
+  "title": "متزعقش في التليفون",
+  "cat": "أخلاق",
+  "emoji": "🔇",
+  "color": "#8e24aa",
+  "moral": "الصوت العالي مش لازم",
+  "chars": "a nine-year-old girl named Rana in a pink dress, at home",
+  "pages": [
+   {
+    "t": "رنا اتكلمت بصوت عالي.",
+    "p": "a girl shouting on a phone"
+   },
+   {
+    "t": "اللي معاها اتضايق.",
+    "p": "an annoyed caller"
+   },
+   {
+    "t": "اتكلمت واطي.",
+    "p": "a quiet voice"
+   },
+   {
+    "t": "فهموا بعض.",
+    "p": "a calm call"
+   },
+   {
+    "t": "عرفت إن الصوت العالي مش لازم.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "ask-before-take-photo-v8",
+  "title": "استأذن قبل الصورة",
+  "cat": "أخلاق",
+  "emoji": "📷",
+  "color": "#ec407a",
+  "moral": "الصورة محتاجة إذن",
+  "chars": "a ten-year-old boy named Bassel in a green t-shirt, at home",
+  "pages": [
+   {
+    "t": "باسل صوّر أخته.",
+    "p": "a boy with a phone"
+   },
+   {
+    "t": "أخته زعلت.",
+    "p": "an upset sister"
+   },
+   {
+    "t": "استأذن.",
+    "p": "a boy asking"
+   },
+   {
+    "t": "وافقت.",
+    "p": "a sister agreeing"
+   },
+   {
+    "t": "عرف إن الصورة محتاجة إذن.",
+    "p": "a boy smiling"
+   }
+  ]
+ },
+ {
+  "id": "say-who-you-are-phone-v8",
+  "title": "قول مين معاك",
+  "cat": "أخلاق",
+  "emoji": "🗣️",
+  "color": "#5d4037",
+  "moral": "التعريف بيسهّل",
+  "chars": "a nine-year-old girl named Farida in a blue dress, at home",
+  "pages": [
+   {
+    "t": "فريدة ردت على تليفون.",
+    "p": "a phone call"
+   },
+   {
+    "t": "اللي معاها مش عارف مين.",
+    "p": "a confused caller"
+   },
+   {
+    "t": "قالت اسمها.",
+    "p": "a girl introducing herself"
+   },
+   {
+    "t": "اتكلموا براحة.",
+    "p": "a calm call"
+   },
+   {
+    "t": "عرفت إن التعريف بيسهّل.",
+    "p": "a girl smiling"
+   }
+  ]
+ },
+ {
+  "id": "dont-play-loud-music-v8",
+  "title": "متشغلش صوت عالي",
+  "cat": "أخلاق",
+  "emoji": "🔊",
+  "color": "#ef6c00",
+  "moral": "الصوت العالي بيضايق",
+  "chars": "a ten-year-old boy named Omar in a yellow t-shirt, at home",
+  "pages": [
+   {
+    "t": "عمر شغّل صوت عالي.",
+    "p": "loud music"
+   },
+   {
+    "t": "أخوه كان بينام.",
+    "p": "a sleeping brother"
+   },
+   {
+    "t": "وطّى الصوت.",
+    "p": "turning it down"
+   },
+   {
+    "t": "أخوه نام.",
+    "p": "a sleeping boy"
+   },
+   {
+    "t": "عرف إن الصوت العالي بيضايق.",
+    "p": "a boy smiling"
+   }
+  ]
+ }
+]

@@ -193,6 +193,24 @@
     setTimeout(function () { t.remove(); }, 1800);
   }
 
+  /* ---------- support: copy STC Pay ---------- */
+  function legacyCopy(txt, done) {
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:-1000px;left:-1000px;opacity:0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (err) { toast("رقم STC Pay: " + txt); }
+    ta.remove();
+  }
+  var stcBtn = document.getElementById("copyStc");
+  if (stcBtn) stcBtn.addEventListener("click", function () {
+    var num = "0509384995";
+    var done = function () { toast("تم نسخ رقم STC Pay 📋"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(num).then(done).catch(function () { legacyCopy(num, done); });
+    } else { legacyCopy(num, done); }
+  });
+
   /* ---------- events ---------- */
   document.addEventListener("click", function (e) {
     var el = e.target.closest ? e.target.closest("[data-cat],[data-fav],[data-id]") : null;

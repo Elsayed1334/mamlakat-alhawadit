@@ -13586,5 +13586,349 @@
    }
   ],
   "audio": "audio/ask-before-pet.mp3"
+ },
+ {
+  "id": "neat-handwriting",
+  "title": "خطي أحسن",
+  "cat": "قيم وأخلاق",
+  "emoji": "✏️",
+  "color": "#c2185b",
+  "moral": "الصبر في الكتابة بيخلي الكلام يتقرأ",
+  "cover": "img/neat-handwriting/cover.webp",
+  "thumb": "img/neat-handwriting/thumb.webp",
+  "pages": [
+   {
+    "t": "سلمى كانت بتكتب بسرعة، وخطها كان صعب يتقرأ.",
+    "b": null,
+    "img": "img/neat-handwriting/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «أنا مش فاهمة الكلام ده»",
+    "b": "مش فاهمة",
+    "img": "img/neat-handwriting/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سلمى زعلت، وبعدين قررت تكتب أهدى شوية.",
+    "b": null,
+    "img": "img/neat-handwriting/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل يوم كتبت صفحة واحدة بهدوء لحد ما خطها اتظبط.",
+    "b": null,
+    "img": "img/neat-handwriting/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة علّقت الورقة على الحيط، وعرفت إن الهدوء في الشغل ببان.",
+    "b": null,
+    "img": "img/neat-handwriting/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/neat-handwriting.mp3"
+ },
+ {
+  "id": "throw-tissue",
+  "title": "المنديل في السلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗑️",
+  "color": "#00838f",
+  "moral": "اللي في إيدك ارميه في مكانه",
+  "cover": "img/throw-tissue/cover.webp",
+  "thumb": "img/throw-tissue/thumb.webp",
+  "pages": [
+   {
+    "t": "بدر كان بيرمي المناديل على الأرض جنب السرير.",
+    "b": null,
+    "img": "img/throw-tissue/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما دخلت الأوضة ولقت الأرض مليانة.",
+    "b": null,
+    "img": "img/throw-tissue/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «السلة جنبك، المنديل مكانه جواها»",
+    "b": "في السلة",
+    "img": "img/throw-tissue/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بدر بقى يرمي المنديل في السلة على طول.",
+    "b": null,
+    "img": "img/throw-tissue/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "أوضته بقت نضيفة، وعرف إن رمي حاجة في مكانها أسهل من إنه ينضف بعدين.",
+    "b": null,
+    "img": "img/throw-tissue/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/throw-tissue.mp3"
+ },
+ {
+  "id": "noise-downstairs",
+  "title": "الجيران تحت",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏢",
+  "color": "#5e35b1",
+  "moral": "بيتك فوق حد، فصوتك بيوصله",
+  "cover": "img/noise-downstairs/cover.webp",
+  "thumb": "img/noise-downstairs/thumb.webp",
+  "pages": [
+   {
+    "t": "كرم كان بينط في الصالة وهو بيلعب، والأرض بتترج.",
+    "b": null,
+    "img": "img/noise-downstairs/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الجار اللي تحت خبط الباب وقال إنه مش قادر ينام.",
+    "b": null,
+    "img": "img/noise-downstairs/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «إحنا فوق حد، فالنط في الصالة بيوصله في سريره»",
+    "b": "فوق حد",
+    "img": "img/noise-downstairs/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "كرم بقى يلعب بالكورة الطرية وبينط في النادي مش في البيت.",
+    "b": null,
+    "img": "img/noise-downstairs/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الجار بقى يسلم عليه في السلم، وعرف إن الهدوء هدية بسيطة للجار.",
+    "b": null,
+    "img": "img/noise-downstairs/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/noise-downstairs.mp3"
+ },
+ {
+  "id": "share-bike",
+  "title": "أعير العجلة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚲",
+  "color": "#ef6c00",
+  "moral": "الحاجة اللي بتعيرها بترجع، والصحبة بتكبر",
+  "cover": "img/share-bike/cover.webp",
+  "thumb": "img/share-bike/thumb.webp",
+  "pages": [
+   {
+    "t": "حاتم كان عنده عجلة جديدة ومحبش حد يركبها.",
+    "b": null,
+    "img": "img/share-bike/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه قعد يبص من بعيد وهو زعلان.",
+    "b": null,
+    "img": "img/share-bike/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "حاتم افتكر لما صاحبه عاره كورة قبل كده.",
+    "b": null,
+    "img": "img/share-bike/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "قال له: «خدها لفّة بس رجّعها قبل المغرب»",
+    "b": "خدها لفّة",
+    "img": "img/share-bike/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه رجّعها في وقتها، وعرف إن العجلة اللي بتتعار بتفضل عجلة.",
+    "b": null,
+    "img": "img/share-bike/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-bike.mp3"
+ },
+ {
+  "id": "refill-bottle",
+  "title": "املا زمزمتك",
+  "cat": "صحة",
+  "emoji": "🥤",
+  "color": "#1565c0",
+  "moral": "مية معاك بتوفر عليك عطش طول اليوم",
+  "cover": "img/refill-bottle/cover.webp",
+  "thumb": "img/refill-bottle/thumb.webp",
+  "pages": [
+   {
+    "t": "جميلة كانت بتنسى زمزمتها كل يوم في البيت.",
+    "b": null,
+    "img": "img/refill-bottle/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في الفسحة كانت بتشرب من زمزمة حد تاني وتعطش.",
+    "b": null,
+    "img": "img/refill-bottle/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «املاها بالليل وحطها في الشنطة»",
+    "b": "بالليل",
+    "img": "img/refill-bottle/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جميلة بقت تملا الزمزمة كل ليلة وتحطها جنب الشنطة.",
+    "b": null,
+    "img": "img/refill-bottle/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مبقتش تعطش، وعرفت إن الاستعداد الصغير بيفرق طول اليوم.",
+    "b": null,
+    "img": "img/refill-bottle/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/refill-bottle.mp3"
+ },
+ {
+  "id": "sleep-early",
+  "title": "نام بدري",
+  "cat": "صحة",
+  "emoji": "😴",
+  "color": "#6a1b9a",
+  "moral": "النوم بدري بيخلي الصبح سهل",
+  "cover": "img/sleep-early/cover.webp",
+  "thumb": "img/sleep-early/thumb.webp",
+  "pages": [
+   {
+    "t": "دينا كانت بتسهر على التابلت لحد نص الليل.",
+    "b": null,
+    "img": "img/sleep-early/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح كانت بتصحى تعبانة ومش قادرة تقوم.",
+    "b": null,
+    "img": "img/sleep-early/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «الجهاز يقفل تسعة، والنوم بدري»",
+    "b": "تسعة",
+    "img": "img/sleep-early/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "دينا بقت تقفل التابلت وتنام بدري كل يوم.",
+    "b": null,
+    "img": "img/sleep-early/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقت تصحى نشيطة قبل المنبه، وعرفت إن النوم بدري بيظبط الصبح.",
+    "b": null,
+    "img": "img/sleep-early/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/sleep-early.mp3"
+ },
+ {
+  "id": "thankyou-note",
+  "title": "ورقة شكر",
+  "cat": "قيم وأخلاق",
+  "emoji": "💌",
+  "color": "#c2185b",
+  "moral": "كلمة شكر مكتوبة بتفضل مع اللي بياخدها",
+  "cover": "img/thankyou-note/cover.webp",
+  "thumb": "img/thankyou-note/thumb.webp",
+  "pages": [
+   {
+    "t": "جارتهم كانت بتجيب للؤي فطار كل جمعة.",
+    "b": null,
+    "img": "img/thankyou-note/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "لؤي كان بياخد ويقول شكرًا وخلاص.",
+    "b": null,
+    "img": "img/thankyou-note/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اكتب لها ورقة شكر، الكلام المكتوب بيفضل»",
+    "b": "اكتب ورقة",
+    "img": "img/thankyou-note/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لؤي كتب ورقة صغيرة وحطها تحت بابها.",
+    "b": null,
+    "img": "img/thankyou-note/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الجارة علّقت الورقة على التلاجة، وعرف إن الشكر المكتوب بيفضل.",
+    "b": null,
+    "img": "img/thankyou-note/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/thankyou-note.mp3"
+ },
+ {
+  "id": "study-corner",
+  "title": "مكان المذاكرة",
+  "cat": "قيم وأخلاق",
+  "emoji": "📚",
+  "color": "#ef6c00",
+  "moral": "مكان واحد للمذاكرة بيخلي دماغك تعرف تبدأ",
+  "cover": "img/study-corner/cover.webp",
+  "thumb": "img/study-corner/thumb.webp",
+  "pages": [
+   {
+    "t": "خالد كان بيذاكر على السرير مرة وعلى الأرض مرة.",
+    "b": null,
+    "img": "img/study-corner/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كان بيقعد ساعة وبعدها يلاقي نفسه نايم على الكتاب.",
+    "b": null,
+    "img": "img/study-corner/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «خد ناحية من الأوضة، ترابيزة وكرسي، ومفيش حاجة تانية»",
+    "b": "مكان واحد",
+    "img": "img/study-corner/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "خالد بقى يذاكر في نفس المكان كل يوم.",
+    "b": null,
+    "img": "img/study-corner/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "خلص واجبه أسرع، وعرف إن المكان بيساعد الدماغ تبدأ.",
+    "b": null,
+    "img": "img/study-corner/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/study-corner.mp3"
  }
 ]

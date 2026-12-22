@@ -13930,5 +13930,1338 @@
    }
   ],
   "audio": "audio/study-corner.mp3"
+ },
+ {
+  "id": "return-ball",
+  "title": "رجّع الكورة",
+  "cat": "قيم وأخلاق",
+  "emoji": "⚽",
+  "color": "#2e7d32",
+  "moral": "الحاجة اللي مش بتاعتك ترجع لصاحبها",
+  "cover": "img/return-ball/cover.webp",
+  "thumb": "img/return-ball/thumb.webp",
+  "pages": [
+   {
+    "t": "الكورة وقعت في طريق سامي من ولاد بيلعبوا بعيد.",
+    "b": null,
+    "img": "img/return-ball/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "سامي حبها وقال خلاص دي بقت بتاعتي.",
+    "b": null,
+    "img": "img/return-ball/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية شاف الولاد بيدوروا عليها.",
+    "b": null,
+    "img": "img/return-ball/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "راح لهم وقال: «الكورة دي لقتها هنا»",
+    "b": "خدها",
+    "img": "img/return-ball/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "فرحوا ودعوه يلعب معاهم، وعرف إن الرجوع أحلى من الاحتفاظ.",
+    "b": null,
+    "img": "img/return-ball/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/return-ball.mp3"
+ },
+ {
+  "id": "seed-cotton",
+  "title": "نبتة في القطن",
+  "cat": "علم",
+  "emoji": "🌱",
+  "color": "#2e7d32",
+  "moral": "البذرة محتاجة مية وشمس ووقت",
+  "cover": "img/seed-cotton/cover.webp",
+  "thumb": "img/seed-cotton/thumb.webp",
+  "pages": [
+   {
+    "t": "المعلمة ادت كل طفل حبة فول وقطنة وكباية.",
+    "b": null,
+    "img": "img/seed-cotton/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "تالا حطت القطنة المبلولة وحبة الفول في الكباية.",
+    "b": null,
+    "img": "img/seed-cotton/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل يوم كانت تبص وتقول: «مفيش حاجة»",
+    "b": "مفيش حاجة",
+    "img": "img/seed-cotton/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد خمس أيام طلع خيط أخضر صغير من الحبة.",
+    "b": null,
+    "img": "img/seed-cotton/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن البذرة شغالة وهي ساكتة، بس محتاجة وقت.",
+    "b": null,
+    "img": "img/seed-cotton/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/seed-cotton.mp3"
+ },
+ {
+  "id": "bread-rises",
+  "title": "العجين بينتفخ",
+  "cat": "علم",
+  "emoji": "🍞",
+  "color": "#ef6c00",
+  "moral": "في حاجات بتكبر وإحنا مش شايفين",
+  "cover": "img/bread-rises/cover.webp",
+  "thumb": "img/bread-rises/thumb.webp",
+  "pages": [
+   {
+    "t": "أحمد شاف ماما بتعجن الدقيق والمية والخميرة.",
+    "b": null,
+    "img": "img/bread-rises/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حطت العجين في طبق وغطته وقالت: «استنى ساعة»",
+    "b": "استنى ساعة",
+    "img": "img/bread-rises/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أحمد قعد يبص كل شوية ومفيش حاجة بتحصل.",
+    "b": null,
+    "img": "img/bread-rises/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما شال الغطا، العجين بقى ضعف حجمه.",
+    "b": null,
+    "img": "img/bread-rises/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الخميرة بتعمل شغل كبير من غير صوت.",
+    "b": null,
+    "img": "img/bread-rises/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/bread-rises.mp3"
+ },
+ {
+  "id": "ice-melts",
+  "title": "التلج بيحل",
+  "cat": "علم",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الحرارة بتغيّر شكل الحاجة مش كميتها",
+  "cover": "img/ice-melts/cover.webp",
+  "thumb": "img/ice-melts/thumb.webp",
+  "pages": [
+   {
+    "t": "هدير حطت مكعب تلج في كباية على السفرة.",
+    "b": null,
+    "img": "img/ice-melts/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بعد شوية لقت الكباية فيها مية بس.",
+    "b": null,
+    "img": "img/ice-melts/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سألت ماما: «التلج راح فين؟»",
+    "b": "راح فين؟",
+    "img": "img/ice-melts/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اتحوّل مية، والحرارة هي اللي عملت كده»",
+    "b": null,
+    "img": "img/ice-melts/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن المية مش بتختفي، هي بس بتغيّر شكلها.",
+    "b": null,
+    "img": "img/ice-melts/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/ice-melts.mp3"
+ },
+ {
+  "id": "static-balloon",
+  "title": "البالون والورق",
+  "cat": "علم",
+  "emoji": "🎈",
+  "color": "#c2185b",
+  "moral": "في قوة مش بنشوفها بس بنحسها",
+  "cover": "img/static-balloon/cover.webp",
+  "thumb": "img/static-balloon/thumb.webp",
+  "pages": [
+   {
+    "t": "أيمن دلك بالون في شعره وحطه جنب ورق صغير.",
+    "b": null,
+    "img": "img/static-balloon/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الورق طار ولزق في البالون.",
+    "b": null,
+    "img": "img/static-balloon/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أيمن قال: «إيه ده؟ أنا مش حاطط صمغ»",
+    "b": "مفيش صمغ",
+    "img": "img/static-balloon/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «دي كهربا ساكنة، بتتولد من الدلك»",
+    "b": null,
+    "img": "img/static-balloon/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن في حاجات بتحصل حوالينا وإحنا مش شايفينها.",
+    "b": null,
+    "img": "img/static-balloon/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/static-balloon.mp3"
+ },
+ {
+  "id": "compass-north",
+  "title": "البوصلة",
+  "cat": "علم",
+  "emoji": "🧭",
+  "color": "#558b2f",
+  "moral": "الأداة الصح بتوفر حيرة كبيرة",
+  "cover": "img/compass-north/cover.webp",
+  "thumb": "img/compass-north/thumb.webp",
+  "pages": [
+   {
+    "t": "في رحلة، العيلة مش عارفة ترجع منين.",
+    "b": null,
+    "img": "img/compass-north/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا طلّع بوصلة صغيرة من الشنطة.",
+    "b": null,
+    "img": "img/compass-north/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "هالة سألت: «الإبرة بتتحرك لوحدها ليه؟»",
+    "b": "بتتحرك ليه؟",
+    "img": "img/compass-north/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «الإبرة بتبص على الشمال دايمًا، فإحنا نعرف الاتجاه»",
+    "b": null,
+    "img": "img/compass-north/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رجعوا بسرعة، وعرفت إن الأداة الصح بتوفر حيرة كبيرة.",
+    "b": null,
+    "img": "img/compass-north/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/compass-north.mp3"
+ },
+ {
+  "id": "greet-guard",
+  "title": "سلام على البواب",
+  "cat": "قيم وأخلاق",
+  "emoji": "👋",
+  "color": "#00838f",
+  "moral": "كل واحد بيساعد في العمارة يستاهل سلام",
+  "cover": "img/greet-guard/cover.webp",
+  "thumb": "img/greet-guard/thumb.webp",
+  "pages": [
+   {
+    "t": "مصطفى كان بيعدي على البواب كل يوم من غير ما يبصله.",
+    "b": null,
+    "img": "img/greet-guard/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في يوم البواب شاله شنطته لما كانت تقيلة.",
+    "b": null,
+    "img": "img/greet-guard/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "مصطفى قال: «شكرًا» وبعدها بقى يقول «السلام عليكم» كل يوم",
+    "b": "السلام عليكم",
+    "img": "img/greet-guard/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "البواب بقى يسأل عليه ويساعده في أي حاجة.",
+    "b": null,
+    "img": "img/greet-guard/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن السلام بيكلف حاجة صغيرة ويرجّع كتير.",
+    "b": null,
+    "img": "img/greet-guard/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/greet-guard.mp3"
+ },
+ {
+  "id": "sew-button",
+  "title": "زرار وقع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧵",
+  "color": "#6a1b9a",
+  "moral": "إصلاح حاجة صغيرة أسهل من رميها",
+  "cover": "img/sew-button/cover.webp",
+  "thumb": "img/sew-button/thumb.webp",
+  "pages": [
+   {
+    "t": "الزرار وقع من قميص لمياء وهي رايحة المدرسة.",
+    "b": null,
+    "img": "img/sew-button/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالت: «خلاص القميص بايظ» وراحت تجيب واحد جديد.",
+    "b": null,
+    "img": "img/sew-button/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «تعالي أوريكي، الزرار بيتخيط في دقيقة»",
+    "b": "دقيقة واحدة",
+    "img": "img/sew-button/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لمياء جرّبت لوحدها وخيطت الزرار التاني بنفسها.",
+    "b": null,
+    "img": "img/sew-button/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "القميص رجع زي الأول، وعرفت إن الإصلاح أرخص من الرمي.",
+    "b": null,
+    "img": "img/sew-button/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/sew-button.mp3"
+ },
+ {
+  "id": "close-fridge",
+  "title": "اقفل التلاجة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧊",
+  "color": "#0277bd",
+  "moral": "الباب المفتوح بياخد كهربا على الفاضي",
+  "cover": "img/close-fridge/cover.webp",
+  "thumb": "img/close-fridge/thumb.webp",
+  "pages": [
+   {
+    "t": "مازن كان بيفتح التلاجة ويقف يتفرج ويقفلها بعد شوية.",
+    "b": null,
+    "img": "img/close-fridge/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال إن الكهربا غالية وإن الباب المفتوح بيخلي التلاجة تشتغل أكتر.",
+    "b": null,
+    "img": "img/close-fridge/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "مازن سأل: «يعني الباب بياكل فلوس؟»",
+    "b": "بياكل فلوس؟",
+    "img": "img/close-fridge/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «بيسحب كهربا، والكهربا بتتحسب»",
+    "b": null,
+    "img": "img/close-fridge/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مازن بقى يفتح ويقفل على طول، وعرف إن العادة الصغيرة بتوفر فلوس.",
+    "b": null,
+    "img": "img/close-fridge/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/close-fridge.mp3"
+ },
+ {
+  "id": "ask-directions",
+  "title": "اسأل عن الطريق",
+  "cat": "أمان",
+  "emoji": "🗺️",
+  "color": "#f9a825",
+  "moral": "السؤال أحسن من إنك تلف تايه",
+  "cover": "img/ask-directions/cover.webp",
+  "thumb": "img/ask-directions/thumb.webp",
+  "pages": [
+   {
+    "t": "نورا كانت رايحة مكتبة جديدة ومش عارفة الطريق.",
+    "b": null,
+    "img": "img/ask-directions/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "فضلت تمشي في اتجاهات مختلفة لحد ما تعبت.",
+    "b": null,
+    "img": "img/ask-directions/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت في التليفون: «اسألي حد كبير، ده مش عيب»",
+    "b": "اسألي حد كبير",
+    "img": "img/ask-directions/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "نورا سألت راجل واقف في دكان، ودلها على الشارع الصح.",
+    "b": null,
+    "img": "img/ask-directions/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "وصلت بسرعة، وعرفت إن السؤال بيوفر وقت وتعب.",
+    "b": null,
+    "img": "img/ask-directions/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/ask-directions.mp3"
+ },
+ {
+  "id": "hold-hand-crowd",
+  "title": "امسك إيدي",
+  "cat": "أمان",
+  "emoji": "🤝",
+  "color": "#c62828",
+  "moral": "في الزحمة، إيدك في إيد اللي معاك",
+  "cover": "img/hold-hand-crowd/cover.webp",
+  "thumb": "img/hold-hand-crowd/thumb.webp",
+  "pages": [
+   {
+    "t": "سما كانت بتسيب إيد ماما وتجري في السوق.",
+    "b": null,
+    "img": "img/hold-hand-crowd/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في لحظة، لفّت ومامتها مش في مكانها.",
+    "b": null,
+    "img": "img/hold-hand-crowd/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سما خافت ووقفت مكانها زي ما ماما علّمتها، ونادت عليها.",
+    "b": null,
+    "img": "img/hold-hand-crowd/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما لقيتها بسرعة وقالت: «إيدك في إيدي لحد ما نخرج»",
+    "b": "إيدك في إيدي",
+    "img": "img/hold-hand-crowd/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "سما بقت تمسك إيد ماما في أي مكان زحمة، وعرفت إن ده بيحميها.",
+    "b": null,
+    "img": "img/hold-hand-crowd/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/hold-hand-crowd.mp3"
+ },
+ {
+  "id": "dont-interrupt",
+  "title": "متقاطعش الكلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#00838f",
+  "moral": "لحد ما حد يخلص كلامه، دورك جاي",
+  "cover": "img/dont-interrupt/cover.webp",
+  "thumb": "img/dont-interrupt/thumb.webp",
+  "pages": [
+   {
+    "t": "أدهم كان بيقاطع ماما وهي بتتكلم في التليفون.",
+    "b": null,
+    "img": "img/dont-interrupt/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما سابت المكالمة وقالت: «استنى دورك»",
+    "b": "استنى دورك",
+    "img": "img/dont-interrupt/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أدهم زعل شوية، وبعدين قعد يستنى بهدوء.",
+    "b": null,
+    "img": "img/dont-interrupt/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما ماما خلصت، سمعته للآخر وردّت على سؤاله.",
+    "b": null,
+    "img": "img/dont-interrupt/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الاستنى شوية بيخلي الكلام يتسمع أحسن.",
+    "b": null,
+    "img": "img/dont-interrupt/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/dont-interrupt.mp3"
+ },
+ {
+  "id": "good-morning",
+  "title": "صبّح على أهلك",
+  "cat": "قيم وأخلاق",
+  "emoji": "☀️",
+  "color": "#f9a825",
+  "moral": "كلمة الصبح بتغيّر يوم البيت كله",
+  "cover": "img/good-morning/cover.webp",
+  "thumb": "img/good-morning/thumb.webp",
+  "pages": [
+   {
+    "t": "ميار كانت بتصحى وتنزل من غير ما تسلم على حد.",
+    "b": null,
+    "img": "img/good-morning/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "البيت كان هادي ومحدش بيتكلم في الصبح.",
+    "b": null,
+    "img": "img/good-morning/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «صبّحي علينا، الصبح محتاج كلمة حلوة»",
+    "b": "صباح الخير",
+    "img": "img/good-morning/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ميار بقت تقول «صباح الخير» لبابا وماما وأخوها.",
+    "b": null,
+    "img": "img/good-morning/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح بقى أحلى، وعرفت إن كلمة واحدة بتعدّل مزاج البيت.",
+    "b": null,
+    "img": "img/good-morning/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/good-morning.mp3"
+ },
+ {
+  "id": "first-sleepover",
+  "title": "أول مرة أنام بره",
+  "cat": "قيم وأخلاق",
+  "emoji": "🛏️",
+  "color": "#5e35b1",
+  "moral": "الشوق طبيعي، والكلام عنه بيريح",
+  "cover": "img/first-sleepover/cover.webp",
+  "thumb": "img/first-sleepover/thumb.webp",
+  "pages": [
+   {
+    "t": "بلال أول مرة ينام عند صاحبه، وحس إنه عايز يرجع بيته.",
+    "b": null,
+    "img": "img/first-sleepover/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعد ساكت ومحبش ياكل معاهم.",
+    "b": null,
+    "img": "img/first-sleepover/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه قال: «أنا كمان أول مرة نمت بره خفت»",
+    "b": "أنا كمان",
+    "img": "img/first-sleepover/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بلال اتكلم في التليفون مع ماما وقال لها إنه بخير.",
+    "b": null,
+    "img": "img/first-sleepover/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نام في الآخر، وعرف إن الشوق عادي ومش عيب.",
+    "b": null,
+    "img": "img/first-sleepover/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/first-sleepover.mp3"
+ },
+ {
+  "id": "fold-clothes",
+  "title": "اطوي هدومك",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#6a1b9a",
+  "moral": "الطوي بيخلي الدولاب يوسع",
+  "cover": "img/fold-clothes/cover.webp",
+  "thumb": "img/fold-clothes/thumb.webp",
+  "pages": [
+   {
+    "t": "تسنيم كانت بتحط الهدوم النضيفة في الدولاب ملخبطة.",
+    "b": null,
+    "img": "img/fold-clothes/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما تدور على حاجة، كل الهدوم تقع على الأرض.",
+    "b": null,
+    "img": "img/fold-clothes/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اطويها الأول، هتلاقي مكان لكل حاجة»",
+    "b": "اطويها",
+    "img": "img/fold-clothes/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "تسنيم بقت تطوي هدومها وتعملهم في رصّات.",
+    "b": null,
+    "img": "img/fold-clothes/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الدولاب بقى مرتب وواسع، وعرفت إن الترتيب بيوفر مكان ووقت.",
+    "b": null,
+    "img": "img/fold-clothes/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/fold-clothes.mp3"
+ },
+ {
+  "id": "clear-plate",
+  "title": "شيل طبقك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "شيل حاجتك من السفرة عادة صغيرة وكبيرة",
+  "cover": "img/clear-plate/cover.webp",
+  "thumb": "img/clear-plate/thumb.webp",
+  "pages": [
+   {
+    "t": "سراج كان بيقوم من على السفرة ويسيب طبقه والكرسي مفتوح.",
+    "b": null,
+    "img": "img/clear-plate/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما كانت بتحمل كل الأطباق لوحدها بعد الأكل.",
+    "b": null,
+    "img": "img/clear-plate/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «كل واحد يشيل طبقه، ده أدب بسيط»",
+    "b": "شيل طبقك",
+    "img": "img/clear-plate/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "سراج بقى يشيل طبقه ويحطه جنب الحوض.",
+    "b": null,
+    "img": "img/clear-plate/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الأكل بقى يخلص بسرعة، وعرف إن المساعدة الصغيرة بتفرق.",
+    "b": null,
+    "img": "img/clear-plate/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/clear-plate.mp3"
+ },
+ {
+  "id": "pack-lunch",
+  "title": "جهّز سندوتشك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#2e7d32",
+  "moral": "اللي يجهز أكله بنفسه بياكل اللي يحبه",
+  "cover": "img/pack-lunch/cover.webp",
+  "thumb": "img/pack-lunch/thumb.webp",
+  "pages": [
+   {
+    "t": "لمى كانت بترجع من المدرسة وسندوتشها مش مأكول.",
+    "b": null,
+    "img": "img/pack-lunch/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما كانت بتجهزه على مزاجها هي مش مزاج لمى.",
+    "b": null,
+    "img": "img/pack-lunch/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «جهزيه إنتِ، وخدي اللي بتحبيه»",
+    "b": "جهزيه إنتِ",
+    "img": "img/pack-lunch/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لمى بقت تحط جبنة وخيار وتغلفه بنفسها.",
+    "b": null,
+    "img": "img/pack-lunch/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مبقى فيه أكل بيرجع، وعرفت إن اللي بيعمله بإيده بياكله.",
+    "b": null,
+    "img": "img/pack-lunch/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/pack-lunch.mp3"
+ },
+ {
+  "id": "waiting-room-quiet",
+  "title": "اهدى في العيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🩺",
+  "color": "#0277bd",
+  "moral": "في مكان فيه تعبانين، الصوت الواطي رحمة",
+  "cover": "img/waiting-room-quiet/cover.webp",
+  "thumb": "img/waiting-room-quiet/thumb.webp",
+  "pages": [
+   {
+    "t": "حسام كان بيجري ويصرخ في قاعة الانتظار في العيادة.",
+    "b": null,
+    "img": "img/waiting-room-quiet/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في ست قاعدة جنبه كانت تعبانة ومش قادرة ترتاح.",
+    "b": null,
+    "img": "img/waiting-room-quiet/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «في ناس هنا تعبانة، اقعد بهدوء»",
+    "b": "اهدی شوية",
+    "img": "img/waiting-room-quiet/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "حسام قعد جنب ماما ومسك كتاب صغير.",
+    "b": null,
+    "img": "img/waiting-room-quiet/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الست قالت له «شكرًا»، وعرف إن الهدوء بيساعد الناس.",
+    "b": null,
+    "img": "img/waiting-room-quiet/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/waiting-room-quiet.mp3"
+ },
+ {
+  "id": "quiet-hallway",
+  "title": "الممر مش ملعب",
+  "cat": "قيم وأخلاق",
+  "emoji": "🏫",
+  "color": "#c2185b",
+  "moral": "الجري في الممر بيأذي حد مش شايفك",
+  "cover": "img/quiet-hallway/cover.webp",
+  "thumb": "img/quiet-hallway/thumb.webp",
+  "pages": [
+   {
+    "t": "مايا كانت بتجري في ممر المدرسة بين الحصص.",
+    "b": null,
+    "img": "img/quiet-hallway/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "خبطت في زميل شايل كوباية مية فوقع على الأرض.",
+    "b": null,
+    "img": "img/quiet-hallway/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «الممر للمشي، والجري في الفسحة»",
+    "b": "الممر للمشي",
+    "img": "img/quiet-hallway/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "مايا مشيت بهدوء وساعدت زميلها ينضف.",
+    "b": null,
+    "img": "img/quiet-hallway/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مبقى حد بيتخبط، وعرفت إن الجري مكانه مش الممر.",
+    "b": null,
+    "img": "img/quiet-hallway/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/quiet-hallway.mp3"
+ },
+ {
+  "id": "mouth-closed",
+  "title": "اقفل بقك وإنت بتاكل",
+  "cat": "قيم وأخلاق",
+  "emoji": "😋",
+  "color": "#ef6c00",
+  "moral": "الأكل بهدوء أحسن للكل على السفرة",
+  "cover": "img/mouth-closed/cover.webp",
+  "thumb": "img/mouth-closed/thumb.webp",
+  "pages": [
+   {
+    "t": "غالي كان بيتكلم وهو بياكل، والأكل بيبان في بقّه.",
+    "b": null,
+    "img": "img/mouth-closed/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخته قالت له: «ده مقرف» وقامت من على السفرة.",
+    "b": null,
+    "img": "img/mouth-closed/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «بلع الأول، وبعدين اتكلم»",
+    "b": "بلع الأول",
+    "img": "img/mouth-closed/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "غالي بقى ياكل بهدوء ويشرب قبل ما يتكلم.",
+    "b": null,
+    "img": "img/mouth-closed/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "اللمة رجعت حلوة، وعرف إن أدب الأكل بسيط ومهم.",
+    "b": null,
+    "img": "img/mouth-closed/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/mouth-closed.mp3"
+ },
+ {
+  "id": "phone-silent",
+  "title": "الموبايل صامت",
+  "cat": "قيم وأخلاق",
+  "emoji": "📵",
+  "color": "#5e35b1",
+  "moral": "الصوت في الفصل بياخد تركيز الكل",
+  "cover": "img/phone-silent/cover.webp",
+  "thumb": "img/phone-silent/thumb.webp",
+  "pages": [
+   {
+    "t": "ياسر نسي موبايله في شنطته وهو مش على الصامت.",
+    "b": null,
+    "img": "img/phone-silent/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في نص الحصة، الموبايل رنّ وكل الفصل بص عليه.",
+    "b": null,
+    "img": "img/phone-silent/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة وقفت الحصة لحد ما الصوت وقف.",
+    "b": null,
+    "img": "img/phone-silent/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ياسر بقى يتأكد كل صبح إن الموبايل صامت ومش في إيده.",
+    "b": null,
+    "img": "img/phone-silent/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن موبايله مسؤوليته، وصوته بياخد تركيز الكل.",
+    "b": null,
+    "img": "img/phone-silent/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/phone-silent.mp3"
+ },
+ {
+  "id": "weather-check",
+  "title": "بص على الجو",
+  "cat": "قيم وأخلاق",
+  "emoji": "🌦️",
+  "color": "#0277bd",
+  "moral": "دقيقة على الجو بتوفر يوم كامل",
+  "cover": "img/weather-check/cover.webp",
+  "thumb": "img/weather-check/thumb.webp",
+  "pages": [
+   {
+    "t": "نهى كانت بتخرج من غير ما تبص على الجو.",
+    "b": null,
+    "img": "img/weather-check/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في يوم نزل مطر وهي لابسة صندل ومفيش جاكيت.",
+    "b": null,
+    "img": "img/weather-check/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «قبل ما تنزلي، بصي على الجو دقيقة»",
+    "b": "بصي على الجو",
+    "img": "img/weather-check/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "نهى بقت تبص على الجو وتاخد جاكيت أو شمسية.",
+    "b": null,
+    "img": "img/weather-check/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "مبقيتش ترجع مبلولة، وعرفت إن الدقيقة دي بتوفر يوم.",
+    "b": null,
+    "img": "img/weather-check/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/weather-check.mp3"
+ },
+ {
+  "id": "learn-home-number",
+  "title": "رقم البيت",
+  "cat": "أمان",
+  "emoji": "📞",
+  "color": "#c62828",
+  "moral": "رقم البيت في دماغك بيوصلك لأهلك",
+  "cover": "img/learn-home-number/cover.webp",
+  "thumb": "img/learn-home-number/thumb.webp",
+  "pages": [
+   {
+    "t": "آسر كان بيلعب في الشارع وضاع شوية عن البيت.",
+    "b": null,
+    "img": "img/learn-home-number/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "راجل كبير سأله: «رقم ماما إيه؟» فمش عارف.",
+    "b": null,
+    "img": "img/learn-home-number/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «الرقم ده لازم يكون في دماغك مش في الموبايل»",
+    "b": "احفظ الرقم",
+    "img": "img/learn-home-number/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "آسر بقى يردد الرقم كل يوم لحد ما حفظه.",
+    "b": null,
+    "img": "img/learn-home-number/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن رقم واحد صغير ممكن يرجّعه لأهله.",
+    "b": null,
+    "img": "img/learn-home-number/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/learn-home-number.mp3"
+ },
+ {
+  "id": "sock-pairs",
+  "title": "زوّج الشرابات",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧦",
+  "color": "#6a1b9a",
+  "moral": "كل حاجة ليها زوجها، والترتيب بيلاقيها",
+  "cover": "img/sock-pairs/cover.webp",
+  "thumb": "img/sock-pairs/thumb.webp",
+  "pages": [
+   {
+    "t": "جودي كانت بتفتح الدرج كل صبح وتدور على شراب متطابق.",
+    "b": null,
+    "img": "img/sock-pairs/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كانت بتاخد واحد وتلاقي التاني مش موجود.",
+    "b": null,
+    "img": "img/sock-pairs/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «زوّجيهم مرة واحدة وحطيهم في رزم»",
+    "b": "زوّجيهم",
+    "img": "img/sock-pairs/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "جودي قعدت تزوّج الشرابات وتعمل كل زوج في رزمة.",
+    "b": null,
+    "img": "img/sock-pairs/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصبح بقى أسهل، وعرفت إن الترتيب مرة واحدة بيوفر كل يوم.",
+    "b": null,
+    "img": "img/sock-pairs/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/sock-pairs.mp3"
+ },
+ {
+  "id": "bike-bell",
+  "title": "جرّس قبل ما تعدي",
+  "cat": "أمان",
+  "emoji": "🔔",
+  "color": "#ef6c00",
+  "moral": "صوت صغير قبل الخطر أحسن من حادثة",
+  "cover": "img/bike-bell/cover.webp",
+  "thumb": "img/bike-bell/thumb.webp",
+  "pages": [
+   {
+    "t": "حمدي كان بيركب العجلة ورا الناس من غير ما يجرّس.",
+    "b": null,
+    "img": "img/bike-bell/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "مرة حد لفّ قدامه فخبطه وهو بيمشي.",
+    "b": null,
+    "img": "img/bike-bell/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «الجرس مش زينة، ده بيقول للناس أنا جاي»",
+    "b": "جرّس الأول",
+    "img": "img/bike-bell/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "حمدي بقى يجرّس قبل ما يعدي حد أو يلف.",
+    "b": null,
+    "img": "img/bike-bell/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الناس بقت تفسح له، وعرف إن صوت صغير بيمنع خبطة كبيرة.",
+    "b": null,
+    "img": "img/bike-bell/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/bike-bell.mp3"
+ },
+ {
+  "id": "door-stranger",
+  "title": "متفتحش الباب",
+  "cat": "أمان",
+  "emoji": "🚪",
+  "color": "#c62828",
+  "moral": "الباب المقفول أأمن من الكلام مع غريب",
+  "cover": "img/door-stranger/cover.webp",
+  "thumb": "img/door-stranger/thumb.webp",
+  "pages": [
+   {
+    "t": "نرمين كانت لوحدها في البيت وحد خبط الباب.",
+    "b": null,
+    "img": "img/door-stranger/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الصوت قال: «أنا صاحب بابا، افتحلي»",
+    "b": "افتحي",
+    "img": "img/door-stranger/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "نرمين مفتحتش، واتصلت بماما على طول.",
+    "b": null,
+    "img": "img/door-stranger/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «إحنا مش مستنيين حد، ومتفتحيش لحد»",
+    "b": "متفتحيش",
+    "img": "img/door-stranger/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الراجل مشي، وعرفت إن الباب المقفول هو الصح.",
+    "b": null,
+    "img": "img/door-stranger/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/door-stranger.mp3"
+ },
+ {
+  "id": "week-plan",
+  "title": "خطة الأسبوع",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗓️",
+  "color": "#00838f",
+  "moral": "الخطة المكتوبة بتخفف الحمل من دماغك",
+  "cover": "img/week-plan/cover.webp",
+  "thumb": "img/week-plan/thumb.webp",
+  "pages": [
+   {
+    "t": "أمين كان عنده واجبات ومشروع وامتحان ومش عارف يبدأ بإيه.",
+    "b": null,
+    "img": "img/week-plan/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "قعد يفكر كتير لحد ما الوقت عدّ ومعملش حاجة.",
+    "b": null,
+    "img": "img/week-plan/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «اكتب كل حاجة، وبعدين قسّمها على الأيام»",
+    "b": "اكتبها",
+    "img": "img/week-plan/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمين عمل جدول صغير وعلّقه فوق الترابيزة.",
+    "b": null,
+    "img": "img/week-plan/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "خلص كل حاجة في وقتها، وعرف إن الورقة بتشيل الحمل من الدماغ.",
+    "b": null,
+    "img": "img/week-plan/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/week-plan.mp3"
+ },
+ {
+  "id": "class-plant",
+  "title": "نبات الفصل",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪴",
+  "color": "#2e7d32",
+  "moral": "الدور الصغير لما كل واحد يعمله، الحاجة بتكبر",
+  "cover": "img/class-plant/cover.webp",
+  "thumb": "img/class-plant/thumb.webp",
+  "pages": [
+   {
+    "t": "الفصل جابوا نبات صغير وحطوه جنب الشباك.",
+    "b": null,
+    "img": "img/class-plant/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل الأطفال عايزين يسقوه، وفي أيام محدش يفتكره.",
+    "b": null,
+    "img": "img/class-plant/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة عملت جدول: كل يوم طفل مسؤول.",
+    "b": null,
+    "img": "img/class-plant/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "هاني كان مسؤول يوم الاتنين، وبقى يفتكر ويسقي.",
+    "b": null,
+    "img": "img/class-plant/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "النبات كبر، وعرف إن الدور الصغير لما كل واحد يعمله الحاجة بتكبر.",
+    "b": null,
+    "img": "img/class-plant/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/class-plant.mp3"
+ },
+ {
+  "id": "photo-consent",
+  "title": "متاخدش صورة من غير إذن",
+  "cat": "قيم وأخلاق",
+  "emoji": "📷",
+  "color": "#5e35b1",
+  "moral": "صورة حد ملكه، ومش بتاخدها من غير ما تسأل",
+  "cover": "img/photo-consent/cover.webp",
+  "thumb": "img/photo-consent/thumb.webp",
+  "pages": [
+   {
+    "t": "لمار صوّرت زميلتها وهي بتاكل وحطتها في جروب الفصل.",
+    "b": null,
+    "img": "img/photo-consent/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميلتها زعلت جدًا وقالت: «إنتِ مأخدتيش رأيي»",
+    "b": "مأخدتيش رأيي",
+    "img": "img/photo-consent/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «صورة حد ملكه، تسأليه الأول»",
+    "b": "اسأليه الأول",
+    "img": "img/photo-consent/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لمار مسحت الصورة واعتذرت، وبقت تسأل قبل أي صورة.",
+    "b": null,
+    "img": "img/photo-consent/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الصورة مش مجرد صورة، دي حاجة حد تانية.",
+    "b": null,
+    "img": "img/photo-consent/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/photo-consent.mp3"
+ },
+ {
+  "id": "screen-break",
+  "title": "ارتاح من الشاشة",
+  "cat": "صحة",
+  "emoji": "👀",
+  "color": "#0277bd",
+  "moral": "عينك محتاجة تبص بعيد شوية",
+  "cover": "img/screen-break/cover.webp",
+  "thumb": "img/screen-break/thumb.webp",
+  "pages": [
+   {
+    "t": "يحيى كان بيلعب على التابلت ساعتين ورا بعض.",
+    "b": null,
+    "img": "img/screen-break/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عينه بدأت تدمع وراسه وجعته.",
+    "b": null,
+    "img": "img/screen-break/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «كل نص ساعة ابص من الشباك على حاجة بعيدة»",
+    "b": "ابص بعيد",
+    "img": "img/screen-break/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "يحيى بقى يوقف اللعب ويبص على الشجر شوية.",
+    "b": null,
+    "img": "img/screen-break/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عينه ارتاحت، وعرف إن الراحة الصغيرة بتخليه يكمّل أحسن.",
+    "b": null,
+    "img": "img/screen-break/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/screen-break.mp3"
+ },
+ {
+  "id": "dry-hands",
+  "title": "نشّف إيدك",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#00838f",
+  "moral": "الإيد المبلولة بتلمّ الجراثيم أسرع",
+  "cover": "img/dry-hands/cover.webp",
+  "thumb": "img/dry-hands/thumb.webp",
+  "pages": [
+   {
+    "t": "بسنت كانت بتغسل إيدها وتنشفها في هدومها.",
+    "b": null,
+    "img": "img/dry-hands/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "هدومها بقت مبلولة، وإيدها لسه فيها مية.",
+    "b": null,
+    "img": "img/dry-hands/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "المعلمة قالت: «نشفي إيدك بالمنديل أو المنشفة»",
+    "b": "نشّفي إيدك",
+    "img": "img/dry-hands/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بسنت بقت تنشف إيدها كل مرة بعد الغسل.",
+    "b": null,
+    "img": "img/dry-hands/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن النشفان جزء من النضافة مش زيادة.",
+    "b": null,
+    "img": "img/dry-hands/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/dry-hands.mp3"
  }
 ]

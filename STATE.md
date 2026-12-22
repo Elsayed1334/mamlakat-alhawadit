@@ -65,3 +65,12 @@ git add -A && git commit
 - Image generation notes: max 16 concurrent async jobs; ~15-20% fail with "timed out reading response"
   and must be retried; a scene that fails twice should get a shorter prompt (~250 chars).
 - Writing stays stopped per Main 12:23. Texts b526-b531 in repo, not sent.
+
+## 23 Dec 2026 (00:10-00:50) — publish batch 2
+- Site 316 -> 355 (39 stories): 8 first (neat-handwriting, throw-tissue, noise-downstairs, share-bike,
+  refill-bottle, sleep-early, thank-you-note, study-corner) then 31 (b55, b56, b57, b58, b59, b60, b61).
+- Images used today: 194 of 210.
+- Rebase conflict with the user's "قسم الدعم: رقم STC Pay" commit (index.html + sw.js version lines).
+  Resolution rule: keep the user's content, take the HIGHER version numbers (stories.js?v=179, app.js?v=134, CACHE mk-v105).
+  Always re-check after rebase: git show origin/main:stories.js | grep -c '"id":'
+- Next queue: b62 onward (texts+audio ready). Leftover images: none.

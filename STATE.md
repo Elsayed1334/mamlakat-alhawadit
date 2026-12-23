@@ -74,3 +74,11 @@ git add -A && git commit
   Resolution rule: keep the user's content, take the HIGHER version numbers (stories.js?v=179, app.js?v=134, CACHE mk-v105).
   Always re-check after rebase: git show origin/main:stories.js | grep -c '"id":'
 - Next queue: b62 onward (texts+audio ready). Leftover images: none.
+
+## 24 Dec 2026 (00:10-00:45) — publish batch 3
+- Site 355 -> 390 (35 stories: b62-b69, all that had complete images).
+- Images used: 210 of 210 (quota hit at 00:43).
+- 5 stories short by exactly 1 image each: tidy-desk(3), wash-cup(3), apologize-bump(1),
+  rain-cloud-cotton(2), wait-slow-sibling(5). Their prompts were already shortened (~200 chars);
+  they failed 3x with "timed out reading response" then the quota ran out.
+- Next queue: b70 onward. Prompts for b70+ still to be generated.

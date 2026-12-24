@@ -82,3 +82,13 @@ git add -A && git commit
   rain-cloud-cotton(2), wait-slow-sibling(5). Their prompts were already shortened (~200 chars);
   they failed 3x with "timed out reading response" then the quota ran out.
 - Next queue: b70 onward. Prompts for b70+ still to be generated.
+
+## 25 Dec 2026 (00:10-00:45) — publish batch 4
+- Site 390 -> 426 (36 stories: b70-b77; say-excuse-me skipped, 4 stories short 1 image each).
+- Images used: 210 of 210.
+- Incomplete (1 image each, prompts already shortened): say-excuse-me(5), straw-pressure(3),
+  share-crayons(1), sound-loud-soft(4).
+- Image failures are almost always "timed out reading response"; retry and, after 2 failures,
+  shorten the prompt to ~180 chars with one clear subject.
+- Watch out: `tools async wait` with a name that was never launched returns instantly ("unknown job")
+  and the driver keeps looping - always check the wait's real output, not just exit code.

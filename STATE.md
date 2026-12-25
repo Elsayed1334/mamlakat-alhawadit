@@ -92,3 +92,10 @@ git add -A && git commit
   shorten the prompt to ~180 chars with one clear subject.
 - Watch out: `tools async wait` with a name that was never launched returns instantly ("unknown job")
   and the driver keeps looping - always check the wait's real output, not just exit code.
+
+## 26 Dec 2026 (00:10-00:46) — publish batch 5
+- Site 426 -> 464 (38 stories): the 4 leftovers from 25 Dec + b78-b83 full + b84/b85 partial + b70-b77 fills.
+- Images used: 198 of 210.
+- Still short (1-2 images each): lonely-recess(4), ask-before-use-phone(1,4), put-seat-up(5),
+  open-window-air(1), wash-hands-cooking(1).
+- Next queue: b86 onward.

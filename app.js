@@ -3,7 +3,7 @@
   var CATS = ["الكل", "حيوانات", "قيم وأخلاق", "مغامرات", "قصص قبل النوم", "تعليمي"];
   var LS_FAV = "mk_favs_v1", LS_PROG = "mk_progress_v1";
   var state = { cat: "الكل", story: null, page: 0, playing: false, auto: true };
-  var SITE = "https://elsayed1334.github.io/mamlakat-alhawadit/";
+  var SITE = "https://hawadit.itqan-ifrs.com/";
   var BASE = (location.protocol === "file:") ? SITE : "";
   var ASSET_V = "?v=124";
   function asset(p) { return p ? (BASE + p + (p.indexOf("?") < 0 ? ASSET_V : "")) : p; }

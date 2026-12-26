@@ -99,3 +99,9 @@ git add -A && git commit
 - Still short (1-2 images each): lonely-recess(4), ask-before-use-phone(1,4), put-seat-up(5),
   open-window-air(1), wash-hands-cooking(1).
 - Next queue: b86 onward.
+
+## 27 Dec 2026 (00:10-00:37) — publish batch 6
+- Site 464 -> 508 (44 stories: b80/b82/b84 fills + b86-b93).
+- Images used: 210 of 210.
+- Only ask-leave-class(4) still missing an image; everything else in b86-b93 is live.
+- Next queue: b94 onward.

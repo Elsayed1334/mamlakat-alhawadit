@@ -21541,5 +21541,306 @@
    }
   ],
   "audio": "audio/cd-rainbow.mp3"
+ },
+ {
+  "id": "ask-before-use-phone",
+  "title": "استأذن قبل الموبايل",
+  "cat": "قيم وأخلاق",
+  "emoji": "📱",
+  "color": "#00838f",
+  "moral": "موبايل حد تاني ملكه، وبيستأذن عليه",
+  "cover": "img/ask-before-use-phone/cover.webp",
+  "thumb": "img/ask-before-use-phone/thumb.webp",
+  "pages": [
+   {
+    "t": "ريتال أخدت موبايل ماما تلعب عليه من غير ما تسأل.",
+    "b": null,
+    "img": "img/ask-before-use-phone/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما كانت بتدور على موبايلها وقلقانة.",
+    "b": null,
+    "img": "img/ask-before-use-phone/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ريتال رجعت الموبايل وقالت: «آسفة، خدته من غير ما أسأل»",
+    "b": "آسفة",
+    "img": "img/ask-before-use-phone/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «خدي بالاستئذان في وقت معين»",
+    "b": null,
+    "img": "img/ask-before-use-phone/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ريتال بقت تسأل الأول، وعرفت إن الاستئذان بيحفظ ثقة.",
+    "b": null,
+    "img": "img/ask-before-use-phone/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/ask-before-use-phone.mp3"
+ },
+ {
+  "id": "open-window-air",
+  "title": "افتح الشباك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🪟",
+  "color": "#0277bd",
+  "moral": "الهوا النضيف بيخلي الأوضة أحلى",
+  "cover": "img/open-window-air/cover.webp",
+  "thumb": "img/open-window-air/thumb.webp",
+  "pages": [
+   {
+    "t": "أوضة فريدة كانت مقفولة طول اليوم والهوا وحش.",
+    "b": null,
+    "img": "img/open-window-air/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كانت بتصحى بتعبانة ومصدعة.",
+    "b": null,
+    "img": "img/open-window-air/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «افتحي الشباك عشر دقايق كل يوم»",
+    "b": "افتحي الشباك",
+    "img": "img/open-window-air/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "فريدة بقت تفتح الشباك وتدخل هوا نضيف.",
+    "b": null,
+    "img": "img/open-window-air/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الأوضة بقت أحلى ونفسها بقى مريح، وعرفت إن الهوا جزء من النضافة.",
+    "b": null,
+    "img": "img/open-window-air/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/open-window-air.mp3"
+ },
+ {
+  "id": "wash-hands-cooking",
+  "title": "إيدك قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#2e7d32",
+  "moral": "اللي بيحضّر الأكل لازم إيده نضيفة",
+  "cover": "img/wash-hands-cooking/cover.webp",
+  "thumb": "img/wash-hands-cooking/thumb.webp",
+  "pages": [
+   {
+    "t": "أروى ساعدت ماما في تحضير السلطة بإيدها على طول.",
+    "b": null,
+    "img": "img/wash-hands-cooking/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «إيدك لسه جاية من الشارع»",
+    "b": "اغسلي إيدك",
+    "img": "img/wash-hands-cooking/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أروى غسلت إيدها بالصابون قبل ما تلمس الأكل.",
+    "b": null,
+    "img": "img/wash-hands-cooking/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقوا يغسلوا إيديهم قبل أي حاجة في المطبخ.",
+    "b": null,
+    "img": "img/wash-hands-cooking/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن النضافة قبل الأكل بتحمي اللي بياكل.",
+    "b": null,
+    "img": "img/wash-hands-cooking/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wash-hands-cooking.mp3"
+ },
+ {
+  "id": "walk-slow-grandma",
+  "title": "على قد خطوات تيتة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👵",
+  "color": "#6a1b9a",
+  "moral": "المشي البطيء مع الكبير وقته مش ضايع",
+  "cover": "img/walk-slow-grandma/cover.webp",
+  "thumb": "img/walk-slow-grandma/thumb.webp",
+  "pages": [
+   {
+    "t": "أمجاد كانت بتمشي بسرعة وتيتة بتمشي وراها بشقاوة.",
+    "b": null,
+    "img": "img/walk-slow-grandma/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "تيتة قالت: «روحي إنتِ، أنا هجيلك»",
+    "b": "روحي إنتِ",
+    "img": "img/walk-slow-grandma/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أمجاد رجعت وقالت: «لأ، أنا بمشي معاك»",
+    "b": null,
+    "img": "img/walk-slow-grandma/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "مشيت على قد خطواتها وحكوا حكايات في الطريق.",
+    "b": null,
+    "img": "img/walk-slow-grandma/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الوقت مع الكبير مش ضايع، ده مكسب.",
+    "b": null,
+    "img": "img/walk-slow-grandma/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/walk-slow-grandma.mp3"
+ },
+ {
+  "id": "share-jacket-cold",
+  "title": "اعير جاكيتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧥",
+  "color": "#0277bd",
+  "moral": "دفء صاحبك أهم من شكل جاكيتك",
+  "cover": "img/share-jacket-cold/cover.webp",
+  "thumb": "img/share-jacket-cold/thumb.webp",
+  "pages": [
+   {
+    "t": "عاصم كان لابس جاكيت، وصاحبه في الفسحة بيرتعش من البرد.",
+    "b": null,
+    "img": "img/share-jacket-cold/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "عاصم فكر: لو عريته جاكيتي هبرد أنا.",
+    "b": null,
+    "img": "img/share-jacket-cold/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قال: «خد الجاكيت لحد ما الحصة تبدأ»",
+    "b": "خد الجاكيت",
+    "img": "img/share-jacket-cold/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه دفي وشكره، وفي الحصة رجّعه له.",
+    "b": null,
+    "img": "img/share-jacket-cold/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الدفء اللي بيديه بيحمي صحبة.",
+    "b": null,
+    "img": "img/share-jacket-cold/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-jacket-cold.mp3"
+ },
+ {
+  "id": "hold-baby-careful",
+  "title": "شيل البيبي",
+  "cat": "قيم وأخلاق",
+  "emoji": "👶",
+  "color": "#6a1b9a",
+  "moral": "الصغير في إيدك أمانة",
+  "cover": "img/hold-baby-careful/cover.webp",
+  "thumb": "img/hold-baby-careful/thumb.webp",
+  "pages": [
+   {
+    "t": "ماجد شال ابن خالته الصغير وهو بيجري.",
+    "b": null,
+    "img": "img/hold-baby-careful/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "البيبي خاف وبكى، وماما جرت عليه.",
+    "b": null,
+    "img": "img/hold-baby-careful/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «الشيل بقعدة وسند للراس، ومفيش جري»",
+    "b": "بالراحة",
+    "img": "img/hold-baby-careful/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماجد قعد وشال البيبي صح، والبيبي ضحك.",
+    "b": null,
+    "img": "img/hold-baby-careful/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الصغير في إيده أمانة، مش لعبة.",
+    "b": null,
+    "img": "img/hold-baby-careful/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/hold-baby-careful.mp3"
+ },
+ {
+  "id": "put-groceries-away",
+  "title": "رتّب المشتريات",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥫",
+  "color": "#ef6c00",
+  "moral": "الترتيب في المطبخ بيخلي الأكل يعيش",
+  "cover": "img/put-groceries-away/cover.webp",
+  "thumb": "img/put-groceries-away/thumb.webp",
+  "pages": [
+   {
+    "t": "ميادة سابت شنط السوق على الأرض في المطبخ.",
+    "b": null,
+    "img": "img/put-groceries-away/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الخضار دبل والحاجة اللي في التلاجة بوظت.",
+    "b": null,
+    "img": "img/put-groceries-away/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «الخضار في التلاجة والعلب في الدولاب»",
+    "b": "في مكانها",
+    "img": "img/put-groceries-away/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ميادة بقت ترتّب المشتريات أول ما توصل.",
+    "b": null,
+    "img": "img/put-groceries-away/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الأكل بقى يعيش أطول، وعرفت إن الترتيب بيوفر فلوس.",
+    "b": null,
+    "img": "img/put-groceries-away/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/put-groceries-away.mp3"
  }
 ]

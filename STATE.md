@@ -105,3 +105,10 @@ git add -A && git commit
 - Images used: 210 of 210.
 - Only ask-leave-class(4) still missing an image; everything else in b86-b93 is live.
 - Next queue: b94 onward.
+
+## 28 Dec 2026 (00:10-00:34) — publish batch 7
+- Site 508 -> 547 (39 stories: ask-leave-class fill + b94-b101 minus 4 stories short images).
+- Images used: ~201 of 210.
+- Still short: thank-bus-driver(1,5), return-change(1,4), hand-water-feel(1), straw-water-lift(4),
+  donate-old-clothes(3 done) — recheck next run.
+- Next queue: b102 onward.

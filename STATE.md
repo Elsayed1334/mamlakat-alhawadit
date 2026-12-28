@@ -112,3 +112,10 @@ git add -A && git commit
 - Still short: thank-bus-driver(1,5), return-change(1,4), hand-water-feel(1), straw-water-lift(4),
   donate-old-clothes(3 done) — recheck next run.
 - Next queue: b102 onward.
+
+## 29 Dec 2026 (00:10-00:47) — publish batch 8
+- Site 547 -> 579 (32 stories: b102-b109 partial + thank-bus-driver fill).
+- Images used: 210 of 210.
+- Still short: wait-in-line-pharmacy(1), sugar-dissolve-speed(4), glass-water-tone(4),
+  dont-interrupt-talk(1), share-lunch-friend(3), bus-door-queue(4), lost-in-market(3,4), sugar-cube-tower(1).
+- Next queue: b110 onward.

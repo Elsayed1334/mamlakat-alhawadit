@@ -119,3 +119,11 @@ git add -A && git commit
 - Still short: wait-in-line-pharmacy(1), sugar-dissolve-speed(4), glass-water-tone(4),
   dont-interrupt-talk(1), share-lunch-friend(3), bus-door-queue(4), lost-in-market(3,4), sugar-cube-tower(1).
 - Next queue: b110 onward.
+
+## 30 Dec 2026 (00:10-00:26) — publish batch 9
+- Site 579 -> 612 (33 stories: b110-b117 partial).
+- Images used: 210 of 210.
+- Still short (images): water-in-cup-tilt, cup-string-water, help-carry-pram, queue-water-cooler,
+  bubble-shape-frame, wash-hands-eating, carry-plate-careful, water-drop-lens, wait-elder-bus,
+  cork-coin-float, wear-helmet-bike, close-door-wind, donate-books-shelf (partial).
+- Next queue: b118 onward.

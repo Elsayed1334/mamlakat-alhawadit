@@ -5,7 +5,7 @@
   var state = { cat: "الكل", story: null, page: 0, playing: false, auto: true };
   var SITE = "https://hawadit.itqan-ifrs.com/";
   var BASE = (location.protocol === "file:") ? SITE : "";
-  var ASSET_V = "?v=166";
+  var ASSET_V = "?v=174";
   function asset(p) { return p ? (BASE + p + (p.indexOf("?") < 0 ? ASSET_V : "")) : p; }
   var audio = new Audio();
   audio.preload = "metadata";

@@ -9,21 +9,22 @@ import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFilter
 
 W, H = 1080, 1440
-INK = (52, 38, 30)
-INK_SOFT = (86, 64, 50)
+INK = (29, 19, 16)
+INK_SOFT = (83, 60, 45)
 
-SKIN = {"light": (232, 190, 154), "mid": (208, 158, 116), "tan": (182, 130, 92)}
-SKIN_SH = {"light": (206, 162, 126), "mid": (182, 132, 92), "tan": (156, 106, 72)}
-HAIR = {"black": (44, 34, 30), "brown": (86, 58, 42), "gray": (206, 204, 200)}
+SKIN = {"light": (226, 178, 138), "mid": (198, 146, 104), "tan": (172, 118, 80)}
+SKIN_SH = {"light": (198, 150, 112), "mid": (170, 120, 82), "tan": (144, 94, 62)}
+HAIR = {"black": (36, 26, 22), "brown": (86, 52, 34), "gray": (198, 190, 178)}
 
+# لوحة مستخرجة من صور الموقع القديمة (img/quiet-test/1.webp): رملي/طيني/كحلي
 PAL = {
-    "cream": (250, 240, 220), "wall": (240, 224, 198), "wall2": (226, 206, 178),
-    "floor": (200, 142, 98), "floor2": (176, 120, 82), "wood": (178, 128, 86),
-    "wood2": (150, 104, 68), "terra": (198, 96, 72), "teal": (74, 140, 138),
-    "blue": (86, 132, 172), "yellow": (238, 186, 96), "green": (120, 158, 104),
-    "purple": (156, 120, 160), "pink": (226, 138, 146), "sky": (186, 218, 232),
-    "sky2": (208, 230, 238), "grass": (150, 178, 112), "grass2": (126, 154, 94),
-    "gray": (176, 176, 170), "white": (252, 250, 244), "sun": (250, 208, 118),
+    "cream": (238, 204, 148), "wall": (234, 197, 136), "wall2": (216, 176, 118),
+    "floor": (196, 148, 100), "floor2": (172, 124, 82), "wood": (148, 77, 25),
+    "wood2": (83, 60, 45), "terra": (191, 106, 45), "teal": (86, 110, 100),
+    "blue": (41, 58, 86), "yellow": (232, 161, 92), "green": (110, 122, 74),
+    "purple": (122, 90, 110), "pink": (200, 122, 100), "sky": (150, 172, 176),
+    "sky2": (178, 196, 192), "grass": (128, 138, 82), "grass2": (104, 116, 68),
+    "gray": (166, 152, 134), "white": (246, 226, 190), "sun": (232, 161, 92),
 }
 
 
@@ -44,10 +45,21 @@ def capsule(d, p0, p1, w0, w1, fill, outline=INK, ow=7):
     d.ellipse([x1 - w1 / 2, y1 - w1 / 2, x1 + w1 / 2, y1 + w1 / 2], fill=fill, outline=outline, width=ow)
 
 
+def wobble(pts, amp=1.6, seed=None):
+    r = random.Random(seed if seed is not None else 7)
+    out = []
+    for x, y in pts:
+        out.append((x + r.uniform(-amp, amp), y + r.uniform(-amp, amp)))
+    return out
+
+
 def blob(d, pts, fill, outline=INK, ow=8, smooth=True):
     if smooth:
         pts = catmull(pts)
-    d.polygon(pts, fill=fill, outline=outline, width=ow)
+    if outline is not None:
+        d.polygon(wobble(pts, 1.8, int(pts[0][0]) + int(pts[0][1])), fill=fill, outline=outline, width=ow)
+    else:
+        d.polygon(pts, fill=fill)
 
 
 def catmull(pts, steps=8):
@@ -285,6 +297,43 @@ def finish(im, rng):
     return im
 
 
+
+def _vgrab(im, top=1.06, mid=1.0, bot=0.76):
+    """Multiply a vertical light gradient into an RGBA layer (keeps alpha)."""
+    from PIL import ImageChops
+    w, h = im.size
+    grad = Image.new("L", (1, h))
+    gd = ImageDraw.Draw(grad)
+    for y in range(h):
+        t = y / max(1, h - 1)
+        f = top + (mid - top) * (t / 0.45) if t < 0.45 else mid + (bot - mid) * ((t - 0.45) / 0.55)
+        gd.point((0, y), fill=int(max(0, min(255, 255 * f))))
+    grad = grad.resize((w, h))
+    rgb = Image.merge("RGB", (grad, grad, grad))
+    base = im.convert("RGB")
+    shaded = ImageChops.multiply(base, rgb)
+    out = shaded.convert("RGBA")
+    out.putalpha(im.getchannel("A"))
+    return out
+
+
+def draw_person_shaded(im, args, kw):
+    # soft cast shadow on wall/floor behind the figure
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(sh)
+    cx, gy = args[0], args[1]
+    ph = kw.get("h", 500)
+    sd.ellipse([cx - ph * 0.30, gy - ph * 1.05, cx + ph * 0.30, gy], fill=(60, 40, 28, 46))
+    sh = sh.filter(ImageFilter.GaussianBlur(18))
+    im.paste(Image.alpha_composite(im.convert("RGBA"), sh).convert("RGB"), (0, 0))
+    layer = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    dl = ImageDraw.Draw(layer)
+    person(dl, *args, **kw)
+    layer = _vgrab(layer)
+    im.paste(layer, (0, 0), layer)
+    return im
+
+
 def bg_room(d, rng):
     d.rectangle([0, 0, W, H], fill=PAL["wall"])
     d.rectangle([0, int(H * 0.58), W, H], fill=PAL["floor"])
@@ -303,6 +352,14 @@ def bg_room(d, rng):
     d.rectangle([700, 300, 1010, 322], fill=PAL["wood"], outline=INK, width=6)
     for i, c in enumerate([PAL["terra"], PAL["teal"], PAL["yellow"], PAL["green"]]):
         d.rectangle([720 + i * 70, 232, 772 + i * 70, 300], fill=c, outline=INK, width=5)
+    # picture frame
+    d.rectangle([500, 200, 660, 330], fill=PAL["cream"], outline=INK, width=7)
+    d.ellipse([540, 225, 590, 275], fill=PAL["sun"], outline=INK, width=5)
+    d.polygon([(505, 325), (580, 250), (655, 325)], fill=PAL["green"], outline=INK, width=5)
+    # plant
+    d.rounded_rectangle([80, 640, 170, 730], radius=10, fill=PAL["terra"], outline=INK, width=6)
+    for k in range(3):
+        d.ellipse([60 + k * 26, 560, 120 + k * 26, 650], fill=PAL["green"], outline=INK, width=6)
     # rug
     d.ellipse([120, int(H * 0.80), 960, int(H * 0.99)], fill=(206, 148, 132), outline=INK, width=7)
 
@@ -336,6 +393,13 @@ def bg_school(d, rng):
     # chalk marks
     for i in range(3):
         d.line([110, 190 + i * 90, 380 + i * 120, 190 + i * 90], fill=(226, 232, 222), width=6)
+    # wall clock + plant
+    d.ellipse([W - 190, 130, W - 90, 230], fill=PAL["white"], outline=INK, width=8)
+    d.line([W - 140, 180, W - 140, 152], fill=INK, width=6)
+    d.line([W - 140, 180, W - 116, 196], fill=INK, width=6)
+    d.rounded_rectangle([W - 130, 700, W - 40, 800], radius=10, fill=PAL["terra"], outline=INK, width=6)
+    for k in range(3):
+        d.ellipse([W - 148 + k * 30, 600, W - 88 + k * 30, 710], fill=PAL["green"], outline=INK, width=6)
     # desks
     for i in range(2):
         x = 120 + i * 460
@@ -437,15 +501,21 @@ def scene_image(story, page, idx):
             break
 
     shirt = PAL[["blue", "terra", "teal", "yellow", "green", "purple"][rng.randrange(6)]]
+    left = rng.random() < 0.5
+    ax = W * (0.30 if left else 0.70)
+    kx = W * (0.66 if left else 0.34)
     if adult:
-        person(d, W * 0.30, H * 0.93, h=H * 0.60, kind=adult, shirt=PAL["white"], pants=(120, 108, 96),
-               skin="mid", hair="black", pose="stand", expr="smile", look=1)
-        person(d, W * 0.66, H * 0.95, h=H * 0.44, kind=kid_kind, shirt=shirt, pants=(74, 86, 122),
-               skin="light", hair="black", pose=pose if pose in ("up", "point", "hold") else "stand",
-               expr=expr, look=-1)
+        draw_person_shaded(im, (ax, H * 0.93), dict(h=H * 0.60, kind=adult, shirt=PAL["white"],
+                           pants=(120, 108, 96), skin="mid", hair="black", pose="stand",
+                           expr="smile", look=1 if left else -1))
+        draw_person_shaded(im, (kx, H * 0.95), dict(h=H * 0.44, kind=kid_kind, shirt=shirt,
+                           pants=(74, 86, 122), skin="light", hair="black",
+                           pose=pose if pose in ("up", "point", "hold") else "stand",
+                           expr=expr, look=-1 if left else 1))
     else:
-        person(d, W * 0.50, H * 0.95, h=H * 0.56, kind=kid_kind, shirt=shirt, pants=(74, 86, 122),
-               skin="light", hair="black", pose=pose, expr=expr)
+        draw_person_shaded(im, (W * 0.50, H * 0.95), dict(h=H * 0.56, kind=kid_kind, shirt=shirt,
+                           pants=(74, 86, 122), skin="light", hair="black", pose=pose, expr=expr))
+    d = ImageDraw.Draw(im)
 
     # foreground framing for depth
     blob(d, [(-40, H), (-40, H * 0.72), (90, H * 0.78), (70, H)], shade(PAL["green"], 0.9))

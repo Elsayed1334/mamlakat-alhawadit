@@ -156,3 +156,14 @@ git add -A && git commit
   hem/buttons, paper texture (weave+mottle) + warm vignette. Brush dabs tried and removed (read as
   scratches). Sample: /downloads/artlib-sample-v3.png
 - Still to do: props/depth in backgrounds, soft painterly shading inside shapes, more expressions.
+
+## 31 Dec (02:03) — honest verdict on the asset library
+- Viewed the real target at full size (img/quiet-test/1.webp): semi-realistic painterly children,
+  detailed hair/hands, warm light, depth of field, AND an Arabic caption band baked into the image.
+- Programmatic PIL drawing (artlib.py) cannot reach that. Iterations 3-4 got a coherent flat style
+  with the site's palette (sand/terracotta/navy, ink #1d1310) + paper texture, but it is still flat
+  vector, not gouache. Sample: /downloads/artlib-sample-v3.png, compare: /downloads/style-compare3.png
+- Stopped the library route pending a decision. Paths that can actually match:
+  (a) built-in `tools image create` = the exact look, capped 10 images/day = 2 stories/day;
+  (b) an image API key (Replicate/Fal/HF) with a style reference/LoRA = the look at volume;
+  (c) accept a visibly different flat style (needs the user's OK).

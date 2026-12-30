@@ -152,3 +152,7 @@ git add -A && git commit
   - scene_image(): picks background from page keywords, adult+kid composition, foreground framing, grain.
 - Current quality: coherent flat style, still below the gouache target -> iterating (hands, clothing
   detail, background depth, painterly shading).
+- artlib v2 iteration 2 (01:27): arms drawn behind torso with cuffs+mitten hands, narrower tunic,
+  hem/buttons, paper texture (weave+mottle) + warm vignette. Brush dabs tried and removed (read as
+  scratches). Sample: /downloads/artlib-sample-v3.png
+- Still to do: props/depth in backgrounds, soft painterly shading inside shapes, more expressions.

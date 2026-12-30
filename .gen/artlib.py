@@ -114,39 +114,56 @@ def person(d, cx, ground, h=520, kind="boy", shirt=PAL["blue"], pants=(74, 86, 1
         d.rounded_rectangle([ex - lw * 0.85, ey - lw * 0.35, ex + lw * 0.95, ey + lw * 0.55],
                             radius=int(lw * 0.35), fill=(92, 66, 52), outline=INK, width=6)
 
+    # arms (drawn behind the torso so the shoulder cap is hidden)
+    sh_x, sh_y = body_w * 0.40, shoulder_y + h * 0.035
+    if pose == "point":
+        a1 = ((cx - sh_x, sh_y), (cx - body_w * 1.02, hip_y + h * 0.04))
+        a2 = ((cx + sh_x, sh_y), (cx + body_w * 1.32, shoulder_y - h * 0.04))
+    elif pose == "up":
+        a1 = ((cx - sh_x, sh_y), (cx - body_w * 1.00, hip_y + h * 0.04))
+        a2 = ((cx + sh_x, sh_y), (cx + body_w * 0.80, shoulder_y - h * 0.24))
+    elif pose == "hold":
+        a1 = ((cx - sh_x, sh_y), (cx - body_w * 0.42, hip_y - h * 0.04))
+        a2 = ((cx + sh_x, sh_y), (cx + body_w * 0.42, hip_y - h * 0.04))
+    else:
+        a1 = ((cx - sh_x, sh_y), (cx - body_w * 0.88, hip_y + h * 0.05))
+        a2 = ((cx + sh_x, sh_y), (cx + body_w * 0.88, hip_y + h * 0.05))
+    for a, b in (a1, a2):
+        capsule(d, a, b, aw * 1.05, aw * 0.80, shirt, outline=INK, ow=6)
+        # cuff
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        L = max(1.0, (dx * dx + dy * dy) ** 0.5)
+        ux, uy = dx / L, dy / L
+        px, py = -uy, ux
+        cxp, cyp = b[0] - ux * aw * 0.55, b[1] - uy * aw * 0.55
+        d.line([(cxp + px * aw * 0.55, cyp + py * aw * 0.55), (cxp - px * aw * 0.55, cyp - py * aw * 0.55)],
+               fill=INK, width=5)
+        # hand (small mitten)
+        d.ellipse([b[0] - aw * 0.46, b[1] - aw * 0.42, b[0] + aw * 0.46, b[1] + aw * 0.50],
+                  fill=sk, outline=INK, width=5)
+
     # torso (tunic/dress)
     if kind in ("girl", "woman"):
         top = [(cx - body_w * 0.52, shoulder_y), (cx + body_w * 0.52, shoulder_y),
-               (cx + body_w * 0.78, hip_y + h * 0.06), (cx - body_w * 0.78, hip_y + h * 0.06)]
+               (cx + body_w * 0.62, hip_y + h * 0.06), (cx - body_w * 0.62, hip_y + h * 0.06)]
     else:
         top = [(cx - body_w * 0.55, shoulder_y), (cx + body_w * 0.55, shoulder_y),
                (cx + body_w * 0.50, hip_y + h * 0.02), (cx - body_w * 0.50, hip_y + h * 0.02)]
     blob(d, top, shirt)
+    # hem line + buttons
+    d.line([(cx - body_w * 0.56, hip_y + h * 0.035), (cx + body_w * 0.56, hip_y + h * 0.035)],
+           fill=shade(shirt, 0.78), width=5)
+    if kind in ("man", "boy"):
+        for k in range(3):
+            d.ellipse([cx - h * 0.006, shoulder_y + h * 0.045 + k * h * 0.035,
+                       cx + h * 0.006, shoulder_y + h * 0.057 + k * h * 0.035],
+                      fill=shade(shirt, 0.7))
     # shading on torso
     d.line([(cx + body_w * 0.22, shoulder_y + h * 0.02), (cx + body_w * 0.30, hip_y)],
            fill=shade(shirt, 0.9), width=6)
     # collar
     d.arc([cx - body_w * 0.26, shoulder_y - h * 0.012, cx + body_w * 0.26, shoulder_y + h * 0.075],
           200, 340, fill=INK, width=6)
-
-    # arms
-    if pose == "point":
-        a1 = ((cx - body_w * 0.52, shoulder_y + h * 0.03), (cx - body_w * 0.95, shoulder_y + h * 0.20))
-        a2 = ((cx + body_w * 0.52, shoulder_y + h * 0.03), (cx + body_w * 1.35, shoulder_y - h * 0.02))
-    elif pose == "up":
-        a1 = ((cx - body_w * 0.52, shoulder_y + h * 0.03), (cx - body_w * 0.95, shoulder_y + h * 0.20))
-        a2 = ((cx + body_w * 0.52, shoulder_y + h * 0.03), (cx + body_w * 0.85, shoulder_y - h * 0.26))
-    elif pose == "hold":
-        a1 = ((cx - body_w * 0.52, shoulder_y + h * 0.03), (cx - body_w * 0.30, hip_y - h * 0.06))
-        a2 = ((cx + body_w * 0.52, shoulder_y + h * 0.03), (cx + body_w * 0.30, hip_y - h * 0.06))
-    else:
-        a1 = ((cx - body_w * 0.52, shoulder_y + h * 0.03), (cx - body_w * 0.80, hip_y - h * 0.02))
-        a2 = ((cx + body_w * 0.52, shoulder_y + h * 0.03), (cx + body_w * 0.80, hip_y - h * 0.02))
-    for a, b in (a1, a2):
-        capsule(d, a, b, aw, aw * 0.92, shirt)
-        # hand
-        d.ellipse([b[0] - aw * 0.48, b[1] - aw * 0.48, b[0] + aw * 0.48, b[1] + aw * 0.48],
-                  fill=sk, outline=INK, width=5)
 
     # neck
     d.rounded_rectangle([cx - head_w * 0.17, neck_y - h * 0.02, cx + head_w * 0.17, shoulder_y + h * 0.01],
@@ -220,6 +237,54 @@ def person(d, cx, ground, h=520, kind="boy", shirt=PAL["blue"], pants=(74, 86, 1
 
 
 # ---------- backgrounds ----------
+
+def paper_texture(im, rng, strength=0.10):
+    """Canvas/paper feel: weave + brush mottle, multiplied over flat colour."""
+    from PIL import ImageFilter
+    w, h = im.size
+    mottle = Image.effect_noise((w // 4, h // 4), 40).resize((w, h), Image.BICUBIC)
+    mottle = mottle.filter(ImageFilter.GaussianBlur(1.2))
+    weave = Image.new("L", (w, h), 128)
+    wd = ImageDraw.Draw(weave)
+    for y in range(0, h, 4):
+        wd.line([(0, y), (w, y)], fill=140, width=1)
+    for x in range(0, w, 4):
+        wd.line([(x, 0), (x, h)], fill=122, width=1)
+    tex = Image.blend(mottle, weave, 0.45)
+    base = im.convert("RGB")
+    tex_rgb = Image.merge("RGB", (tex, tex, tex))
+    from PIL import ImageChops
+    out = Image.blend(base, ImageChops.multiply(base, tex_rgb), strength * 2.2)
+    return out
+
+
+def brush_dabs(d, rng, n=90, box=None, alpha_cols=None):
+    """Loose translucent strokes so flat areas are not dead flat."""
+    w, h = box if box else (W, H)
+    cols = alpha_cols or [(255, 250, 236, 26), (120, 96, 70, 18), (255, 236, 200, 20)]
+    for _ in range(n):
+        x, y = rng.randrange(0, w), rng.randrange(0, h)
+        ln = rng.randrange(120, 300)
+        ang = rng.uniform(-0.5, 0.5)
+        c = cols[rng.randrange(len(cols))]
+        d.line([(x, y), (x + ln * math.cos(ang), y + ln * math.sin(ang))], fill=c, width=rng.choice([14, 18, 24]))
+
+
+def finish(im, rng):
+    from PIL import ImageFilter
+    # vignette
+    vig = Image.new("L", im.size, 0)
+    vd = ImageDraw.Draw(vig)
+    vd.ellipse([-im.size[0] * 0.18, -im.size[1] * 0.14, im.size[0] * 1.18, im.size[1] * 1.14], fill=255)
+    vig = vig.filter(ImageFilter.GaussianBlur(im.size[0] * 0.09))
+    warm = Image.new("RGB", im.size, (250, 232, 202))
+    im = Image.composite(im, Image.blend(im, warm, 0.28), vig)
+    im = paper_texture(im, rng, 0.09)
+    noise = Image.effect_noise(im.size, 14).convert("L")
+    im = Image.blend(im, Image.merge("RGB", (noise, noise, noise)), 0.035)
+    return im
+
+
 def bg_room(d, rng):
     d.rectangle([0, 0, W, H], fill=PAL["wall"])
     d.rectangle([0, int(H * 0.58), W, H], fill=PAL["floor"])
@@ -384,13 +449,10 @@ def scene_image(story, page, idx):
 
     # foreground framing for depth
     blob(d, [(-40, H), (-40, H * 0.72), (90, H * 0.78), (70, H)], shade(PAL["green"], 0.9))
-    # warm light + grain
-    veil = Image.new("RGBA", (W, H), (255, 244, 222, 22))
+    # warm light + paper texture + vignette
+    veil = Image.new("RGBA", (W, H), (255, 244, 222, 20))
     im = Image.alpha_composite(im.convert("RGBA"), veil).convert("RGB")
-    noise = Image.effect_noise((W, H), 16).convert("L")
-    grain = Image.merge("RGB", (noise, noise, noise))
-    im = Image.blend(im, grain, 0.05)
-    return im
+    return finish(im, rng)
 
 
 def find_story(slug):

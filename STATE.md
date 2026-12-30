@@ -141,3 +141,14 @@ git add -A && git commit
   - Output 665x886 JPEG; crop bottom 6% (removes the pollinations watermark), resize 768x1024 -> mk-<slug>-<n>.png.
   - Short prompts (~200-300 chars) work better than the long ones; keep the gouache style wording.
 - Script: /tmp/pollgen.py (workspace box) takes slug:n pairs, sleeps 45 s between calls.
+
+## 31 Dec (01:25) — asset library v2 started
+- Pollinations (flux) cannot match the ink-outline gouache look; 4 prompt variants + image reference all
+  produced soft semi-realistic art. Dropped.
+- Building `.gen/artlib.py`: programmatic asset library (thick ink outlines, flat warm colour).
+  - person(): child/adult proportions (5 heads), poses (stand/walk/sit/point/up/hold), expressions
+    (smile/happy/sad/surprise), skin tones, hair (short/bob/ponytail/grandma), shading side, ground shadow.
+  - backgrounds: room, kitchen, school, garden, street (multi-layer, furniture, window light).
+  - scene_image(): picks background from page keywords, adult+kid composition, foreground framing, grain.
+- Current quality: coherent flat style, still below the gouache target -> iterating (hands, clothing
+  detail, background depth, painterly shading).

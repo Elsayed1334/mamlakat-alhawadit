@@ -127,3 +127,9 @@ git add -A && git commit
   bubble-shape-frame, wash-hands-eating, carry-plate-careful, water-drop-lens, wait-elder-bus,
   cork-coin-float, wear-helmet-bike, close-door-wind, donate-books-shelf (partial).
 - Next queue: b118 onward.
+
+## 31 Dec 2026 (00:10-00:37) — QUOTA CHANGE
+- Image allowance dropped from 210/day to **10/day** ("daily image limit reached (10 per day)"). Confirmed with a probe call.
+- Today: 10 images used -> 5 stories completed and published (site 612 -> 617).
+- At 10/day = 2 stories/night, the remaining 383 stories would take ~190 nights. The 9 Jan projection is dead.
+- Needs a decision from the user/main: raise the image allowance, or accept a much slower pace.

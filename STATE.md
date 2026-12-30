@@ -167,3 +167,9 @@ git add -A && git commit
   (a) built-in `tools image create` = the exact look, capped 10 images/day = 2 stories/day;
   (b) an image API key (Replicate/Fal/HF) with a style reference/LoRA = the look at volume;
   (c) accept a visibly different flat style (needs the user's OK).
+
+## 31 Dec (02:04) — قرار Main: مسار (١)
+- المصدر الرسمي للصور: `tools image create` فقط. حدوتتين كل يوم الساعة ٠٠:١٠.
+- مكتبة الرسومات البرمجية اتشالت من الريبو (.gen/artlib.py, .gen/artgen.py). صفر تغيير في شكل الموقع.
+- (٢) مرفوض: المستخدم مش عايز يدفع، فمفيش مفتاح API مدفوع.
+- (٣) Main هيعرض الأسلوب المسطّح على المستخدم كسؤال واحد مع المقارنة في وقت مناسب — لحد الرد، القديم.

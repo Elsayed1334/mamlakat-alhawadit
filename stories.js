@@ -26315,5 +26315,220 @@ var STORIES=[
    }
   ],
   "audio": "audio/sand-wet-shape.mp3"
+ },
+ {
+  "id": "wait-elder-bus",
+  "title": "استنى الكبير",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#ef6c00",
+  "moral": "الكبير ليه حق الأول",
+  "cover": "img/wait-elder-bus/cover.webp",
+  "thumb": "img/wait-elder-bus/thumb.webp",
+  "pages": [
+   {
+    "t": "أسماء كانت أول واحدة في الطابور وعايزة تركب.",
+    "b": null,
+    "img": "img/wait-elder-bus/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "راجل كبير وصل بعدها وبيقف على رجليه بصعوبة.",
+    "b": null,
+    "img": "img/wait-elder-bus/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أسماء قالت: «اتفضل اركب أنت الأول»",
+    "b": null,
+    "img": "img/wait-elder-bus/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الراجل ركب وشكرها، والناس كلها ابتسمت.",
+    "b": null,
+    "img": "img/wait-elder-bus/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن تسييب الدور مرة مش خسارة.",
+    "b": null,
+    "img": "img/wait-elder-bus/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wait-elder-bus.mp3"
+ },
+ {
+  "id": "bubble-shape-frame",
+  "title": "الفقاعة والمثلث",
+  "cat": "علم",
+  "emoji": "🫧",
+  "color": "#7b1fa2",
+  "moral": "الفقاعة بتاخد أقل مساحة",
+  "cover": "img/bubble-shape-frame/cover.webp",
+  "thumb": "img/bubble-shape-frame/thumb.webp",
+  "pages": [
+   {
+    "t": "كريم عمل فقاعة صابون بمثلث سلك.",
+    "b": null,
+    "img": "img/bubble-shape-frame/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفقاعة طلعت دايرة حتى والسلك مثلث.",
+    "b": null,
+    "img": "img/bubble-shape-frame/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سأل: «الفقاعة دايرة ليه والسلك مثلث؟»",
+    "b": null,
+    "img": "img/bubble-shape-frame/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «الفقاعة بتحب تاخد أقل مساحة، وهي الدايرة»",
+    "b": null,
+    "img": "img/bubble-shape-frame/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الشكل بيدور على أسهل طريقة يقف بيها.",
+    "b": null,
+    "img": "img/bubble-shape-frame/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/bubble-shape-frame.mp3"
+ },
+ {
+  "id": "wash-hands-eating",
+  "title": "إيدك قبل الأكل",
+  "cat": "صحة",
+  "emoji": "🧼",
+  "color": "#00897b",
+  "moral": "الإيد النضيفة بتحمي صحتك",
+  "cover": "img/wash-hands-eating/cover.webp",
+  "thumb": "img/wash-hands-eating/thumb.webp",
+  "pages": [
+   {
+    "t": "منة رجعت من اللعب وجريت على الأكل.",
+    "b": null,
+    "img": "img/wash-hands-eating/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "إيديها كانت مليانة تراب.",
+    "b": null,
+    "img": "img/wash-hands-eating/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اغسلي إيديك الأول»",
+    "b": null,
+    "img": "img/wash-hands-eating/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "منة غسلت إيديها بالصابون وبعدها أكلت.",
+    "b": null,
+    "img": "img/wash-hands-eating/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الإيد النضيفة بتحميها من التعب.",
+    "b": null,
+    "img": "img/wash-hands-eating/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wash-hands-eating.mp3"
+ },
+ {
+  "id": "carry-plate-careful",
+  "title": "شيل الطبق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🍽️",
+  "color": "#ef6c00",
+  "moral": "الشيل بهدوء بيحمي الأكل",
+  "cover": "img/carry-plate-careful/cover.webp",
+  "thumb": "img/carry-plate-careful/thumb.webp",
+  "pages": [
+   {
+    "t": "أيمن شال طبق الأكل وهو بيجري.",
+    "b": null,
+    "img": "img/carry-plate-careful/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الطبق اتزحلق والأكل وقع على الأرض.",
+    "b": null,
+    "img": "img/carry-plate-careful/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «شيل الطبق بإيدك الاتنين وبهدوء»",
+    "b": null,
+    "img": "img/carry-plate-careful/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أيمن شال الطبق تاني بهدوء ووصله للترابيزة.",
+    "b": null,
+    "img": "img/carry-plate-careful/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الشيل الصح بيحمي تعب حد تاني.",
+    "b": null,
+    "img": "img/carry-plate-careful/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/carry-plate-careful.mp3"
+ },
+ {
+  "id": "water-drop-lens",
+  "title": "قطرة بتكبّر",
+  "cat": "علم",
+  "emoji": "💧",
+  "color": "#0097a7",
+  "moral": "القطرة بتعمل عدسة صغيرة",
+  "cover": "img/water-drop-lens/cover.webp",
+  "thumb": "img/water-drop-lens/thumb.webp",
+  "pages": [
+   {
+    "t": "سامح حط قطرة مية على ورق وحط فوقها كيس شفاف.",
+    "b": null,
+    "img": "img/water-drop-lens/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "شاف الحروف اللي تحت القطرة أكبر.",
+    "b": null,
+    "img": "img/water-drop-lens/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سأل: «القطرة بتكبّر إزاي؟»",
+    "b": null,
+    "img": "img/water-drop-lens/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «القطرة بتلف الضوء زي العدسة»",
+    "b": null,
+    "img": "img/water-drop-lens/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن المية بتقدر تعمل عدسة لو شكلها صح.",
+    "b": null,
+    "img": "img/water-drop-lens/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/water-drop-lens.mp3"
  }
 ];

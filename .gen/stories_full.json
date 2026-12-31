@@ -26529,5 +26529,779 @@
    }
   ],
   "audio": "audio/water-drop-lens.mp3"
+ },
+ {
+  "id": "wait-in-line-pharmacy",
+  "title": "الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧾",
+  "color": "#455a64",
+  "moral": "الطابور بيوصل الكل بسرعة",
+  "cover": "img/wait-in-line-pharmacy/cover.webp",
+  "thumb": "img/wait-in-line-pharmacy/thumb.webp",
+  "pages": [
+   {
+    "t": "رامي دخل الصيدلية ولقى طابور طويل.",
+    "b": null,
+    "img": "img/wait-in-line-pharmacy/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "رامي كان مستعجل وفكّر يعدّي الناس.",
+    "b": null,
+    "img": "img/wait-in-line-pharmacy/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "رامي وقف آخر الطابور وقال لنفسه: «دوري زي الكل»",
+    "b": "دوري",
+    "img": "img/wait-in-line-pharmacy/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الطابور مشي بسرعة والكل وصل دوره.",
+    "b": null,
+    "img": "img/wait-in-line-pharmacy/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "رامي عرف إن الطابور بيوصل الكل أسرع من الزحمة.",
+    "b": null,
+    "img": "img/wait-in-line-pharmacy/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wait-in-line-pharmacy.mp3"
+ },
+ {
+  "id": "sugar-dissolve-speed",
+  "title": "السكر بيسيح",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "التقليب والسخونة بيقرّبوا الذوبان",
+  "cover": "img/sugar-dissolve-speed/cover.webp",
+  "thumb": "img/sugar-dissolve-speed/thumb.webp",
+  "pages": [
+   {
+    "t": "هشام حط سكر في كوباية مية ساقعة وسابه من غير تقليب.",
+    "b": null,
+    "img": "img/sugar-dissolve-speed/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "السكر قعد في القاع كتير وما سيحش.",
+    "b": null,
+    "img": "img/sugar-dissolve-speed/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قلّب السكر، وبعدها حط كوباية تانية بمية دافية.",
+    "b": null,
+    "img": "img/sugar-dissolve-speed/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «التقليب بيخلي المية تلمس السكر كله، والسخونة بتسرّع»",
+    "b": null,
+    "img": "img/sugar-dissolve-speed/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن السكر بيسيح أسرع لما نقلّب ونستخدم مية دافية.",
+    "b": null,
+    "img": "img/sugar-dissolve-speed/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/sugar-dissolve-speed.mp3"
+ },
+ {
+  "id": "glass-water-tone",
+  "title": "الكوبايات بتغني",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#3949ab",
+  "moral": "المية بتغيّر نغمة الكوباية",
+  "cover": "img/glass-water-tone/cover.webp",
+  "thumb": "img/glass-water-tone/thumb.webp",
+  "pages": [
+   {
+    "t": "ياسين حط أربع كوبايات وملاهم مية بمقادير مختلفة.",
+    "b": null,
+    "img": "img/glass-water-tone/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ضرب الكوبايات بقلم، وكل كوباية طلعت صوت مختلف.",
+    "b": null,
+    "img": "img/glass-water-tone/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سأل: «كل كوباية صوتها مختلف ليه؟»",
+    "b": null,
+    "img": "img/glass-water-tone/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «المية بتغيّر سرعة اهتزاز الكوباية، فالنغمة بتتغير»",
+    "b": null,
+    "img": "img/glass-water-tone/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن كمية المية بتعمل موسيقى من كوبايات عادية.",
+    "b": null,
+    "img": "img/glass-water-tone/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/glass-water-tone.mp3"
+ },
+ {
+  "id": "dont-interrupt-talk",
+  "title": "ما تقطعش كلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#5e35b1",
+  "moral": "الاستماع للأكبر أدب",
+  "cover": "img/dont-interrupt-talk/cover.webp",
+  "thumb": "img/dont-interrupt-talk/thumb.webp",
+  "pages": [
+   {
+    "t": "رانيا كانت بتقطع كلام ماما وهي بتتكلم مع ضيف.",
+    "b": null,
+    "img": "img/dont-interrupt-talk/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما سكتت واستنت، والضيف حس إن الكلام اتقطع.",
+    "b": null,
+    "img": "img/dont-interrupt-talk/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «لما أخلص كلامي ناديني وأنا أسمعك»",
+    "b": null,
+    "img": "img/dont-interrupt-talk/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "رانيا بقت تستنى لحد ما ماما تخلص وبعدها تحكي.",
+    "b": null,
+    "img": "img/dont-interrupt-talk/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الاستماع مش سكوت، هو احترام.",
+    "b": null,
+    "img": "img/dont-interrupt-talk/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/dont-interrupt-talk.mp3"
+ },
+ {
+  "id": "share-lunch-friend",
+  "title": "سندوتش زيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "الأكل بيطيب لما تتشاركه",
+  "cover": "img/share-lunch-friend/cover.webp",
+  "thumb": "img/share-lunch-friend/thumb.webp",
+  "pages": [
+   {
+    "t": "أيمن فتح شنطته في الفسحة ولقى سندوتشين.",
+    "b": null,
+    "img": "img/share-lunch-friend/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "صاحبه كان قاعد من غير أكل لأن شنطته اتنسيت في البيت.",
+    "b": null,
+    "img": "img/share-lunch-friend/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "أيمن قال: «خد واحد، أنا مش هخلص الاتنين»",
+    "b": "خد",
+    "img": "img/share-lunch-friend/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "أكلوا سوا وضحكوا في الفسحة.",
+    "b": null,
+    "img": "img/share-lunch-friend/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "أيمن عرف إن الأكل بيطيب أكتر لما حد يشاركك فيه.",
+    "b": null,
+    "img": "img/share-lunch-friend/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-lunch-friend.mp3"
+ },
+ {
+  "id": "bus-door-queue",
+  "title": "دور الباص",
+  "cat": "أمان",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "الزحمة عند الباب خطر",
+  "cover": "img/bus-door-queue/cover.webp",
+  "thumb": "img/bus-door-queue/thumb.webp",
+  "pages": [
+   {
+    "t": "نادين جريت على باب الباص مع كل العيال.",
+    "b": null,
+    "img": "img/bus-door-queue/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الزحمة خلت واحد يقع على الأرض.",
+    "b": null,
+    "img": "img/bus-door-queue/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "السواق قال: «قفوا طابور والكل هيركب»",
+    "b": null,
+    "img": "img/bus-door-queue/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "العيال وقفوا طابور وركبوا بهدوء واحد ورا التاني.",
+    "b": null,
+    "img": "img/bus-door-queue/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نادين عرفت إن الطابور بيحمي الكل من الوقوع.",
+    "b": null,
+    "img": "img/bus-door-queue/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/bus-door-queue.mp3"
+ },
+ {
+  "id": "lost-in-market",
+  "title": "تايه في السوق",
+  "cat": "أمان",
+  "emoji": "🏪",
+  "color": "#0277bd",
+  "moral": "لما تتوه اطلب مساعدة حد كبير",
+  "cover": "img/lost-in-market/cover.webp",
+  "thumb": "img/lost-in-market/thumb.webp",
+  "pages": [
+   {
+    "t": "عاطف ساب إيد ماما وهو بيتفرج على اللعب في السوق.",
+    "b": null,
+    "img": "img/lost-in-market/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "لف حواليه ومبقاش شايف ماما ولا عارف هو فين.",
+    "b": null,
+    "img": "img/lost-in-market/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "عاطف وقف مكانه وطلب من راجل كبير يساعده.",
+    "b": null,
+    "img": "img/lost-in-market/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الراجل خده للكشك وقال في المايك: «طفل اسمه عاطف مستني مامته»",
+    "b": null,
+    "img": "img/lost-in-market/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما جت على طول وحضنته، وعرف إن الوقوف والسؤال أحسن من الجري.",
+    "b": null,
+    "img": "img/lost-in-market/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/lost-in-market.mp3"
+ },
+ {
+  "id": "sugar-cube-tower",
+  "title": "برج السكر",
+  "cat": "تعليمي",
+  "emoji": "🧱",
+  "color": "#6d4c41",
+  "moral": "المية بتعدي بين الحبيبات",
+  "cover": "img/sugar-cube-tower/cover.webp",
+  "thumb": "img/sugar-cube-tower/thumb.webp",
+  "pages": [
+   {
+    "t": "سميرة رصّت مكعبات سكر فوق بعضها وبدأت تصبّ مية من فوق.",
+    "b": null,
+    "img": "img/sugar-cube-tower/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المية طلعت من تحت الأخر، والسكر بدأ يسيح.",
+    "b": null,
+    "img": "img/sugar-cube-tower/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سألت: «المية عدّت من بين السكر إزاي؟»",
+    "b": null,
+    "img": "img/sugar-cube-tower/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «بين حبيبات السكر فراغات، والمية بتعدي فيها»",
+    "b": null,
+    "img": "img/sugar-cube-tower/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن كل حاجة ليها فراغات صغيرة جواها.",
+    "b": null,
+    "img": "img/sugar-cube-tower/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/sugar-cube-tower.mp3"
+ },
+ {
+  "id": "drink-water-hot-day",
+  "title": "اشرب مية",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0288d1",
+  "moral": "المية بتحمي جسمك في الحر",
+  "cover": "img/drink-water-hot-day/cover.webp",
+  "thumb": "img/drink-water-hot-day/thumb.webp",
+  "pages": [
+   {
+    "t": "رامي لعب كورة في الشمس ساعتين من غير ما يشرب.",
+    "b": null,
+    "img": "img/drink-water-hot-day/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "حس بدوخة وراسه بيلف.",
+    "b": null,
+    "img": "img/drink-water-hot-day/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا جاب له مية وقال: «اشرب واقعد في الضل»",
+    "b": null,
+    "img": "img/drink-water-hot-day/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "رامي شرب واستراح وبقى أحسن.",
+    "b": null,
+    "img": "img/drink-water-hot-day/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن المية مش رفاهية، هي اللي بتخلي الجسم شغال.",
+    "b": null,
+    "img": "img/drink-water-hot-day/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/drink-water-hot-day.mp3"
+ },
+ {
+  "id": "first-haircut",
+  "title": "أول قصة شعر",
+  "cat": "قيم وأخلاق",
+  "emoji": "✂️",
+  "color": "#6a1b9a",
+  "moral": "الخوف بيروح لما نعرف إيه اللي جاي",
+  "cover": "img/first-haircut/cover.webp",
+  "thumb": "img/first-haircut/thumb.webp",
+  "pages": [
+   {
+    "t": "آدم كان خايف من الحلاق ومش عايز يقعد على الكرسي.",
+    "b": null,
+    "img": "img/first-haircut/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الحلاق قال له: «هقص شوية صغيرة وبعدين نبص في المراية»",
+    "b": "شوية صغيرة",
+    "img": "img/first-haircut/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "آدم قعد، وسمع صوت المقص بس، ومحصلش أي حاجة وحشة.",
+    "b": null,
+    "img": "img/first-haircut/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لما شاف نفسه في المراية ضحك وقال: «أنا شكلي حلو»",
+    "b": "شكلي حلو",
+    "img": "img/first-haircut/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الخوف بيكبر وهو في دماغنا، وبيروح لما نشوف الحاجة بعنينا.",
+    "b": null,
+    "img": "img/first-haircut/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/first-haircut.mp3"
+ },
+ {
+  "id": "shot-brave",
+  "title": "الإبرة",
+  "cat": "صحة",
+  "emoji": "💉",
+  "color": "#00838f",
+  "moral": "الشجاعة إنك تعمل الحاجة وإنت خايف",
+  "cover": "img/shot-brave/cover.webp",
+  "thumb": "img/shot-brave/thumb.webp",
+  "pages": [
+   {
+    "t": "لين كانت خايفة من الإبرة ورفضت تدخل.",
+    "b": null,
+    "img": "img/shot-brave/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «ثانية واحدة وخلصنا، وإنتِ هتعدي لثالثة»",
+    "b": "لحد تلاتة",
+    "img": "img/shot-brave/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لين قعدت، وشدت إيد ماما، والدكتور خلّص بسرعة.",
+    "b": null,
+    "img": "img/shot-brave/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "لين قالت: «أنا كنت خايفة بس عملتها»",
+    "b": "عملتها",
+    "img": "img/shot-brave/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الشجاعة مش إنك متخافش، هي إنك تعملها وإنت خايف.",
+    "b": null,
+    "img": "img/shot-brave/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/shot-brave.mp3"
+ },
+ {
+  "id": "tidy-desk",
+  "title": "رتب درجك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗄️",
+  "color": "#ef6c00",
+  "moral": "الدرج المرتب بيسلّمك حاجتك في ثانية",
+  "cover": "img/tidy-desk/cover.webp",
+  "thumb": "img/tidy-desk/thumb.webp",
+  "pages": [
+   {
+    "t": "درج سوسن كان مليان أقلام وممحاة وورق مكركب.",
+    "b": null,
+    "img": "img/tidy-desk/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "كل يوم الصبح كانت تقلب الدرج عشان تلاقي قلم.",
+    "b": null,
+    "img": "img/tidy-desk/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «افصلي كل حاجة في مكان، الأقلام لوحدها»",
+    "b": "كل حاجة مكانها",
+    "img": "img/tidy-desk/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "سوسن رتبت الدرج وحطت كل حاجة في علبة.",
+    "b": null,
+    "img": "img/tidy-desk/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "بقت تلاقي حاجتها في ثانية، وعرفت إن الترتيب بيوفر وقت.",
+    "b": null,
+    "img": "img/tidy-desk/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/tidy-desk.mp3"
+ },
+ {
+  "id": "wash-cup",
+  "title": "اغسل كوبايتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#00838f",
+  "moral": "كوباية مغسولة بتوفر على اللي بعدك",
+  "cover": "img/wash-cup/cover.webp",
+  "thumb": "img/wash-cup/thumb.webp",
+  "pages": [
+   {
+    "t": "صبري كان بيشرب ويحط الكوباية في الحوض ويمشي.",
+    "b": null,
+    "img": "img/wash-cup/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الكوبايات بقت تتجمع في الحوض لحد ما مفيش مكان.",
+    "b": null,
+    "img": "img/wash-cup/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «اغسل كوبايتك قبل ما تسيبها»",
+    "b": "اغسلها",
+    "img": "img/wash-cup/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "صبري بقى يغسل كوبايته على طول.",
+    "b": null,
+    "img": "img/wash-cup/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "الحوض بقى فاضي، وعرف إن حاجة دقيقة بتوفر شغل كبير.",
+    "b": null,
+    "img": "img/wash-cup/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wash-cup.mp3"
+ },
+ {
+  "id": "apologize-bump",
+  "title": "خبطت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚸",
+  "color": "#c62828",
+  "moral": "كلمة آسف بتنهي مشكلة قبل ما تبدأ",
+  "cover": "img/apologize-bump/cover.webp",
+  "thumb": "img/apologize-bump/thumb.webp",
+  "pages": [
+   {
+    "t": "لينا كانت بتجري وخبطت زميلها وهو شايل كتبه.",
+    "b": null,
+    "img": "img/apologize-bump/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الكتب وقعت، والزميل زعل ومشي.",
+    "b": null,
+    "img": "img/apologize-bump/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لينا جمعت الكتب وراحت له وقالت: «أنا آسفة»",
+    "b": "أنا آسفة",
+    "img": "img/apologize-bump/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الزميل قال: «معلش» ورجعوا يكلموا بعض.",
+    "b": null,
+    "img": "img/apologize-bump/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الاعتذار بيمنع الزعل يكبر.",
+    "b": null,
+    "img": "img/apologize-bump/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/apologize-bump.mp3"
+ },
+ {
+  "id": "rain-cloud-cotton",
+  "title": "سحابة من قطن",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#0277bd",
+  "moral": "المية بتطلع لفوق وترجع تحت",
+  "cover": "img/rain-cloud-cotton/cover.webp",
+  "thumb": "img/rain-cloud-cotton/thumb.webp",
+  "pages": [
+   {
+    "t": "المعلمة عملت سحابة من قطن وحطت فوقها مية بلون.",
+    "b": null,
+    "img": "img/rain-cloud-cotton/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "المية بدأت تنقط من تحت القطن.",
+    "b": null,
+    "img": "img/rain-cloud-cotton/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "قالت: «زي السحابة لما تتملي مية، بتمطر»",
+    "b": "بتمطر",
+    "img": "img/rain-cloud-cotton/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "سلمى عملت التجربة في البيت تاني.",
+    "b": null,
+    "img": "img/rain-cloud-cotton/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن المية بتطلع فوق وترجع تحت تاني.",
+    "b": null,
+    "img": "img/rain-cloud-cotton/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/rain-cloud-cotton.mp3"
+ },
+ {
+  "id": "wait-slow-sibling",
+  "title": "استنى أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#00838f",
+  "moral": "الاستنى شوية بيسند اللي معاك",
+  "cover": "img/wait-slow-sibling/cover.webp",
+  "thumb": "img/wait-slow-sibling/thumb.webp",
+  "pages": [
+   {
+    "t": "فرح كانت بتمشي بسرعة وأخوها الصغير بيفضل ورا.",
+    "b": null,
+    "img": "img/wait-slow-sibling/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "أخوها قعد على الرصيف وقال: «إنتِ بتسيبيني»",
+    "b": "بتسيبيني",
+    "img": "img/wait-slow-sibling/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "فرح رجعت له وقالت: «تعالى نمشي مع بعض»",
+    "b": null,
+    "img": "img/wait-slow-sibling/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "مشيت على قد خطواته لحد ما وصلوا.",
+    "b": null,
+    "img": "img/wait-slow-sibling/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الاستنى مش تضييع وقت، ده مساندة.",
+    "b": null,
+    "img": "img/wait-slow-sibling/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wait-slow-sibling.mp3"
+ },
+ {
+  "id": "share-crayons",
+  "title": "شارك ألوانك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#ef6c00",
+  "moral": "علبة الألوان بتكفي لما تتشارك",
+  "cover": "img/share-crayons/cover.webp",
+  "thumb": "img/share-crayons/thumb.webp",
+  "pages": [
+   {
+    "t": "لجين جابت علبة ألوان جديدة ومحبش حد يلمسها.",
+    "b": null,
+    "img": "img/share-crayons/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميلها كان عنده لونين بس ومحتاج أحمر.",
+    "b": null,
+    "img": "img/share-crayons/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "لجين قالت: «خد الأحمر، رجّعه لما تخلص»",
+    "b": "خد الأحمر",
+    "img": "img/share-crayons/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "زميلها رجّعه في الآخر وشكرها.",
+    "b": null,
+    "img": "img/share-crayons/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن المشاركة مش بتقلل حاجتها.",
+    "b": null,
+    "img": "img/share-crayons/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/share-crayons.mp3"
+ },
+ {
+  "id": "thank-bus-driver",
+  "title": "اشكر السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#ef6c00",
+  "moral": "كلمة شكر بتفرّح اللي بيخدمك",
+  "cover": "img/thank-bus-driver/cover.webp",
+  "thumb": "img/thank-bus-driver/thumb.webp",
+  "pages": [
+   {
+    "t": "آية كانت بتركب الباص كل يوم ومحدش بيقول حاجة للسواق.",
+    "b": null,
+    "img": "img/thank-bus-driver/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "السواق عم رجب كان بيستنى الأطفال كلهم يعدّوا.",
+    "b": null,
+    "img": "img/thank-bus-driver/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "آية قالت وهو نازلة: «شكراً يا عم رجب»",
+    "b": "شكراً!",
+    "img": "img/thank-bus-driver/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "عم رجب ابتسم وقال: «ربنا يخليكي، أنا مبسوط إني بوصلّكم»",
+    "b": null,
+    "img": "img/thank-bus-driver/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "باقي الأطفال بقوا بيشكروه، وعرفت آية إن كلمة شكر بتفرّح اللي بيخدمها.",
+    "b": null,
+    "img": "img/thank-bus-driver/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/thank-bus-driver.mp3"
  }
 ]

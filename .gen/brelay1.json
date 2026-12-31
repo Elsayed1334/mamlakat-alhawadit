@@ -1,0 +1,573 @@
+[
+ {
+  "id": "wait-in-line-pharmacy",
+  "title": "الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧾",
+  "color": "#455a64",
+  "moral": "الطابور بيوصل الكل بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a pharmacy",
+  "pages": [
+   {
+    "t": "رامي دخل الصيدلية ولقى طابور طويل.",
+    "p": "a long line in a pharmacy"
+   },
+   {
+    "t": "رامي كان مستعجل وفكّر يعدّي الناس.",
+    "p": "a boy looking at a queue"
+   },
+   {
+    "t": "رامي وقف آخر الطابور وقال لنفسه: «دوري زي الكل»",
+    "b": "دوري",
+    "p": "a boy standing at the end of a line"
+   },
+   {
+    "t": "الطابور مشي بسرعة والكل وصل دوره.",
+    "p": "people moving in a line"
+   },
+   {
+    "t": "رامي عرف إن الطابور بيوصل الكل أسرع من الزحمة.",
+    "p": "a boy smiling with his medicine"
+   }
+  ]
+ },
+ {
+  "id": "sugar-dissolve-speed",
+  "title": "السكر بيسيح",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "التقليب والسخونة بيقرّبوا الذوبان",
+  "chars": "an eight-year-old Egyptian boy named Hesham in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "هشام حط سكر في كوباية مية ساقعة وسابه من غير تقليب.",
+    "p": "sugar at the bottom of a glass"
+   },
+   {
+    "t": "السكر قعد في القاع كتير وما سيحش.",
+    "p": "sugar sitting at the bottom"
+   },
+   {
+    "t": "قلّب السكر، وبعدها حط كوباية تانية بمية دافية.",
+    "p": "a spoon stirring a glass"
+   },
+   {
+    "t": "بابا قال: «التقليب بيخلي المية تلمس السكر كله، والسخونة بتسرّع»",
+    "p": "a father explaining dissolving"
+   },
+   {
+    "t": "عرف إن السكر بيسيح أسرع لما نقلّب ونستخدم مية دافية.",
+    "p": "a boy smiling at a clear glass"
+   }
+  ]
+ },
+ {
+  "id": "glass-water-tone",
+  "title": "الكوبايات بتغني",
+  "cat": "علم",
+  "emoji": "🥛",
+  "color": "#3949ab",
+  "moral": "المية بتغيّر نغمة الكوباية",
+  "chars": "a ten-year-old Egyptian boy named Yassin in a white t-shirt, at home",
+  "pages": [
+   {
+    "t": "ياسين حط أربع كوبايات وملاهم مية بمقادير مختلفة.",
+    "p": "four glasses with different water levels"
+   },
+   {
+    "t": "ضرب الكوبايات بقلم، وكل كوباية طلعت صوت مختلف.",
+    "p": "a boy tapping glasses with a pencil"
+   },
+   {
+    "t": "سأل: «كل كوباية صوتها مختلف ليه؟»",
+    "p": "a boy listening to glasses"
+   },
+   {
+    "t": "بابا قال: «المية بتغيّر سرعة اهتزاز الكوباية، فالنغمة بتتغير»",
+    "p": "a father explaining glass tones"
+   },
+   {
+    "t": "عرف إن كمية المية بتعمل موسيقى من كوبايات عادية.",
+    "p": "a boy smiling beside glasses"
+   }
+  ]
+ },
+ {
+  "id": "dont-interrupt-talk",
+  "title": "ما تقطعش كلام",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗣️",
+  "color": "#5e35b1",
+  "moral": "الاستماع للأكبر أدب",
+  "chars": "an eight-year-old Egyptian girl named Rania in an orange dress, at home",
+  "pages": [
+   {
+    "t": "رانيا كانت بتقطع كلام ماما وهي بتتكلم مع ضيف.",
+    "p": "a girl interrupting adults talking"
+   },
+   {
+    "t": "ماما سكتت واستنت، والضيف حس إن الكلام اتقطع.",
+    "p": "a woman waiting quietly"
+   },
+   {
+    "t": "ماما قالت: «لما أخلص كلامي ناديني وأنا أسمعك»",
+    "p": "a mother talking to her daughter"
+   },
+   {
+    "t": "رانيا بقت تستنى لحد ما ماما تخلص وبعدها تحكي.",
+    "p": "a girl waiting patiently"
+   },
+   {
+    "t": "عرفت إن الاستماع مش سكوت، هو احترام.",
+    "p": "a girl talking with her mother"
+   }
+  ]
+ },
+ {
+  "id": "share-lunch-friend",
+  "title": "سندوتش زيادة",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥪",
+  "color": "#ef6c00",
+  "moral": "الأكل بيطيب لما تتشاركه",
+  "chars": "a nine-year-old Egyptian boy named Ayman in a green t-shirt, at school",
+  "pages": [
+   {
+    "t": "أيمن فتح شنطته في الفسحة ولقى سندوتشين.",
+    "p": "a boy opening his lunch box"
+   },
+   {
+    "t": "صاحبه كان قاعد من غير أكل لأن شنطته اتنسيت في البيت.",
+    "p": "a boy sitting without food"
+   },
+   {
+    "t": "أيمن قال: «خد واحد، أنا مش هخلص الاتنين»",
+    "b": "خد",
+    "p": "a boy sharing a sandwich"
+   },
+   {
+    "t": "أكلوا سوا وضحكوا في الفسحة.",
+    "p": "two boys eating together"
+   },
+   {
+    "t": "أيمن عرف إن الأكل بيطيب أكتر لما حد يشاركك فيه.",
+    "p": "two boys smiling in a school yard"
+   }
+  ]
+ },
+ {
+  "id": "bus-door-queue",
+  "title": "دور الباص",
+  "cat": "أمان",
+  "emoji": "🚌",
+  "color": "#455a64",
+  "moral": "الزحمة عند الباب خطر",
+  "chars": "an eight-year-old Egyptian girl named Nadine in a blue dress, at a bus stop",
+  "pages": [
+   {
+    "t": "نادين جريت على باب الباص مع كل العيال.",
+    "p": "children rushing to a bus door"
+   },
+   {
+    "t": "الزحمة خلت واحد يقع على الأرض.",
+    "p": "a child falling near a bus door"
+   },
+   {
+    "t": "السواق قال: «قفوا طابور والكل هيركب»",
+    "p": "a bus driver talking to children"
+   },
+   {
+    "t": "العيال وقفوا طابور وركبوا بهدوء واحد ورا التاني.",
+    "p": "children boarding a bus in a line"
+   },
+   {
+    "t": "نادين عرفت إن الطابور بيحمي الكل من الوقوع.",
+    "p": "a girl smiling on a bus"
+   }
+  ]
+ },
+ {
+  "id": "lost-in-market",
+  "title": "تايه في السوق",
+  "cat": "أمان",
+  "emoji": "🏪",
+  "color": "#0277bd",
+  "moral": "لما تتوه اطلب مساعدة حد كبير",
+  "chars": "a nine-year-old Egyptian boy named Atef in a white t-shirt, in a market",
+  "pages": [
+   {
+    "t": "عاطف ساب إيد ماما وهو بيتفرج على اللعب في السوق.",
+    "p": "a boy looking at toys in a market"
+   },
+   {
+    "t": "لف حواليه ومبقاش شايف ماما ولا عارف هو فين.",
+    "p": "a boy alone among market stalls"
+   },
+   {
+    "t": "عاطف وقف مكانه وطلب من راجل كبير يساعده.",
+    "p": "a boy talking to a shopkeeper"
+   },
+   {
+    "t": "الراجل خده للكشك وقال في المايك: «طفل اسمه عاطف مستني مامته»",
+    "p": "a shopkeeper announcing on a microphone"
+   },
+   {
+    "t": "ماما جت على طول وحضنته، وعرف إن الوقوف والسؤال أحسن من الجري.",
+    "p": "a mother hugging her son"
+   }
+  ]
+ },
+ {
+  "id": "sugar-cube-tower",
+  "title": "برج السكر",
+  "cat": "تعليمي",
+  "emoji": "🧱",
+  "color": "#6d4c41",
+  "moral": "المية بتعدي بين الحبيبات",
+  "chars": "a nine-year-old Egyptian girl named Samira in a purple dress, at home",
+  "pages": [
+   {
+    "t": "سميرة رصّت مكعبات سكر فوق بعضها وبدأت تصبّ مية من فوق.",
+    "p": "water poured on stacked sugar cubes"
+   },
+   {
+    "t": "المية طلعت من تحت الأخر، والسكر بدأ يسيح.",
+    "p": "water passing through sugar cubes"
+   },
+   {
+    "t": "سألت: «المية عدّت من بين السكر إزاي؟»",
+    "p": "a girl watching sugar cubes"
+   },
+   {
+    "t": "ماما قالت: «بين حبيبات السكر فراغات، والمية بتعدي فيها»",
+    "p": "a mother explaining sugar and water"
+   },
+   {
+    "t": "عرفت إن كل حاجة ليها فراغات صغيرة جواها.",
+    "p": "a girl smiling at wet sugar"
+   }
+  ]
+ },
+ {
+  "id": "drink-water-hot-day",
+  "title": "اشرب مية",
+  "cat": "صحة",
+  "emoji": "💧",
+  "color": "#0288d1",
+  "moral": "المية بتحمي جسمك في الحر",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, in a yard",
+  "pages": [
+   {
+    "t": "رامي لعب كورة في الشمس ساعتين من غير ما يشرب.",
+    "p": "a boy playing football in the sun"
+   },
+   {
+    "t": "حس بدوخة وراسه بيلف.",
+    "p": "a boy feeling dizzy"
+   },
+   {
+    "t": "بابا جاب له مية وقال: «اشرب واقعد في الضل»",
+    "p": "a father giving water"
+   },
+   {
+    "t": "رامي شرب واستراح وبقى أحسن.",
+    "p": "a boy drinking water in the shade"
+   },
+   {
+    "t": "عرف إن المية مش رفاهية، هي اللي بتخلي الجسم شغال.",
+    "p": "a boy smiling with a bottle"
+   }
+  ]
+ },
+ {
+  "id": "first-haircut",
+  "title": "أول قصة شعر",
+  "cat": "قيم وأخلاق",
+  "emoji": "✂️",
+  "color": "#6a1b9a",
+  "moral": "الخوف بيروح لما نعرف إيه اللي جاي",
+  "chars": "a six-year-old Egyptian boy named Adam in a red t-shirt, at a small barbershop",
+  "pages": [
+   {
+    "t": "آدم كان خايف من الحلاق ومش عايز يقعد على الكرسي.",
+    "p": "a nervous boy standing at the door of a barbershop"
+   },
+   {
+    "t": "الحلاق قال له: «هقص شوية صغيرة وبعدين نبص في المراية»",
+    "b": "شوية صغيرة",
+    "p": "a friendly barber smiling at a boy"
+   },
+   {
+    "t": "آدم قعد، وسمع صوت المقص بس، ومحصلش أي حاجة وحشة.",
+    "p": "a boy sitting in a barber chair with a cape"
+   },
+   {
+    "t": "لما شاف نفسه في المراية ضحك وقال: «أنا شكلي حلو»",
+    "b": "شكلي حلو",
+    "p": "a boy looking at himself in a barbershop mirror"
+   },
+   {
+    "t": "عرف إن الخوف بيكبر وهو في دماغنا، وبيروح لما نشوف الحاجة بعنينا.",
+    "p": "a happy boy leaving the barbershop with his father"
+   }
+  ]
+ },
+ {
+  "id": "shot-brave",
+  "title": "الإبرة",
+  "cat": "صحة",
+  "emoji": "💉",
+  "color": "#00838f",
+  "moral": "الشجاعة إنك تعمل الحاجة وإنت خايف",
+  "chars": "a seven-year-old Egyptian girl named Leen in a pink dress, at a clinic",
+  "pages": [
+   {
+    "t": "لين كانت خايفة من الإبرة ورفضت تدخل.",
+    "p": "a girl standing at a clinic door looking scared"
+   },
+   {
+    "t": "ماما قالت: «ثانية واحدة وخلصنا، وإنتِ هتعدي لثالثة»",
+    "b": "لحد تلاتة",
+    "p": "a mother kneeling beside her daughter in a clinic"
+   },
+   {
+    "t": "لين قعدت، وشدت إيد ماما، والدكتور خلّص بسرعة.",
+    "p": "a girl sitting in a clinic holding her mother's hand"
+   },
+   {
+    "t": "لين قالت: «أنا كنت خايفة بس عملتها»",
+    "b": "عملتها",
+    "p": "a girl smiling in a clinic corridor"
+   },
+   {
+    "t": "عرفت إن الشجاعة مش إنك متخافش، هي إنك تعملها وإنت خايف.",
+    "p": "a girl leaving the clinic with her mother"
+   }
+  ]
+ },
+ {
+  "id": "tidy-desk",
+  "title": "رتب درجك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🗄️",
+  "color": "#ef6c00",
+  "moral": "الدرج المرتب بيسلّمك حاجتك في ثانية",
+  "chars": "an eight-year-old Egyptian girl named Sawsan in a yellow dress, in her bedroom",
+  "pages": [
+   {
+    "t": "درج سوسن كان مليان أقلام وممحاة وورق مكركب.",
+    "p": "a messy desk drawer full of pens and papers"
+   },
+   {
+    "t": "كل يوم الصبح كانت تقلب الدرج عشان تلاقي قلم.",
+    "p": "a girl searching a messy drawer"
+   },
+   {
+    "t": "ماما قالت: «افصلي كل حاجة في مكان، الأقلام لوحدها»",
+    "b": "كل حاجة مكانها",
+    "p": "a mother helping sort a drawer"
+   },
+   {
+    "t": "سوسن رتبت الدرج وحطت كل حاجة في علبة.",
+    "p": "a tidy drawer with boxes of pens"
+   },
+   {
+    "t": "بقت تلاقي حاجتها في ثانية، وعرفت إن الترتيب بيوفر وقت.",
+    "p": "a girl taking a pen from a tidy drawer"
+   }
+  ]
+ },
+ {
+  "id": "wash-cup",
+  "title": "اغسل كوبايتك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🥛",
+  "color": "#00838f",
+  "moral": "كوباية مغسولة بتوفر على اللي بعدك",
+  "chars": "a seven-year-old Egyptian boy named Sabry in a green t-shirt, in a home kitchen",
+  "pages": [
+   {
+    "t": "صبري كان بيشرب ويحط الكوباية في الحوض ويمشي.",
+    "p": "a boy leaving a used glass in a sink"
+   },
+   {
+    "t": "الكوبايات بقت تتجمع في الحوض لحد ما مفيش مكان.",
+    "p": "a sink full of used glasses"
+   },
+   {
+    "t": "ماما قالت: «اغسل كوبايتك قبل ما تسيبها»",
+    "b": "اغسلها",
+    "p": "a mother washing a glass at a sink"
+   },
+   {
+    "t": "صبري بقى يغسل كوبايته على طول.",
+    "p": "a boy washing a glass under a tap"
+   },
+   {
+    "t": "الحوض بقى فاضي، وعرف إن حاجة دقيقة بتوفر شغل كبير.",
+    "p": "a clean kitchen sink with one glass drying"
+   }
+  ]
+ },
+ {
+  "id": "apologize-bump",
+  "title": "خبطت حد",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚸",
+  "color": "#c62828",
+  "moral": "كلمة آسف بتنهي مشكلة قبل ما تبدأ",
+  "chars": "a seven-year-old Egyptian girl named Lina in a pink dress, at school",
+  "pages": [
+   {
+    "t": "لينا كانت بتجري وخبطت زميلها وهو شايل كتبه.",
+    "p": "a girl bumping into a boy carrying books"
+   },
+   {
+    "t": "الكتب وقعت، والزميل زعل ومشي.",
+    "p": "books on the floor in a school corridor"
+   },
+   {
+    "t": "لينا جمعت الكتب وراحت له وقالت: «أنا آسفة»",
+    "b": "أنا آسفة",
+    "p": "a girl handing books back to a boy"
+   },
+   {
+    "t": "الزميل قال: «معلش» ورجعوا يكلموا بعض.",
+    "p": "two children talking in a school corridor"
+   },
+   {
+    "t": "عرفت إن الاعتذار بيمنع الزعل يكبر.",
+    "p": "a girl smiling with her classmate"
+   }
+  ]
+ },
+ {
+  "id": "rain-cloud-cotton",
+  "title": "سحابة من قطن",
+  "cat": "علم",
+  "emoji": "☁️",
+  "color": "#0277bd",
+  "moral": "المية بتطلع لفوق وترجع تحت",
+  "chars": "a six-year-old Egyptian girl named Salma in a pink dress, at home",
+  "pages": [
+   {
+    "t": "المعلمة عملت سحابة من قطن وحطت فوقها مية بلون.",
+    "p": "cotton cloud with blue water drops"
+   },
+   {
+    "t": "المية بدأت تنقط من تحت القطن.",
+    "p": "water dripping from cotton"
+   },
+   {
+    "t": "قالت: «زي السحابة لما تتملي مية، بتمطر»",
+    "b": "بتمطر",
+    "p": "a teacher showing a cotton cloud experiment"
+   },
+   {
+    "t": "سلمى عملت التجربة في البيت تاني.",
+    "p": "a girl repeating the cloud experiment at home"
+   },
+   {
+    "t": "عرفت إن المية بتطلع فوق وترجع تحت تاني.",
+    "p": "a girl smiling at her cotton cloud"
+   }
+  ]
+ },
+ {
+  "id": "wait-slow-sibling",
+  "title": "استنى أخوك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚶",
+  "color": "#00838f",
+  "moral": "الاستنى شوية بيسند اللي معاك",
+  "chars": "an eight-year-old Egyptian girl named Farah in a yellow dress, walking with her little brother",
+  "pages": [
+   {
+    "t": "فرح كانت بتمشي بسرعة وأخوها الصغير بيفضل ورا.",
+    "p": "a girl walking fast ahead of her little brother"
+   },
+   {
+    "t": "أخوها قعد على الرصيف وقال: «إنتِ بتسيبيني»",
+    "b": "بتسيبيني",
+    "p": "a small boy sitting on a pavement"
+   },
+   {
+    "t": "فرح رجعت له وقالت: «تعالى نمشي مع بعض»",
+    "p": "a girl going back to her little brother"
+   },
+   {
+    "t": "مشيت على قد خطواته لحد ما وصلوا.",
+    "p": "a girl walking slowly with her little brother"
+   },
+   {
+    "t": "عرفت إن الاستنى مش تضييع وقت، ده مساندة.",
+    "p": "a brother and sister walking hand in hand"
+   }
+  ]
+ },
+ {
+  "id": "share-crayons",
+  "title": "شارك ألوانك",
+  "cat": "قيم وأخلاق",
+  "emoji": "🖍️",
+  "color": "#ef6c00",
+  "moral": "علبة الألوان بتكفي لما تتشارك",
+  "chars": "a seven-year-old Egyptian girl named Lujain in a yellow dress, in a classroom",
+  "pages": [
+   {
+    "t": "لجين جابت علبة ألوان جديدة ومحبش حد يلمسها.",
+    "p": "a girl holding a new box of crayons"
+   },
+   {
+    "t": "زميلها كان عنده لونين بس ومحتاج أحمر.",
+    "p": "a boy with two crayons at a desk"
+   },
+   {
+    "t": "لجين قالت: «خد الأحمر، رجّعه لما تخلص»",
+    "b": "خد الأحمر",
+    "p": "a girl lending a crayon to a classmate"
+   },
+   {
+    "t": "زميلها رجّعه في الآخر وشكرها.",
+    "p": "two children drawing with crayons"
+   },
+   {
+    "t": "عرفت إن المشاركة مش بتقلل حاجتها.",
+    "p": "a girl smiling with her box of crayons"
+   }
+  ]
+ },
+ {
+  "id": "thank-bus-driver",
+  "title": "اشكر السواق",
+  "cat": "قيم وأخلاق",
+  "emoji": "🚌",
+  "color": "#ef6c00",
+  "moral": "كلمة شكر بتفرّح اللي بيخدمك",
+  "chars": "an eight-year-old Egyptian girl named Aya in a red dress, on a school bus",
+  "pages": [
+   {
+    "t": "آية كانت بتركب الباص كل يوم ومحدش بيقول حاجة للسواق.",
+    "p": "children getting off a school bus"
+   },
+   {
+    "t": "السواق عم رجب كان بيستنى الأطفال كلهم يعدّوا.",
+    "p": "a bus driver waiting at the door"
+   },
+   {
+    "t": "آية قالت وهو نازلة: «شكراً يا عم رجب»",
+    "b": "شكراً!",
+    "p": "a girl thanking a bus driver"
+   },
+   {
+    "t": "عم رجب ابتسم وقال: «ربنا يخليكي، أنا مبسوط إني بوصلّكم»",
+    "p": "a smiling bus driver"
+   },
+   {
+    "t": "باقي الأطفال بقوا بيشكروه، وعرفت آية إن كلمة شكر بتفرّح اللي بيخدمها.",
+    "p": "children waving at a bus"
+   }
+  ]
+ }
+]

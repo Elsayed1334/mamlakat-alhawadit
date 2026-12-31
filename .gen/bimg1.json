@@ -1,0 +1,65 @@
+[
+ {
+  "id": "wait-in-line-pharmacy",
+  "title": "الطابور",
+  "cat": "قيم وأخلاق",
+  "emoji": "🧾",
+  "color": "#455a64",
+  "moral": "الطابور بيوصل الكل بسرعة",
+  "chars": "a nine-year-old Egyptian boy named Rami in a white t-shirt, at a pharmacy",
+  "pages": [
+   {
+    "t": "رامي دخل الصيدلية ولقى طابور طويل.",
+    "p": "a long line in a pharmacy"
+   },
+   {
+    "t": "رامي كان مستعجل وفكّر يعدّي الناس.",
+    "p": "a boy looking at a queue"
+   },
+   {
+    "t": "رامي وقف آخر الطابور وقال لنفسه: «دوري زي الكل»",
+    "b": "دوري",
+    "p": "a boy standing at the end of a line"
+   },
+   {
+    "t": "الطابور مشي بسرعة والكل وصل دوره.",
+    "p": "people moving in a line"
+   },
+   {
+    "t": "رامي عرف إن الطابور بيوصل الكل أسرع من الزحمة.",
+    "p": "a boy smiling with his medicine"
+   }
+  ]
+ },
+ {
+  "id": "sugar-dissolve-speed",
+  "title": "السكر بيسيح",
+  "cat": "علم",
+  "emoji": "🥄",
+  "color": "#6d4c41",
+  "moral": "التقليب والسخونة بيقرّبوا الذوبان",
+  "chars": "an eight-year-old Egyptian boy named Hesham in an orange t-shirt, at home",
+  "pages": [
+   {
+    "t": "هشام حط سكر في كوباية مية ساقعة وسابه من غير تقليب.",
+    "p": "sugar at the bottom of a glass"
+   },
+   {
+    "t": "السكر قعد في القاع كتير وما سيحش.",
+    "p": "sugar sitting at the bottom"
+   },
+   {
+    "t": "قلّب السكر، وبعدها حط كوباية تانية بمية دافية.",
+    "p": "a spoon stirring a glass"
+   },
+   {
+    "t": "بابا قال: «التقليب بيخلي المية تلمس السكر كله، والسخونة بتسرّع»",
+    "p": "a father explaining dissolving"
+   },
+   {
+    "t": "عرف إن السكر بيسيح أسرع لما نقلّب ونستخدم مية دافية.",
+    "p": "a boy smiling at a clear glass"
+   }
+  ]
+ }
+]

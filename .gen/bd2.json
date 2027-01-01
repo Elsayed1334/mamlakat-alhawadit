@@ -1,0 +1,95 @@
+[
+ {
+  "id": "cork-coin-float",
+  "title": "الفلين والعملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#0277bd",
+  "moral": "الخفيف بيعوم والتقيل بيغطس",
+  "chars": "an eight-year-old Egyptian girl named Wafaa in a pink dress, in a kitchen",
+  "pages": [
+   {
+    "t": "وفاء حطّت فلينة وعملة في طبق مية.",
+    "p": "a cork and a coin in water"
+   },
+   {
+    "t": "الفلينة عومت والعملة غطست.",
+    "p": "a cork floating and a coin sunk"
+   },
+   {
+    "t": "سألت: «الاتنين في نفس المية، واحد عوم والتاني غطس ليه؟»",
+    "p": "a girl looking at a plate"
+   },
+   {
+    "t": "ماما قالت: «الفلينة خفيفة، والعملة تقيلة على المية»",
+    "p": "a mother explaining density"
+   },
+   {
+    "t": "عرفت إن الوزن هو اللي بيحدد العوم.",
+    "p": "a girl smiling at a plate"
+   }
+  ]
+ },
+ {
+  "id": "wear-helmet-bike",
+  "title": "الخوذة",
+  "cat": "أمان",
+  "emoji": "🚲",
+  "color": "#c62828",
+  "moral": "الخوذة بتحمي الراس",
+  "chars": "a nine-year-old Egyptian boy named Hany in a blue t-shirt, in a street",
+  "pages": [
+   {
+    "t": "هاني ركب عجلته من غير خوذة عشان يستعجل.",
+    "p": "a boy riding a bicycle without a helmet"
+   },
+   {
+    "t": "في المطبات العجلة اتزحلقت وكاد يقع.",
+    "p": "a bicycle wobbling on a bumpy road"
+   },
+   {
+    "t": "بابا قال: «الخوذة بتحمي راسك، مش بتضايق»",
+    "p": "a father holding a helmet"
+   },
+   {
+    "t": "هاني بقى يلبس الخوذة كل مرة يركب.",
+    "p": "a boy wearing a helmet on a bicycle"
+   },
+   {
+    "t": "عرف إن الحماية مش بتقلل المتعة.",
+    "p": "a boy smiling on a bicycle"
+   }
+  ]
+ },
+ {
+  "id": "donate-old-clothes",
+  "title": "الهدوم القديمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#00897b",
+  "moral": "حاجتك اللي مش محتاجها تنفع غيرك",
+  "chars": "a ten-year-old Egyptian girl named Nour in a light blue dress, at home",
+  "pages": [
+   {
+    "t": "نور كانت بتفصص الدولاب وطلعت هدوم صغيرة عليها.",
+    "p": "a girl emptying a wardrobe"
+   },
+   {
+    "t": "ماما قالت: «الهدوم دي مش بتقعدلك، في ناس محتاجاها»",
+    "p": "a mother holding folded clothes"
+   },
+   {
+    "t": "نور غسلت الهدوم وكويتها وحطتها في كيس نظيف.",
+    "p": "a girl folding clean clothes in a bag"
+   },
+   {
+    "t": "الأسرة ودت الكيس للجمعية، وطفلة لبست الفستان وضحكت.",
+    "p": "a little girl wearing a dress and laughing"
+   },
+   {
+    "t": "نور عرفت إن حاجتها اللي مش محتاجاها بتنفع غيرها.",
+    "p": "a girl smiling at an empty wardrobe shelf"
+   }
+  ]
+ }
+]

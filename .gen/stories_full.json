@@ -27303,5 +27303,134 @@
    }
   ],
   "audio": "audio/thank-bus-driver.mp3"
+ },
+ {
+  "id": "cork-coin-float",
+  "title": "الفلين والعملة",
+  "cat": "علم",
+  "emoji": "🪙",
+  "color": "#0277bd",
+  "moral": "الخفيف بيعوم والتقيل بيغطس",
+  "cover": "img/cork-coin-float/cover.webp",
+  "thumb": "img/cork-coin-float/thumb.webp",
+  "pages": [
+   {
+    "t": "وفاء حطّت فلينة وعملة في طبق مية.",
+    "b": null,
+    "img": "img/cork-coin-float/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "الفلينة عومت والعملة غطست.",
+    "b": null,
+    "img": "img/cork-coin-float/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "سألت: «الاتنين في نفس المية، واحد عوم والتاني غطس ليه؟»",
+    "b": null,
+    "img": "img/cork-coin-float/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «الفلينة خفيفة، والعملة تقيلة على المية»",
+    "b": null,
+    "img": "img/cork-coin-float/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرفت إن الوزن هو اللي بيحدد العوم.",
+    "b": null,
+    "img": "img/cork-coin-float/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/cork-coin-float.mp3"
+ },
+ {
+  "id": "wear-helmet-bike",
+  "title": "الخوذة",
+  "cat": "أمان",
+  "emoji": "🚲",
+  "color": "#c62828",
+  "moral": "الخوذة بتحمي الراس",
+  "cover": "img/wear-helmet-bike/cover.webp",
+  "thumb": "img/wear-helmet-bike/thumb.webp",
+  "pages": [
+   {
+    "t": "هاني ركب عجلته من غير خوذة عشان يستعجل.",
+    "b": null,
+    "img": "img/wear-helmet-bike/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "في المطبات العجلة اتزحلقت وكاد يقع.",
+    "b": null,
+    "img": "img/wear-helmet-bike/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "بابا قال: «الخوذة بتحمي راسك، مش بتضايق»",
+    "b": null,
+    "img": "img/wear-helmet-bike/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "هاني بقى يلبس الخوذة كل مرة يركب.",
+    "b": null,
+    "img": "img/wear-helmet-bike/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "عرف إن الحماية مش بتقلل المتعة.",
+    "b": null,
+    "img": "img/wear-helmet-bike/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/wear-helmet-bike.mp3"
+ },
+ {
+  "id": "donate-old-clothes",
+  "title": "الهدوم القديمة",
+  "cat": "قيم وأخلاق",
+  "emoji": "👕",
+  "color": "#00897b",
+  "moral": "حاجتك اللي مش محتاجها تنفع غيرك",
+  "cover": "img/donate-old-clothes/cover.webp",
+  "thumb": "img/donate-old-clothes/thumb.webp",
+  "pages": [
+   {
+    "t": "نور كانت بتفصص الدولاب وطلعت هدوم صغيرة عليها.",
+    "b": null,
+    "img": "img/donate-old-clothes/1.webp",
+    "audio": ""
+   },
+   {
+    "t": "ماما قالت: «الهدوم دي مش بتقعدلك، في ناس محتاجاها»",
+    "b": null,
+    "img": "img/donate-old-clothes/2.webp",
+    "audio": ""
+   },
+   {
+    "t": "نور غسلت الهدوم وكويتها وحطتها في كيس نظيف.",
+    "b": null,
+    "img": "img/donate-old-clothes/3.webp",
+    "audio": ""
+   },
+   {
+    "t": "الأسرة ودت الكيس للجمعية، وطفلة لبست الفستان وضحكت.",
+    "b": null,
+    "img": "img/donate-old-clothes/4.webp",
+    "audio": ""
+   },
+   {
+    "t": "نور عرفت إن حاجتها اللي مش محتاجاها بتنفع غيرها.",
+    "b": null,
+    "img": "img/donate-old-clothes/5.webp",
+    "audio": ""
+   }
+  ],
+  "audio": "audio/donate-old-clothes.mp3"
  }
 ]
